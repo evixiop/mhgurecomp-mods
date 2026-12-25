@@ -70,6 +70,7 @@ fn load_config(state: &mut UiState) {
             ("include_deviants", 1),
             ("avoid_negative", 0),
             ("sort_mode", 0),
+            ("weapon_slots_mode", 0),
         ],
     );
     state.settings.language_zh = entries[0].1 != 0;
@@ -77,6 +78,11 @@ fn load_config(state: &mut UiState) {
     state.settings.include_deviants = entries[2].1 != 0;
     state.settings.avoid_negative = entries[3].1 != 0;
     state.settings.sort_mode = if entries[4].1 == 1 { 1 } else { 0 };
+    state.settings.weapon_slots_mode = if (0..=4).contains(&entries[5].1) {
+        entries[5].1 as u8
+    } else {
+        0
+    };
 }
 
 fn settings_fingerprint(state: &UiState) -> u32 {
@@ -86,6 +92,7 @@ fn settings_fingerprint(state: &UiState) -> u32 {
         state.settings.include_deviants as i32,
         state.settings.avoid_negative as i32,
         state.settings.sort_mode as i32,
+        state.settings.weapon_slots_mode as i32,
     ])
 }
 
@@ -101,6 +108,7 @@ fn save_config(state: &UiState) -> bool {
             ("include_deviants", state.settings.include_deviants as i32),
             ("avoid_negative", state.settings.avoid_negative as i32),
             ("sort_mode", state.settings.sort_mode as i32),
+            ("weapon_slots_mode", state.settings.weapon_slots_mode as i32),
         ],
     )
 }

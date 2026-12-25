@@ -21,7 +21,8 @@ use forge::sys::imgui::{
 use crate::db::{Database, LoadState, NUM_CATEGORIES, SKILL_TORSO_UP};
 use crate::game::{self, HunterSnapshot, MYSET_NAME_LEN, RegisterOutcome, RegisterRequest};
 use crate::solver::{
-    BuildResult, MAX_PAGES, MAX_TARGETS, Query, SETS_PER_PAGE, SolverSession, SolverStatus,
+    BuildResult, ExtraSearchStatus, ExtraSkillHit, ExtraSkillSession, MAX_PAGES, MAX_TARGETS,
+    Query, SETS_PER_PAGE, SolverSession, SolverStatus,
 };
 use crate::text::Text;
 
@@ -46,6 +47,8 @@ pub struct Settings {
     pub include_deviants: bool,
     pub avoid_negative: bool,
     pub sort_mode: u8, // 0 = 满级防御, 1 = 最多余孔
+    /// 武器孔数设置：`0` = 自动读取当前武器孔数，`1..=4` = 手动指定 `0..=3` 孔。
+    pub weapon_slots_mode: u8,
 }
 
 impl Settings {
@@ -56,6 +59,18 @@ impl Settings {
             include_deviants: true,
             avoid_negative: false,
             sort_mode: 0,
+            weapon_slots_mode: 0,
+        }
+    }
+
+    #[inline]
+    pub fn effective_weapon_slots(&self, snap: &HunterSnapshot) -> u8 {
+        if self.weapon_slots_mode >= 1 && self.weapon_slots_mode <= 4 {
+            self.weapon_slots_mode - 1
+        } else if !snap.is_prowler {
+            snap.weapon_slots.min(3)
+        } else {
+            0
         }
     }
 }
@@ -66,6 +81,11 @@ pub struct UiState {
     pub db_state: LoadState,
     pub db: Option<Database>,
     pub solver: SolverSession,
+    pub extra: ExtraSkillSession,
+    pub extra_panel_open: bool,
+    pub extra_expanded: bool,
+    /// 追加检索分类过滤：`0` = 全部，`1` = 仅可升级，`2..=9` = 对应 8 大属性分类 `0..=7`。
+    pub extra_filter: u8,
 
     // 选技能状态
     pub active_cat: usize,
@@ -95,6 +115,10 @@ impl UiState {
             db_state: LoadState::NotLoaded,
             db: None,
             solver: SolverSession::new(),
+            extra: ExtraSkillSession::new(),
+            extra_panel_open: false,
+            extra_expanded: false,
+            extra_filter: 0,
             active_cat: 0,
             selected_trees: [0; MAX_TARGETS],
             selected_reqs: [0; MAX_TARGETS],
@@ -142,6 +166,9 @@ impl UiState {
             if self.solver.status == SolverStatus::Running {
                 self.solver.reset();
             }
+            self.extra.reset();
+            self.extra_panel_open = false;
+            self.extra_expanded = false;
             return;
         }
         if self.window_open && self.solver.status == SolverStatus::Running {
@@ -152,6 +179,10 @@ impl UiState {
                     self.selected_result = if self.solver.results.is_empty() { None } else { Some(0) };
                     self.confirm_reg_idx = None;
                 }
+            }
+        } else if self.window_open && self.extra.status == ExtraSearchStatus::Running {
+            if let Some(ref db) = self.db {
+                self.extra.step(db, 2500);
             }
         }
     }
@@ -236,13 +267,21 @@ impl UiState {
                     format!("Equip box full: need {} slots, free {}", need, free)
                 };
             }
-            RegisterOutcome::ErrWeaponSlotsChanged => {
+            RegisterOutcome::ErrWeaponClassChanged => {
                 self.feedback_color = COL_WARN;
                 self.feedback_msg = String::from(if zh {
-                    "当前手持武器的剑/枪类型或孔数已变化，请重新配装"
+                    "当前手持武器的剑/枪类型与本方案不符，请更换武器或重新配装"
                 } else {
-                    "Equipped weapon class/slots changed; re-run search"
+                    "Equipped weapon class mismatches this set; swap weapon or re-search"
                 });
+            }
+            RegisterOutcome::ErrWeaponSlotsInsufficient { need, have } => {
+                self.feedback_color = COL_WARN;
+                self.feedback_msg = if zh {
+                    format!("当前手持武器仅 {} 孔，此方案武器槽需 {} 孔（请先更换武器再登记）", have, need)
+                } else {
+                    format!("Equipped weapon has {}s, but this set needs {} weapon slots", have, need)
+                };
             }
             RegisterOutcome::ErrAddEquipFailed => {
                 self.feedback_color = COL_ERR;
@@ -273,6 +312,9 @@ impl UiState {
     }
 
     fn toggle_skill(&mut self, tree_id: u8, req_pts: i8, act_id: u16) {
+        self.extra.reset();
+        self.extra_panel_open = false;
+        self.extra_expanded = false;
         for i in 0..self.selected_cnt {
             if self.selected_trees[i] == tree_id {
                 if self.selected_act_ids[i] == act_id {
@@ -299,6 +341,9 @@ impl UiState {
         if idx >= self.selected_cnt {
             return;
         }
+        self.extra.reset();
+        self.extra_panel_open = false;
+        self.extra_expanded = false;
         for j in idx..self.selected_cnt - 1 {
             self.selected_trees[j] = self.selected_trees[j + 1];
             self.selected_reqs[j] = self.selected_reqs[j + 1];
@@ -311,6 +356,10 @@ impl UiState {
     fn clear_skills(&mut self) {
         self.selected_cnt = 0;
         self.solver.reset();
+        self.extra.reset();
+        self.extra_panel_open = false;
+        self.extra_expanded = false;
+        self.extra_filter = 0;
         self.page = 0;
         self.selected_result = None;
         self.confirm_reg_idx = None;
@@ -352,11 +401,16 @@ impl UiState {
         if self.selected_cnt == 0 || !snap.save_loaded {
             return;
         }
+        self.extra.reset();
+        self.extra_panel_open = false;
+        self.extra_expanded = false;
+        self.extra_filter = 0;
+
         let mut q = Query::empty();
         q.count = self.selected_cnt;
         q.tree_ids = self.selected_trees;
         q.req_pts = self.selected_reqs;
-        q.weapon_slots = if !snap.is_prowler { snap.weapon_slots } else { 0 };
+        q.weapon_slots = self.settings.effective_weapon_slots(snap);
         q.is_female = snap.is_female;
         q.is_gunner = !snap.is_prowler && snap.is_gunner;
         q.include_neset = self.settings.include_neset;
@@ -371,6 +425,39 @@ impl UiState {
         if self.solver.status == SolverStatus::Done && !self.solver.results.is_empty() {
             self.selected_result = Some(0);
         }
+    }
+
+    fn start_extra_search(&mut self) {
+        let Some(ref db) = self.db else {
+            return;
+        };
+        if self.solver.status != SolverStatus::Done || self.solver.results.is_empty() {
+            return;
+        }
+        self.extra.start(db, self.solver.query, &self.solver.results);
+        self.extra_panel_open = true;
+        self.extra_expanded = false;
+        self.extra_filter = 0;
+    }
+
+    fn apply_extra_hit_and_search(&mut self, hit: ExtraSkillHit, snap: &HunterSnapshot) {
+        let mut updated = false;
+        for i in 0..self.selected_cnt {
+            if self.selected_trees[i] == hit.tree_id {
+                self.selected_reqs[i] = hit.req_pts;
+                self.selected_act_ids[i] = hit.skill_id;
+                updated = true;
+                break;
+            }
+        }
+        if !updated && self.selected_cnt < MAX_TARGETS {
+            let idx = self.selected_cnt;
+            self.selected_trees[idx] = hit.tree_id;
+            self.selected_reqs[idx] = hit.req_pts;
+            self.selected_act_ids[idx] = hit.skill_id;
+            self.selected_cnt += 1;
+        }
+        self.start_search(snap);
     }
 }
 
@@ -454,6 +541,10 @@ pub fn render_sidebar(
         if imgui::radio_button_int(t.sort_slots, &mut sort, 1) {
             state.settings.sort_mode = 1;
         }
+        if render_weapon_slots_bar(&mut state.settings, &snap, t, zh, "sb") {
+            state.extra.reset();
+            state.extra_panel_open = false;
+        }
         imgui::tree_pop();
     }
 
@@ -486,7 +577,7 @@ pub fn render_builder_window(state: &mut UiState, t: &Text, zh: bool) {
     }
     state.ensure_db_loaded();
 
-    imgui::set_next_window_size(ImVec2 { x: 960.0, y: 630.0 }, ImGuiCond::FirstUseEver);
+    imgui::set_next_window_size(ImVec2 { x: 1080.0, y: 720.0 }, ImGuiCond::FirstUseEver);
     let mut open = state.window_open;
     let shown = imgui::begin(t.win_title, Some(&mut open), ImGuiWindowFlags::None);
     state.window_open = open;
@@ -502,6 +593,10 @@ pub fn render_builder_window(state: &mut UiState, t: &Text, zh: bool) {
     }
 
     render_hunter_line(&snap, t, zh);
+    if render_weapon_slots_bar(&mut state.settings, &snap, t, zh, "win") {
+        state.extra.reset();
+        state.extra_panel_open = false;
+    }
     if snap.is_prowler {
         text_col(COL_WARN, t.prowler_warn);
     } else if !snap.in_village || snap.in_quest {
@@ -520,8 +615,8 @@ pub fn render_builder_window(state: &mut UiState, t: &Text, zh: bool) {
         ImVec2 { x: 0.0, y: 0.0 },
         0.0,
     ) {
-        imgui::table_setup_column(c"left", ImGuiTableColumnFlags::WidthStretch, 0.39, 0);
-        imgui::table_setup_column(c"right", ImGuiTableColumnFlags::WidthStretch, 0.61, 0);
+        imgui::table_setup_column(c"left", ImGuiTableColumnFlags::WidthStretch, 0.32, 0);
+        imgui::table_setup_column(c"right", ImGuiTableColumnFlags::WidthStretch, 0.68, 0);
         imgui::table_next_row(ImGuiTableRowFlags::None, 0.0);
 
         imgui::table_set_column_index(0);
@@ -583,6 +678,7 @@ fn render_hunter_line(snap: &HunterSnapshot, t: &Text, zh: bool) {
 
 fn render_selected_bar(state: &mut UiState, t: &Text, zh: bool, snap: &HunterSnapshot) {
     let running = state.solver.status == SolverStatus::Running;
+    let extra_running = state.extra.status == ExtraSearchStatus::Running;
     if running {
         if imgui::button(t.btn_stop, ImVec2 { x: 0.0, y: 0.0 }) {
             state.solver.status = SolverStatus::Done;
@@ -598,6 +694,31 @@ fn render_selected_bar(state: &mut UiState, t: &Text, zh: bool, snap: &HunterSna
         imgui::pop_style_color(2);
         imgui::end_disabled();
     }
+
+    imgui::same_line(0.0, 6.0);
+    if extra_running {
+        imgui::push_style_color(ImGuiCol::Button, COL_DANGER_BTN);
+        imgui::push_style_color(ImGuiCol::ButtonHovered, COL_DANGER_HOV);
+        if imgui::button(t.btn_stop_extra, ImVec2 { x: 0.0, y: 0.0 }) {
+            state.extra.status = ExtraSearchStatus::Done;
+        }
+        imgui::pop_style_color(2);
+    } else {
+        let can_extra = !running
+            && state.solver.status == SolverStatus::Done
+            && !state.solver.results.is_empty()
+            && snap.save_loaded
+            && !snap.is_prowler;
+        imgui::begin_disabled(!can_extra);
+        imgui::push_style_color(ImGuiCol::Button, COL_CONFIRM_BTN);
+        imgui::push_style_color(ImGuiCol::ButtonHovered, COL_CONFIRM_HOV);
+        if imgui::button(t.btn_extra_search, ImVec2 { x: 0.0, y: 0.0 }) {
+            state.start_extra_search();
+        }
+        imgui::pop_style_color(2);
+        imgui::end_disabled();
+    }
+
     imgui::same_line(0.0, 6.0);
     if imgui::button(t.btn_clear, ImVec2 { x: 0.0, y: 0.0 }) {
         state.clear_skills();
@@ -656,7 +777,93 @@ fn render_selected_bar(state: &mut UiState, t: &Text, zh: bool, snap: &HunterSna
         if let Ok(cs) = CString::new(txt) {
             imgui::progress_bar(frac, ImVec2 { x: -1.0, y: 0.0 }, Some(&cs));
         }
+    } else if extra_running {
+        let tot = state.extra.total_candidates.max(1);
+        let frac = (state.extra.tested_candidates as f32 / tot as f32).min(1.0);
+        let txt = if zh {
+            format!(
+                "追加检索中... {}/{} ・ 已发现 {} 项可追加技能",
+                state.extra.tested_candidates,
+                state.extra.total_candidates,
+                state.extra.hits.len()
+            )
+        } else {
+            format!(
+                "Checking extra skills... {}/{} | {} found",
+                state.extra.tested_candidates,
+                state.extra.total_candidates,
+                state.extra.hits.len()
+            )
+        };
+        if let Ok(cs) = CString::new(txt) {
+            imgui::progress_bar(frac, ImVec2 { x: -1.0, y: 0.0 }, Some(&cs));
+        }
     }
+}
+
+fn render_weapon_slots_bar(
+    settings: &mut Settings,
+    snap: &HunterSnapshot,
+    t: &Text,
+    zh: bool,
+    id_suffix: &str,
+) -> bool {
+    let mut changed = false;
+    imgui::align_text_to_frame_padding();
+    imgui::text(if zh { "武器孔数设置:" } else { "Weapon Slots:" });
+
+    for mode in 0u8..=4 {
+        imgui::same_line(0.0, 4.0);
+        let active = settings.weapon_slots_mode == mode;
+        if active {
+            imgui::push_style_color(ImGuiCol::Button, COL_ACTIVE_BTN);
+            imgui::push_style_color(ImGuiCol::ButtonHovered, COL_ACTIVE_HOV);
+        }
+        let clicked = if mode == 0 {
+            let lbl = if snap.save_loaded && !snap.is_prowler {
+                if zh {
+                    format!("自动({}孔)###asb_ws_{}_0", snap.weapon_slots, id_suffix)
+                } else {
+                    format!("Auto({}s)###asb_ws_{}_0", snap.weapon_slots, id_suffix)
+                }
+            } else {
+                let base = t.wslots_auto.to_str().unwrap_or("Auto");
+                let visible = base.split("###").next().unwrap_or(base);
+                format!("{}###asb_ws_{}_0", visible, id_suffix)
+            };
+            CString::new(lbl).map_or(false, |cl| imgui::small_button(&cl))
+        } else {
+            let slots = mode - 1;
+            let lbl = if zh {
+                format!("{}孔###asb_ws_{}_{}", slots, id_suffix, mode)
+            } else {
+                format!("{}s###asb_ws_{}_{}", slots, id_suffix, mode)
+            };
+            CString::new(lbl).map_or(false, |cl| imgui::small_button(&cl))
+        };
+        if active {
+            imgui::pop_style_color(2);
+        }
+        if clicked && settings.weapon_slots_mode != mode {
+            settings.weapon_slots_mode = mode;
+            changed = true;
+        }
+    }
+
+    if settings.weapon_slots_mode >= 1 && snap.save_loaded && !snap.is_prowler {
+        let want = settings.weapon_slots_mode - 1;
+        if want > snap.weapon_slots {
+            imgui::same_line(0.0, 8.0);
+            let note = if zh {
+                format!("（当前武器 {} 孔，登记时需换至足孔武器）", snap.weapon_slots)
+            } else {
+                format!("(equipped {}s; swap weapon if needed)", snap.weapon_slots)
+            };
+            text_col(COL_WARN, &note);
+        }
+    }
+
+    changed
 }
 
 fn render_skill_picker(state: &mut UiState, t: &Text, zh: bool) {
@@ -808,12 +1015,51 @@ fn render_results_pane(state: &mut UiState, t: &Text, zh: bool, snap: &HunterSna
     };
     text_col(COL_MUTED, &summary);
 
+    // 按当前窗口实际剩余高度与实时字号/行高自适应分配三大区域：
+    // 1) 追加检索结果区（展开时可一键放大占满右侧）
+    // 2) 当前页 8 套结果表格（优先完整展示全部 8 行，不压缩成 2 行）
+    // 3) 选中方案详情卡（按真实内容行数贴合高度，避免底部大块黑空挤占上方列表）
+    let show_extra = state.extra_panel_open && state.extra.status != ExtraSearchStatus::Idle;
+    let avail_y = imgui::get_content_region_avail().y.max(300.0);
+    let em = imgui::get_text_line_height().max(12.0);
+    let line_h = imgui::get_text_line_height_with_spacing().max(em + 4.0);
+    let frame_h = imgui::get_frame_height_with_spacing().max(line_h + 4.0);
+    let cell_pad_y = unsafe { (*forge::sys::imgui::igGetStyle()).CellPadding.y };
+    let row_h = em + cell_pad_y * 2.0 + 2.0;
+    let table_ideal = row_h * 9.3 + 10.0; // 表头 + 8 套完整无滚动
+
+    if show_extra && state.extra_expanded {
+        let full_h = (avail_y - 4.0).max(240.0);
+        render_extra_skills_panel(state, t, zh, snap, full_h);
+        return;
+    }
+
+    let (extra_h, table_h, detail_h) = if show_extra {
+        let detail_ideal = line_h * 11.5 + frame_h * 3.0 + 22.0;
+        let dh = detail_ideal.min(avail_y * 0.38).max(175.0);
+        let upper = (avail_y - dh - 10.0).max(240.0);
+        let th = table_ideal.min(upper * 0.54).max(150.0);
+        let eh = (upper - th - 4.0).max(150.0);
+        (eh, th, dh)
+    } else {
+        let detail_min = (line_h * 11.5 + frame_h * 2.6 + 20.0).min(avail_y * 0.45);
+        let th = table_ideal
+            .min((avail_y - detail_min - 6.0).max(avail_y * 0.48))
+            .max(180.0);
+        let dh = (avail_y - th - 6.0).max(170.0);
+        (0.0, th, dh)
+    };
+
+    // 1.5 追加检索结果面板（仅在点击「追加检索」后展开，点击任意技能直接追加并重搜）
+    if show_extra {
+        render_extra_skills_panel(state, t, zh, snap, extra_h);
+    }
+
     // 2. 当前页 8 套结果表格
     let tbl_flags = ImGuiTableFlags::Borders
         | ImGuiTableFlags::RowBg
         | ImGuiTableFlags::ScrollY
         | ImGuiTableFlags::Resizable;
-    let table_h = 215.0;
     if imgui::begin_table(
         c"asb_res_tbl",
         5,
@@ -822,11 +1068,11 @@ fn render_results_pane(state: &mut UiState, t: &Text, zh: bool, snap: &HunterSna
         0.0,
     ) {
         imgui::table_setup_scroll_freeze(0, 1);
-        imgui::table_setup_column(t.col_rank, ImGuiTableColumnFlags::WidthFixed, 28.0, 0);
-        imgui::table_setup_column(t.col_def, ImGuiTableColumnFlags::WidthFixed, 48.0, 0);
-        imgui::table_setup_column(t.col_armors, ImGuiTableColumnFlags::WidthStretch, 0.56, 0);
-        imgui::table_setup_column(t.col_charm, ImGuiTableColumnFlags::WidthStretch, 0.34, 0);
-        imgui::table_setup_column(t.col_free, ImGuiTableColumnFlags::WidthFixed, 34.0, 0);
+        imgui::table_setup_column(t.col_rank, ImGuiTableColumnFlags::WidthFixed, (em * 2.2).max(28.0), 0);
+        imgui::table_setup_column(t.col_def, ImGuiTableColumnFlags::WidthFixed, (em * 3.8).max(48.0), 0);
+        imgui::table_setup_column(t.col_armors, ImGuiTableColumnFlags::WidthStretch, 0.60, 0);
+        imgui::table_setup_column(t.col_charm, ImGuiTableColumnFlags::WidthStretch, 0.40, 0);
+        imgui::table_setup_column(t.col_free, ImGuiTableColumnFlags::WidthFixed, (em * 2.8).max(34.0), 0);
         imgui::table_headers_row();
 
         if let Some(ref db) = state.db {
@@ -879,11 +1125,10 @@ fn render_results_pane(state: &mut UiState, t: &Text, zh: bool, snap: &HunterSna
     }
 
     // 3. 选中方案详情卡 + 自定义名称 + 自动选空位 / 无空位覆盖登记
-    let avail = imgui::get_content_region_avail();
-    let detail_h = (avail.y - 4.0).max(175.0);
+    let rem_detail_h = (imgui::get_content_region_avail().y - 4.0).max(detail_h.min(170.0));
     if imgui::begin_child(
         Id::Str(c"asb_detail"),
-        ImVec2 { x: 0.0, y: detail_h },
+        ImVec2 { x: 0.0, y: rem_detail_h },
         ImGuiChildFlags::Borders,
         ImGuiWindowFlags::None,
     ) {
@@ -957,10 +1202,22 @@ fn render_selected_detail(
         imgui::text(&hdr);
 
         let w_decos = format_decos_list(db, &res.decos[0], res.deco_counts[0], zh);
-        let w_line = if zh {
-            format!("  武器: [当前武器 {}孔]  {}", state.solver.query.weapon_slots, w_decos)
+        let w_line = if state.solver.query.weapon_slots == res.weapon_used_slots {
+            if zh {
+                format!("  武器: [需要 {} 孔]  {}", res.weapon_used_slots, w_decos)
+            } else {
+                format!("  Weapon: [Uses {}s]  {}", res.weapon_used_slots, w_decos)
+            }
+        } else if zh {
+            format!(
+                "  武器: [按 {} 孔配装 / 实际用 {} 孔]  {}",
+                state.solver.query.weapon_slots, res.weapon_used_slots, w_decos
+            )
         } else {
-            format!("  Weapon: [Current {}s]  {}", state.solver.query.weapon_slots, w_decos)
+            format!(
+                "  Weapon: [Searched {}s / Uses {}s]  {}",
+                state.solver.query.weapon_slots, res.weapon_used_slots, w_decos
+            )
         };
         imgui::text(&w_line);
 
@@ -1021,7 +1278,10 @@ fn render_selected_detail(
         imgui::align_text_to_frame_padding();
         imgui::text(if zh { "组合名称:" } else { "Set Name:" });
         imgui::same_line(0.0, 6.0);
-        imgui::set_next_item_width(210.0);
+        let hint_str = t.set_name_hint.to_str().unwrap_or("");
+        let name_w = (imgui::calc_text_size(hint_str, false, 0.0).x + 28.0)
+            .clamp(220.0, 420.0);
+        imgui::set_next_item_width(name_w);
         let _ = imgui::input_text_with_hint(
             c"###asb_set_name",
             t.set_name_hint,
@@ -1094,6 +1354,33 @@ fn render_selected_detail(
             }
         }
 
+        // 若当前手持武器孔数或剑/枪类型不满足本方案要求，提前提示
+        let weapon_class_ok = snap.is_gunner == state.solver.query.is_gunner;
+        let weapon_slots_ok = snap.weapon_slots >= res.weapon_used_slots;
+        if !weapon_class_ok {
+            text_col(
+                COL_WARN,
+                if zh {
+                    "当前手持武器剑/枪类型与本方案不符，请更换武器或重新配装。"
+                } else {
+                    "Equipped weapon class mismatches this build; swap weapon or re-search."
+                },
+            );
+        } else if !weapon_slots_ok {
+            let msg = if zh {
+                format!(
+                    "当前手持武器仅 {} 孔，本方案武器槽实际需 {} 孔，请先更换武器后再登记。",
+                    snap.weapon_slots, res.weapon_used_slots
+                )
+            } else {
+                format!(
+                    "Equipped weapon has {}s, but this build uses {} weapon slots; equip a suitable weapon first.",
+                    snap.weapon_slots, res.weapon_used_slots
+                )
+            };
+            text_col(COL_WARN, &msg);
+        }
+
         // 一键登记 / 覆盖保存按钮（二次确认防误触；总是生成全新 5 防具 + 1 护石）
         let busy = game::register_busy();
         let ready_to_reg = game::fns_verified()
@@ -1101,6 +1388,8 @@ fn render_selected_detail(
             && snap.in_village
             && !snap.in_quest
             && !snap.is_prowler
+            && weapon_class_ok
+            && weapon_slots_ok
             && snap.myset_total > 0
             && !busy;
 
@@ -1115,7 +1404,7 @@ fn render_selected_detail(
                 charm: res.charm,
                 decos: res.decos,
                 deco_counts: res.deco_counts,
-                want_weapon_slots: state.solver.query.weapon_slots,
+                need_weapon_slots: res.weapon_used_slots,
                 want_gunner: state.solver.query.is_gunner,
                 target_slot,
                 allow_overwrite,
@@ -1257,6 +1546,236 @@ fn format_decos_list(db: &Database, decos: &[u16; 3], cnt: u8, zh: bool) -> Stri
         String::new()
     } else {
         format!("[{}]", parts.join(", "))
+    }
+}
+
+fn render_extra_skills_panel(
+    state: &mut UiState,
+    t: &Text,
+    zh: bool,
+    snap: &HunterSnapshot,
+    panel_h: f32,
+) {
+    let mut picked: Option<ExtraSkillHit> = None;
+    let mut close_panel = false;
+    let mut toggle_expand = false;
+
+    if imgui::begin_child(
+        Id::Str(c"asb_extra_box"),
+        ImVec2 { x: 0.0, y: panel_h },
+        ImGuiChildFlags::Borders,
+        ImGuiWindowFlags::None,
+    ) {
+        let running = state.extra.status == ExtraSearchStatus::Running;
+        let hit_cnt = state.extra.hits.len();
+        if running {
+            let hdr = if zh {
+                format!(
+                    "追加检索中 ({}/{})，已发现 {} 项（点击直接追加并重搜）：",
+                    state.extra.tested_candidates, state.extra.total_candidates, hit_cnt
+                )
+            } else {
+                format!(
+                    "Checking extra skills ({}/{}), {} found (click to add & search):",
+                    state.extra.tested_candidates, state.extra.total_candidates, hit_cnt
+                )
+            };
+            text_col(COL_MUTED, &hdr);
+        } else if hit_cnt == 0 {
+            text_col(
+                COL_WARN,
+                if zh {
+                    "当前条件已达上限，无法再追加更多技能。"
+                } else {
+                    "No additional skills can be added under current constraints."
+                },
+            );
+        } else {
+            let hdr = if zh {
+                format!("可追加技能：共 {} 项（点击直接追加并重新配装）", hit_cnt)
+            } else {
+                format!("Extra skills available: {} (click to add & re-search)", hit_cnt)
+            };
+            text_col(COL_OK, &hdr);
+        }
+        imgui::same_line(0.0, 10.0);
+        let exp_lbl = if state.extra_expanded {
+            t.btn_restore_extra
+        } else {
+            t.btn_expand_extra
+        };
+        if imgui::small_button(exp_lbl) {
+            toggle_expand = true;
+        }
+        imgui::same_line(0.0, 6.0);
+        if imgui::small_button(t.btn_close_extra) {
+            close_panel = true;
+        }
+
+        let style = unsafe { &*forge::sys::imgui::igGetStyle() };
+        let btn_pad_x = style.FramePadding.x * 2.0 + 4.0;
+        let item_gap = style.ItemSpacing.x.max(4.0);
+        let max_w = (imgui::get_content_region_avail().x - style.ScrollbarSize - 6.0).max(200.0);
+
+        // 分类快捷筛选行（全部 / 可升级 / 各有命中的属性类别），结果较多时一眼定位
+        if hit_cnt > 0 {
+            let up_cnt = state.extra.hits.iter().filter(|h| h.is_upgrade).count();
+            let mut cat_cnts = [0usize; NUM_CATEGORIES];
+            for h in &state.extra.hits {
+                if !h.is_upgrade && (h.category as usize) < NUM_CATEGORIES {
+                    cat_cnts[h.category as usize] += 1;
+                }
+            }
+            // 若当前筛选分类无命中则回退全部
+            if state.extra_filter == 1 && up_cnt == 0 {
+                state.extra_filter = 0;
+            } else if state.extra_filter >= 2 {
+                let c = (state.extra_filter - 2) as usize;
+                if c >= NUM_CATEGORIES || cat_cnts[c] == 0 {
+                    state.extra_filter = 0;
+                }
+            }
+
+            let mut cur_x = 0.0f32;
+            let mut draw_filter_btn = |fid: u8, vis: &str| {
+                let bw = imgui::calc_text_size(vis, false, 0.0).x + btn_pad_x;
+                if cur_x > 0.0 && cur_x + bw <= max_w {
+                    imgui::same_line(0.0, 4.0);
+                    cur_x += bw + 4.0;
+                } else {
+                    cur_x = bw + 4.0;
+                }
+                let active = state.extra_filter == fid;
+                if active {
+                    imgui::push_style_color(ImGuiCol::Button, COL_ACTIVE_BTN);
+                    imgui::push_style_color(ImGuiCol::ButtonHovered, COL_ACTIVE_HOV);
+                }
+                let lbl = format!("{}###asb_exf_{}", vis, fid);
+                if let Ok(cl) = CString::new(lbl) {
+                    if imgui::small_button(&cl) {
+                        state.extra_filter = fid;
+                    }
+                }
+                if active {
+                    imgui::pop_style_color(2);
+                }
+            };
+
+            let all_txt = if zh {
+                format!("全部({})", hit_cnt)
+            } else {
+                format!("All({})", hit_cnt)
+            };
+            draw_filter_btn(0, &all_txt);
+
+            if up_cnt > 0 {
+                let up_txt = if zh {
+                    format!("可升级({})", up_cnt)
+                } else {
+                    format!("Upgrades({})", up_cnt)
+                };
+                draw_filter_btn(1, &up_txt);
+            }
+            for cat in 0..NUM_CATEGORIES {
+                if cat_cnts[cat] == 0 {
+                    continue;
+                }
+                let cat_raw = t.cat_names[cat].to_str().unwrap_or("");
+                let cat_vis = cat_raw.split("###").next().unwrap_or(cat_raw);
+                let txt = format!("{}({})", cat_vis, cat_cnts[cat]);
+                draw_filter_btn((cat + 2) as u8, &txt);
+            }
+            imgui::separator();
+        }
+
+        if let Some(ref db) = state.db {
+            // 1. 优先展示可升级的已有技能（绿底高亮）
+            let show_upgrades = state.extra_filter == 0 || state.extra_filter == 1;
+            let has_upgrades = show_upgrades && state.extra.hits.iter().any(|h| h.is_upgrade);
+            if has_upgrades {
+                let tag = if zh { "可升级:" } else { "Upgrades:" };
+                text_col(COL_OK, tag);
+                let mut cur_x = imgui::calc_text_size(tag, false, 0.0).x + item_gap;
+                for &hit in &state.extra.hits {
+                    if !hit.is_upgrade {
+                        continue;
+                    }
+                    let nm = db.act_name_by_id(hit.skill_id, zh);
+                    let bw = imgui::calc_text_size(nm, false, 0.0).x + btn_pad_x;
+                    if cur_x + bw <= max_w {
+                        imgui::same_line(0.0, 4.0);
+                        cur_x += bw + 4.0;
+                    } else {
+                        cur_x = bw + 4.0;
+                    }
+                    let lbl = format!("{}###asb_ex_{}", nm, hit.skill_id);
+                    if let Ok(cl) = CString::new(lbl) {
+                        imgui::push_style_color(ImGuiCol::Button, COL_CONFIRM_BTN);
+                        imgui::push_style_color(ImGuiCol::ButtonHovered, COL_CONFIRM_HOV);
+                        if imgui::small_button(&cl) {
+                            picked = Some(hit);
+                        }
+                        imgui::pop_style_color(2);
+                    }
+                }
+            }
+
+            // 2. 按 8 大属性分组展示可新增的技能（真实像素宽度折行，绝不贴边裁切）
+            for cat in 0..NUM_CATEGORIES {
+                if state.extra_filter == 1
+                    || (state.extra_filter >= 2 && (state.extra_filter - 2) as usize != cat)
+                {
+                    continue;
+                }
+                let any_in_cat = state
+                    .extra
+                    .hits
+                    .iter()
+                    .any(|h| !h.is_upgrade && h.category as usize == cat);
+                if !any_in_cat {
+                    continue;
+                }
+                let cat_raw = t.cat_names[cat].to_str().unwrap_or("");
+                let cat_vis = cat_raw.split("###").next().unwrap_or(cat_raw);
+                let tag = format!("{}:", cat_vis);
+                text_col(COL_MUTED, &tag);
+                let mut cur_x = imgui::calc_text_size(&tag, false, 0.0).x + item_gap;
+                for &hit in &state.extra.hits {
+                    if hit.is_upgrade || hit.category as usize != cat {
+                        continue;
+                    }
+                    let nm = db.act_name_by_id(hit.skill_id, zh);
+                    let bw = imgui::calc_text_size(nm, false, 0.0).x + btn_pad_x;
+                    if cur_x + bw <= max_w {
+                        imgui::same_line(0.0, 4.0);
+                        cur_x += bw + 4.0;
+                    } else {
+                        cur_x = bw + 4.0;
+                    }
+                    let lbl = format!("{}###asb_ex_{}", nm, hit.skill_id);
+                    if let Ok(cl) = CString::new(lbl) {
+                        if imgui::small_button(&cl) {
+                            picked = Some(hit);
+                        }
+                    }
+                }
+            }
+        }
+    }
+    imgui::end_child();
+
+    if toggle_expand {
+        state.extra_expanded = !state.extra_expanded;
+    }
+    if close_panel {
+        state.extra_panel_open = false;
+        state.extra_expanded = false;
+        if state.extra.status == ExtraSearchStatus::Running {
+            state.extra.status = ExtraSearchStatus::Done;
+        }
+    }
+    if let Some(hit) = picked {
+        state.apply_extra_hit_and_search(hit, snap);
     }
 }
 

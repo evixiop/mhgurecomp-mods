@@ -71,6 +71,9 @@ class MainImageEvidenceTests(unittest.TestCase):
         self.assertEqual(struct.unpack_from("<I", mem, 0x1475B0 + 8 + 0x016F3264)[0], 0x0185_8438)
         # charm appraisal (0x14bbe4) -> appraisal base 0x161 (movw r0, #0x162 at 0x14bbe4)
         self.assertEqual(struct.unpack_from("<I", mem, 0x14BBE4)[0], 0xE300_0162)
+        # hunting style -> max Hunter Arts slot table (0x1628430):
+        # 0=Guild(2), 1=Striker(3), 2=Aerial(1), 3=Adept(1), 4=Alchemy(3), 5=Valor(1)
+        self.assertEqual(struct.unpack_from("<6I", mem, 0x162_8430), (2, 3, 1, 1, 3, 1))
 
 
 class DatabaseAndCharmTests(unittest.TestCase):
@@ -168,6 +171,11 @@ class DatabaseAndCharmTests(unittest.TestCase):
 class TextFontAndBinaryTests(unittest.TestCase):
     def test_bilingual_text_table_parity(self):
         self.assertEqual(table_problems(TEXT_RS), [])
+
+    def test_hunting_style_order_matches_game_enum(self):
+        src = TEXT_RS.read_text(encoding="utf-8")
+        self.assertIn('style_names: ["Guild", "Striker", "Aerial", "Adept", "Alchemy", "Valor"]', src)
+        self.assertIn('style_names: ["公会", "强袭", "空战", "武士道", "炼金", "勇气"]', src)
 
     def test_cjk_subset_font_covers_ui_and_db(self):
         self.assertEqual(build_menu_font.check(), [])

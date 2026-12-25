@@ -52,7 +52,7 @@ const PLEQUIP_ARTS_OFF: u32 = 0x0240; // [u16; 3]: 3 个狩技 ID
 const PLEQUIP_ARTS_SP_OFF: u32 = 0x0246; // u16: bits 0..3 为 3 个狩技 SP 标志
 const PLEQUIP_WEAPON_TYPE_OFF: u32 = 0x04D4; // u8: 0x0F = 猎猫
 const PLEQUIP_SEX_OFF: u32 = 0x04D8; // u8: 0 = 男, 1 = 女
-const PLEQUIP_STYLE_OFF: u32 = 0x04D9; // u8: 狩猎风格 0..5
+const PLEQUIP_STYLE_OFF: u32 = 0x04D9; // u8: 狩猎风格 0=公会,1=强袭,2=空战,3=武士道,4=炼金,5=勇气
 
 // 原生函数地址与前两条指令字指纹（11 处）
 pub const FN_GET_PLAYER: u32 = 0x0027_6278;
@@ -255,7 +255,8 @@ pub struct RegisterRequest {
     pub charm: LegalCharm,
     pub decos: [[u16; 3]; 7],
     pub deco_counts: [u8; 7],
-    pub want_weapon_slots: u8,
+    /// 本套方案实际在武器上镶嵌装饰珠所需的孔数（`0..=3`）。
+    pub need_weapon_slots: u8,
     pub want_gunner: bool,
     /// `None` = 自动查找首个空位组合槽；`Some(idx)` = 覆盖指定槽位（仅当 `allow_overwrite` 为真）。
     pub target_slot: Option<u16>,
@@ -279,7 +280,7 @@ impl RegisterRequest {
             },
             decos: [[0; 3]; 7],
             deco_counts: [0; 7],
-            want_weapon_slots: 0,
+            need_weapon_slots: 0,
             want_gunner: false,
             target_slot: None,
             allow_overwrite: false,
@@ -309,7 +310,11 @@ pub enum RegisterOutcome {
         need: u8,
         free: u16,
     },
-    ErrWeaponSlotsChanged,
+    ErrWeaponClassChanged,
+    ErrWeaponSlotsInsufficient {
+        need: u8,
+        have: u8,
+    },
     ErrAddEquipFailed,
     ErrAddDecoFailed,
     ErrGameNotReady,
@@ -825,8 +830,14 @@ pub fn execute_register(req: &RegisterRequest) -> RegisterOutcome {
     if snap.is_prowler {
         return RegisterOutcome::ErrProwler;
     }
-    if snap.is_gunner != req.want_gunner || snap.weapon_slots < req.want_weapon_slots {
-        return RegisterOutcome::ErrWeaponSlotsChanged;
+    if snap.is_gunner != req.want_gunner {
+        return RegisterOutcome::ErrWeaponClassChanged;
+    }
+    if snap.weapon_slots < req.need_weapon_slots {
+        return RegisterOutcome::ErrWeaponSlotsInsufficient {
+            need: req.need_weapon_slots,
+            have: snap.weapon_slots,
+        };
     }
     let Some(ebox) = singleton(G_EQUIPBOX, 0x15800, true) else {
         return RegisterOutcome::ErrGameNotReady;

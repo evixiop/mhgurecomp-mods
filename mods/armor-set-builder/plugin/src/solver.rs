@@ -10,7 +10,7 @@
 
 use alloc::vec::Vec;
 
-use crate::db::{ArmorPiece, Database, Deco, SKILL_SECRET_ARTS, SKILL_TALISMAN_BOOST};
+use crate::db::{ArmorPiece, Database, Deco, SKILL_SECRET_ARTS, SKILL_TALISMAN_BOOST, SKILL_TORSO_UP};
 
 pub const MAX_TARGETS: usize = 8;
 pub const SETS_PER_PAGE: usize = 8;
@@ -19,6 +19,8 @@ pub const MAX_RESULTS: usize = SETS_PER_PAGE * MAX_PAGES; // 80
 const MAX_COLLECT: usize = MAX_RESULTS * 2; // 160，收集后择优截断 80
 const MAX_NESET_VARIANTS: usize = 4;
 const MAX_DFS_NODES: u32 = 350_000;
+const EXTRA_PROBE_MAX_NODES: u32 = 8_000;
+const MAX_CACHED_BASE: usize = 16;
 const INF_SLOTS: u8 = 99;
 
 /// 搜索条件。
@@ -79,6 +81,8 @@ pub struct BuildResult {
     pub deco_counts: [u8; 7],
     pub total_def: u16,
     pub free_slots: u8,
+    /// 本套方案实际在武器上镶嵌装饰珠消耗的孔数（`0..=3`）。
+    pub weapon_used_slots: u8,
     pub res_total: [i16; 5],
     /// 发动的所有技能（`(skill_id, is_negative)`，含额外附赠技能）。
     pub activated_skills: Vec<(u16, bool)>,
@@ -137,6 +141,8 @@ pub struct SolverSession {
     depth: usize,
     chosen: [CandArmor; 5],
     seen_skeletons: Vec<[u16; 5]>,
+    max_collect: usize,
+    max_nodes: u32,
 }
 
 const SEARCH_ORDER: [usize; 5] = [1, 0, 2, 3, 4];
@@ -174,6 +180,8 @@ impl SolverSession {
             depth: 0,
             chosen: [empty_armor; 5],
             seen_skeletons: Vec::new(),
+            max_collect: MAX_COLLECT,
+            max_nodes: MAX_DFS_NODES,
         }
     }
 
@@ -187,6 +195,8 @@ impl SolverSession {
     /// 启动一次新的配装搜索（预处理 + 阁螳螂快速通道 + 初始化分支限界栈）。
     pub fn start(&mut self, db: &Database, query: Query) {
         self.reset();
+        self.max_collect = MAX_COLLECT;
+        self.max_nodes = MAX_DFS_NODES;
         self.query = query;
         let k = query.count.min(MAX_TARGETS);
         if k == 0 {
@@ -469,7 +479,7 @@ impl SolverSession {
         let mut budget = node_budget;
 
         while budget > 0 {
-            if self.results.len() >= MAX_COLLECT || self.nodes_visited >= MAX_DFS_NODES {
+            if self.results.len() >= self.max_collect || self.nodes_visited >= self.max_nodes {
                 self.finish();
                 return;
             }
@@ -662,6 +672,249 @@ impl SolverSession {
         } else {
             ((self.results.len() + SETS_PER_PAGE - 1) / SETS_PER_PAGE).min(MAX_PAGES)
         }
+    }
+
+    /// 供「追加检索」复用的轻量单解探测启动：复现完整规则（含阁螳螂/胴倍加/合法护石），
+    /// 命中首个可行方案即立即停止，并复用外层已预过滤的防具池、基础珠表与帕累托护石。
+    #[allow(clippy::too_many_arguments)]
+    fn start_probe(
+        &mut self,
+        db: &Database,
+        query: Query,
+        filtered_armors: &[Vec<u16>; 5],
+        neset_idx: &[Option<u16>; 5],
+        base_decos_by_t: &[Vec<Deco>; MAX_TARGETS],
+        base_min_slot_cost: &[[u8; 26]; MAX_TARGETS],
+        base_best_ratio_x12: &[u16; MAX_TARGETS],
+        base_k: usize,
+        extra_slot: usize,
+        extra_decos: &[Deco],
+        extra_min_cost: &[u8; 26],
+        extra_ratio_x12: u16,
+        base_charms: &[CandCharm],
+        is_upgrade: bool,
+    ) {
+        self.reset();
+        self.max_collect = 1;
+        self.max_nodes = EXTRA_PROBE_MAX_NODES;
+        self.query = query;
+        let k = query.count.min(MAX_TARGETS);
+        if k == 0 {
+            self.status = SolverStatus::Done;
+            return;
+        }
+
+        let mut best_ratio_x12 = [0u16; MAX_TARGETS];
+        for i in 0..k {
+            if i < base_k && i != extra_slot {
+                self.decos_by_t[i].clear();
+                self.decos_by_t[i].extend_from_slice(&base_decos_by_t[i]);
+                self.min_slot_cost[i] = base_min_slot_cost[i];
+                best_ratio_x12[i] = base_best_ratio_x12[i];
+            } else {
+                self.decos_by_t[i].clear();
+                self.decos_by_t[i].extend_from_slice(extra_decos);
+                self.min_slot_cost[i] = *extra_min_cost;
+                best_ratio_x12[i] = extra_ratio_x12;
+            }
+        }
+        for i in k..MAX_TARGETS {
+            self.decos_by_t[i].clear();
+            self.min_slot_cost[i] = [INF_SLOTS; 26];
+            self.min_slot_cost[i][0] = 0;
+        }
+
+        // 升级已有技能时护石池不变，直接复用；新增技能时仅增量合成含新技能的帕累托护石
+        self.charms = if is_upgrade {
+            base_charms.to_vec()
+        } else {
+            synthesize_pareto_charms_incremental(db, base_charms, &query.tree_ids[..k], extra_slot)
+        };
+        self.charms_generated = self.charms.len();
+        if self.charms.is_empty() {
+            self.status = SolverStatus::Done;
+            return;
+        }
+
+        // Path A（阁螳螂 5 件套快速通道）：若命中直接返回，连防具帕累托剪枝和 Path B 都省去
+        if query.include_neset && neset_idx.iter().all(|x| x.is_some()) {
+            let n_idx = [
+                neset_idx[0].unwrap_or(0),
+                neset_idx[1].unwrap_or(0),
+                neset_idx[2].unwrap_or(0),
+                neset_idx[3].unwrap_or(0),
+                neset_idx[4].unwrap_or(0),
+            ];
+            for ch in &self.charms {
+                let mut p_slots = [0u8; 7];
+                p_slots[0] = query.weapon_slots;
+                for p in 0..5 {
+                    p_slots[p + 1] = db.armors[n_idx[p] as usize].slots;
+                }
+                p_slots[6] = ch.charm.slots;
+
+                let mut deficits = [0i16; MAX_TARGETS];
+                for i in 0..k {
+                    let need = ((query.req_pts[i] as i16) - 2).max(1);
+                    let have = (ch.vec[i] as i16) * 2;
+                    deficits[i] = (need - have).max(0);
+                }
+                if let Some((decos, dcnt)) = solve_decos(
+                    k,
+                    &query.tree_ids,
+                    &deficits,
+                    &p_slots,
+                    &self.decos_by_t,
+                    &self.min_slot_cost,
+                    1,
+                    2,
+                ) {
+                    if let Some(res) = build_and_verify(db, &query, n_idx, ch.charm, decos, dcnt) {
+                        if !query.avoid_negative || !res.has_negative {
+                            self.results.push(res);
+                            self.status = SolverStatus::Done;
+                            return;
+                        }
+                    }
+                }
+            }
+            let mut n_skel = [0u16; 5];
+            for p in 0..5 {
+                n_skel[p] = db.armors[n_idx[p] as usize].series_id;
+            }
+            self.seen_skeletons.push(n_skel);
+        }
+
+        // 复用预过滤的防具下标，做帕累托支配剪枝
+        for p in 0..5 {
+            self.pruned[p].clear();
+            let mut best_tu: Option<CandArmor> = None;
+            let mut normal: Vec<CandArmor> = Vec::with_capacity(filtered_armors[p].len());
+            for &idx in &filtered_armors[p] {
+                let a = &db.armors[idx as usize];
+                let mut vec_t = [0i8; MAX_TARGETS];
+                for s in 0..(a.skill_count as usize) {
+                    let sid = a.skill_ids[s];
+                    let spt = a.skill_pts[s];
+                    for i in 0..k {
+                        if query.tree_ids[i] == sid {
+                            vec_t[i] = vec_t[i].saturating_add(spt);
+                        }
+                    }
+                }
+                let c = CandArmor {
+                    armor_idx: idx,
+                    series_id: a.series_id,
+                    max_def: a.max_def,
+                    slots: a.slots,
+                    torso_up: a.is_torso_up(),
+                    vec: vec_t,
+                };
+                if c.torso_up {
+                    if best_tu.map_or(true, |b| c.max_def > b.max_def) {
+                        best_tu = Some(c);
+                    }
+                } else {
+                    normal.push(c);
+                }
+            }
+            normal.sort_by(|a, b| {
+                piece_eff_score(b, k, &best_ratio_x12)
+                    .cmp(&piece_eff_score(a, k, &best_ratio_x12))
+                    .then_with(|| b.max_def.cmp(&a.max_def))
+                    .then_with(|| b.slots.cmp(&a.slots))
+            });
+            let kept = &mut self.pruned[p];
+            for c in normal {
+                let mut dominated = false;
+                for kc in kept.iter() {
+                    if kc.slots >= c.slots && kc.max_def >= c.max_def {
+                        let mut ge = true;
+                        for i in 0..k {
+                            if kc.vec[i] < c.vec[i] {
+                                ge = false;
+                                break;
+                            }
+                        }
+                        if ge {
+                            dominated = true;
+                            break;
+                        }
+                    }
+                }
+                if !dominated {
+                    kept.push(c);
+                }
+            }
+            if let Some(tu) = best_tu {
+                kept.push(tu);
+            }
+        }
+
+        // 后缀上界
+        let mut chest_max = [0i16; MAX_TARGETS];
+        let mut chest_max_slots = 0u8;
+        for c in &self.pruned[1] {
+            if c.slots > chest_max_slots {
+                chest_max_slots = c.slots;
+            }
+            for i in 0..k {
+                if (c.vec[i] as i16) > chest_max[i] {
+                    chest_max[i] = c.vec[i] as i16;
+                }
+            }
+        }
+        let mut part_max_pts = [[0i16; MAX_TARGETS]; 5];
+        let mut part_max_slots = [0u8; 5];
+        for (d, &p) in SEARCH_ORDER.iter().enumerate() {
+            let mut has_tu = false;
+            for c in &self.pruned[p] {
+                if c.torso_up {
+                    has_tu = true;
+                }
+                if c.slots > part_max_slots[d] {
+                    part_max_slots[d] = c.slots;
+                }
+                for i in 0..k {
+                    if (c.vec[i] as i16) > part_max_pts[d][i] {
+                        part_max_pts[d][i] = c.vec[i] as i16;
+                    }
+                }
+            }
+            if has_tu {
+                if chest_max_slots > part_max_slots[d] {
+                    part_max_slots[d] = chest_max_slots;
+                }
+                for i in 0..k {
+                    if chest_max[i] > part_max_pts[d][i] {
+                        part_max_pts[d][i] = chest_max[i];
+                    }
+                }
+            }
+        }
+        self.suf_pts = [[0i16; MAX_TARGETS]; 6];
+        self.suf_slots = [0u8; 6];
+        for d in (0..5).rev() {
+            self.suf_slots[d] = self.suf_slots[d + 1].saturating_add(part_max_slots[d]);
+            for i in 0..k {
+                self.suf_pts[d][i] = self.suf_pts[d + 1][i].saturating_add(part_max_pts[d][i]);
+            }
+        }
+
+        if self.pruned.iter().any(|v| v.is_empty()) {
+            self.status = SolverStatus::Done;
+            return;
+        }
+
+        self.depth = 0;
+        self.stack[0] = DfsFrame {
+            cand_cursor: 0,
+            used_slots: query.weapon_slots,
+            torso_up_cnt: 0,
+            cur_def: 0,
+            cur_pts: [0; MAX_TARGETS],
+        };
+        self.status = SolverStatus::Running;
     }
 }
 
@@ -1152,6 +1405,7 @@ fn build_and_verify(
     let mut pts = [0i32; 206];
     let mut used_slots_total: u16 = 0;
     let mut total_slots_cap: u16 = 0;
+    let mut weapon_used_slots: u8 = 0;
 
     for p in 0..5 {
         let m = if p == 1 { torso_mult } else { 1 };
@@ -1187,6 +1441,9 @@ fn build_and_verify(
         }
         if used_here > cap_slots[pi] {
             return None;
+        }
+        if pi == 0 {
+            weapon_used_slots = used_here;
         }
         used_slots_total += used_here as u16;
     }
@@ -1259,8 +1516,821 @@ fn build_and_verify(
         deco_counts,
         total_def,
         free_slots: total_slots_cap.saturating_sub(used_slots_total) as u8,
+        weapon_used_slots,
         res_total,
         activated_skills,
         has_negative,
     })
+}
+
+// =========================================================================
+// 追加检索（Extra Skill Search）：检查在当前已选技能基础上还能额外发动哪些技能
+// =========================================================================
+
+#[derive(Clone, Copy, PartialEq, Eq)]
+pub enum ExtraSearchStatus {
+    Idle,
+    Running,
+    Done,
+}
+
+#[derive(Clone, Copy)]
+pub struct ExtraSkillHit {
+    pub tree_id: u8,
+    pub req_pts: i8,
+    pub skill_id: u16,
+    pub category: u8,
+    pub is_upgrade: bool,
+}
+
+#[derive(Clone, Copy)]
+struct ExtraCandidate {
+    tree_id: u8,
+    req_pts: i8,
+    skill_id: u16,
+    category: u8,
+    /// `Some(i)` 表示升级当前已选的第 `i` 个技能树；`None` 表示追加新技能树。
+    existing_slot: Option<u8>,
+}
+
+struct CachedBaseBuild {
+    armor_idx: [u16; 5],
+    charm: LegalCharm,
+    decos: [[u16; 3]; 7],
+    deco_counts: [u8; 7],
+    rem_slots: [u8; 7],
+    torso_mult: u8,
+    charm_mult: u8,
+    has_secret_arts: bool,
+    eff_free_slots: u8,
+    pts_after_all: [i16; 206],
+}
+
+pub struct ExtraSkillSession {
+    pub status: ExtraSearchStatus,
+    pub total_candidates: usize,
+    pub tested_candidates: usize,
+    pub hits: Vec<ExtraSkillHit>,
+
+    base_query: Query,
+    candidates: Vec<ExtraCandidate>,
+    cursor: usize,
+    already_max_pts: [i8; 206],
+    failed_trees: [bool; 206],
+    cached_bases: Vec<CachedBaseBuild>,
+
+    // 预计算的可复用上下文（在 start() 一次构建，避免 200+ 次重复扫描）
+    filtered_armors: [Vec<u16>; 5],
+    neset_idx: [Option<u16>; 5],
+    base_decos_by_t: [Vec<Deco>; MAX_TARGETS],
+    base_min_slot_cost: [[u8; 26]; MAX_TARGETS],
+    base_best_ratio_x12: [u16; MAX_TARGETS],
+    base_charms: Vec<CandCharm>,
+
+    // 当前正在推进的深度探测（单解快速终止）
+    probe_active: Option<ExtraCandidate>,
+    probe_solver: SolverSession,
+}
+
+impl ExtraSkillSession {
+    pub fn new() -> Self {
+        Self {
+            status: ExtraSearchStatus::Idle,
+            total_candidates: 0,
+            tested_candidates: 0,
+            hits: Vec::new(),
+            base_query: Query::empty(),
+            candidates: Vec::new(),
+            cursor: 0,
+            already_max_pts: [0; 206],
+            failed_trees: [false; 206],
+            cached_bases: Vec::new(),
+            filtered_armors: [const { Vec::new() }; 5],
+            neset_idx: [None; 5],
+            base_decos_by_t: [const { Vec::new() }; MAX_TARGETS],
+            base_min_slot_cost: [[INF_SLOTS; 26]; MAX_TARGETS],
+            base_best_ratio_x12: [0; MAX_TARGETS],
+            base_charms: Vec::new(),
+            probe_active: None,
+            probe_solver: SolverSession::new(),
+        }
+    }
+
+    pub fn reset(&mut self) {
+        self.status = ExtraSearchStatus::Idle;
+        self.total_candidates = 0;
+        self.tested_candidates = 0;
+        self.hits.clear();
+        self.candidates.clear();
+        self.cursor = 0;
+        self.already_max_pts = [0; 206];
+        self.failed_trees = [false; 206];
+        self.cached_bases.clear();
+        self.probe_active = None;
+        self.probe_solver.reset();
+    }
+
+    /// 在一次成功配装之后启动增量追加检索：扫描所有可升级的已选技能与可追加的新技能。
+    pub fn start(&mut self, db: &Database, base_query: Query, base_results: &[BuildResult]) {
+        self.reset();
+        self.base_query = base_query;
+        let k = base_query.count.min(MAX_TARGETS);
+        if k == 0 || base_results.is_empty() {
+            self.status = ExtraSearchStatus::Done;
+            return;
+        }
+
+        // 1. 收集当前全部配装中已免费附带发动的最高技能档位（Instant Hit #1）
+        for res in base_results {
+            for &(sid, is_neg) in &res.activated_skills {
+                if is_neg {
+                    continue;
+                }
+                if let Some(sa) = db.skill_acts.iter().find(|x| x.skill_id == sid) {
+                    let tid = sa.tree_id as usize;
+                    if tid < self.already_max_pts.len() && sa.req_pts > self.already_max_pts[tid] {
+                        self.already_max_pts[tid] = sa.req_pts;
+                    }
+                }
+            }
+        }
+
+        // 2. 缓存剩余空孔最多的至多 16 套基础配装，用于微秒级插珠快速命中（Instant Hit #2）
+        let mut order: Vec<usize> = (0..base_results.len()).collect();
+        order.sort_by(|&a, &b| {
+            base_results[b]
+                .free_slots
+                .cmp(&base_results[a].free_slots)
+                .then_with(|| base_results[b].total_def.cmp(&base_results[a].total_def))
+        });
+        for &ri in order.iter().take(MAX_CACHED_BASE) {
+            if let Some(cb) = build_cached_base(db, &base_query, &base_results[ri]) {
+                if cb.eff_free_slots > 0 {
+                    self.cached_bases.push(cb);
+                }
+            }
+        }
+
+        // 3. 预计算基础目标装饰珠表、预过滤防具池与基础帕累托护石（整个追加检索只算一次）
+        for i in 0..MAX_TARGETS {
+            self.base_decos_by_t[i].clear();
+            self.base_min_slot_cost[i] = [INF_SLOTS; 26];
+            self.base_min_slot_cost[i][0] = 0;
+            self.base_best_ratio_x12[i] = 0;
+        }
+        for i in 0..k {
+            let (decos, dp, ratio) = build_deco_dp_for_tree(db, base_query.tree_ids[i]);
+            self.base_decos_by_t[i] = decos;
+            self.base_min_slot_cost[i] = dp;
+            self.base_best_ratio_x12[i] = ratio;
+        }
+        self.base_charms = synthesize_pareto_charms(db, &base_query.tree_ids[..k]);
+
+        for p in 0..5 {
+            self.filtered_armors[p].clear();
+            self.neset_idx[p] = None;
+        }
+        for (idx, a) in db.armors.iter().enumerate() {
+            if !a.matches_hunter(base_query.is_female, base_query.is_gunner) {
+                continue;
+            }
+            if !base_query.include_deviants && a.is_deviant() {
+                continue;
+            }
+            let part = a.part as usize;
+            if part >= 5 {
+                continue;
+            }
+            if a.is_neset() {
+                let replace = match self.neset_idx[part] {
+                    None => true,
+                    Some(prev) => a.max_def > db.armors[prev as usize].max_def,
+                };
+                if replace {
+                    self.neset_idx[part] = Some(idx as u16);
+                }
+            }
+            self.filtered_armors[part].push(idx as u16);
+        }
+
+        // 4. 构造全部候选追加技能（按「可升级优先 → 类别 → 技能树 → 档位升序」排列，保证单调性跳过）
+        for sa in &db.skill_acts {
+            if sa.is_negative || sa.tree_id == 0 || sa.tree_id == SKILL_TORSO_UP {
+                continue;
+            }
+            let mut existing_slot: Option<u8> = None;
+            for i in 0..k {
+                if base_query.tree_ids[i] == sa.tree_id {
+                    existing_slot = Some(i as u8);
+                    break;
+                }
+            }
+            if let Some(slot) = existing_slot {
+                if sa.req_pts <= base_query.req_pts[slot as usize] {
+                    continue;
+                }
+                self.candidates.push(ExtraCandidate {
+                    tree_id: sa.tree_id,
+                    req_pts: sa.req_pts,
+                    skill_id: sa.skill_id,
+                    category: sa.category,
+                    existing_slot: Some(slot),
+                });
+            } else if k < MAX_TARGETS {
+                self.candidates.push(ExtraCandidate {
+                    tree_id: sa.tree_id,
+                    req_pts: sa.req_pts,
+                    skill_id: sa.skill_id,
+                    category: sa.category,
+                    existing_slot: None,
+                });
+            }
+        }
+        // 同技能树按 req_pts 升序：低档位不可行时直接跳过更高档位
+        self.candidates.sort_by(|a, b| {
+            b.existing_slot
+                .is_some()
+                .cmp(&a.existing_slot.is_some())
+                .then_with(|| a.category.cmp(&b.category))
+                .then_with(|| a.tree_id.cmp(&b.tree_id))
+                .then_with(|| a.req_pts.cmp(&b.req_pts))
+        });
+        self.total_candidates = self.candidates.len();
+        self.status = if self.total_candidates == 0 {
+            ExtraSearchStatus::Done
+        } else {
+            ExtraSearchStatus::Running
+        };
+    }
+
+    /// 每帧增量推进追加检索（每帧预算约 2500 节点，保证 60 FPS 不卡顿）。
+    pub fn step(&mut self, db: &Database, node_budget: u32) {
+        if self.status != ExtraSearchStatus::Running {
+            return;
+        }
+        let mut budget = node_budget;
+
+        while budget > 0 {
+            // 若当前有深度探测正在运行，先推进它
+            if let Some(cand) = self.probe_active {
+                let before = self.probe_solver.nodes_visited;
+                self.probe_solver.step(db, budget);
+                let spent = self.probe_solver.nodes_visited.saturating_sub(before).max(1);
+                budget = budget.saturating_sub(spent);
+
+                if self.probe_solver.status == SolverStatus::Done {
+                    if !self.probe_solver.results.is_empty() {
+                        self.push_hit(cand);
+                    } else if (cand.tree_id as usize) < self.failed_trees.len() {
+                        self.failed_trees[cand.tree_id as usize] = true;
+                    }
+                    self.probe_active = None;
+                    self.tested_candidates += 1;
+                }
+                continue;
+            }
+
+            if self.cursor >= self.candidates.len() {
+                self.status = ExtraSearchStatus::Done;
+                return;
+            }
+
+            let cand = self.candidates[self.cursor];
+            self.cursor += 1;
+            let tid = cand.tree_id as usize;
+
+            // 单调性剪枝：同技能树低档位已判定无解，高档位必然无解
+            if tid < self.failed_trees.len() && self.failed_trees[tid] {
+                self.tested_candidates += 1;
+                continue;
+            }
+
+            // Instant Hit #1：现有 80 套中已有套装免费附带发动了该技能（或更高档）
+            if tid < self.already_max_pts.len() && self.already_max_pts[tid] >= cand.req_pts {
+                self.push_hit(cand);
+                self.tested_candidates += 1;
+                budget = budget.saturating_sub(8);
+                continue;
+            }
+
+            // 未勾选二名防具时，二名专属技能不可能通过新装备凑出
+            if !self.base_query.include_deviants {
+                if let Some(st) = db.skill_trees.get(tid) {
+                    if st.deviant_flag != 0 {
+                        if tid < self.failed_trees.len() {
+                            self.failed_trees[tid] = true;
+                        }
+                        self.tested_candidates += 1;
+                        budget = budget.saturating_sub(8);
+                        continue;
+                    }
+                }
+            }
+
+            let (probe_q, extra_slot, is_upgrade) = build_probe_query(&self.base_query, cand);
+            let (extra_decos, extra_min_cost, extra_ratio_x12) =
+                build_deco_dp_for_tree(db, cand.tree_id);
+
+            // Instant Hit #2：直接尝试在现有高空孔基础套装里插珠凑出该技能（微秒级 + 独立复验）
+            if !extra_decos.is_empty()
+                && try_instant_socket_on_bases(
+                    db,
+                    &probe_q,
+                    &self.cached_bases,
+                    cand.tree_id,
+                    cand.req_pts,
+                    &extra_decos,
+                    &extra_min_cost,
+                )
+            {
+                self.push_hit(cand);
+                self.tested_candidates += 1;
+                budget = budget.saturating_sub(80);
+                continue;
+            }
+
+            // 全量换装 + 合法护石单解快速探测（优先阁螳螂快速通道，未命中再入 Path B 分支限界）
+            let base_k = self.base_query.count.min(MAX_TARGETS);
+            self.probe_solver.start_probe(
+                db,
+                probe_q,
+                &self.filtered_armors,
+                &self.neset_idx,
+                &self.base_decos_by_t,
+                &self.base_min_slot_cost,
+                &self.base_best_ratio_x12,
+                base_k,
+                extra_slot,
+                &extra_decos,
+                &extra_min_cost,
+                extra_ratio_x12,
+                &self.base_charms,
+                is_upgrade,
+            );
+            budget = budget.saturating_sub(400);
+
+            if self.probe_solver.status == SolverStatus::Done {
+                if !self.probe_solver.results.is_empty() {
+                    self.push_hit(cand);
+                } else if tid < self.failed_trees.len() {
+                    self.failed_trees[tid] = true;
+                }
+                self.tested_candidates += 1;
+            } else {
+                self.probe_active = Some(cand);
+            }
+        }
+    }
+
+    fn push_hit(&mut self, cand: ExtraCandidate) {
+        self.hits.push(ExtraSkillHit {
+            tree_id: cand.tree_id,
+            req_pts: cand.req_pts,
+            skill_id: cand.skill_id,
+            category: cand.category,
+            is_upgrade: cand.existing_slot.is_some(),
+        });
+    }
+}
+
+fn build_probe_query(base: &Query, cand: ExtraCandidate) -> (Query, usize, bool) {
+    let mut q = *base;
+    if let Some(slot) = cand.existing_slot {
+        let idx = (slot as usize).min(MAX_TARGETS - 1);
+        q.req_pts[idx] = cand.req_pts;
+        (q, idx, true)
+    } else {
+        let idx = q.count.min(MAX_TARGETS - 1);
+        q.tree_ids[idx] = cand.tree_id;
+        q.req_pts[idx] = cand.req_pts;
+        q.count = (idx + 1).min(MAX_TARGETS);
+        (q, idx, false)
+    }
+}
+
+fn build_deco_dp_for_tree(db: &Database, tid: u8) -> (Vec<Deco>, [u8; 26], u16) {
+    let mut decos = Vec::new();
+    let mut best_ratio: u16 = 0;
+    for d in &db.decos {
+        if d.skill1_id == tid && d.skill1_pts > 0 {
+            decos.push(*d);
+            let r = ((d.skill1_pts as u16) * 12) / (d.slots as u16);
+            if r > best_ratio {
+                best_ratio = r;
+            }
+        }
+    }
+    decos.sort_by(|a, b| {
+        b.skill1_pts
+            .cmp(&a.skill1_pts)
+            .then_with(|| a.slots.cmp(&b.slots))
+            .then_with(|| (b.skill2_pts >= 0).cmp(&(a.skill2_pts >= 0)))
+    });
+    let mut dp = [INF_SLOTS; 26];
+    dp[0] = 0;
+    for d in &decos {
+        let p = d.skill1_pts as usize;
+        for v in 1..26usize {
+            let prev = v.saturating_sub(p);
+            let cand = dp[prev].saturating_add(d.slots);
+            if cand < dp[v] {
+                dp[v] = cand;
+            }
+        }
+    }
+    for v in (0..25usize).rev() {
+        if dp[v + 1] < dp[v] {
+            dp[v] = dp[v + 1];
+        }
+    }
+    (decos, dp, best_ratio)
+}
+
+/// 仅针对新增目标技能 `targets[extra_slot]` 增量补充帕累托合法护石（`O(k)` 复杂度）。
+fn synthesize_pareto_charms_incremental(
+    db: &Database,
+    base_charms: &[CandCharm],
+    targets: &[u8],
+    extra_slot: usize,
+) -> Vec<CandCharm> {
+    let k = targets.len();
+    let extra_tid = targets[extra_slot];
+    let mut raw: Vec<CandCharm> = Vec::with_capacity(base_charms.len() + 32);
+
+    // 复用基础护石，并补填其在 extra_slot 上的潜在点数
+    for &c in base_charms {
+        let mut nc = c;
+        let mut ep: i8 = 0;
+        if nc.charm.s1 == extra_tid {
+            ep = ep.saturating_add(nc.charm.p1);
+        }
+        if nc.charm.s2 == extra_tid {
+            ep = ep.saturating_add(nc.charm.p2);
+        }
+        nc.vec[extra_slot] = ep;
+        raw.push(nc);
+    }
+
+    for tier in [3u8, 2, 1, 0] {
+        let t1 = tier * 2;
+        let t2 = tier * 2 + 1;
+
+        let benign_s1 = db
+            .amulet_skills
+            .iter()
+            .find(|e| e.table_idx == t1 && e.max_pts > 0 && !targets.contains(&e.skill_id))
+            .map(|e| e.skill_id);
+
+        // 1. 单技能 extra_tid 在 pool1
+        if let Some((_, mx1)) = db.amulet_skill_range(t1, extra_tid) {
+            if mx1 > 0 {
+                for sl in [3u8, 2, 1, 0] {
+                    if let Some(aid) = compute_legal_amulet_id(db, tier, extra_tid, mx1, 0, 0, sl) {
+                        let mut v = [0i8; MAX_TARGETS];
+                        v[extra_slot] = mx1;
+                        raw.push(CandCharm {
+                            charm: LegalCharm {
+                                tier,
+                                amulet_id: aid,
+                                s1: extra_tid,
+                                p1: mx1,
+                                s2: 0,
+                                p2: 0,
+                                slots: sl,
+                            },
+                            vec: v,
+                        });
+                        break;
+                    }
+                }
+                // 3a. 双技能 (extra_tid, targets[j])
+                for j in 0..k {
+                    if j == extra_slot {
+                        continue;
+                    }
+                    let s2 = targets[j];
+                    let Some((_, mx2)) = db.amulet_skill_range(t2, s2) else {
+                        continue;
+                    };
+                    if mx2 <= 0 {
+                        continue;
+                    }
+                    for sl in [3u8, 2, 1, 0] {
+                        if let Some(aid) =
+                            compute_legal_amulet_id(db, tier, extra_tid, mx1, s2, mx2, sl)
+                        {
+                            let mut v = [0i8; MAX_TARGETS];
+                            v[extra_slot] = mx1;
+                            v[j] = mx2;
+                            raw.push(CandCharm {
+                                charm: LegalCharm {
+                                    tier,
+                                    amulet_id: aid,
+                                    s1: extra_tid,
+                                    p1: mx1,
+                                    s2,
+                                    p2: mx2,
+                                    slots: sl,
+                                },
+                                vec: v,
+                            });
+                            break;
+                        }
+                    }
+                }
+            }
+        }
+
+        // 2 & 3b. extra_tid 在 pool2（单技能配良性 pool1 + 双技能 (targets[i], extra_tid)）
+        if let Some((_, mx2)) = db.amulet_skill_range(t2, extra_tid) {
+            if mx2 > 0 {
+                if let Some(bs1) = benign_s1 {
+                    for sl in [3u8, 2, 1, 0] {
+                        if let Some(aid) =
+                            compute_legal_amulet_id(db, tier, bs1, 1, extra_tid, mx2, sl)
+                        {
+                            let mut v = [0i8; MAX_TARGETS];
+                            v[extra_slot] = mx2;
+                            raw.push(CandCharm {
+                                charm: LegalCharm {
+                                    tier,
+                                    amulet_id: aid,
+                                    s1: bs1,
+                                    p1: 1,
+                                    s2: extra_tid,
+                                    p2: mx2,
+                                    slots: sl,
+                                },
+                                vec: v,
+                            });
+                            break;
+                        }
+                    }
+                }
+                for i in 0..k {
+                    if i == extra_slot {
+                        continue;
+                    }
+                    let s1 = targets[i];
+                    let Some((_, mx1)) = db.amulet_skill_range(t1, s1) else {
+                        continue;
+                    };
+                    if mx1 <= 0 {
+                        continue;
+                    }
+                    for sl in [3u8, 2, 1, 0] {
+                        if let Some(aid) =
+                            compute_legal_amulet_id(db, tier, s1, mx1, extra_tid, mx2, sl)
+                        {
+                            let mut v = [0i8; MAX_TARGETS];
+                            v[i] = mx1;
+                            v[extra_slot] = mx2;
+                            raw.push(CandCharm {
+                                charm: LegalCharm {
+                                    tier,
+                                    amulet_id: aid,
+                                    s1,
+                                    p1: mx1,
+                                    s2: extra_tid,
+                                    p2: mx2,
+                                    slots: sl,
+                                },
+                                vec: v,
+                            });
+                            break;
+                        }
+                    }
+                }
+            }
+        }
+    }
+
+    raw.sort_by(|a, b| {
+        let sa: i32 = a.vec[..k].iter().map(|&x| x as i32).sum::<i32>() + (a.charm.slots as i32) * 2;
+        let sb: i32 = b.vec[..k].iter().map(|&x| x as i32).sum::<i32>() + (b.charm.slots as i32) * 2;
+        sb.cmp(&sa)
+            .then_with(|| b.charm.slots.cmp(&a.charm.slots))
+            .then_with(|| b.charm.tier.cmp(&a.charm.tier))
+    });
+
+    let mut kept: Vec<CandCharm> = Vec::new();
+    for c in raw {
+        let mut dominated = false;
+        for kc in &kept {
+            if kc.charm.slots >= c.charm.slots {
+                let mut ge = true;
+                for i in 0..k {
+                    if kc.vec[i] < c.vec[i] {
+                        ge = false;
+                        break;
+                    }
+                }
+                if ge {
+                    dominated = true;
+                    break;
+                }
+            }
+        }
+        if !dominated {
+            kept.push(c);
+        }
+    }
+    kept
+}
+
+fn build_cached_base(db: &Database, query: &Query, res: &BuildResult) -> Option<CachedBaseBuild> {
+    let mut cap_slots = [0u8; 7];
+    cap_slots[0] = query.weapon_slots;
+    cap_slots[6] = res.charm.slots;
+    let mut torso_mult: u8 = 1;
+    let mut pts = [0i32; 206];
+
+    for p in 0..5 {
+        let a = db.armors.get(res.armor_idx[p] as usize)?;
+        cap_slots[p + 1] = a.slots;
+        if a.is_torso_up() {
+            torso_mult = torso_mult.saturating_add(1);
+        }
+    }
+    for p in 0..5 {
+        let a = db.armors.get(res.armor_idx[p] as usize)?;
+        let m = if p == 1 { torso_mult as i32 } else { 1 };
+        for s in 0..(a.skill_count as usize) {
+            let tid = a.skill_ids[s] as usize;
+            if tid > 0 && tid < pts.len() {
+                pts[tid] += (a.skill_pts[s] as i32) * m;
+            }
+        }
+    }
+
+    let mut rem_slots = [0u8; 7];
+    for pi in 0..7 {
+        let mut used_here: u8 = 0;
+        let cnt = res.deco_counts[pi].min(3) as usize;
+        for di in 0..cnt {
+            let iid = res.decos[pi][di];
+            if iid == 0 {
+                continue;
+            }
+            let d = db.deco_by_item_id(iid)?;
+            used_here = used_here.saturating_add(d.slots);
+            if pi < 6 {
+                let m = if pi == 2 { torso_mult as i32 } else { 1 };
+                if d.skill1_id != 0 && (d.skill1_id as usize) < pts.len() {
+                    pts[d.skill1_id as usize] += (d.skill1_pts as i32) * m;
+                }
+                if d.skill2_id != 0 && (d.skill2_id as usize) < pts.len() {
+                    pts[d.skill2_id as usize] += (d.skill2_pts as i32) * m;
+                }
+            }
+        }
+        rem_slots[pi] = cap_slots[pi].saturating_sub(used_here);
+    }
+
+    let has_secret_arts = pts[SKILL_SECRET_ARTS as usize] >= 10;
+    let mut tb_pts = pts[SKILL_TALISMAN_BOOST as usize];
+    if has_secret_arts && tb_pts != 0 {
+        tb_pts += 2;
+    }
+    let charm_mult: u8 = if tb_pts >= 10 { 2 } else { 1 };
+
+    if res.charm.s1 != 0 && (res.charm.s1 as usize) < pts.len() {
+        pts[res.charm.s1 as usize] += (res.charm.p1 as i32) * (charm_mult as i32);
+    }
+    if res.charm.s2 != 0 && (res.charm.s2 as usize) < pts.len() {
+        pts[res.charm.s2 as usize] += (res.charm.p2 as i32) * (charm_mult as i32);
+    }
+    let c_cnt = res.deco_counts[6].min(3) as usize;
+    for di in 0..c_cnt {
+        let iid = res.decos[6][di];
+        if iid == 0 {
+            continue;
+        }
+        let d = db.deco_by_item_id(iid)?;
+        if d.skill1_id != 0 && (d.skill1_id as usize) < pts.len() {
+            pts[d.skill1_id as usize] += (d.skill1_pts as i32) * (charm_mult as i32);
+        }
+        if d.skill2_id != 0 && (d.skill2_id as usize) < pts.len() {
+            pts[d.skill2_id as usize] += (d.skill2_pts as i32) * (charm_mult as i32);
+        }
+    }
+    if has_secret_arts {
+        for tid in 1..pts.len() {
+            if pts[tid] != 0 {
+                pts[tid] += 2;
+            }
+        }
+    }
+
+    let mut eff_free: u16 = 0;
+    for pi in 0..7 {
+        let m = if pi == 2 {
+            torso_mult as u16
+        } else if pi == 6 {
+            charm_mult as u16
+        } else {
+            1
+        };
+        eff_free += (rem_slots[pi] as u16) * m;
+    }
+    let mut pts_i16 = [0i16; 206];
+    for i in 0..206 {
+        pts_i16[i] = pts[i].clamp(i16::MIN as i32, i16::MAX as i32) as i16;
+    }
+
+    Some(CachedBaseBuild {
+        armor_idx: res.armor_idx,
+        charm: res.charm,
+        decos: res.decos,
+        deco_counts: res.deco_counts,
+        rem_slots,
+        torso_mult,
+        charm_mult,
+        has_secret_arts,
+        eff_free_slots: eff_free.min(255) as u8,
+        pts_after_all: pts_i16,
+    })
+}
+
+fn try_instant_socket_on_bases(
+    db: &Database,
+    probe_q: &Query,
+    bases: &[CachedBaseBuild],
+    extra_tid: u8,
+    extra_req: i8,
+    extra_decos: &[Deco],
+    extra_min_cost: &[u8; 26],
+) -> bool {
+    let tid = extra_tid as usize;
+    if tid >= 206 {
+        return false;
+    }
+    let mut t_arr = [0u8; MAX_TARGETS];
+    t_arr[0] = extra_tid;
+    let mut decos_arr: [Vec<Deco>; MAX_TARGETS] = [const { Vec::new() }; MAX_TARGETS];
+    decos_arr[0].extend_from_slice(extra_decos);
+    let mut dp_arr = [[INF_SLOTS; 26]; MAX_TARGETS];
+    dp_arr[0] = *extra_min_cost;
+
+    for b in bases {
+        let cur = b.pts_after_all[tid];
+        let deficit = if cur >= extra_req as i16 {
+            0
+        } else if cur == 0 && b.has_secret_arts {
+            ((extra_req as i16) - 2).max(1)
+        } else {
+            (extra_req as i16) - cur
+        };
+        if deficit <= 0 {
+            if let Some(v) = build_and_verify(db, probe_q, b.armor_idx, b.charm, b.decos, b.deco_counts) {
+                if !probe_q.avoid_negative || !v.has_negative {
+                    return true;
+                }
+            }
+            continue;
+        }
+        let min_c = extra_min_cost[(deficit as usize).min(25)];
+        if min_c >= INF_SLOTS || min_c > b.eff_free_slots {
+            continue;
+        }
+        let mut def_arr = [0i16; MAX_TARGETS];
+        def_arr[0] = deficit;
+        if let Some((add_decos, add_cnts)) = solve_decos(
+            1,
+            &t_arr,
+            &def_arr,
+            &b.rem_slots,
+            &decos_arr,
+            &dp_arr,
+            b.torso_mult,
+            b.charm_mult,
+        ) {
+            let mut merged_decos = b.decos;
+            let mut merged_cnts = b.deco_counts;
+            let mut ok = true;
+            for pi in 0..7 {
+                let ac = add_cnts[pi] as usize;
+                for di in 0..ac {
+                    let pos = merged_cnts[pi] as usize;
+                    if pos >= 3 {
+                        ok = false;
+                        break;
+                    }
+                    merged_decos[pi][pos] = add_decos[pi][di];
+                    merged_cnts[pi] += 1;
+                }
+                if !ok {
+                    break;
+                }
+            }
+            if ok {
+                if let Some(v) = build_and_verify(db, probe_q, b.armor_idx, b.charm, merged_decos, merged_cnts) {
+                    if !probe_q.avoid_negative || !v.has_negative {
+                        return true;
+                    }
+                }
+            }
+        }
+    }
+    false
 }
