@@ -1,0 +1,21 @@
+[package]
+name = "custom_damage_text"
+version = "0.6.0"
+edition = "2024"
+build = "../../../common/forge/build.rs"
+description = "MHGU 1.4.0 Forge plugin: floating damage numbers with move names"
+license = "MIT"
+publish = false
+
+[lib]
+crate-type = ["cdylib"]
+test = false
+doctest = false
+bench = false
+
+[dependencies]
+# 版本锁定 =2.0.0(带 `=`), 面向 Forge 2.0.0 / 新版 MHGURecomp(见仓库根 AGENTS.md §3.1)。
+#
+# 默认特性 mt 带全局分配器和 MtDti(读写文件用); imgui 提供菜单与绘制接口。
+# 不用 config 特性: forge 的 INI 读取遇到 BOM 或首节之前的键会 panic。
+mhgu-forge = { version = "=2.0.0", features = ["imgui"] }

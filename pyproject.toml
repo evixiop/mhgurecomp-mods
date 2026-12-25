@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mhgu-common"
+version = "0.1.0"
+description = "MHGU 1.4.0 金手指 / Forge 插件研究的 Python 公共库(路径、main 镜像、yuzu 调试)"
+requires-python = ">=3.10"
+
+# 公共库源码在 common/mhgu。可编辑安装:
+#   python -m pip install -e . --no-build-isolation
+[tool.setuptools]
+package-dir = { "" = "common" }
+packages = ["mhgu"]

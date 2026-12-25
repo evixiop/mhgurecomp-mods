@@ -1,0 +1,163 @@
+{
+  "format": "NRO0/ELF32 dynamic metadata",
+  "architecture": "ARM little-endian",
+  "pointer_size": 4,
+  "source_size": 65536,
+  "image_size": 65536,
+  "sha256": "f4c9d57e064cdf15a5e6ebebe7d97e87fe5644359078aa2313ffe7488e3aaea4",
+  "build_id": "F31879678F91C8D958343CCE7BB7ED0466D3F699000000000000000000000000",
+  "address_basis": "plugin-relative, NOT game-main-relative",
+  "segments": {
+    "text": {
+      "offset": 0,
+      "size": 32768,
+      "offset_hex": "0x00000000"
+    },
+    "rodata": {
+      "offset": 32768,
+      "size": 20480,
+      "offset_hex": "0x00008000"
+    },
+    "data": {
+      "offset": 53248,
+      "size": 12288,
+      "offset_hex": "0x0000D000"
+    }
+  },
+  "mod0": 41157,
+  "dynamic_offset": 62572,
+  "bss_start": 65536,
+  "bss_end": 95192,
+  "bss_size_allocated": 32768,
+  "runtime_module": 94976,
+  "dynamic_entries": [
+    {
+      "offset": 62572,
+      "tag": 12,
+      "value": 22348,
+      "name": "DT_INIT"
+    },
+    {
+      "offset": 62580,
+      "tag": 13,
+      "value": 22348,
+      "name": "DT_FINI"
+    },
+    {
+      "offset": 62588,
+      "tag": 25,
+      "value": 62776,
+      "name": "DT_INIT_ARRAY"
+    },
+    {
+      "offset": 62596,
+      "tag": 27,
+      "value": 4,
+      "name": "DT_INIT_ARRAYSZ"
+    },
+    {
+      "offset": 62604,
+      "tag": 26,
+      "value": 62780,
+      "name": "DT_FINI_ARRAY"
+    },
+    {
+      "offset": 62612,
+      "tag": 28,
+      "value": 4,
+      "name": "DT_FINI_ARRAYSZ"
+    },
+    {
+      "offset": 62620,
+      "tag": 4,
+      "value": 41664,
+      "name": "DT_HASH"
+    },
+    {
+      "offset": 62628,
+      "tag": 5,
+      "value": 42560,
+      "name": "DT_STRTAB"
+    },
+    {
+      "offset": 62636,
+      "tag": 6,
+      "value": 42000,
+      "name": "DT_SYMTAB"
+    },
+    {
+      "offset": 62644,
+      "tag": 10,
+      "value": 591,
+      "name": "DT_STRSZ"
+    },
+    {
+      "offset": 62652,
+      "tag": 11,
+      "value": 16,
+      "name": "DT_SYMENT"
+    },
+    {
+      "offset": 62660,
+      "tag": 3,
+      "value": 62432,
+      "name": "DT_PLTGOT"
+    },
+    {
+      "offset": 62668,
+      "tag": 2,
+      "value": 184,
+      "name": "DT_PLTRELSZ"
+    },
+    {
+      "offset": 62676,
+      "tag": 20,
+      "value": 17,
+      "name": "DT_PLTREL"
+    },
+    {
+      "offset": 62684,
+      "tag": 23,
+      "value": 49440,
+      "name": "DT_JMPREL"
+    },
+    {
+      "offset": 62692,
+      "tag": 17,
+      "value": 43152,
+      "name": "DT_REL"
+    },
+    {
+      "offset": 62700,
+      "tag": 18,
+      "value": 6288,
+      "name": "DT_RELSZ"
+    },
+    {
+      "offset": 62708,
+      "tag": 19,
+      "value": 8,
+      "name": "DT_RELENT"
+    },
+    {
+      "offset": 62716,
+      "tag": 22,
+      "value": 0,
+      "name": "DT_TEXTREL"
+    },
+    {
+      "offset": 62724,
+      "tag": 1879048186,
+      "value": 782,
+      "name": "DT_RELCOUNT"
+    },
+    {
+      "offset": 62732,
+      "tag": 0,
+      "value": 0,
+      "name": "DT_NULL"
+    }
+  ],
+  "symbol_count": 35,
+  "relocation_count": 809
+}

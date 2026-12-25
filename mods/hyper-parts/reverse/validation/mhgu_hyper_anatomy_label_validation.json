@@ -1,0 +1,1218 @@
+{
+  "converted_source_entries_checked": 347,
+  "ready_to_copy_mods_checked": 120,
+  "reference_entries_checked": 347,
+  "delivered_version_guard_rejection_cases": 480,
+  "vm_dirty_r0_interoperability_cases": 120,
+  "maximum_delivered_entry_opcode_words": 175,
+  "maximum_delivered_program_opcode_words": 175,
+  "original_code_and_table_padding_is_zero": true,
+  "monster_forms_named": 44,
+  "native_parts_named": 148,
+  "all_numeric_codes_unchanged": true,
+  "all_titles_fit_yuzu_utf8_buffer": true,
+  "switch_3ds_anatomy_assets_equal": true,
+  "configuration_name_checks": [
+    {
+      "previous_file": "switch_cheats/hyper_parts/yuzu_mods/000-example/cheats/FB08F1D20FD1204F.txt",
+      "named_file": "switch_cheats/hyper_parts/yuzu_mods/000-三怪示例-雄火龙头＋脚B-雷狼龙手B＋尾-电龙头＋翼B/cheats/FB08F1D20FD1204F.txt",
+      "numeric_sha256": "d2b1e0d9133c7f1ef38713aac3127b008bca4d3b2d626ca751b6344da5585ffb",
+      "code_unchanged": true,
+      "titles": [
+        "雄火龙头/脚B;雷狼龙手B/尾;电龙头/翼B"
+      ],
+      "description": "雄火龙：头＋脚 B；雷狼龙：前肢（手）B＋尾；电龙：头＋翼 B"
+    },
+    {
+      "previous_file": "switch_cheats/hyper_parts/yuzu_mods/restore-native/cheats/FB08F1D20FD1204F.txt",
+      "named_file": "switch_cheats/hyper_parts/yuzu_mods/restore-native-恢复原生部位/cheats/FB08F1D20FD1204F.txt",
+      "numeric_sha256": "6a020eb5ee000103974610d31ce51c54ddd749b42100d4d5f0e88563b740b116",
+      "code_unchanged": true,
+      "titles": [
+        "MHGU 1.4.0 恢复原生狞猛部位"
+      ],
+      "description": "恢复原生部位"
+    },
+    {
+      "previous_file": "switch_cheats/hyper_parts/yuzu_mods/001-em081_00-ID-1-4/cheats/FB08F1D20FD1204F.txt",
+      "named_file": "switch_cheats/hyper_parts/yuzu_mods/001-电龙-头＋翼A-em081_00-ID-1-4/cheats/FB08F1D20FD1204F.txt",
+      "numeric_sha256": "cdb5ccad171ecd16e342c1cd99490f0713a7664318b4ea2f0f511051c2b2ae9e",
+      "code_unchanged": true,
+      "titles": [
+        "MHGU 1.4.0 电龙 头＋翼A ID1+4"
+      ],
+      "description": "电龙：头＋翼 A"
+    },
+    {
+      "previous_file": "switch_cheats/hyper_parts/yuzu_mods/002-em081_00-ID-1-3/cheats/FB08F1D20FD1204F.txt",
+      "named_file": "switch_cheats/hyper_parts/yuzu_mods/002-电龙-头＋翼B-em081_00-ID-1-3/cheats/FB08F1D20FD1204F.txt",
+      "numeric_sha256": "c2698c6559fc5d9ec09205ad6320ab724d23efa9898092d01fe41675028ed8c6",
+      "code_unchanged": true,
+      "titles": [
+        "MHGU 1.4.0 电龙 头＋翼B ID1+3"
+      ],
+      "description": "电龙：头＋翼 B"
+    },
+    {
+      "previous_file": "switch_cheats/hyper_parts/yuzu_mods/003-em001_00-ID-1-2/cheats/FB08F1D20FD1204F.txt",
+      "named_file": "switch_cheats/hyper_parts/yuzu_mods/003-雌火龙-尾＋躯干-em001_00-ID-1-2/cheats/FB08F1D20FD1204F.txt",
+      "numeric_sha256": "9482b75a5cee87c484df060c7fccc8d32272030bafa0da275108198ddbbf41e9",
+      "code_unchanged": true,
+      "titles": [
+        "MHGU 1.4.0 雌火龙 尾＋躯干 ID1+2"
+      ],
+      "description": "雌火龙：尾＋躯干（背/腹）"
+    },
+    {
+      "previous_file": "switch_cheats/hyper_parts/yuzu_mods/004-em001_00-ID-1-3/cheats/FB08F1D20FD1204F.txt",
+      "named_file": "switch_cheats/hyper_parts/yuzu_mods/004-雌火龙-尾＋翼A-em001_00-ID-1-3/cheats/FB08F1D20FD1204F.txt",
+      "numeric_sha256": "590c238b86fb2cb76d79976725cf42dfca58599309ebc643682e5deb8d1a9668",
+      "code_unchanged": true,
+      "titles": [
+        "MHGU 1.4.0 雌火龙 尾＋翼A ID1+3"
+      ],
+      "description": "雌火龙：尾＋翼 A"
+    },
+    {
+      "previous_file": "switch_cheats/hyper_parts/yuzu_mods/005-em001_00-ID-1-4/cheats/FB08F1D20FD1204F.txt",
+      "named_file": "switch_cheats/hyper_parts/yuzu_mods/005-雌火龙-尾＋头-em001_00-ID-1-4/cheats/FB08F1D20FD1204F.txt",
+      "numeric_sha256": "ac743513bc7153c90c246d2512a5fbc3d238d5f6aadc1026ca4f874a5f05e2b9",
+      "code_unchanged": true,
+      "titles": [
+        "MHGU 1.4.0 雌火龙 尾＋头 ID1+4"
+      ],
+      "description": "雌火龙：尾＋头"
+    },
+    {
+      "previous_file": "switch_cheats/hyper_parts/yuzu_mods/006-em002_00-ID-1-2/cheats/FB08F1D20FD1204F.txt",
+      "named_file": "switch_cheats/hyper_parts/yuzu_mods/006-雄火龙-头＋躯干-em002_00-ID-1-2/cheats/FB08F1D20FD1204F.txt",
+      "numeric_sha256": "db6e80ebddb0c12944dd15dded3251dd392e14685c07a0482b6fe3e87bc8be14",
+      "code_unchanged": true,
+      "titles": [
+        "MHGU 1.4.0 雄火龙 头＋躯干 ID1+2"
+      ],
+      "description": "雄火龙：头＋躯干（背/腹）"
+    },
+    {
+      "previous_file": "switch_cheats/hyper_parts/yuzu_mods/007-em002_00-ID-1-3/cheats/FB08F1D20FD1204F.txt",
+      "named_file": "switch_cheats/hyper_parts/yuzu_mods/007-雄火龙-头＋脚B-em002_00-ID-1-3/cheats/FB08F1D20FD1204F.txt",
+      "numeric_sha256": "f90b2ed60313c55defdb24524e0ed2351002bda286217ee0fd9de1e95af57ba8",
+      "code_unchanged": true,
+      "titles": [
+        "MHGU 1.4.0 雄火龙 头＋脚B ID1+3"
+      ],
+      "description": "雄火龙：头＋脚 B"
+    },
+    {
+      "previous_file": "switch_cheats/hyper_parts/yuzu_mods/008-em002_00-ID-1-4/cheats/FB08F1D20FD1204F.txt",
+      "named_file": "switch_cheats/hyper_parts/yuzu_mods/008-雄火龙-头＋尾-em002_00-ID-1-4/cheats/FB08F1D20FD1204F.txt",
+      "numeric_sha256": "589f334b498f0adfe59431a4a5cb02daaa7bb0a816b5a9f973c82b78af9b434b",
+      "code_unchanged": true,
+      "titles": [
+        "MHGU 1.4.0 雄火龙 头＋尾 ID1+4"
+      ],
+      "description": "雄火龙：头＋尾"
+    },
+    {
+      "previous_file": "switch_cheats/hyper_parts/yuzu_mods/009-em003_00-ID-1-2/cheats/FB08F1D20FD1204F.txt",
+      "named_file": "switch_cheats/hyper_parts/yuzu_mods/009-白电龙-头＋脚B-em003_00-ID-1-2/cheats/FB08F1D20FD1204F.txt",
+      "numeric_sha256": "dd98abbdad444d5835cbfb273df64c444c47334206636b0907e1ed2f1a99f3fb",
+      "code_unchanged": true,
+      "titles": [
+        "MHGU 1.4.0 白电龙 头＋脚B ID1+2"
+      ],
+      "description": "白电龙：头＋脚 B"
+    },
+    {
+      "previous_file": "switch_cheats/hyper_parts/yuzu_mods/010-em003_00-ID-1-3/cheats/FB08F1D20FD1204F.txt",
+      "named_file": "switch_cheats/hyper_parts/yuzu_mods/010-白电龙-头＋脚A-em003_00-ID-1-3/cheats/FB08F1D20FD1204F.txt",
+      "numeric_sha256": "4c21e4f32ed47e710b48c460efa05a4f52bfd4a078ce89a8ace7e95ceb555c61",
+      "code_unchanged": true,
+      "titles": [
+        "MHGU 1.4.0 白电龙 头＋脚A ID1+3"
+      ],
+      "description": "白电龙：头＋脚 A"
+    },
+    {
+      "previous_file": "switch_cheats/hyper_parts/yuzu_mods/011-em004_00-ID-1-2/cheats/FB08F1D20FD1204F.txt",
+      "named_file": "switch_cheats/hyper_parts/yuzu_mods/011-岩龙-头＋脚B-em004_00-ID-1-2/cheats/FB08F1D20FD1204F.txt",
+      "numeric_sha256": "a797ffb4be775fa722c9078605919038658ff3ca980a4f1f48a5f6ae296d309c",
+      "code_unchanged": true,
+      "titles": [
+        "MHGU 1.4.0 岩龙 头＋脚B ID1+2"
+      ],
+      "description": "岩龙：头＋脚 B"
+    },
+    {
+      "previous_file": "switch_cheats/hyper_parts/yuzu_mods/012-em004_00-ID-1-3/cheats/FB08F1D20FD1204F.txt",
+      "named_file": "switch_cheats/hyper_parts/yuzu_mods/012-岩龙-头＋脚A-em004_00-ID-1-3/cheats/FB08F1D20FD1204F.txt",
+      "numeric_sha256": "00ef6a1f79f04d84cbee5eed9e1eb43794f2a229b285a145331864c2f18f6246",
+      "code_unchanged": true,
+      "titles": [
+        "MHGU 1.4.0 岩龙 头＋脚A ID1+3"
+      ],
+      "description": "岩龙：头＋脚 A"
+    },
+    {
+      "previous_file": "switch_cheats/hyper_parts/yuzu_mods/013-em004_00-ID-1-4/cheats/FB08F1D20FD1204F.txt",
+      "named_file": "switch_cheats/hyper_parts/yuzu_mods/013-岩龙-头＋尾-em004_00-ID-1-4/cheats/FB08F1D20FD1204F.txt",
+      "numeric_sha256": "03ac46db06d1c45a3eb06f5573c74a65549e91b0a989fc172bbf96e009ab0eff",
+      "code_unchanged": true,
+      "titles": [
+        "MHGU 1.4.0 岩龙 头＋尾 ID1+4"
+      ],
+      "description": "岩龙：头＋尾（含尾尖）"
+    },
+    {
+      "previous_file": "switch_cheats/hyper_parts/yuzu_mods/014-em005_00-ID-1-2/cheats/FB08F1D20FD1204F.txt",
+      "named_file": "switch_cheats/hyper_parts/yuzu_mods/014-铠龙-头＋脚B-em005_00-ID-1-2/cheats/FB08F1D20FD1204F.txt",
+      "numeric_sha256": "a31e2137f261a73bc3059714bd881a78adf34c6e71066e6ceb8b7e48e651194d",
+      "code_unchanged": true,
+      "titles": [
+        "MHGU 1.4.0 铠龙 头＋脚B ID1+2"
+      ],
+      "description": "铠龙：头＋脚 B"
+    },
+    {
+      "previous_file": "switch_cheats/hyper_parts/yuzu_mods/015-em005_00-ID-1-3/cheats/FB08F1D20FD1204F.txt",
+      "named_file": "switch_cheats/hyper_parts/yuzu_mods/015-铠龙-头＋脚A-em005_00-ID-1-3/cheats/FB08F1D20FD1204F.txt",
+      "numeric_sha256": "47569c42dd122bc0389632f93e3e6b5f7f5988bdd69c10fafb2531c1a7751b94",
+      "code_unchanged": true,
+      "titles": [
+        "MHGU 1.4.0 铠龙 头＋脚A ID1+3"
+      ],
+      "description": "铠龙：头＋脚 A"
+    },
+    {
+      "previous_file": "switch_cheats/hyper_parts/yuzu_mods/016-em005_00-ID-1-4/cheats/FB08F1D20FD1204F.txt",
+      "named_file": "switch_cheats/hyper_parts/yuzu_mods/016-铠龙-头＋尾-em005_00-ID-1-4/cheats/FB08F1D20FD1204F.txt",
+      "numeric_sha256": "c7b9f26bec85e7450c65a7c90cbc45efbf449527c007cc29d07c852738b6c6f7",
+      "code_unchanged": true,
+      "titles": [
+        "MHGU 1.4.0 铠龙 头＋尾 ID1+4"
+      ],
+      "description": "铠龙：头＋尾"
+    },
+    {
+      "previous_file": "switch_cheats/hyper_parts/yuzu_mods/017-em007_00-ID-1-2/cheats/FB08F1D20FD1204F.txt",
+      "named_file": "switch_cheats/hyper_parts/yuzu_mods/017-角龙-头＋脚A-em007_00-ID-1-2/cheats/FB08F1D20FD1204F.txt",
+      "numeric_sha256": "f21132012b4255eb80c014097fde37827f8d9b3163741c80b5c57bab30daf00d",
+      "code_unchanged": true,
+      "titles": [
+        "MHGU 1.4.0 角龙 头＋脚A ID1+2"
+      ],
+      "description": "角龙：头＋脚 A"
+    },
+    {
+      "previous_file": "switch_cheats/hyper_parts/yuzu_mods/018-em007_00-ID-1-3/cheats/FB08F1D20FD1204F.txt",
+      "named_file": "switch_cheats/hyper_parts/yuzu_mods/018-角龙-头＋脚B-em007_00-ID-1-3/cheats/FB08F1D20FD1204F.txt",
+      "numeric_sha256": "a244737940bc97840a556df55ed5526d224ac76a3d162e7293c15b3507c98d6b",
+      "code_unchanged": true,
+      "titles": [
+        "MHGU 1.4.0 角龙 头＋脚B ID1+3"
+      ],
+      "description": "角龙：头＋脚 B"
+    },
+    {
+      "previous_file": "switch_cheats/hyper_parts/yuzu_mods/019-em007_00-ID-1-4/cheats/FB08F1D20FD1204F.txt",
+      "named_file": "switch_cheats/hyper_parts/yuzu_mods/019-角龙-头＋尾-em007_00-ID-1-4/cheats/FB08F1D20FD1204F.txt",
+      "numeric_sha256": "e3922b0e59a3d252de3753569879649c43aa306db0dac81c85569223046d1aca",
+      "code_unchanged": true,
+      "titles": [
+        "MHGU 1.4.0 角龙 头＋尾 ID1+4"
+      ],
+      "description": "角龙：头＋尾（含尾尖）"
+    },
+    {
+      "previous_file": "switch_cheats/hyper_parts/yuzu_mods/020-em008_00-ID-1-2/cheats/FB08F1D20FD1204F.txt",
+      "named_file": "switch_cheats/hyper_parts/yuzu_mods/020-怪鸟-头＋脚B-em008_00-ID-1-2/cheats/FB08F1D20FD1204F.txt",
+      "numeric_sha256": "d9a361ec63fcf59f8fe5ca1d9b952b1965991879ab8db48f145e8360df946ab5",
+      "code_unchanged": true,
+      "titles": [
+        "MHGU 1.4.0 怪鸟 头＋脚B ID1+2"
+      ],
+      "description": "怪鸟：头＋脚 B"
+    },
+    {
+      "previous_file": "switch_cheats/hyper_parts/yuzu_mods/021-em008_00-ID-1-3/cheats/FB08F1D20FD1204F.txt",
+      "named_file": "switch_cheats/hyper_parts/yuzu_mods/021-怪鸟-头＋脚A-em008_00-ID-1-3/cheats/FB08F1D20FD1204F.txt",
+      "numeric_sha256": "bf8b11f7a5e50cb6aff543ee954ef2b42ea20f7020f64152fb37fdbc4229333b",
+      "code_unchanged": true,
+      "titles": [
+        "MHGU 1.4.0 怪鸟 头＋脚A ID1+3"
+      ],
+      "description": "怪鸟：头＋脚 A"
+    },
+    {
+      "previous_file": "switch_cheats/hyper_parts/yuzu_mods/022-em009_00-ID-1-2/cheats/FB08F1D20FD1204F.txt",
+      "named_file": "switch_cheats/hyper_parts/yuzu_mods/022-毒怪鸟-头＋脚B-em009_00-ID-1-2/cheats/FB08F1D20FD1204F.txt",
+      "numeric_sha256": "799432bc2ecc2c301fec9de519e564e97bfcc37e82a3ebd6f0f1b30effc74a19",
+      "code_unchanged": true,
+      "titles": [
+        "MHGU 1.4.0 毒怪鸟 头＋脚B ID1+2"
+      ],
+      "description": "毒怪鸟：头＋脚 B"
+    },
+    {
+      "previous_file": "switch_cheats/hyper_parts/yuzu_mods/023-em009_00-ID-1-3/cheats/FB08F1D20FD1204F.txt",
+      "named_file": "switch_cheats/hyper_parts/yuzu_mods/023-毒怪鸟-头＋脚A-em009_00-ID-1-3/cheats/FB08F1D20FD1204F.txt",
+      "numeric_sha256": "a4e19e09e581af327a16acc013dd9f6655121ec90b16368d1bf11402daee16fa",
+      "code_unchanged": true,
+      "titles": [
+        "MHGU 1.4.0 毒怪鸟 头＋脚A ID1+3"
+      ],
+      "description": "毒怪鸟：头＋脚 A"
+    },
+    {
+      "previous_file": "switch_cheats/hyper_parts/yuzu_mods/024-em010_00-ID-1-3/cheats/FB08F1D20FD1204F.txt",
+      "named_file": "switch_cheats/hyper_parts/yuzu_mods/024-水龙-头＋尾-em010_00-ID-1-3/cheats/FB08F1D20FD1204F.txt",
+      "numeric_sha256": "e92b45c8a87f8795661ccf3572fc0e9bd2922d386c078c102ae1bebf8a49c6b6",
+      "code_unchanged": true,
+      "titles": [
+        "MHGU 1.4.0 水龙 头＋尾 ID1+3"
+      ],
+      "description": "水龙：头＋尾"
+    },
+    {
+      "previous_file": "switch_cheats/hyper_parts/yuzu_mods/025-em010_00-ID-2-3/cheats/FB08F1D20FD1204F.txt",
+      "named_file": "switch_cheats/hyper_parts/yuzu_mods/025-水龙-脚B＋尾-em010_00-ID-2-3/cheats/FB08F1D20FD1204F.txt",
+      "numeric_sha256": "06c8adafc422f2e59a0199254bf53fd5de6cb7223eb8e4b09ce1bf8585d7b964",
+      "code_unchanged": true,
+      "titles": [
+        "MHGU 1.4.0 水龙 脚B＋尾 ID2+3"
+      ],
+      "description": "水龙：脚 B＋尾"
+    },
+    {
+      "previous_file": "switch_cheats/hyper_parts/yuzu_mods/026-em018_00-ID-1-2/cheats/FB08F1D20FD1204F.txt",
+      "named_file": "switch_cheats/hyper_parts/yuzu_mods/026-黑狼鸟-头＋脚B-em018_00-ID-1-2/cheats/FB08F1D20FD1204F.txt",
+      "numeric_sha256": "0dc6c53a5e96332a71bc68771741cfbb3e4d9e20b04ddf95c20da14ab8d52d34",
+      "code_unchanged": true,
+      "titles": [
+        "MHGU 1.4.0 黑狼鸟 头＋脚B ID1+2"
+      ],
+      "description": "黑狼鸟：头＋脚 B"
+    },
+    {
+      "previous_file": "switch_cheats/hyper_parts/yuzu_mods/027-em018_00-ID-1-3/cheats/FB08F1D20FD1204F.txt",
+      "named_file": "switch_cheats/hyper_parts/yuzu_mods/027-黑狼鸟-头＋脚A-em018_00-ID-1-3/cheats/FB08F1D20FD1204F.txt",
+      "numeric_sha256": "35d4a1df3ef1998d424759759abb25a09ee02bc94ee459d99048c52360171519",
+      "code_unchanged": true,
+      "titles": [
+        "MHGU 1.4.0 黑狼鸟 头＋脚A ID1+3"
+      ],
+      "description": "黑狼鸟：头＋脚 A"
+    },
+    {
+      "previous_file": "switch_cheats/hyper_parts/yuzu_mods/028-em018_00-ID-4-2/cheats/FB08F1D20FD1204F.txt",
+      "named_file": "switch_cheats/hyper_parts/yuzu_mods/028-黑狼鸟-尾＋脚B-em018_00-ID-4-2/cheats/FB08F1D20FD1204F.txt",
+      "numeric_sha256": "208c343675aede62e25c0a3b765dc917eb434867b4aaab39ad7ab100166cd06a",
+      "code_unchanged": true,
+      "titles": [
+        "MHGU 1.4.0 黑狼鸟 尾＋脚B ID4+2"
+      ],
+      "description": "黑狼鸟：尾＋脚 B"
+    },
+    {
+      "previous_file": "switch_cheats/hyper_parts/yuzu_mods/029-em018_00-ID-4-3/cheats/FB08F1D20FD1204F.txt",
+      "named_file": "switch_cheats/hyper_parts/yuzu_mods/029-黑狼鸟-尾＋脚A-em018_00-ID-4-3/cheats/FB08F1D20FD1204F.txt",
+      "numeric_sha256": "c5e6d6811a7edf5353956c260472d7f72d75720a2ce9bc50b36724591420ecda",
+      "code_unchanged": true,
+      "titles": [
+        "MHGU 1.4.0 黑狼鸟 尾＋脚A ID4+3"
+      ],
+      "description": "黑狼鸟：尾＋脚 A"
+    },
+    {
+      "previous_file": "switch_cheats/hyper_parts/yuzu_mods/030-em019_00-ID-1-2/cheats/FB08F1D20FD1204F.txt",
+      "named_file": "switch_cheats/hyper_parts/yuzu_mods/030-盾蟹-钳B＋背壳-em019_00-ID-1-2/cheats/FB08F1D20FD1204F.txt",
+      "numeric_sha256": "ef7c4baf52450cd09b9a4ab852742778c63bf5c6179b6b6a914d1a60697059ad",
+      "code_unchanged": true,
+      "titles": [
+        "MHGU 1.4.0 盾蟹 钳B＋背壳 ID1+2"
+      ],
+      "description": "盾蟹：钳 B＋背壳"
+    },
+    {
+      "previous_file": "switch_cheats/hyper_parts/yuzu_mods/031-em019_00-ID-1-3/cheats/FB08F1D20FD1204F.txt",
+      "named_file": "switch_cheats/hyper_parts/yuzu_mods/031-盾蟹-钳B＋脚A-em019_00-ID-1-3/cheats/FB08F1D20FD1204F.txt",
+      "numeric_sha256": "e8e72047811858bc12a3e7767ab2897ce78cdee39ccce8129ce840f7a189eb46",
+      "code_unchanged": true,
+      "titles": [
+        "MHGU 1.4.0 盾蟹 钳B＋脚A ID1+3"
+      ],
+      "description": "盾蟹：钳 B＋脚 A"
+    },
+    {
+      "previous_file": "switch_cheats/hyper_parts/yuzu_mods/032-em020_00-ID-1-3/cheats/FB08F1D20FD1204F.txt",
+      "named_file": "switch_cheats/hyper_parts/yuzu_mods/032-镰蟹-镰爪B＋脚B-em020_00-ID-1-3/cheats/FB08F1D20FD1204F.txt",
+      "numeric_sha256": "0351a0a710e67f377955ee99cdb7d8ff337dd18b8e3bceac4cf39d46c465417d",
+      "code_unchanged": true,
+      "titles": [
+        "MHGU 1.4.0 镰蟹 镰爪B＋脚B ID1+3"
+      ],
+      "description": "镰蟹：镰爪 B＋脚 B"
+    },
+    {
+      "previous_file": "switch_cheats/hyper_parts/yuzu_mods/033-em020_00-ID-2-3/cheats/FB08F1D20FD1204F.txt",
+      "named_file": "switch_cheats/hyper_parts/yuzu_mods/033-镰蟹-镰爪A＋脚B-em020_00-ID-2-3/cheats/FB08F1D20FD1204F.txt",
+      "numeric_sha256": "ac6fbc0a42ba5e0de53048dc6bc420f73425e290edfa92d6ff6cbfefab31358d",
+      "code_unchanged": true,
+      "titles": [
+        "MHGU 1.4.0 镰蟹 镰爪A＋脚B ID2+3"
+      ],
+      "description": "镰蟹：镰爪 A＋脚 B"
+    },
+    {
+      "previous_file": "switch_cheats/hyper_parts/yuzu_mods/034-em022_00-ID-1-2/cheats/FB08F1D20FD1204F.txt",
+      "named_file": "switch_cheats/hyper_parts/yuzu_mods/034-雪狮子-手A＋手B-em022_00-ID-1-2/cheats/FB08F1D20FD1204F.txt",
+      "numeric_sha256": "56bcd98aa549d5cc1c3b1003037f71ae3575c99e85c0c9e2257ea8b2eca6a404",
+      "code_unchanged": true,
+      "titles": [
+        "MHGU 1.4.0 雪狮子 手A＋手B ID1+2"
+      ],
+      "description": "雪狮子：前肢（手）A＋前肢（手）B"
+    },
+    {
+      "previous_file": "switch_cheats/hyper_parts/yuzu_mods/035-em032_00-ID-1-2/cheats/FB08F1D20FD1204F.txt",
+      "named_file": "switch_cheats/hyper_parts/yuzu_mods/035-轰龙-头＋尾-em032_00-ID-1-2/cheats/FB08F1D20FD1204F.txt",
+      "numeric_sha256": "3cf48acb8f059f348e264a2e235f81858b2eab9f9a49721c7d77dc3cb8e922bb",
+      "code_unchanged": true,
+      "titles": [
+        "MHGU 1.4.0 轰龙 头＋尾 ID1+2"
+      ],
+      "description": "轰龙：头＋尾"
+    },
+    {
+      "previous_file": "switch_cheats/hyper_parts/yuzu_mods/036-em032_00-ID-1-4/cheats/FB08F1D20FD1204F.txt",
+      "named_file": "switch_cheats/hyper_parts/yuzu_mods/036-轰龙-头＋手B-em032_00-ID-1-4/cheats/FB08F1D20FD1204F.txt",
+      "numeric_sha256": "84652199c6a0ebafd59a8e688289437c2120aae49ba8f4fd6628752214337722",
+      "code_unchanged": true,
+      "titles": [
+        "MHGU 1.4.0 轰龙 头＋手B ID1+4"
+      ],
+      "description": "轰龙：头＋前肢 B"
+    },
+    {
+      "previous_file": "switch_cheats/hyper_parts/yuzu_mods/037-em032_00-ID-3-2/cheats/FB08F1D20FD1204F.txt",
+      "named_file": "switch_cheats/hyper_parts/yuzu_mods/037-轰龙-手A＋尾-em032_00-ID-3-2/cheats/FB08F1D20FD1204F.txt",
+      "numeric_sha256": "aee9711abd06418407b0cd2afefcab2f8b47208f992d1818b1d173330ace4427",
+      "code_unchanged": true,
+      "titles": [
+        "MHGU 1.4.0 轰龙 手A＋尾 ID3+2"
+      ],
+      "description": "轰龙：前肢 A＋尾"
+    },
+    {
+      "previous_file": "switch_cheats/hyper_parts/yuzu_mods/038-em032_00-ID-3-4/cheats/FB08F1D20FD1204F.txt",
+      "named_file": "switch_cheats/hyper_parts/yuzu_mods/038-轰龙-手A＋手B-em032_00-ID-3-4/cheats/FB08F1D20FD1204F.txt",
+      "numeric_sha256": "11d4836a8e8efd3f1e6d90c4d41eaaa3d7c71bf24c1b698695b318e64347ccfb",
+      "code_unchanged": true,
+      "titles": [
+        "MHGU 1.4.0 轰龙 手A＋手B ID3+4"
+      ],
+      "description": "轰龙：前肢 A＋前肢 B"
+    },
+    {
+      "previous_file": "switch_cheats/hyper_parts/yuzu_mods/039-em036_00-ID-1-2/cheats/FB08F1D20FD1204F.txt",
+      "named_file": "switch_cheats/hyper_parts/yuzu_mods/039-溶岩龙-头／颈＋脚B-em036_00-ID-1-2/cheats/FB08F1D20FD1204F.txt",
+      "numeric_sha256": "f7aa2308f273ad9accbb47c9527c732a1676fb155547142a266dbbc0c6a25e81",
+      "code_unchanged": true,
+      "titles": [
+        "MHGU 1.4.0 溶岩龙 头/颈＋脚B ID1+2"
+      ],
+      "description": "溶岩龙：头/颈＋脚 B"
+    },
+    {
+      "previous_file": "switch_cheats/hyper_parts/yuzu_mods/040-em036_00-ID-1-4/cheats/FB08F1D20FD1204F.txt",
+      "named_file": "switch_cheats/hyper_parts/yuzu_mods/040-溶岩龙-头／颈＋尾／尾根背部-em036_00-ID-1-4/cheats/FB08F1D20FD1204F.txt",
+      "numeric_sha256": "9e6c612a72acc97e23b49318e6b0aee61140a94c867956a46e6fc0423433d824",
+      "code_unchanged": true,
+      "titles": [
+        "MHGU 1.4.0 溶岩龙 头/颈＋尾/尾根背部 ID1+4"
+      ],
+      "description": "溶岩龙：头/颈＋尾/尾根背部"
+    },
+    {
+      "previous_file": "switch_cheats/hyper_parts/yuzu_mods/041-em037_00-ID-1-2/cheats/FB08F1D20FD1204F.txt",
+      "named_file": "switch_cheats/hyper_parts/yuzu_mods/041-迅龙-刃翼B＋刃翼A-em037_00-ID-1-2/cheats/FB08F1D20FD1204F.txt",
+      "numeric_sha256": "11e9a8fc291f6fb42706081d307cf3da15ad66e620970218334b99bd9a7f0249",
+      "code_unchanged": true,
+      "titles": [
+        "MHGU 1.4.0 迅龙 刃翼B＋刃翼A ID1+2"
+      ],
+      "description": "迅龙：刃翼 B＋刃翼 A"
+    },
+    {
+      "previous_file": "switch_cheats/hyper_parts/yuzu_mods/042-em037_00-ID-1-3/cheats/FB08F1D20FD1204F.txt",
+      "named_file": "switch_cheats/hyper_parts/yuzu_mods/042-迅龙-刃翼B＋后脚B-em037_00-ID-1-3/cheats/FB08F1D20FD1204F.txt",
+      "numeric_sha256": "f0487888ff060f68eb9b873d455cfc5a71bd9c0df90e472157955d4b81b11b65",
+      "code_unchanged": true,
+      "titles": [
+        "MHGU 1.4.0 迅龙 刃翼B＋后脚B ID1+3"
+      ],
+      "description": "迅龙：刃翼 B＋后脚 B"
+    },
+    {
+      "previous_file": "switch_cheats/hyper_parts/yuzu_mods/043-em037_00-ID-5-2/cheats/FB08F1D20FD1204F.txt",
+      "named_file": "switch_cheats/hyper_parts/yuzu_mods/043-迅龙-尾＋刃翼A-em037_00-ID-5-2/cheats/FB08F1D20FD1204F.txt",
+      "numeric_sha256": "f080fb3347d9cc91b4777ea716e8a60874e628203d174801aa3874e042d68fb5",
+      "code_unchanged": true,
+      "titles": [
+        "MHGU 1.4.0 迅龙 尾＋刃翼A ID5+2"
+      ],
+      "description": "迅龙：尾（含尾尖）＋刃翼 A"
+    },
+    {
+      "previous_file": "switch_cheats/hyper_parts/yuzu_mods/044-em037_00-ID-5-3/cheats/FB08F1D20FD1204F.txt",
+      "named_file": "switch_cheats/hyper_parts/yuzu_mods/044-迅龙-尾＋后脚B-em037_00-ID-5-3/cheats/FB08F1D20FD1204F.txt",
+      "numeric_sha256": "28452732ff52c884dc0b5038b70d58bbaa9f9de366f091eee18fc5b8b8ee2060",
+      "code_unchanged": true,
+      "titles": [
+        "MHGU 1.4.0 迅龙 尾＋后脚B ID5+3"
+      ],
+      "description": "迅龙：尾（含尾尖）＋后脚 B"
+    },
+    {
+      "previous_file": "switch_cheats/hyper_parts/yuzu_mods/045-em042_00-ID-1-4/cheats/FB08F1D20FD1204F.txt",
+      "named_file": "switch_cheats/hyper_parts/yuzu_mods/045-冰牙龙-头＋尾-em042_00-ID-1-4/cheats/FB08F1D20FD1204F.txt",
+      "numeric_sha256": "deca35f7d8d9267f30ac098ba2672eb7b1596210ea3576a43980e4937a837f90",
+      "code_unchanged": true,
+      "titles": [
+        "MHGU 1.4.0 冰牙龙 头＋尾 ID1+4"
+      ],
+      "description": "冰牙龙：头＋尾"
+    },
+    {
+      "previous_file": "switch_cheats/hyper_parts/yuzu_mods/046-em042_00-ID-1-3/cheats/FB08F1D20FD1204F.txt",
+      "named_file": "switch_cheats/hyper_parts/yuzu_mods/046-冰牙龙-头＋翼B-em042_00-ID-1-3/cheats/FB08F1D20FD1204F.txt",
+      "numeric_sha256": "b0bf49d60ec573c7fb37f09400e3200f15e771807f41ea29a259c40cf434e7bc",
+      "code_unchanged": true,
+      "titles": [
+        "MHGU 1.4.0 冰牙龙 头＋翼B ID1+3"
+      ],
+      "description": "冰牙龙：头＋翼 B"
+    },
+    {
+      "previous_file": "switch_cheats/hyper_parts/yuzu_mods/047-em042_00-ID-2-4/cheats/FB08F1D20FD1204F.txt",
+      "named_file": "switch_cheats/hyper_parts/yuzu_mods/047-冰牙龙-翼A＋尾-em042_00-ID-2-4/cheats/FB08F1D20FD1204F.txt",
+      "numeric_sha256": "042c000dd943f93cf36437c623909c1a8768ddc758ccb57f30df08cfdb487fbe",
+      "code_unchanged": true,
+      "titles": [
+        "MHGU 1.4.0 冰牙龙 翼A＋尾 ID2+4"
+      ],
+      "description": "冰牙龙：翼 A＋尾"
+    },
+    {
+      "previous_file": "switch_cheats/hyper_parts/yuzu_mods/048-em042_00-ID-2-3/cheats/FB08F1D20FD1204F.txt",
+      "named_file": "switch_cheats/hyper_parts/yuzu_mods/048-冰牙龙-翼A＋翼B-em042_00-ID-2-3/cheats/FB08F1D20FD1204F.txt",
+      "numeric_sha256": "2efc888513c217ad853453d6617d8dbfe41de5bb5491fbbbecad07a2b00faa5f",
+      "code_unchanged": true,
+      "titles": [
+        "MHGU 1.4.0 冰牙龙 翼A＋翼B ID2+3"
+      ],
+      "description": "冰牙龙：翼 A＋翼 B"
+    },
+    {
+      "previous_file": "switch_cheats/hyper_parts/yuzu_mods/049-em043_00-ID-1-2/cheats/FB08F1D20FD1204F.txt",
+      "named_file": "switch_cheats/hyper_parts/yuzu_mods/049-恐暴龙-头＋后脚A-em043_00-ID-1-2/cheats/FB08F1D20FD1204F.txt",
+      "numeric_sha256": "278a8bed9350a50715e698df7da6489417b3bc409fec3562a50febf4afa3b0e0",
+      "code_unchanged": true,
+      "titles": [
+        "MHGU 1.4.0 恐暴龙 头＋后脚A ID1+2"
+      ],
+      "description": "恐暴龙：头＋后脚 A"
+    },
+    {
+      "previous_file": "switch_cheats/hyper_parts/yuzu_mods/050-em043_00-ID-1-3/cheats/FB08F1D20FD1204F.txt",
+      "named_file": "switch_cheats/hyper_parts/yuzu_mods/050-恐暴龙-头＋后脚B-em043_00-ID-1-3/cheats/FB08F1D20FD1204F.txt",
+      "numeric_sha256": "4cc2176313a36021f7de899249317d97566ccc5331a7ef3868b720bf26f5a5e8",
+      "code_unchanged": true,
+      "titles": [
+        "MHGU 1.4.0 恐暴龙 头＋后脚B ID1+3"
+      ],
+      "description": "恐暴龙：头＋后脚 B"
+    },
+    {
+      "previous_file": "switch_cheats/hyper_parts/yuzu_mods/051-em044_00-ID-1-2/cheats/FB08F1D20FD1204F.txt",
+      "named_file": "switch_cheats/hyper_parts/yuzu_mods/051-土沙龙-头＋脚B-em044_00-ID-1-2/cheats/FB08F1D20FD1204F.txt",
+      "numeric_sha256": "abe1ad64ddcad8fe91db9dcbd2c1586a0f29d68a3ccc8840214fbebc5c942e46",
+      "code_unchanged": true,
+      "titles": [
+        "MHGU 1.4.0 土沙龙 头＋脚B ID1+2"
+      ],
+      "description": "土沙龙：头＋脚 B"
+    },
+    {
+      "previous_file": "switch_cheats/hyper_parts/yuzu_mods/052-em044_00-ID-1-4/cheats/FB08F1D20FD1204F.txt",
+      "named_file": "switch_cheats/hyper_parts/yuzu_mods/052-土沙龙-头＋尾-em044_00-ID-1-4/cheats/FB08F1D20FD1204F.txt",
+      "numeric_sha256": "3da9eb9eb4af58a2a2d69dbf784d8faca4ca92ae3e54684c01366b54f13ee215",
+      "code_unchanged": true,
+      "titles": [
+        "MHGU 1.4.0 土沙龙 头＋尾 ID1+4"
+      ],
+      "description": "土沙龙：头＋尾"
+    },
+    {
+      "previous_file": "switch_cheats/hyper_parts/yuzu_mods/053-em045_00-ID-1-3/cheats/FB08F1D20FD1204F.txt",
+      "named_file": "switch_cheats/hyper_parts/yuzu_mods/053-爆锤龙-头＋尾-em045_00-ID-1-3/cheats/FB08F1D20FD1204F.txt",
+      "numeric_sha256": "74848210fa1b996d822ffd7a8febe5e7f8faa49fb860c94d483018af6540c434",
+      "code_unchanged": true,
+      "titles": [
+        "MHGU 1.4.0 爆锤龙 头＋尾 ID1+3"
+      ],
+      "description": "爆锤龙：头＋尾（含尾尖）"
+    },
+    {
+      "previous_file": "switch_cheats/hyper_parts/yuzu_mods/054-em045_00-ID-2-3/cheats/FB08F1D20FD1204F.txt",
+      "named_file": "switch_cheats/hyper_parts/yuzu_mods/054-爆锤龙-躯干＋尾-em045_00-ID-2-3/cheats/FB08F1D20FD1204F.txt",
+      "numeric_sha256": "481ef315e018ccc0c62e7d0e30e32735dfae6cd6503a151ff01a3639e63c3fb3",
+      "code_unchanged": true,
+      "titles": [
+        "MHGU 1.4.0 爆锤龙 躯干＋尾 ID2+3"
+      ],
+      "description": "爆锤龙：躯干（背/腹）＋尾（含尾尖）"
+    },
+    {
+      "previous_file": "switch_cheats/hyper_parts/yuzu_mods/055-em046_00-ID-1-4/cheats/FB08F1D20FD1204F.txt",
+      "named_file": "switch_cheats/hyper_parts/yuzu_mods/055-海龙-头＋尾-em046_00-ID-1-4/cheats/FB08F1D20FD1204F.txt",
+      "numeric_sha256": "f6533a0b229fb52d5a5de2a273e32f00791875bda407caac2a8b216397bd2734",
+      "code_unchanged": true,
+      "titles": [
+        "MHGU 1.4.0 海龙 头＋尾 ID1+4"
+      ],
+      "description": "海龙：头＋尾"
+    },
+    {
+      "previous_file": "switch_cheats/hyper_parts/yuzu_mods/056-em046_00-ID-1-5/cheats/FB08F1D20FD1204F.txt",
+      "named_file": "switch_cheats/hyper_parts/yuzu_mods/056-海龙-头＋背-em046_00-ID-1-5/cheats/FB08F1D20FD1204F.txt",
+      "numeric_sha256": "e0d4f7a6601c7d46c656037cedcf4b97ffb09581c57ff5f836ddc3635f2b83f0",
+      "code_unchanged": true,
+      "titles": [
+        "MHGU 1.4.0 海龙 头＋背 ID1+5"
+      ],
+      "description": "海龙：头＋背"
+    },
+    {
+      "previous_file": "switch_cheats/hyper_parts/yuzu_mods/057-em047_00-ID-1-2/cheats/FB08F1D20FD1204F.txt",
+      "named_file": "switch_cheats/hyper_parts/yuzu_mods/057-水兽-头＋脚A-em047_00-ID-1-2/cheats/FB08F1D20FD1204F.txt",
+      "numeric_sha256": "251cf1a6477dbfc073617686644afdd9a09c6ee3daa27b43ad8ef1f70c75ec0a",
+      "code_unchanged": true,
+      "titles": [
+        "MHGU 1.4.0 水兽 头＋脚A ID1+2"
+      ],
+      "description": "水兽：头＋脚 A（前脚/后脚）"
+    },
+    {
+      "previous_file": "switch_cheats/hyper_parts/yuzu_mods/058-em047_00-ID-1-4/cheats/FB08F1D20FD1204F.txt",
+      "named_file": "switch_cheats/hyper_parts/yuzu_mods/058-水兽-头＋尾-em047_00-ID-1-4/cheats/FB08F1D20FD1204F.txt",
+      "numeric_sha256": "ff30be5e7d717f5c004e6a995d795e9f07ed097b5dafbe76c1375b7bd8208250",
+      "code_unchanged": true,
+      "titles": [
+        "MHGU 1.4.0 水兽 头＋尾 ID1+4"
+      ],
+      "description": "水兽：头＋尾"
+    },
+    {
+      "previous_file": "switch_cheats/hyper_parts/yuzu_mods/059-em047_00-ID-3-2/cheats/FB08F1D20FD1204F.txt",
+      "named_file": "switch_cheats/hyper_parts/yuzu_mods/059-水兽-脚B＋脚A-em047_00-ID-3-2/cheats/FB08F1D20FD1204F.txt",
+      "numeric_sha256": "15c670290db0464adccdfabe01e6074ff71f8e1fd8c468d6739c0486a053d431",
+      "code_unchanged": true,
+      "titles": [
+        "MHGU 1.4.0 水兽 脚B＋脚A ID3+2"
+      ],
+      "description": "水兽：脚 B（前脚/后脚）＋脚 A（前脚/后脚）"
+    },
+    {
+      "previous_file": "switch_cheats/hyper_parts/yuzu_mods/060-em047_00-ID-3-4/cheats/FB08F1D20FD1204F.txt",
+      "named_file": "switch_cheats/hyper_parts/yuzu_mods/060-水兽-脚B＋尾-em047_00-ID-3-4/cheats/FB08F1D20FD1204F.txt",
+      "numeric_sha256": "3249b5dc4d01a4834a96650af23a73bc0185e2ccaa64f928dd1bba8787e410c8",
+      "code_unchanged": true,
+      "titles": [
+        "MHGU 1.4.0 水兽 脚B＋尾 ID3+4"
+      ],
+      "description": "水兽：脚 B（前脚/后脚）＋尾"
+    },
+    {
+      "previous_file": "switch_cheats/hyper_parts/yuzu_mods/061-em049_00-ID-1-2/cheats/FB08F1D20FD1204F.txt",
+      "named_file": "switch_cheats/hyper_parts/yuzu_mods/061-炎戈龙-头＋躯干-em049_00-ID-1-2/cheats/FB08F1D20FD1204F.txt",
+      "numeric_sha256": "6c5dd334120bf1f4cb663981ccf8f31893fa3d2ac748cc5955f42aa62c5361ef",
+      "code_unchanged": true,
+      "titles": [
+        "MHGU 1.4.0 炎戈龙 头＋躯干 ID1+2"
+      ],
+      "description": "炎戈龙：头＋躯干（颈/背/胸）"
+    },
+    {
+      "previous_file": "switch_cheats/hyper_parts/yuzu_mods/062-em049_00-ID-1-4/cheats/FB08F1D20FD1204F.txt",
+      "named_file": "switch_cheats/hyper_parts/yuzu_mods/062-炎戈龙-头＋手A-em049_00-ID-1-4/cheats/FB08F1D20FD1204F.txt",
+      "numeric_sha256": "50d980f802fa827c4935e4f65775196f308c2ad50bd7c24c97a9b73879cfcd23",
+      "code_unchanged": true,
+      "titles": [
+        "MHGU 1.4.0 炎戈龙 头＋手A ID1+4"
+      ],
+      "description": "炎戈龙：头＋前肢 A"
+    },
+    {
+      "previous_file": "switch_cheats/hyper_parts/yuzu_mods/063-em049_00-ID-3-2/cheats/FB08F1D20FD1204F.txt",
+      "named_file": "switch_cheats/hyper_parts/yuzu_mods/063-炎戈龙-手B＋躯干-em049_00-ID-3-2/cheats/FB08F1D20FD1204F.txt",
+      "numeric_sha256": "4eb11b604126c0186894f830f745af99d5b01984954b9a120879dc0b3c635e49",
+      "code_unchanged": true,
+      "titles": [
+        "MHGU 1.4.0 炎戈龙 手B＋躯干 ID3+2"
+      ],
+      "description": "炎戈龙：前肢 B＋躯干（颈/背/胸）"
+    },
+    {
+      "previous_file": "switch_cheats/hyper_parts/yuzu_mods/064-em049_00-ID-3-4/cheats/FB08F1D20FD1204F.txt",
+      "named_file": "switch_cheats/hyper_parts/yuzu_mods/064-炎戈龙-手B＋手A-em049_00-ID-3-4/cheats/FB08F1D20FD1204F.txt",
+      "numeric_sha256": "e51c6ebb0a7ba57dbe6b1fb2fa7add0a03f9bc11ff524f5837e6af76aeb58e03",
+      "code_unchanged": true,
+      "titles": [
+        "MHGU 1.4.0 炎戈龙 手B＋手A ID3+4"
+      ],
+      "description": "炎戈龙：前肢 B＋前肢 A"
+    },
+    {
+      "previous_file": "switch_cheats/hyper_parts/yuzu_mods/065-em055_00-ID-1-2/cheats/FB08F1D20FD1204F.txt",
+      "named_file": "switch_cheats/hyper_parts/yuzu_mods/065-尾槌龙-头＋后脚B-em055_00-ID-1-2/cheats/FB08F1D20FD1204F.txt",
+      "numeric_sha256": "529d02a22fd8c158bdee4937c76fe6cf450e53ef48945db2586aa85277b3a860",
+      "code_unchanged": true,
+      "titles": [
+        "MHGU 1.4.0 尾槌龙 头＋后脚B ID1+2"
+      ],
+      "description": "尾槌龙：头（含角）＋后脚 B"
+    },
+    {
+      "previous_file": "switch_cheats/hyper_parts/yuzu_mods/066-em055_00-ID-1-4/cheats/FB08F1D20FD1204F.txt",
+      "named_file": "switch_cheats/hyper_parts/yuzu_mods/066-尾槌龙-头＋尾尖-em055_00-ID-1-4/cheats/FB08F1D20FD1204F.txt",
+      "numeric_sha256": "d47fc7b0b2f9a0539910a226854424443942ccb67bdea0213008e411ef1232e9",
+      "code_unchanged": true,
+      "titles": [
+        "MHGU 1.4.0 尾槌龙 头＋尾尖 ID1+4"
+      ],
+      "description": "尾槌龙：头（含角）＋尾尖"
+    },
+    {
+      "previous_file": "switch_cheats/hyper_parts/yuzu_mods/067-em055_00-ID-3-2/cheats/FB08F1D20FD1204F.txt",
+      "named_file": "switch_cheats/hyper_parts/yuzu_mods/067-尾槌龙-后脚A＋后脚B-em055_00-ID-3-2/cheats/FB08F1D20FD1204F.txt",
+      "numeric_sha256": "7f961d24b80b6e8c45d4d85449aa25c74ae169c6ff946845b00ba6fce943b929",
+      "code_unchanged": true,
+      "titles": [
+        "MHGU 1.4.0 尾槌龙 后脚A＋后脚B ID3+2"
+      ],
+      "description": "尾槌龙：后脚 A＋后脚 B"
+    },
+    {
+      "previous_file": "switch_cheats/hyper_parts/yuzu_mods/068-em055_00-ID-3-4/cheats/FB08F1D20FD1204F.txt",
+      "named_file": "switch_cheats/hyper_parts/yuzu_mods/068-尾槌龙-后脚A＋尾尖-em055_00-ID-3-4/cheats/FB08F1D20FD1204F.txt",
+      "numeric_sha256": "f700d527ec5e4240c7256a910293dc1128ab2317bbbc9d3e256e3429d998b9f6",
+      "code_unchanged": true,
+      "titles": [
+        "MHGU 1.4.0 尾槌龙 后脚A＋尾尖 ID3+4"
+      ],
+      "description": "尾槌龙：后脚 A＋尾尖"
+    },
+    {
+      "previous_file": "switch_cheats/hyper_parts/yuzu_mods/069-em056_00-ID-1-2/cheats/FB08F1D20FD1204F.txt",
+      "named_file": "switch_cheats/hyper_parts/yuzu_mods/069-潜口龙-头＋前脚B-em056_00-ID-1-2/cheats/FB08F1D20FD1204F.txt",
+      "numeric_sha256": "1c13fca04897fc585787e2a53d97690e8431241126fc4986fd121b15752e1047",
+      "code_unchanged": true,
+      "titles": [
+        "MHGU 1.4.0 潜口龙 头＋前脚B ID1+2"
+      ],
+      "description": "潜口龙：头（含鼻）＋前脚 B"
+    },
+    {
+      "previous_file": "switch_cheats/hyper_parts/yuzu_mods/070-em056_00-ID-1-3/cheats/FB08F1D20FD1204F.txt",
+      "named_file": "switch_cheats/hyper_parts/yuzu_mods/070-潜口龙-头＋前脚A-em056_00-ID-1-3/cheats/FB08F1D20FD1204F.txt",
+      "numeric_sha256": "4862fe82a3c33191c88ac22ca48027f891afc2a00d177742825608fe0b619d12",
+      "code_unchanged": true,
+      "titles": [
+        "MHGU 1.4.0 潜口龙 头＋前脚A ID1+3"
+      ],
+      "description": "潜口龙：头（含鼻）＋前脚 A"
+    },
+    {
+      "previous_file": "switch_cheats/hyper_parts/yuzu_mods/071-em057_00-ID-1-4/cheats/FB08F1D20FD1204F.txt",
+      "named_file": "switch_cheats/hyper_parts/yuzu_mods/071-雷狼龙-头＋尾-em057_00-ID-1-4/cheats/FB08F1D20FD1204F.txt",
+      "numeric_sha256": "ce714281a7366e949b8f892bc99666887744017effffe4775358c29de4453460",
+      "code_unchanged": true,
+      "titles": [
+        "MHGU 1.4.0 雷狼龙 头＋尾 ID1+4"
+      ],
+      "description": "雷狼龙：头＋尾"
+    },
+    {
+      "previous_file": "switch_cheats/hyper_parts/yuzu_mods/072-em057_00-ID-2-4/cheats/FB08F1D20FD1204F.txt",
+      "named_file": "switch_cheats/hyper_parts/yuzu_mods/072-雷狼龙-手B＋尾-em057_00-ID-2-4/cheats/FB08F1D20FD1204F.txt",
+      "numeric_sha256": "c5ec6b7f26141c16db8a97b3cbc18b665ae189d3a8e2fca7b0da5aaa9edc3b0b",
+      "code_unchanged": true,
+      "titles": [
+        "MHGU 1.4.0 雷狼龙 手B＋尾 ID2+4"
+      ],
+      "description": "雷狼龙：前肢（手）B＋尾"
+    },
+    {
+      "previous_file": "switch_cheats/hyper_parts/yuzu_mods/073-em057_00-ID-3-4/cheats/FB08F1D20FD1204F.txt",
+      "named_file": "switch_cheats/hyper_parts/yuzu_mods/073-雷狼龙-手A＋尾-em057_00-ID-3-4/cheats/FB08F1D20FD1204F.txt",
+      "numeric_sha256": "303f03dcc2a191f7d16e2877eb06686507de136db7e7ba50ee1382736a3aeae0",
+      "code_unchanged": true,
+      "titles": [
+        "MHGU 1.4.0 雷狼龙 手A＋尾 ID3+4"
+      ],
+      "description": "雷狼龙：前肢（手）A＋尾"
+    },
+    {
+      "previous_file": "switch_cheats/hyper_parts/yuzu_mods/074-em063_00-ID-1-3/cheats/FB08F1D20FD1204F.txt",
+      "named_file": "switch_cheats/hyper_parts/yuzu_mods/074-碎龙-头＋前脚B-em063_00-ID-1-3/cheats/FB08F1D20FD1204F.txt",
+      "numeric_sha256": "7455da4aef2e855ddb0d57c984049310995b1588f7a47077a8ef77b83eb62af9",
+      "code_unchanged": true,
+      "titles": [
+        "MHGU 1.4.0 碎龙 头＋前脚B ID1+3"
+      ],
+      "description": "碎龙：头（含角）＋前脚 B（拳）"
+    },
+    {
+      "previous_file": "switch_cheats/hyper_parts/yuzu_mods/075-em063_00-ID-1-4/cheats/FB08F1D20FD1204F.txt",
+      "named_file": "switch_cheats/hyper_parts/yuzu_mods/075-碎龙-头＋尾-em063_00-ID-1-4/cheats/FB08F1D20FD1204F.txt",
+      "numeric_sha256": "14eb1960d7b07f5f04d22354d1ef6f1bb985e847223a1f6f77beb08c06da32ee",
+      "code_unchanged": true,
+      "titles": [
+        "MHGU 1.4.0 碎龙 头＋尾 ID1+4"
+      ],
+      "description": "碎龙：头（含角）＋尾（含尾尖）"
+    },
+    {
+      "previous_file": "switch_cheats/hyper_parts/yuzu_mods/076-em063_00-ID-2-3/cheats/FB08F1D20FD1204F.txt",
+      "named_file": "switch_cheats/hyper_parts/yuzu_mods/076-碎龙-前脚A＋前脚B-em063_00-ID-2-3/cheats/FB08F1D20FD1204F.txt",
+      "numeric_sha256": "af92789290d6d1a8e963c723692bfaa03e3196af96c3c2b7cace59cade4a9f2c",
+      "code_unchanged": true,
+      "titles": [
+        "MHGU 1.4.0 碎龙 前脚A＋前脚B ID2+3"
+      ],
+      "description": "碎龙：前脚 A（拳）＋前脚 B（拳）"
+    },
+    {
+      "previous_file": "switch_cheats/hyper_parts/yuzu_mods/077-em063_00-ID-2-4/cheats/FB08F1D20FD1204F.txt",
+      "named_file": "switch_cheats/hyper_parts/yuzu_mods/077-碎龙-前脚A＋尾-em063_00-ID-2-4/cheats/FB08F1D20FD1204F.txt",
+      "numeric_sha256": "47f6f49b921338c06a5451689f1ca4f496b756f63e77c953b520be825e243b0c",
+      "code_unchanged": true,
+      "titles": [
+        "MHGU 1.4.0 碎龙 前脚A＋尾 ID2+4"
+      ],
+      "description": "碎龙：前脚 A（拳）＋尾（含尾尖）"
+    },
+    {
+      "previous_file": "switch_cheats/hyper_parts/yuzu_mods/078-em065_00-ID-1-2/cheats/FB08F1D20FD1204F.txt",
+      "named_file": "switch_cheats/hyper_parts/yuzu_mods/078-奇猿狐-头＋尾-em065_00-ID-1-2/cheats/FB08F1D20FD1204F.txt",
+      "numeric_sha256": "3804cf7a18a1810cbdafc8d4d64edfb3bfba977f7fac00624215109190025c34",
+      "code_unchanged": true,
+      "titles": [
+        "MHGU 1.4.0 奇猿狐 头＋尾 ID1+2"
+      ],
+      "description": "奇猿狐：头＋尾"
+    },
+    {
+      "previous_file": "switch_cheats/hyper_parts/yuzu_mods/079-em066_00-ID-1-2/cheats/FB08F1D20FD1204F.txt",
+      "named_file": "switch_cheats/hyper_parts/yuzu_mods/079-鬼蛙-头＋后脚A-em066_00-ID-1-2/cheats/FB08F1D20FD1204F.txt",
+      "numeric_sha256": "d0c2078a561409f4abe016c7d44f812e54f6d44e85b9f183e6cdffe259018865",
+      "code_unchanged": true,
+      "titles": [
+        "MHGU 1.4.0 鬼蛙 头＋后脚A ID1+2"
+      ],
+      "description": "鬼蛙：头（含牙）＋后脚 A"
+    },
+    {
+      "previous_file": "switch_cheats/hyper_parts/yuzu_mods/080-em066_00-ID-1-3/cheats/FB08F1D20FD1204F.txt",
+      "named_file": "switch_cheats/hyper_parts/yuzu_mods/080-鬼蛙-头＋后脚B-em066_00-ID-1-3/cheats/FB08F1D20FD1204F.txt",
+      "numeric_sha256": "9b7984a1b7c91088a18b35fd4c278633c5001d0ef247bcccbeb95b70fdb47581",
+      "code_unchanged": true,
+      "titles": [
+        "MHGU 1.4.0 鬼蛙 头＋后脚B ID1+3"
+      ],
+      "description": "鬼蛙：头（含牙）＋后脚 B"
+    },
+    {
+      "previous_file": "switch_cheats/hyper_parts/yuzu_mods/081-em067_00-ID-3-1/cheats/FB08F1D20FD1204F.txt",
+      "named_file": "switch_cheats/hyper_parts/yuzu_mods/081-鬼鲛-头＋前脚B-em067_00-ID-3-1/cheats/FB08F1D20FD1204F.txt",
+      "numeric_sha256": "ca67ddf7ac70047bc970986061f6dfa1a3efa4c8c4ea4b4db49d946450981d1f",
+      "code_unchanged": true,
+      "titles": [
+        "MHGU 1.4.0 鬼鲛 头＋前脚B ID3+1"
+      ],
+      "description": "鬼鲛：头＋前脚 B"
+    },
+    {
+      "previous_file": "switch_cheats/hyper_parts/yuzu_mods/082-em067_00-ID-3-2/cheats/FB08F1D20FD1204F.txt",
+      "named_file": "switch_cheats/hyper_parts/yuzu_mods/082-鬼鲛-头＋前脚A-em067_00-ID-3-2/cheats/FB08F1D20FD1204F.txt",
+      "numeric_sha256": "ecfa374aa08de9ac7f28f542645a86b287e2903eaacae95b2b739aaa7514a6c8",
+      "code_unchanged": true,
+      "titles": [
+        "MHGU 1.4.0 鬼鲛 头＋前脚A ID3+2"
+      ],
+      "description": "鬼鲛：头＋前脚 A"
+    },
+    {
+      "previous_file": "switch_cheats/hyper_parts/yuzu_mods/083-em068_00-ID-1-2/cheats/FB08F1D20FD1204F.txt",
+      "named_file": "switch_cheats/hyper_parts/yuzu_mods/083-绞蛇龙-尾＋前脚A-em068_00-ID-1-2/cheats/FB08F1D20FD1204F.txt",
+      "numeric_sha256": "e1b89848eb79e3fb4bdb5bbfb982d7d1b56a65cf564e24fa0ad4051ae03d6eff",
+      "code_unchanged": true,
+      "titles": [
+        "MHGU 1.4.0 绞蛇龙 尾＋前脚A ID1+2"
+      ],
+      "description": "绞蛇龙：尾（含共鸣器官）＋前脚 A"
+    },
+    {
+      "previous_file": "switch_cheats/hyper_parts/yuzu_mods/084-em068_00-ID-3-2/cheats/FB08F1D20FD1204F.txt",
+      "named_file": "switch_cheats/hyper_parts/yuzu_mods/084-绞蛇龙-后脚B＋前脚A-em068_00-ID-3-2/cheats/FB08F1D20FD1204F.txt",
+      "numeric_sha256": "7f1a529a4ab4acf7eb8b62f76770c7a971e6da99602dc977c4a9171dfdd83c22",
+      "code_unchanged": true,
+      "titles": [
+        "MHGU 1.4.0 绞蛇龙 后脚B＋前脚A ID3+2"
+      ],
+      "description": "绞蛇龙：后脚 B＋前脚 A"
+    },
+    {
+      "previous_file": "switch_cheats/hyper_parts/yuzu_mods/085-em069_00-ID-1-3/cheats/FB08F1D20FD1204F.txt",
+      "named_file": "switch_cheats/hyper_parts/yuzu_mods/085-重甲虫-前脚A／腹部＋头-em069_00-ID-1-3/cheats/FB08F1D20FD1204F.txt",
+      "numeric_sha256": "46385d3bd26c49fee38c0c09db2dd0c68305d6f11a8d287fd07c532ac5b0d965",
+      "code_unchanged": true,
+      "titles": [
+        "MHGU 1.4.0 重甲虫 前脚A/腹部＋头 ID1+3"
+      ],
+      "description": "重甲虫：前脚 A / 腹部＋头"
+    },
+    {
+      "previous_file": "switch_cheats/hyper_parts/yuzu_mods/086-em069_00-ID-1-4/cheats/FB08F1D20FD1204F.txt",
+      "named_file": "switch_cheats/hyper_parts/yuzu_mods/086-重甲虫-前脚A／腹部＋尾-em069_00-ID-1-4/cheats/FB08F1D20FD1204F.txt",
+      "numeric_sha256": "1e8f1ca715a65f97400b2538adf96486a596cc3e940d76ba5c64dc960f5f40cb",
+      "code_unchanged": true,
+      "titles": [
+        "MHGU 1.4.0 重甲虫 前脚A/腹部＋尾 ID1+4"
+      ],
+      "description": "重甲虫：前脚 A / 腹部＋尾（含尾尖）"
+    },
+    {
+      "previous_file": "switch_cheats/hyper_parts/yuzu_mods/087-em069_00-ID-2-3/cheats/FB08F1D20FD1204F.txt",
+      "named_file": "switch_cheats/hyper_parts/yuzu_mods/087-重甲虫-后脚A／腹部＋头-em069_00-ID-2-3/cheats/FB08F1D20FD1204F.txt",
+      "numeric_sha256": "5e736f06af74e6e00038ef850d30454d4238f8cde33408bdecc083dc3a6bd30c",
+      "code_unchanged": true,
+      "titles": [
+        "MHGU 1.4.0 重甲虫 后脚A/腹部＋头 ID2+3"
+      ],
+      "description": "重甲虫：后脚 A / 腹部＋头"
+    },
+    {
+      "previous_file": "switch_cheats/hyper_parts/yuzu_mods/088-em069_00-ID-2-4/cheats/FB08F1D20FD1204F.txt",
+      "named_file": "switch_cheats/hyper_parts/yuzu_mods/088-重甲虫-后脚A／腹部＋尾-em069_00-ID-2-4/cheats/FB08F1D20FD1204F.txt",
+      "numeric_sha256": "c366fb0d389f909e41919ce5ab64d7bb2294250a5ea62ad2c0422f2ec471f76f",
+      "code_unchanged": true,
+      "titles": [
+        "MHGU 1.4.0 重甲虫 后脚A/腹部＋尾 ID2+4"
+      ],
+      "description": "重甲虫：后脚 A / 腹部＋尾（含尾尖）"
+    },
+    {
+      "previous_file": "switch_cheats/hyper_parts/yuzu_mods/089-em071_00-ID-1-2/cheats/FB08F1D20FD1204F.txt",
+      "named_file": "switch_cheats/hyper_parts/yuzu_mods/089-黑蚀龙-头／颈＋尾-em071_00-ID-1-2/cheats/FB08F1D20FD1204F.txt",
+      "numeric_sha256": "bb29b943ff701cabb355398c0f2bd8196a16840b8d22ee242fc246338e5b5f69",
+      "code_unchanged": true,
+      "titles": [
+        "MHGU 1.4.0 黑蚀龙 头/颈＋尾 ID1+2"
+      ],
+      "description": "黑蚀龙：头/颈＋尾"
+    },
+    {
+      "previous_file": "switch_cheats/hyper_parts/yuzu_mods/090-em071_00-ID-1-5/cheats/FB08F1D20FD1204F.txt",
+      "named_file": "switch_cheats/hyper_parts/yuzu_mods/090-黑蚀龙-头／颈＋翼脚／前脚／翼-em071_00-ID-1-5/cheats/FB08F1D20FD1204F.txt",
+      "numeric_sha256": "6732da35d6b47b4de1e4b5660c9f0b750207af481545ee72e3b8d938e0f9d171",
+      "code_unchanged": true,
+      "titles": [
+        "MHGU 1.4.0 黑蚀龙 头/颈＋翼脚/前脚/翼 ID1+5"
+      ],
+      "description": "黑蚀龙：头/颈＋翼脚/前脚/翼"
+    },
+    {
+      "previous_file": "switch_cheats/hyper_parts/yuzu_mods/091-em071_00-ID-4-2/cheats/FB08F1D20FD1204F.txt",
+      "named_file": "switch_cheats/hyper_parts/yuzu_mods/091-黑蚀龙-翼脚／前脚／翼＋尾-em071_00-ID-4-2/cheats/FB08F1D20FD1204F.txt",
+      "numeric_sha256": "37f5dd06578ede65883c8f05a4880e02c0118e96dac86b712c084ad8bf07f74d",
+      "code_unchanged": true,
+      "titles": [
+        "MHGU 1.4.0 黑蚀龙 翼脚/前脚/翼＋尾 ID4+2"
+      ],
+      "description": "黑蚀龙：翼脚/前脚/翼＋尾"
+    },
+    {
+      "previous_file": "switch_cheats/hyper_parts/yuzu_mods/092-em071_00-ID-4-5/cheats/FB08F1D20FD1204F.txt",
+      "named_file": "switch_cheats/hyper_parts/yuzu_mods/092-黑蚀龙-翼脚／前脚／翼＋翼脚／前脚／翼-em071_00-ID-4-5/cheats/FB08F1D20FD1204F.txt",
+      "numeric_sha256": "ce5e3f981a4bd621b4a3560d09b1d23d6048212b23a11b6d4620d08422ac7a37",
+      "code_unchanged": true,
+      "titles": [
+        "黑蚀龙 翼脚/前脚/翼＋翼脚/前脚/翼 ID4+5"
+      ],
+      "description": "黑蚀龙：翼脚/前脚/翼＋翼脚/前脚/翼"
+    },
+    {
+      "previous_file": "switch_cheats/hyper_parts/yuzu_mods/093-em077_00-ID-1-2/cheats/FB08F1D20FD1204F.txt",
+      "named_file": "switch_cheats/hyper_parts/yuzu_mods/093-千刃龙-头＋后脚B-em077_00-ID-1-2/cheats/FB08F1D20FD1204F.txt",
+      "numeric_sha256": "7711c41efc4b49ecd06a141ca4e41f234f539a86d66980e83e6b8d0282750de9",
+      "code_unchanged": true,
+      "titles": [
+        "MHGU 1.4.0 千刃龙 头＋后脚B ID1+2"
+      ],
+      "description": "千刃龙：头＋后脚 B"
+    },
+    {
+      "previous_file": "switch_cheats/hyper_parts/yuzu_mods/094-em077_00-ID-1-3/cheats/FB08F1D20FD1204F.txt",
+      "named_file": "switch_cheats/hyper_parts/yuzu_mods/094-千刃龙-头＋后脚A-em077_00-ID-1-3/cheats/FB08F1D20FD1204F.txt",
+      "numeric_sha256": "801c0aa14bc9e360204add93dade117b1ce249dc660ddb15dbe2f99840a40aa9",
+      "code_unchanged": true,
+      "titles": [
+        "MHGU 1.4.0 千刃龙 头＋后脚A ID1+3"
+      ],
+      "description": "千刃龙：头＋后脚 A"
+    },
+    {
+      "previous_file": "switch_cheats/hyper_parts/yuzu_mods/095-em079_00-ID-2-3/cheats/FB08F1D20FD1204F.txt",
+      "named_file": "switch_cheats/hyper_parts/yuzu_mods/095-夜鸟-翼B＋脚-em079_00-ID-2-3/cheats/FB08F1D20FD1204F.txt",
+      "numeric_sha256": "42e1ee628d19b161ff4b844592c7c9c64ff7f3977a57a853de641c840274711c",
+      "code_unchanged": true,
+      "titles": [
+        "MHGU 1.4.0 夜鸟 翼B＋脚 ID2+3"
+      ],
+      "description": "夜鸟：翼 B（含翼爪）＋脚"
+    },
+    {
+      "previous_file": "switch_cheats/hyper_parts/yuzu_mods/096-em080_00-ID-1-2/cheats/FB08F1D20FD1204F.txt",
+      "named_file": "switch_cheats/hyper_parts/yuzu_mods/096-斩龙-头／喉＋尾-em080_00-ID-1-2/cheats/FB08F1D20FD1204F.txt",
+      "numeric_sha256": "18f04c6c3ffd41b960917085f28f7a206f1d04f27ac219f036b825cb5ebfe174",
+      "code_unchanged": true,
+      "titles": [
+        "MHGU 1.4.0 斩龙 头/喉＋尾 ID1+2"
+      ],
+      "description": "斩龙：头/喉＋尾（尾根/尾刃）"
+    },
+    {
+      "previous_file": "switch_cheats/hyper_parts/yuzu_mods/097-em080_00-ID-3-2/cheats/FB08F1D20FD1204F.txt",
+      "named_file": "switch_cheats/hyper_parts/yuzu_mods/097-斩龙-后脚B＋尾-em080_00-ID-3-2/cheats/FB08F1D20FD1204F.txt",
+      "numeric_sha256": "14ef5e7123caf6a21c49448a689e7c8a8a2c4c969a61b1fe26ed4b7515975b6e",
+      "code_unchanged": true,
+      "titles": [
+        "MHGU 1.4.0 斩龙 后脚B＋尾 ID3+2"
+      ],
+      "description": "斩龙：后脚 B＋尾（尾根/尾刃）"
+    },
+    {
+      "previous_file": "switch_cheats/hyper_parts/yuzu_mods/098-em082_00-ID-1-3/cheats/FB08F1D20FD1204F.txt",
+      "named_file": "switch_cheats/hyper_parts/yuzu_mods/098-泡狐龙-尾＋头-em082_00-ID-1-3/cheats/FB08F1D20FD1204F.txt",
+      "numeric_sha256": "8d8c41e5e7501fe7405cf764f66a2e6eabad952beaa2dcfd31d91c25d32ec97c",
+      "code_unchanged": true,
+      "titles": [
+        "MHGU 1.4.0 泡狐龙 尾＋头 ID1+3"
+      ],
+      "description": "泡狐龙：尾＋头"
+    },
+    {
+      "previous_file": "switch_cheats/hyper_parts/yuzu_mods/099-em082_00-ID-1-4/cheats/FB08F1D20FD1204F.txt",
+      "named_file": "switch_cheats/hyper_parts/yuzu_mods/099-泡狐龙-尾＋后脚A-em082_00-ID-1-4/cheats/FB08F1D20FD1204F.txt",
+      "numeric_sha256": "6771985c61a98120023673ac4fdd2e7c0888de3682cb00e5ef2a8f5f485801fd",
+      "code_unchanged": true,
+      "titles": [
+        "MHGU 1.4.0 泡狐龙 尾＋后脚A ID1+4"
+      ],
+      "description": "泡狐龙：尾＋后脚 A"
+    },
+    {
+      "previous_file": "switch_cheats/hyper_parts/yuzu_mods/100-em083_00-ID-1-3/cheats/FB08F1D20FD1204F.txt",
+      "named_file": "switch_cheats/hyper_parts/yuzu_mods/100-巨兽-鼻＋前脚A-em083_00-ID-1-3/cheats/FB08F1D20FD1204F.txt",
+      "numeric_sha256": "0c81a6e8c192d0ab8db1d6943082a4da760488a8ac68aad36b37057cabcbc281",
+      "code_unchanged": true,
+      "titles": [
+        "MHGU 1.4.0 巨兽 鼻＋前脚A ID1+3"
+      ],
+      "description": "巨兽：鼻＋前脚 A"
+    },
+    {
+      "previous_file": "switch_cheats/hyper_parts/yuzu_mods/101-em083_00-ID-1-4/cheats/FB08F1D20FD1204F.txt",
+      "named_file": "switch_cheats/hyper_parts/yuzu_mods/101-巨兽-鼻＋前脚B-em083_00-ID-1-4/cheats/FB08F1D20FD1204F.txt",
+      "numeric_sha256": "e624d5746fbd41f5d46fe74adbd86dac68a965b08ce9ad4b6259f4f8c568c72b",
+      "code_unchanged": true,
+      "titles": [
+        "MHGU 1.4.0 巨兽 鼻＋前脚B ID1+4"
+      ],
+      "description": "巨兽：鼻＋前脚 B"
+    },
+    {
+      "previous_file": "switch_cheats/hyper_parts/yuzu_mods/102-em083_00-ID-2-3/cheats/FB08F1D20FD1204F.txt",
+      "named_file": "switch_cheats/hyper_parts/yuzu_mods/102-巨兽-头＋前脚A-em083_00-ID-2-3/cheats/FB08F1D20FD1204F.txt",
+      "numeric_sha256": "0a88edc9a6b2cddc92c120825816e32ba152cc4e352df1f13f981a1a8dfe7245",
+      "code_unchanged": true,
+      "titles": [
+        "MHGU 1.4.0 巨兽 头＋前脚A ID2+3"
+      ],
+      "description": "巨兽：头＋前脚 A"
+    },
+    {
+      "previous_file": "switch_cheats/hyper_parts/yuzu_mods/103-em083_00-ID-2-4/cheats/FB08F1D20FD1204F.txt",
+      "named_file": "switch_cheats/hyper_parts/yuzu_mods/103-巨兽-头＋前脚B-em083_00-ID-2-4/cheats/FB08F1D20FD1204F.txt",
+      "numeric_sha256": "6dd28dd666a44861a77235390be4f26a98d8aba6bb624343c6c905bf3795e1c9",
+      "code_unchanged": true,
+      "titles": [
+        "MHGU 1.4.0 巨兽 头＋前脚B ID2+4"
+      ],
+      "description": "巨兽：头＋前脚 B"
+    },
+    {
+      "previous_file": "switch_cheats/hyper_parts/yuzu_mods/104-em001_02-ID-1-2/cheats/FB08F1D20FD1204F.txt",
+      "named_file": "switch_cheats/hyper_parts/yuzu_mods/104-金火龙-尾＋躯干-em001_02-ID-1-2/cheats/FB08F1D20FD1204F.txt",
+      "numeric_sha256": "915606df164fdbfc7c08153deecf5ce249cc0f385ff3e4587cc1cd45dcafb837",
+      "code_unchanged": true,
+      "titles": [
+        "MHGU 1.4.0 金火龙 尾＋躯干 ID1+2"
+      ],
+      "description": "金火龙：尾（含尾尖）＋躯干（背/腹）"
+    },
+    {
+      "previous_file": "switch_cheats/hyper_parts/yuzu_mods/105-em001_02-ID-1-3/cheats/FB08F1D20FD1204F.txt",
+      "named_file": "switch_cheats/hyper_parts/yuzu_mods/105-金火龙-尾＋翼A-em001_02-ID-1-3/cheats/FB08F1D20FD1204F.txt",
+      "numeric_sha256": "6e06bf0d582909513c535eb4079ae0bd7f56dd5778852bf36c840b5361c84f11",
+      "code_unchanged": true,
+      "titles": [
+        "MHGU 1.4.0 金火龙 尾＋翼A ID1+3"
+      ],
+      "description": "金火龙：尾（含尾尖）＋翼 A"
+    },
+    {
+      "previous_file": "switch_cheats/hyper_parts/yuzu_mods/106-em001_02-ID-1-4/cheats/FB08F1D20FD1204F.txt",
+      "named_file": "switch_cheats/hyper_parts/yuzu_mods/106-金火龙-尾＋头-em001_02-ID-1-4/cheats/FB08F1D20FD1204F.txt",
+      "numeric_sha256": "96ece26b55e3bf252ca0ee86936a01d6b3c2cba1b863bf162c4cea1524e5a133",
+      "code_unchanged": true,
+      "titles": [
+        "MHGU 1.4.0 金火龙 尾＋头 ID1+4"
+      ],
+      "description": "金火龙：尾（含尾尖）＋头"
+    },
+    {
+      "previous_file": "switch_cheats/hyper_parts/yuzu_mods/107-em002_02-ID-1-2/cheats/FB08F1D20FD1204F.txt",
+      "named_file": "switch_cheats/hyper_parts/yuzu_mods/107-银火龙-头＋躯干-em002_02-ID-1-2/cheats/FB08F1D20FD1204F.txt",
+      "numeric_sha256": "d8f553de980e2cf089c1866e16aa88e4adefe8b2166a39fc13d30a104a57e17b",
+      "code_unchanged": true,
+      "titles": [
+        "MHGU 1.4.0 银火龙 头＋躯干 ID1+2"
+      ],
+      "description": "银火龙：头＋躯干（背/腹）"
+    },
+    {
+      "previous_file": "switch_cheats/hyper_parts/yuzu_mods/108-em002_02-ID-1-3/cheats/FB08F1D20FD1204F.txt",
+      "named_file": "switch_cheats/hyper_parts/yuzu_mods/108-银火龙-头＋脚B-em002_02-ID-1-3/cheats/FB08F1D20FD1204F.txt",
+      "numeric_sha256": "d10c269ce5e78417180001ab681ab2ec6cde5d714b9ca8f22ad845bb7378eea7",
+      "code_unchanged": true,
+      "titles": [
+        "MHGU 1.4.0 银火龙 头＋脚B ID1+3"
+      ],
+      "description": "银火龙：头＋脚 B"
+    },
+    {
+      "previous_file": "switch_cheats/hyper_parts/yuzu_mods/109-em002_02-ID-1-4/cheats/FB08F1D20FD1204F.txt",
+      "named_file": "switch_cheats/hyper_parts/yuzu_mods/109-银火龙-头＋尾-em002_02-ID-1-4/cheats/FB08F1D20FD1204F.txt",
+      "numeric_sha256": "32f857c159cefdaf1e80aaca84c5bd216b2884c0a3225830f0e4588107d0077f",
+      "code_unchanged": true,
+      "titles": [
+        "MHGU 1.4.0 银火龙 头＋尾 ID1+4"
+      ],
+      "description": "银火龙：头＋尾（含尾尖）"
+    },
+    {
+      "previous_file": "switch_cheats/hyper_parts/yuzu_mods/110-em021_00-ID-1-3/cheats/FB08F1D20FD1204F.txt",
+      "named_file": "switch_cheats/hyper_parts/yuzu_mods/110-桃毛兽-头＋尾-em021_00-ID-1-3/cheats/FB08F1D20FD1204F.txt",
+      "numeric_sha256": "ce56424a45acda490ae497ec8dac5b3c6966d3ee17fb80c0af738d169274b8d8",
+      "code_unchanged": true,
+      "titles": [
+        "MHGU 1.4.0 桃毛兽 头＋尾 ID1+3"
+      ],
+      "description": "桃毛兽：头＋尾"
+    },
+    {
+      "previous_file": "switch_cheats/hyper_parts/yuzu_mods/111-em021_00-ID-2-3/cheats/FB08F1D20FD1204F.txt",
+      "named_file": "switch_cheats/hyper_parts/yuzu_mods/111-桃毛兽-躯干＋尾-em021_00-ID-2-3/cheats/FB08F1D20FD1204F.txt",
+      "numeric_sha256": "7a122879588a2db4dfbaab0e7ce54b8c4fb61252a741c2d8ae465f1cd4ee5f8b",
+      "code_unchanged": true,
+      "titles": [
+        "MHGU 1.4.0 桃毛兽 躯干＋尾 ID2+3"
+      ],
+      "description": "桃毛兽：躯干＋尾"
+    },
+    {
+      "previous_file": "switch_cheats/hyper_parts/yuzu_mods/112-em023_00-ID-3-1/cheats/FB08F1D20FD1204F.txt",
+      "named_file": "switch_cheats/hyper_parts/yuzu_mods/112-金狮子-头＋手A-em023_00-ID-3-1/cheats/FB08F1D20FD1204F.txt",
+      "numeric_sha256": "595d37fd2fc48c61e1e7e55dd28a9a9cdcb98fe40193ecf788a53d1fa6906675",
+      "code_unchanged": true,
+      "titles": [
+        "MHGU 1.4.0 金狮子 头＋手A ID3+1"
+      ],
+      "description": "金狮子：头＋前肢（手）A"
+    },
+    {
+      "previous_file": "switch_cheats/hyper_parts/yuzu_mods/113-em023_00-ID-3-2/cheats/FB08F1D20FD1204F.txt",
+      "named_file": "switch_cheats/hyper_parts/yuzu_mods/113-金狮子-头＋手B-em023_00-ID-3-2/cheats/FB08F1D20FD1204F.txt",
+      "numeric_sha256": "b39bf9f1f5fa717d76bf714d9f8bdfb9adf7011eaf70b73357d7f798576f69a4",
+      "code_unchanged": true,
+      "titles": [
+        "MHGU 1.4.0 金狮子 头＋手B ID3+2"
+      ],
+      "description": "金狮子：头＋前肢（手）B"
+    },
+    {
+      "previous_file": "switch_cheats/hyper_parts/yuzu_mods/114-em070_00-ID-4-1/cheats/FB08F1D20FD1204F.txt",
+      "named_file": "switch_cheats/hyper_parts/yuzu_mods/114-影蜘蛛-背部毒棘＋头-em070_00-ID-4-1/cheats/FB08F1D20FD1204F.txt",
+      "numeric_sha256": "b6823bdf2a5a6318715e296a68ce72a6d7239a22aac475db6b490413b43da969",
+      "code_unchanged": true,
+      "titles": [
+        "MHGU 1.4.0 影蜘蛛 背部毒棘＋头 ID4+1"
+      ],
+      "description": "影蜘蛛：背部毒棘＋头"
+    },
+    {
+      "previous_file": "switch_cheats/hyper_parts/yuzu_mods/115-em070_00-ID-4-2/cheats/FB08F1D20FD1204F.txt",
+      "named_file": "switch_cheats/hyper_parts/yuzu_mods/115-影蜘蛛-背部毒棘＋腹部-em070_00-ID-4-2/cheats/FB08F1D20FD1204F.txt",
+      "numeric_sha256": "ace3d41da963f0d2038409d0ef02dc0ef8c754005601a57017a73ee759d2a6a1",
+      "code_unchanged": true,
+      "titles": [
+        "MHGU 1.4.0 影蜘蛛 背部毒棘＋腹部 ID4+2"
+      ],
+      "description": "影蜘蛛：背部毒棘＋腹部"
+    },
+    {
+      "previous_file": "switch_cheats/hyper_parts/yuzu_mods/116-em079_00-ID-2-1/cheats/FB08F1D20FD1204F.txt",
+      "named_file": "switch_cheats/hyper_parts/yuzu_mods/116-夜鸟-翼B＋翼A-em079_00-ID-2-1/cheats/FB08F1D20FD1204F.txt",
+      "numeric_sha256": "c4d0988a58dae97dc09d698b7328998e34c4289f1508546f4fd552623648643e",
+      "code_unchanged": true,
+      "titles": [
+        "MHGU 1.4.0 夜鸟 翼B＋翼A ID2+1"
+      ],
+      "description": "夜鸟：翼 B（含翼爪）＋翼 A（含翼爪）"
+    },
+    {
+      "previous_file": "switch_cheats/hyper_parts/yuzu_mods/117-em023_00-ID-1-2/cheats/FB08F1D20FD1204F.txt",
+      "named_file": "switch_cheats/hyper_parts/yuzu_mods/117-金狮子-手A＋手B-em023_00-ID-1-2/cheats/FB08F1D20FD1204F.txt",
+      "numeric_sha256": "7c38baaea1b3549219b846e08f2d8c002e3389cf49e7b7d3e80982d0279d07b3",
+      "code_unchanged": true,
+      "titles": [
+        "MHGU 1.4.0 金狮子 手A＋手B ID1+2"
+      ],
+      "description": "金狮子：前肢（手）A＋前肢（手）B"
+    },
+    {
+      "previous_file": "switch_cheats/hyper_parts/yuzu_mods/118-em079_00-ID-1-3/cheats/FB08F1D20FD1204F.txt",
+      "named_file": "switch_cheats/hyper_parts/yuzu_mods/118-夜鸟-翼A＋脚-em079_00-ID-1-3/cheats/FB08F1D20FD1204F.txt",
+      "numeric_sha256": "a33e5c9bd853a8c6ab391febacf3f0438d3debc958037e10ea83ca2029a822cc",
+      "code_unchanged": true,
+      "titles": [
+        "MHGU 1.4.0 夜鸟 翼A＋脚 ID1+3"
+      ],
+      "description": "夜鸟：翼 A（含翼爪）＋脚"
+    }
+  ],
+  "scope": "Anatomical names, directories, source mapping and unchanged numeric code validation. Prior ARM/runtime evidence remains applicable to identical numeric programs."
+}

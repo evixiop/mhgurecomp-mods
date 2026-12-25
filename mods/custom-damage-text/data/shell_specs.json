@@ -1,0 +1,629 @@
+{
+  "_note": "MHGU 1.4.0 发射物/炮击/弓箭/瓶爆/猎虫/猎猫支援行动 (.rHitDataShell) 规格与招式名表。供 scripts/dmgtext_actions.py 生成 data/move_names.tsv 与 data/exact_moves.tsv；每条 vtable 为 main+X address point，在 tests/test_dmgtext_game.py 中对 memory.bin 复核。",
+  "shells": [
+    {
+      "id": 0,
+      "code": "pl_com_000",
+      "class": "uShellPlcom_000",
+      "vtable": "0x01761D04",
+      "weapon": "com",
+      "path": "pl/pl_com_000/pl_com_000_hitdata.rHitDataShell",
+      "records": {
+        "0": ["Stone", "小石头", "plain"],
+        "1": ["Paintball", "染色球", "plain"],
+        "2": ["Throwing Knife", "飞刀", "plain"],
+        "3": ["Poison Knife", "毒飞刀", "plain"],
+        "4": ["Sleep Knife", "睡眠飞刀", "plain"],
+        "5": ["Paralysis Knife", "麻痹飞刀", "plain"],
+        "6": ["Tranq Knife", "捕获用麻醉飞刀", "plain"],
+        "7": ["Tranq Bomb", "捕获用麻醉球", "plain"],
+        "9..10": ["Dung Bomb", "异臭球", "plain"],
+        "11": ["Poison Smoke Bomb", "毒烟雾球", "plain"],
+        "13": ["Tranq Bomb", "捕获用麻醉球", "plain"]
+      }
+    },
+    {
+      "id": 1,
+      "code": "pl_com_001",
+      "class": "uShellPlcom_001",
+      "vtable": "0x0175EA60",
+      "weapon": "com",
+      "path": "pl/pl_com_001/pl_com_001.rHitDataShell",
+      "records": {
+        "0": ["Powderstone", "火药岩", "plain"]
+      }
+    },
+    {
+      "id": 2,
+      "code": "pl_com_004",
+      "class": "uShellPlcom_004",
+      "vtable": "0x0175EE8C",
+      "weapon": "com",
+      "path": "pl/pl_com_004/pl_com_004_hitdata.rHitDataShell",
+      "records": {
+        "0": ["Barrel Bomb S", "小桶爆弹", "plain"],
+        "2": ["Bounce Bomb+", "打上桶爆弹G", "plain"],
+        "4": ["Anti-dragon Bomb", "对巨龙爆弹", "plain"]
+      }
+    },
+    {
+      "id": 3,
+      "code": "pl_com_005",
+      "class": "uShellPlcom_005",
+      "vtable": "0x0175EFF0",
+      "weapon": "com",
+      "path": "pl/pl_com_005/pl_com_005_hitdata.rHitDataShell",
+      "records": {
+        "0": ["Barrel Bomb L", "大桶爆弹", "plain"],
+        "2": ["Barrel Bomb L+", "大桶爆弹G", "plain"]
+      }
+    },
+    {
+      "id": 4,
+      "code": "pl_com_007",
+      "class": "uShellPlcom_007",
+      "vtable": "0x0175F2B8",
+      "weapon": "com",
+      "path": "pl/pl_com_007/pl_com_007_hitdata.rHitDataShell",
+      "records": {
+        "0": ["Blastblight", "爆破异常爆炸", "plain"]
+      }
+    },
+    {
+      "id": 5,
+      "code": "pl_com_008",
+      "class": "uShellPlcom_008",
+      "vtable": "0x0175F450",
+      "weapon": "com",
+      "path": "pl/pl_com_008/pl_com_008.rHitDataShell",
+      "records": {
+        "0": ["Ballista Ammo", "弩炮弹", "plain"],
+        "1": ["Timeworn Ballista Shot", "陈旧的弩炮弹", "plain"]
+      }
+    },
+    {
+      "id": 6,
+      "code": "pl_com_010",
+      "class": "uShellPlcom_010",
+      "vtable": "0x0175F7D8",
+      "weapon": "com",
+      "path": "pl/pl_com_010/ol_com_010.rHitDataShell",
+      "records": {
+        "0": ["Boomerang", "回力标", "plain"]
+      }
+    },
+    {
+      "id": 7,
+      "code": "pl_com_011",
+      "class": "uShellPlcom_011",
+      "vtable": "0x0175F970",
+      "weapon": "com",
+      "path": "pl/pl_com_011/pl_com_011.rHitDataShell",
+      "records": {
+        "0": ["Demolisher", "巨龙炮", "signature"],
+        "1": ["Cannon Ammo", "大炮炮弹", "plain"],
+        "2": ["Dragonator", "击龙枪", "signature"]
+      }
+    },
+    {
+      "id": 8,
+      "code": "pl_com_013",
+      "class": "uShellPlcom_013",
+      "vtable": "0x0175FB08",
+      "weapon": "com",
+      "path": "pl/pl_com_013/pl_com_013_hitdata.rHitDataShell",
+      "records": {
+        "2": ["Alchemy Fireball", "炼金火球", "plain"]
+      }
+    },
+    {
+      "id": 9,
+      "code": "pl_w03_100",
+      "class": "uShellPlw03_100",
+      "vtable": "0x01760558",
+      "weapon": "we03",
+      "path": "pl/pl_w03_100/pl_w03_100_hitdata.rHitDataShell",
+      "records": {
+        "0..2": ["Corkscrew Jab", "螺旋推进", "signature"]
+      }
+    },
+    {
+      "id": 10,
+      "code": "pl_w03_101",
+      "class": "uShellPlw03_101",
+      "vtable": "0x017606BC",
+      "weapon": "we03",
+      "path": "pl/pl_w03_101/pl_w03_101_hitdata.rHitDataShell",
+      "records": {
+        "0..2": ["Shield Assault", "强袭盾冲", "signature"]
+      }
+    },
+    {
+      "id": 11,
+      "code": "pl_w04_000",
+      "class": "uShellPlw04_000",
+      "vtable": "0x01760820",
+      "weapon": "we04",
+      "path": "pl/pl_w04_000/pl_w04_000_hitdata.rHitDataShell",
+      "records": {
+        "0": ["Normal S Lv1", "LV1通常弹", "plain"],
+        "1": ["Normal S Lv2", "LV2通常弹", "plain"],
+        "2": ["Normal S Lv3", "LV3通常弹", "plain"],
+        "3": ["Pierce S Lv1", "LV1贯穿弹", "plain"],
+        "4": ["Pierce S Lv2", "LV2贯穿弹", "plain"],
+        "5": ["Pierce S Lv3", "LV3贯穿弹", "plain"],
+        "6": ["Pellet S Lv1", "LV1散弹", "plain"],
+        "7": ["Pellet S Lv2", "LV2散弹", "plain"],
+        "8": ["Pellet S Lv3", "LV3散弹", "plain"],
+        "9": ["Crag S Lv1", "LV1穿甲榴弹", "plain"],
+        "10": ["Crag S Lv2", "LV2穿甲榴弹", "plain"],
+        "11": ["Crag S Lv3", "LV3穿甲榴弹", "plain"],
+        "12": ["Clust S Lv1", "LV1扩散弹", "plain"],
+        "13": ["Clust S Lv2", "LV2扩散弹", "plain"],
+        "14": ["Clust S Lv3", "LV3扩散弹", "plain"],
+        "15": ["Flaming S Lv1", "LV1火炎弹", "plain"],
+        "16": ["Water S Lv1", "LV1水冷弹", "plain"],
+        "17": ["Thunder S Lv1", "LV1电击弹", "plain"],
+        "18": ["Freeze S Lv1", "LV1冰结弹", "plain"],
+        "19": ["Dragon S Lv1", "LV1灭龙弹", "plain"],
+        "20": ["Recover S Lv1", "LV1回复弹", "plain"],
+        "21": ["Recover S Lv2", "LV2回复弹", "plain"],
+        "22": ["Poison S Lv1", "LV1毒弹", "plain"],
+        "23": ["Poison S Lv2", "LV2毒弹", "plain"],
+        "24": ["Para S Lv1", "LV1麻痹弹", "plain"],
+        "25": ["Para S Lv2", "LV2麻痹弹", "plain"],
+        "26": ["Sleep S Lv1", "LV1睡眠弹", "plain"],
+        "27": ["Sleep S Lv2", "LV2睡眠弹", "plain"],
+        "28": ["Tranq S", "捕获用麻醉弹", "plain"],
+        "29": ["Paint S", "染色弹", "plain"],
+        "30..32": ["Wyvern S", "龙击弹", "plain"],
+        "33": ["Slicing S Lv1", "LV1斩裂弹", "plain"],
+        "34": ["Demon S", "鬼人弹", "plain"],
+        "35": ["Demon Aff S", "鬼人会心弹", "plain"],
+        "36": ["Armor S", "硬化弹", "plain"],
+        "37": ["Super Armor S", "硬化强韧弹", "plain"],
+        "38": ["Exhaust S Lv1", "LV1减气弹", "plain"],
+        "39": ["Exhaust S Lv2", "LV2减气弹", "plain"],
+        "40": ["Blast S Lv1", "LV1爆破弹", "plain"],
+        "41..42": ["Clust S", "扩散弹", "plain"],
+        "43": ["Slicing S Lv1", "LV1斩裂弹", "plain"],
+        "44": ["Stone S", "碎石弹", "plain"],
+        "45": ["Clust S", "扩散弹", "plain"],
+        "46": ["Crag S Lv1", "LV1穿甲榴弹", "plain"],
+        "47": ["Crag S Lv2", "LV2穿甲榴弹", "plain"],
+        "48": ["Crag S Lv3", "LV3穿甲榴弹", "plain"],
+        "50": ["Blast S Lv2", "LV2爆破弹", "plain"],
+        "51": ["Force S Lv1", "LV1强装弹", "plain"],
+        "52": ["Force S Lv2", "LV2强装弹", "plain"],
+        "53": ["Heavy S Lv1", "LV1重击弹", "plain"],
+        "54": ["Heavy S Lv2", "LV2重击弹", "plain"],
+        "55": ["Sting S", "痛击弹", "plain"],
+        "56": ["Flaming S Lv2", "LV2火炎弹", "plain"],
+        "57": ["Water S Lv2", "LV2水冷弹", "plain"],
+        "58": ["Thunder S Lv2", "LV2电击弹", "plain"],
+        "59": ["Freeze S Lv2", "LV2冰结弹", "plain"],
+        "60": ["Dragon S Lv2", "LV2灭龙弹", "plain"],
+        "61": ["P.Flaming S Lv1", "LV1贯穿火炎弹", "plain"],
+        "62": ["P.Flaming S Lv2", "LV2贯穿火炎弹", "plain"],
+        "63": ["P.Water S Lv1", "LV1贯穿水冷弹", "plain"],
+        "64": ["P.Water S Lv2", "LV2贯穿水冷弹", "plain"],
+        "65": ["P.Thunder S Lv1", "LV1贯穿电击弹", "plain"],
+        "66": ["P.Thunder S Lv2", "LV2贯穿电击弹", "plain"],
+        "67": ["P.Freeze S Lv1", "LV1贯穿冰结弹", "plain"],
+        "68": ["P.Freeze S Lv2", "LV2贯穿冰结弹", "plain"],
+        "69": ["Cannon S Lv1", "LV1大炮弹", "plain"],
+        "70": ["Cannon S Lv2", "LV2大炮弹", "plain"],
+        "71": ["Long S Lv1", "LV1远击弹", "plain"],
+        "72": ["Long S Lv2", "LV2远击弹", "plain"],
+        "73": ["Stone S", "碎石弹", "plain"],
+        "74": ["Triblast S", "连爆榴弹", "plain"],
+        "75": ["Shrapnel S", "榴散弹", "plain"],
+        "76": ["Dazzling S", "烈光弹", "plain"],
+        "77": ["Poison Smoke S", "毒烟弹", "plain"],
+        "78": ["Flash S", "闪光弹", "plain"],
+        "79": ["Dung S", "异臭弹", "plain"],
+        "80": ["Remedy S", "治愈活力弹", "plain"],
+        "81": ["Group Recover S", "广域回复弹", "plain"],
+        "82": ["Demon Armor S", "鬼人硬化弹", "plain"],
+        "83..86": ["Slicing S Lv2", "LV2斩裂弹", "plain"],
+        "87": ["Cannon S Lv1", "LV1大炮弹", "plain"],
+        "88": ["Cannon S Lv2", "LV2大炮弹", "plain"],
+        "89": ["Triblast S", "连爆榴弹", "plain"],
+        "90": ["Shrapnel S", "榴散弹", "plain"],
+        "91": ["Poison Smoke S", "毒烟弹", "plain"],
+        "92..101": ["Super Nova", "超新星", "signature"],
+        "102": ["Rapid Fire Rain", "速射天堂", "signature"],
+        "103..104": ["Valor Step Shot", "勇气垫步射击", "plain"],
+        "105..107": ["Charge Shot", "蓄力射击", "signature"],
+        "108": ["Alchemy S", "炼金狩技弹", "plain"]
+      }
+    },
+    {
+      "id": 12,
+      "code": "pl_w04_100",
+      "class": "uShellPlw04_100",
+      "vtable": "0x017609B8",
+      "weapon": "we04",
+      "path": "pl/pl_w04_100/pl_w04_100_hitdata.rHitDataShell",
+      "records": {
+        "0..2": ["Bullet Geyser", "间歇爆炸", "signature"]
+      }
+    },
+    {
+      "id": 13,
+      "code": "pl_w09_000",
+      "class": "uShellPlw09_000",
+      "vtable": "0x01761114",
+      "weapon": "we09",
+      "path": "pl/pl_w09_000/pl_w09_000_hitdata.rHitDataShell",
+      "records": {
+        "0..14": ["Fire Shell", "炮击", "plain"],
+        "15..19": ["Wyvern's Fire", "龙击炮", "plain"],
+        "20..24": ["Valor Wyvern's Fire", "勇气龙击炮", "plain"],
+        "25..29": ["Valor Sheath Wyvern's Fire", "纳刀龙击炮", "plain"],
+        "30..44": ["Valor Rapid Shelling", "勇气连发炮击", "plain"],
+        "45..59": ["Valor Sheath Shelling", "纳刀炮击", "plain"],
+        "60..74": ["Valor Charged Shelling", "勇气蓄力炮击", "plain"],
+        "75..94": ["AA Flare", "对空炮火", "signature"],
+        "95..109": ["Charged Shelling", "蓄力炮击", "plain"],
+        "110..124": ["Valor Full Burst", "勇气全弹发射", "plain"]
+      }
+    },
+    {
+      "id": 14,
+      "code": "pl_w09_001",
+      "class": "uShellPlw09_001",
+      "vtable": "0x01761410",
+      "weapon": "we09",
+      "path": "pl/pl_w09_001/pl_w09_001_HitData.rHitDataShell",
+      "records": {
+        "0": ["Dragon Breath", "龙之气息", "signature"]
+      }
+    },
+    {
+      "id": 15,
+      "code": "pl_w09_100",
+      "class": "uShellPlw09_100",
+      "vtable": "0x017615A8",
+      "weapon": "we09",
+      "path": "pl/pl_w09_100/pl_w09_100_hitdata.rHitDataShell",
+      "records": {
+        "0": ["Blast Dash", "爆风突进", "signature"]
+      }
+    },
+    {
+      "id": 16,
+      "code": "pl_w09_101",
+      "class": "uShellPlw09_101",
+      "vtable": "0x0176170C",
+      "weapon": "we09",
+      "path": "pl/pl_w09_101/pl_w09_101_hitdata.rHitDataShell",
+      "records": {
+        "0..5": ["Dragon Blast", "霸山龙击炮", "signature"]
+      }
+    },
+    {
+      "id": 17,
+      "code": "pl_w10_000",
+      "class": "uShellPlw10_000",
+      "vtable": "0x01761870",
+      "weapon": "we10",
+      "path": "pl/pl_w10_000/pl_w10_000_hitdata.rHitDataShell",
+      "records": {
+        "0..3": ["Rapid Shot", "连射矢", "plain"],
+        "4..5": ["Pierce Shot", "贯通矢", "plain"],
+        "6..9": ["Spread Shot", "扩散矢", "plain"],
+        "10..14": ["Pierce Shot", "贯通矢", "plain"],
+        "15": ["Arc Shot Arrow", "曲射箭矢", "plain"],
+        "16": ["Valor Arrow", "勇气射击", "plain"],
+        "17..21": ["Heavy Shot", "重射矢", "plain"],
+        "22..30": ["Triple Volley", "渡鸦三飞", "signature"],
+        "31..34": ["Blade Wire", "钢缆箭刃", "signature"],
+        "35..39": ["Valor Power Shot", "勇气刚射", "plain"]
+      }
+    },
+    {
+      "id": 18,
+      "code": "pl_w10_001",
+      "class": "uShellPlw10_001",
+      "vtable": "0x01761A08",
+      "weapon": "we10",
+      "path": "pl/pl_w10_001/pl_w10_001_hitdata.rHitDataShell",
+      "records": {
+        "0": ["Blast Arc Shot", "爆裂型曲射", "plain"],
+        "1..6": ["Arc Shot", "曲射", "plain"],
+        "7..13": ["Valor Arc Shot", "勇气曲射", "plain"]
+      }
+    },
+    {
+      "id": 19,
+      "code": "pl_w12_001",
+      "class": "uShellPlw12_001",
+      "vtable": "0x01762130",
+      "weapon": "we12",
+      "path": "pl/pl_w12_001/pl_w12_001_hitdata.rHitDataShell",
+      "records": {
+        "0..1": ["Sonic Wave", "高频音波", "plain"]
+      }
+    },
+    {
+      "id": 20,
+      "code": "pl_w12_002",
+      "class": "uShellPlw12_002",
+      "vtable": "0x01762294",
+      "weapon": "we12",
+      "path": "pl/pl_w12_002/pl_w12_002_hitdata.rHitDataShell",
+      "records": {
+        "0..2": ["Sonic Smash", "音波震荡", "signature"]
+      }
+    },
+    {
+      "id": 21,
+      "code": "pl_w13_000",
+      "class": "uShellPlw13_000",
+      "vtable": "0x017623F8",
+      "weapon": "we13",
+      "path": "pl/pl_w13_000/pl_w13_000_hitdata.rHitDataShell",
+      "records": {
+        "0..2": ["Kinsect Attack", "操虫", "plain"],
+        "3": ["Kinsect Charged Attack", "虫回旋攻击", "plain"],
+        "4..5": ["Kinsect Assist Attack", "虫连携攻击", "plain"],
+        "6..8": ["Extract Hunter", "精华猎人", "signature"],
+        "9..11": ["Kinsect Valor Attack", "虫连携攻击", "plain"],
+        "12..13": ["Kinsect Charged Attack", "虫回旋攻击", "plain"],
+        "14..15": ["Kinsect Assist Attack", "虫连携攻击", "plain"]
+      }
+    },
+    {
+      "id": 22,
+      "code": "pl_w13_001",
+      "class": "uShellPlw13_001",
+      "vtable": "0x0176255C",
+      "weapon": "we13",
+      "path": "pl/pl_w13_001/pl_w13_001_hitdata.rHitDataShell",
+      "records": {
+        "0": ["Mark Target", "印弹", "plain"]
+      }
+    },
+    {
+      "id": 23,
+      "code": "pl_w13_003",
+      "class": "uShellPlw13_003",
+      "vtable": "0x017626C0",
+      "weapon": "we13",
+      "path": "pl/pl_w13_003/pl_w13_003_hitdata.rHitDataShell",
+      "records": {
+        "0..1": ["Swarm", "斗虫缠身", "signature"]
+      }
+    },
+    {
+      "id": 24,
+      "code": "pl_w13_100",
+      "class": "uShellPlw13_100",
+      "vtable": "0x01762824",
+      "weapon": "we13",
+      "path": "pl/pl_w13_100/pl_w13_100.rHitDataShell",
+      "records": {
+        "0..5": ["Bug Blow", "飞翔虫斩破", "signature"]
+      }
+    },
+    {
+      "id": 25,
+      "code": "pl_w14_001",
+      "class": "uShellPlw14_001",
+      "vtable": "0x01762C50",
+      "weapon": "we14",
+      "path": "pl/pl_w14_001/pl_w14_001_hitdata.rHitDataShell",
+      "records": {
+        "0": ["Shield Phial Burst", "剑盾瓶爆", "plain"],
+        "1..5": ["Element Shield Phial", "剑盾属性瓶爆", "plain"]
+      }
+    },
+    {
+      "id": 26,
+      "code": "pl_w14_002",
+      "class": "uShellPlw14_002",
+      "vtable": "0x01762DB4",
+      "weapon": "we14",
+      "path": "pl/pl_w14_002/pl_w14_002_hitdata.rHitDataShell",
+      "records": {
+        "0": ["Element Phial Burst", "强属性瓶爆炸", "plain"],
+        "1": ["Impact Phial Burst", "榴弹瓶爆炸", "plain"],
+        "2": ["Amped Element Phial", "高出力强属性瓶爆", "plain"],
+        "3": ["Amped Impact Phial", "高出力榴弹瓶爆", "plain"],
+        "4": ["Element Phial Burst", "强属性瓶爆炸", "plain"],
+        "5": ["Impact Phial Burst", "榴弹瓶爆炸", "plain"],
+        "6": ["Amped Element Phial", "高出力强属性瓶爆", "plain"],
+        "7": ["Amped Impact Phial", "高出力榴弹瓶爆", "plain"],
+        "8": ["Amped Element Phial", "高出力强属性瓶爆", "plain"],
+        "9": ["Amped Impact Phial", "高出力榴弹瓶爆", "plain"]
+      }
+    },
+    {
+      "id": 27,
+      "code": "pl_w14_003",
+      "class": "uShellPlw14_003",
+      "vtable": "0x01762F4C",
+      "weapon": "we14",
+      "path": "pl/pl_w14_003/pl_w14_003_hitdata.rHitDataShell",
+      "records": {
+        "0..3": ["Ultra Impact Phial", "超高出力榴弹瓶爆", "plain"],
+        "4..27": ["Ultra Element Phial", "超高出力强属性瓶爆", "plain"],
+        "28": ["Ultra Impact Phial", "超高出力榴弹瓶爆", "plain"],
+        "29": ["Ultra Element Phial", "超高出力强属性瓶爆", "plain"]
+      }
+    },
+    {
+      "id": 28,
+      "code": "pl_w14_100",
+      "class": "uShellPlw14_100",
+      "vtable": "0x017630E4",
+      "weapon": "we14",
+      "path": "pl/pl_w14_100/pl_w14_100_hitdata.rHitDataShell",
+      "records": {
+        "0..1": ["Ripper Shield", "盾锯", "signature"]
+      }
+    },
+    {
+      "id": 29,
+      "code": "ot000",
+      "class": "uShellOt000",
+      "vtable": "0x0175B7FC",
+      "weapon": "we15",
+      "path": "ot/ot000/ot000_hitdata.rHitDataShell",
+      "records": {
+        "0..5": ["Boomerang", "回力标", "plain"],
+        "6..11": ["Big Boomerang", "巨大回力标", "plain"],
+        "12..17": ["Piercing Boomerang", "贯穿回力标", "plain"],
+        "18..23": ["Big Piercing Boomerang", "巨大贯穿回力标", "plain"],
+        "24..29": ["Piercing Boomerang", "贯穿回力标", "plain"],
+        "30..35": ["Big Piercing Boomerang", "巨大贯穿回力标", "plain"],
+        "36": ["Plunderang", "远程抢夺", "signature"]
+      }
+    },
+    {
+      "id": 30,
+      "code": "ot001",
+      "class": "uShellOt001",
+      "vtable": "0x0175B994",
+      "weapon": "we15",
+      "path": "ot/ot001/ot001_hitdata.rHitDataShell",
+      "records": {
+        "10": ["Mini Barrel Bombay", "迷你桶爆弹", "signature"],
+        "11": ["Barrel Bombay", "小桶爆弹", "signature"],
+        "12": ["Big Barrel Bombay", "大桶爆弹", "signature"],
+        "13": ["Mega Barrel Bombay", "大桶爆弹G", "signature"],
+        "14": ["Giga Barrel Bombay", "特大桶爆弹", "signature"],
+        "15": ["Bounce Bombay", "木桶飞弹", "signature"],
+        "16": ["Flash Bombay", "闪光爆弹", "signature"],
+        "18": ["Mini Barrel Bombay", "迷你桶爆弹", "signature"],
+        "19": ["Barrel Bombay", "小桶爆弹", "signature"],
+        "20": ["Big Barrel Bombay", "大桶爆弹", "signature"],
+        "21": ["Mega Barrel Bombay", "大桶爆弹G", "signature"],
+        "22": ["Giga Barrel Bombay", "特大桶爆弹", "signature"],
+        "23": ["Bounce Bombay", "木桶飞弹", "signature"],
+        "24": ["Flash Bombay", "闪光爆弹", "signature"],
+        "25..26": ["Explosive Roll", "爆·翻滚", "signature"],
+        "33..34": ["Explosive Transpurrter", "爆·喵球滚滚", "signature"],
+        "37": ["Bombay Evade", "爆弹回避", "plain"]
+      }
+    },
+    {
+      "id": 31,
+      "code": "ot002",
+      "class": "uShellOt002",
+      "vtable": "0x0175BAF8",
+      "weapon": "we15",
+      "path": "ot/ot002/ot002_hitdata.rHitDataShell",
+      "records": {
+        "4": ["Anti-Monster Mine", "设置型爆弹", "signature"],
+        "5": ["Anti-Monster Mine+", "设置型爆弹G", "signature"]
+      }
+    },
+    {
+      "id": 32,
+      "code": "ot005",
+      "class": "uShellOt005",
+      "vtable": "0x0175B534",
+      "weapon": "we15",
+      "path": "ot/ot005/ot005_hitdata.rHitDataShell",
+      "records": {
+        "0": ["Sumo Stomp", "踏地冲击", "signature"]
+      }
+    },
+    {
+      "id": 33,
+      "code": "ot006",
+      "class": "uShellOt006",
+      "vtable": "0x0175B698",
+      "weapon": "we15",
+      "path": "ot/ot006/ot006_hitdata.rHitDataShell",
+      "records": {
+        "0": ["Chestnut Cannon", "毛栗大炮", "signature"],
+        "1..2": ["Shock Tripper", "发射回旋电虫", "signature"]
+      }
+    },
+    {
+      "id": 34,
+      "code": "ot007",
+      "class": "uShellOt007",
+      "vtable": "0x0175BDC0",
+      "weapon": "we15",
+      "path": "ot/ot007/ot007_hitdata.rHitDataShell",
+      "records": {
+        "0..1": ["Mega Boomerang", "巨型回力标", "signature"]
+      }
+    },
+    {
+      "id": 35,
+      "code": "ot008",
+      "class": "uShellOt008",
+      "vtable": "0x0175BF24",
+      "weapon": "we15",
+      "path": "ot/ot008/ot008_hitdata.rHitDataShell",
+      "records": {
+        "0..14": ["Rath-of-Meow", "猫式火龙车", "signature"]
+      }
+    },
+    {
+      "id": 36,
+      "code": "ot010",
+      "class": "uShellOt010",
+      "vtable": "0x0175C220",
+      "weapon": "we15",
+      "path": "ot/ot010/ot010_hitdata.rHitDataShell",
+      "records": {
+        "1": ["Rath-of-Meow", "猫式火龙车", "signature"],
+        "4": ["Rath-of-Meow", "猫式火龙车", "signature"],
+        "6": ["Rath-of-Meow Acorn", "猫式火龙车炮击", "signature"],
+        "7": ["Rath-of-Meow Flame", "猫式火龙车火焰", "signature"]
+      }
+    },
+    {
+      "id": 37,
+      "code": "ot011",
+      "class": "uShellOt011",
+      "vtable": "0x0175C384",
+      "weapon": "we15",
+      "path": "ot/ot011/ot011_hitdata.rHitDataShell",
+      "records": {
+        "0..1": ["Iron Transpurrter", "铁·喵球滚滚", "signature"],
+        "2": ["Explosive Transpurrter", "爆·喵球滚滚", "signature"]
+      }
+    },
+    {
+      "id": 38,
+      "code": "st002",
+      "class": "uShellSt002",
+      "vtable": "0x01764AE0",
+      "weapon": "com",
+      "path": "st/st002/st002.rHitDataShell",
+      "records": {
+        "0": ["Stage Hazard", "环境伤害", "plain"]
+      }
+    },
+    {
+      "id": 39,
+      "code": "st003",
+      "class": "uShellSt003",
+      "vtable": "0x01764C78",
+      "weapon": "com",
+      "path": "st/st003/st003.rHitDataShell",
+      "records": {
+        "0..3": ["Volcanic Rock", "火山落石", "plain"]
+      }
+    },
+    {
+      "id": 40,
+      "code": "pl_com_009",
+      "class": "uShellPlcom_009",
+      "vtable": "0x0175F614",
+      "weapon": "com",
+      "path": "pl/pl_com_009/pl_com_009.rHitDataShell",
+      "records": {
+        "0": ["One-shot Binder", "单发型拘束弹", "plain"],
+        "1": ["Ballista Binder", "拘束用弩炮弹", "plain"]
+      }
+    }
+  ]
+}

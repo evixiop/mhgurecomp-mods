@@ -1,0 +1,36 @@
+index	name	value	size	info	other	section
+0		0	0	0	0	0
+1		0	0	3	0	1
+2		53248	0	3	0	92
+3	forge_onImGuiInit	15724	356	18	0	1
+4	forge_log_getLevel	0	0	16	0	0
+5	forge_onLoad	18700	32	18	0	1
+6	igSliderFloat	0	0	16	0	0
+7	ImFontAtlas_AddFontFromFileTTF	0	0	16	0	0
+8	forge_onImGuiRender	16080	768	18	0	1
+9	igSetCurrentContext	0	0	16	0	0
+10	forge_hook_getContext	0	0	16	0	0
+11	forge_mem_getMainHeapAddr	0	0	16	0	0
+12	igCheckbox	0	0	16	0	0
+13	igTextUnformatted	0	0	16	0	0
+14	igButton	0	0	16	0	0
+15	forge_log	0	0	16	0	0
+16	__deregister_frame_info	0	0	32	0	0
+17	_ITM_registerTMCloneTable	0	0	32	0	0
+18	igRadioButton_IntPtr	0	0	16	0	0
+19	fini	22348	12	18	0	1
+20	init	22348	12	18	0	1
+21	_ITM_deregisterTMCloneTable	0	0	32	0	0
+22	forge_onImGuiFreeRender	12440	3284	18	0	1
+23	igTreePop	0	0	16	0	0
+24	ImFont_CalcTextSizeA	0	0	16	0	0
+25	ImDrawList_AddText_FontPtr	0	0	16	0	0
+26	forge_hook_create	0	0	16	0	0
+27	igSetAllocatorFunctions	0	0	16	0	0
+28	igTreeNode_Str	0	0	16	0	0
+29	forge_mem_getMainTextAddr	0	0	16	0	0
+30	igGetIO_Nil	0	0	16	0	0
+31	igGetBackgroundDrawList_Nil	0	0	16	0	0
+32	forge_onInit	16848	1852	18	0	1
+33	igGetFont	0	0	16	0	0
+34	__register_frame_info	0	0	32	0	0

@@ -1,0 +1,195 @@
+offset	text
+0x00010	NRO0
+0x010B1	0cB 
+0x0140A	L?33
+0x0140F	?333?333
+0x0167E	2B)\
+0x01696	G?fff
+0x07487	:0H-
+0x075E3	:0H-
+0x08000	src/moves.rs
+0x0800D	src/lib.rs
+0x08018	src/state.rs
+0x08025	.[ff14dmg] language: SDK module loaded at main+
+0x08056	src/lang.rs
+0x08062	$[ff14dmg] language: GOT slot = main+
+0x08089	, not resolved
+0x08098	src/probe.rs
+0x080A6	[ff14dmg] src dmg=
+0x080BA	 no resource path found
+0x080DB	src/render.rs
+0x080E9	app:/nativeNX/ff14dmg/ff14dmg-num.ttf
+0x0810F	app:/nativeNX/ff14dmg/ff14dmg-name.ttf
+0x08136	 [ff14dmg] imgui init, fonts num=
+0x08159	 name=
+0x08162	[ff14dmg] camera captured: 
+0x0817F	 viewport 
+0x0818E	FF14 Damage Text
+0x0819F	Enabled##ff14dmg
+0x081B0	Size##ff14dmg
+0x081BE	Duration (s)##ff14dmg
+0x081D4	Rise (px)##ff14dmg
+0x081E7	Diagnostic log##ff14dmg
+0x081FF	Move names: system language##ff14dmg
+0x08224	Move names: English##ff14dmg
+0x08241	Move names: Chinese##ff14dmg
+0x0825E	Show test number##ff14dmg
+0x08279	[ff14dmg] stats cam_calls=
+0x08295	 cam_now=
+0x082A0	 other_vt=main+
+0x082B1	 other_vp=
+0x082C0	 proj_ok=
+0x082CB	 proj_fail=
+0x082D8	&Mismatching singleton count. Expected 
+0x08301	 got 
+0x08308	/home/deck/AI-Workspace/runtimes/rust/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/mhgu-forge-1.4.1/src/singleton.rs
+0x08384	/home/deck/AI-Workspace/runtimes/rust/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/mhgu-forge-1.4.1/src/os/thread.rs
+0x08400	/home/deck/AI-Workspace/runtimes/rust/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/mhgu-forge-1.4.1/src/socket/tcp_stream.rs
+0x08484	/home/deck/AI-Workspace/runtimes/rust/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/mhgu-forge-1.4.1/src/log/util.rs
+0x084FF	/home/deck/AI-Workspace/runtimes/rust/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/log-0.4.34/src/__private_api.rs
+0x08579	/home/deck/AI-Workspace/runtimes/rust/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/mhgu-forge-1.4.1/src/fs.rs
+0x085EE	/home/deck/AI-Workspace/runtimes/rust/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/mhgu-forge-1.4.1/src/mt/dti.rs
+0x08667	/home/deck/AI-Workspace/runtimes/rust/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/mhgu-forge-1.4.1/src/mt/property.rs
+0x086E5	/home/deck/AI-Workspace/runtimes/rust/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/mhgu-forge-1.4.1/src/socket/tcp_server.rs
+0x08769	%.3f
+0x0876E	%.6f
+0x08773	/home/deck/AI-Workspace/runtimes/rust/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/mhgu-forge-1.4.1/src/imgui/context.rs
+0x087F7	Could not find Dti: 
+0x0880D	"Could not create instance of type 
+0x08832	/home/deck/AI-Workspace/runtimes/rust/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/mhgu-forge-1.4.1/src/os/mutex.rs
+0x088AE	PANIC at '
+0x088C7	/home/deck/AI-Workspace/runtimes/rust/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/mhgu-forge-rt-1.4.1/src/fmt.rs
+0x08940	/home/deck/AI-Workspace/runtimes/rust/rustup/toolchains/nightly-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/core/src/unicode/unicode_data.rs
+0x089D7	/home/deck/AI-Workspace/runtimes/rust/rustup/toolchains/nightly-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/core/src/str/mod.rs
+0x08A62	start byte index 
+0x08A74	& is not a char boundary; it is inside 
+0x08A9D	 (bytes 
+0x08AA7	 of string)
+0x08AB4	end byte index 
+0x08AC4	& is not a char boundary; it is inside 
+0x08AED	 (bytes 
+0x08AF7	 of string)
+0x08B04	end byte index 
+0x08B14	' is out of bounds for string of length 
+0x08B3F	byte range starts at 
+0x08B56	 but ends at 
+0x08B66	start byte index 
+0x08B78	' is out of bounds for string of length 
+0x08BA3	range end index 
+0x08BB4	" out of range for slice of length 
+0x08BDA	slice index starts at 
+0x08BF2	 but ends at 
+0x08C02	range start index 
+0x08C15	" out of range for slice of length 
+0x08C3A	/home/deck/AI-Workspace/runtimes/rust/rustup/toolchains/nightly-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/core/src/str/lossy.rs
+0x08CC6	/home/deck/AI-Workspace/runtimes/rust/rustup/toolchains/nightly-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/core/src/wtf8.rs
+0x08D4E	byte index 
+0x08D5B	 is not a code point boundary
+0x08D7F	/home/deck/AI-Workspace/runtimes/rust/rustup/toolchains/nightly-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/core/src/slice/sort/shared/smallsort.rs
+0x08E2E	invalid utf-8 sequence of 
+0x08E4A	 bytes from index 
+0x08E5E	*incomplete utf-8 byte sequence from index 
+0x08E8B	Ffrom_ascii_bytes_radix: radix must lie in the range `[2, 36]` - found 
+0x08ED4	/home/deck/AI-Workspace/runtimes/rust/rustup/toolchains/nightly-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/core/src/panicking.rs
+0x08F60	 index out of bounds: the len is 
+0x08F83	 but the index is 
+0x08F98	assertion `left 
+0x08FAA	 right` failed
+0x08FB9	  left: 
+0x08FC4	 right: 
+0x08FCF	assertion `left 
+0x08FE1	 right` failed: 
+0x08FF4	  left: 
+0x08FFF	 right: 
+0x09009	/[ff14dmg] loaded, hooks installed at text base 
+0x09041	ff14_damage_text0123456789abcdefconsole languagecamera: fallbackFinishing ThrustSpirit ReckoningSpirit Blade IIICharged Slash IIValor Charge IIIBackstep Counter0123456789ABCDEF
+0x090F2	[ff14dmg] dmg=
+0x09102	 local=
+0x0910B	 kind=
+0x09113	 atk=
+0x09120	 part=
+0x09128	 val=
+0x0912F	 mode=
+0x0913C	 hz=
+0x09149	[ff14dmg]   +
+0x09162	game desired languageff14_damage_text::lang[ff14dmg] language: console language call failed
+0x091C4	2[ff14dmg] language: SDK base check failed (slot - 
+0x091FD	 = main+
+0x09209	Move names: English (forced)Move names: Chinese (forced)Move names: language unreadable, using EnglishMove names: Chinese (console language)Move names: Chinese (game language)Move names: English (console language)?
+0x092E0	[ff14dmg] language: 
+0x092F6	 = "
+0x0933C	'[ff14dmg] memory query self-test: heap 
+0x0936C	 readable=
+0x09378	ff14_damage_text::probe
+0x09390	[ff14dmg] src dmg=
+0x093A4	 atk+
+0x093B5	 path=
+0x093BE	[ff14dmg] src dmg=
+0x093D2	 atk+
+0x093E7	 path=
+0x09401	ff14_damage_text::render气刃大回旋斩mainnoneaddrtrue(..)    fallbackBug Blowprojection: row-vectorprojection: column-vectorprojection: not yet determinedcamera: nonecamera: main![ff14dmg] projection: row-vector[ff14dmg] projection: column-vector突进反转攻击Reverse Sweep强蓄力移动斩Valor Charge Dash变形强袭Trance Slash射突型裂孔弹Void Piercer月面宙破Moonbreaker高速蓄力斩Valor Sheathe Charge震怒龙怨斩Brimstone Slash能量利刃Energy Blade突进终结刺天翔破空断Aerial Slam回旋击Round Force樱花气刃斩Sakura Slash属性解放突刺Element Discharge鬼人六连斩Demon Six-Way Slash高出力属性解放斩Amped Element Discharge飞圆斩Tornado Slash挥舞终结斩Wild Sweep跳跃蓄力攻击Jumping Charge【兽宿】狮子Lion's Maw练气解放圆月斩Unhinged Spirit属性解放斩ⅢElement Discharge III气刃踏步斩Spirit Rushing Slash混沌刃药Chaos Oil乱舞Demon Dance螺旋斩Spiral Slice蓄力二连斩Charged Double Slash属性解放二连终结Valor Double Discharge剑刃乱舞Sword Dance空中回转乱舞Aerial Spinning Slash强蓄力攻击Strong Charge蓄力攻击ⅢCharged Overhead Smash蓄力斩Charged Slash鬼人连斩Hurricane Dance跳跃属性解放Jumping Element Discharge本垒打Golf Swing超高出力属性解放斩Super Amped Element Discharge刚蓄力攻击ⅡValor Charge II十字挥击Counter Swipes拔刀高速蓄力斩Valor Draw Charge飞翔虫斩破蓄力上捞斩Adept Upswing Charge研磨斩Valor CounterSpirit Roundslash属性解放斩ⅡElement Discharge II强蓄力斩ⅡStrong Charged Slash II反击突刺Counter-thrust地冲斩Ground Slash鬼人突进连斩Demon Flurry Rush气刃无双斩蓄力斩ⅠCharged Slash I属性解放斩ⅠElement Discharge I属性解放终结Discharge Finisher回转攻击Spinning Bludgeon气刃斩Ⅲ台风引爆Typhoon Trigger螺旋冲击Corkscrew Jab空中高出力属性解放斩Aerial Amped Discharge蓄力斩Ⅱ重奏追加演奏Valor Encore盾牌突击Shield Assault回旋陨石Spinning Meteor气刃斩ⅡSpirit Blade II居合突进连斩Valor Sheathe Rush强演奏攻击Invigoration Recital盾爆斩Ripper Shield三连音攻击Triple Swings居合拔刀斩Valor Sheathe Slash跳跃蓄力斩Jumping Charged Slash刚·气刃斩ⅡValor Spirit Blade II升龙击Shoryugeki重奏攻击Valor Recital强横扫斩Strong Wide Slash强蓄力攻击ⅡStrong Charged Upswing刚·气刃斩ⅠValor Spirit Blade I强蓄力斩ⅢStrong Charged Slash III刚蓄力攻击Ⅲ跳跃气刃三连斩Aerial Spirit Blade暴风之斧Tempest Axe气刃斩ⅠSpirit Blade I居合回旋斩Valor Sheathe Roundslash跳跃气刃斩Jumping Spirit Blade斧·强变形斩Valor Morph Swing音击震Sonic Smash爆风突进Blast Dash蓄力斩ⅢCharged Slash III血风独乐Blood Wind一文字斩Adept Slash蓄力攻击ⅡCharged Upswing刚蓄力攻击ⅠValor Charge I镜花之式Critical Juncture强蓄力斩ⅠStrong Charged Slash I跳跃连续攻击Jumping Slashes蓄力攻击ⅠCharged Side Swing强回旋斩Valor Double Roundslash后跳反击真鬼人乱舞Valor Demon Dance空中连续叩击Aerial Double Down能量充填Energy Charge强化跳跃回旋斩跳跃强突刺Aerial Triple ThrustSetLoggerError()Failed to initialize logger
+0x0A0C5	MOD0
+0x0A0E1	false000102030405060708091011121314151617181920212223242526272829303132333435363738394041424344454647484950515253545556575859606162636465666768697071727374757677787980818283848586878889909192939495969798990x
+0x0A641	_ITM_deregisterTMCloneTable
+0x0A65D	_ITM_registerTMCloneTable
+0x0A677	__deregister_frame_info
+0x0A68F	__register_frame_info
+0x0A6A5	forge_onImGuiFreeRender
+0x0A6BD	forge_onImGuiInit
+0x0A6CF	forge_onImGuiRender
+0x0A6E3	forge_onInit
+0x0A6F0	forge_onLoad
+0x0A6FD	fini
+0x0A702	init
+0x0A707	forge_hook_getContext
+0x0A71D	ImFont_CalcTextSizeA
+0x0A732	igSetCurrentContext
+0x0A746	igSetAllocatorFunctions
+0x0A75E	ImFontAtlas_AddFontFromFileTTF
+0x0A77D	forge_hook_create
+0x0A78F	forge_mem_getMainTextAddr
+0x0A7A9	igGetIO_Nil
+0x0A7B5	igGetFont
+0x0A7BF	forge_mem_getMainHeapAddr
+0x0A7D9	igGetBackgroundDrawList_Nil
+0x0A7F5	ImDrawList_AddText_FontPtr
+0x0A810	igTreePop
+0x0A81A	igTreeNode_Str
+0x0A829	igSliderFloat
+0x0A837	igTextUnformatted
+0x0A849	igRadioButton_IntPtr
+0x0A85E	igButton
+0x0A867	igCheckbox
+0x0A872	forge_log_getLevel
+0x0A885	forge_log
+0x0D109	)t\|
+0x0D1FB	/Za~
+0x0D258	*Y`؝
+0x0D46D	/L"J
+0x0D635	:[+J
+0x0D695	=?0h
+0x0D6DD	$r3י
+0x0D7CA	=W,c
+0x0D904	'Z2AK
+0x0D934	>yvB
+0x0DA0A	$RRG
+0x0DA9C	LotOJ
+0x0DB59	/FCUG
+0x0DBA1	}Uoe
+0x0DC1A	-T-d
+0x0DCC5	ga_}
+0x0DCF3	y&0{c
+0x0DD9A	('#O~h
+0x0DDB3	YrؓhJ
+0x0DED5	x-md
+0x0DF78	7a\"
+0x0E260	)Xr\
+0x0E350	9~TC
+0x0E470	mc;t
+0x0E862	!-bs
+0x0E9CA	uƭKѼי
+0x0EA29	/V9E
+0x0EAA3	7EUL
+0x0EE34	~kUޝ
+0x0EE61	$+Bρ
+0x0F191	JA.u

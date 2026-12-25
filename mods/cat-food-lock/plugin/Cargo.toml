@@ -1,0 +1,21 @@
+[package]
+name = "food_skill_lock"
+version = "0.1.0"
+edition = "2024"
+build = "../../../common/forge/build.rs"
+description = "MHGU 1.4.0 Forge plugin that keeps three canteen (cat food) skills pinned without eating"
+license = "MIT"
+publish = false
+
+[lib]
+crate-type = ["cdylib"]
+test = false
+doctest = false
+bench = false
+
+[dependencies]
+# 版本锁定 =2.0.0(带 `=`), 面向 Forge 2.0.0 / 新版 MHGURecomp。见 AGENTS.md §3.1。
+#
+# 默认特性 mt 带 allocator(Forge 运行时用); imgui 提供菜单与每帧回调;
+# config 提供 savedata 里的 INI 读写(配置文件与预设)。
+mhgu-forge = { version = "=2.0.0", features = ["imgui", "config"] }

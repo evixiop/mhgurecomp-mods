@@ -1,0 +1,680 @@
+em_type	form	part	name_en	name_zh
+0x0001	em001_00	0	Torso	躯干
+0x0001	em001_00	1	Wing (Left)	左翼
+0x0001	em001_00	2	Wing (Right)	右翼
+0x0001	em001_00	3	Foot (Left)	左脚
+0x0001	em001_00	4	Foot (Right)	右脚
+0x0001	em001_00	5	Neck	颈
+0x0001	em001_00	6	Head	头
+0x0001	em001_00	7	Tail	尾巴
+0x0002	em002_00	0	Torso	躯干
+0x0002	em002_00	1	Wing (Left)	左翼
+0x0002	em002_00	2	Wing (Right)	右翼
+0x0002	em002_00	3	Foot (Left)	左脚
+0x0002	em002_00	4	Foot (Right)	右脚
+0x0002	em002_00	5	Neck	颈
+0x0002	em002_00	6	Head	头
+0x0002	em002_00	7	Tail	尾巴
+0x0003	em003_00	0	Torso	躯干
+0x0003	em003_00	1	Wing (Left)	左翼
+0x0003	em003_00	2	Wing (Right)	右翼
+0x0003	em003_00	3	Foot (Left)	左脚
+0x0003	em003_00	4	Foot (Right)	右脚
+0x0003	em003_00	5	Neck	颈
+0x0003	em003_00	6	Head	头
+0x0003	em003_00	7	Tail	尾巴
+0x0004	em004_00	0	Torso	躯干
+0x0004	em004_00	1	Wing (Left)	左翼
+0x0004	em004_00	2	Wing (Right)	右翼
+0x0004	em004_00	3	Foot (Left)	左脚
+0x0004	em004_00	4	Foot (Right)	右脚
+0x0004	em004_00	5	Head	头
+0x0004	em004_00	6	Stomach	腹部
+0x0004	em004_00	7	Tail	尾巴
+0x0005	em005_00	0	Torso (Back)	躯干（背）
+0x0005	em005_00	1	Wing (Left)	左翼
+0x0005	em005_00	2	Wing (Right)	右翼
+0x0005	em005_00	3	Foot (Left)	左脚
+0x0005	em005_00	4	Foot (Right)	右脚
+0x0005	em005_00	5	Head	头
+0x0005	em005_00	6	Torso	躯干
+0x0005	em005_00	7	Tail	尾巴
+0x0007	em007_00	0	Torso	躯干
+0x0007	em007_00	1	Wing (Left)	左翼
+0x0007	em007_00	2	Wing (Right)	右翼
+0x0007	em007_00	3	Foot (Left)	左脚
+0x0007	em007_00	4	Foot (Right)	右脚
+0x0007	em007_00	5	Head	头
+0x0007	em007_00	6	Head (Horn)	头（角）
+0x0007	em007_00	7	Tail	尾巴
+0x0008	em008_00	0	Torso	躯干
+0x0008	em008_00	1	Wing (Left)	左翼
+0x0008	em008_00	2	Wing (Right)	右翼
+0x0008	em008_00	3	Foot (Left)	左脚
+0x0008	em008_00	4	Foot (Right)	右脚
+0x0008	em008_00	5	Neck	颈
+0x0008	em008_00	6	Head	头
+0x0008	em008_00	7	Tail	尾巴
+0x0009	em009_00	0	Torso	躯干
+0x0009	em009_00	1	Wing (Left)	左翼
+0x0009	em009_00	2	Wing (Right)	右翼
+0x0009	em009_00	3	Foot (Left)	左脚
+0x0009	em009_00	4	Foot (Right)	右脚
+0x0009	em009_00	5	Neck	颈
+0x0009	em009_00	6	Head	头
+0x0009	em009_00	7	Tail	尾巴
+0x000A	em010_00	0	Head	头
+0x000A	em010_00	1	Neck	颈
+0x000A	em010_00	2	Torso	躯干
+0x000A	em010_00	3	Wing (Left)	左翼
+0x000A	em010_00	4	Wing (Right)	右翼
+0x000A	em010_00	5	Foot (Left)	左脚
+0x000A	em010_00	6	Foot (Right)	右脚
+0x000A	em010_00	7	Tail	尾巴
+0x000B	em011_00	0	Head	头
+0x000B	em011_00	1	Torso	躯干
+0x000B	em011_00	2	Lower Body	后半身
+0x000C	em012_00	0	Head	头
+0x000C	em012_00	1	Torso (Back)	躯干（背）
+0x000C	em012_00	2	Forelegs	前肢
+0x000C	em012_00	3	Hind Legs	后肢
+0x000C	em012_00	4	Tail	尾巴
+0x000C	em012_00	5	Shoulder (Left)	左肩
+0x000C	em012_00	6	Shoulder (Right)	右肩
+0x000C	em012_00	7	Stomach	腹部
+0x000D	em013_00	0	Torso	躯干
+0x000D	em013_00	1	Arms	手臂
+0x000D	em013_00	2	Hind Leg (Left)	左后肢
+0x000D	em013_00	3	Hind Leg (Right)	右后肢
+0x000D	em013_00	4	Neck	颈
+0x000D	em013_00	5	Head	头
+0x000D	em013_00	6	Tail	尾巴
+0x000D	em013_00	7	Wings	翼
+0x000E	em014_00	0	Head	头
+0x000E	em014_00	1	Torso	躯干
+0x000F	em015_00	0	Head	头
+0x000F	em015_00	1	Torso	躯干
+0x0010	em016_00	0	Head	头
+0x0010	em016_00	1	Torso	躯干
+0x0011	em017_00	0	Torso	躯干
+0x0011	em017_00	1	Wing (Left)	左翼
+0x0011	em017_00	2	Wing (Right)	右翼
+0x0011	em017_00	3	Foot (Left)	左脚
+0x0011	em017_00	4	Foot (Right)	右脚
+0x0011	em017_00	5	Neck	颈
+0x0011	em017_00	6	Head	头
+0x0011	em017_00	7	Tail	尾巴
+0x0012	em018_00	0	Torso	躯干
+0x0012	em018_00	1	Wing (Left)	左翼
+0x0012	em018_00	2	Wing (Right)	右翼
+0x0012	em018_00	3	Foot (Left)	左脚
+0x0012	em018_00	4	Foot (Right)	右脚
+0x0012	em018_00	5	Neck	颈
+0x0012	em018_00	6	Head	头
+0x0012	em018_00	7	Tail	尾巴
+0x0013	em019_00	0	Head	头
+0x0013	em019_00	1	Torso	躯干
+0x0013	em019_00	2	Shell	背壳
+0x0013	em019_00	3	Foot (Left)	左脚
+0x0013	em019_00	4	Foot (Right)	右脚
+0x0013	em019_00	5	Scissor (Left)	左钳
+0x0013	em019_00	6	Scissor (Right)	右钳
+0x0013	em019_00	7	Arms	手臂
+0x0014	em020_00	0	Head	头
+0x0014	em020_00	1	Torso	躯干
+0x0014	em020_00	2	Shell	背壳
+0x0014	em020_00	3	Foot (Left)	左脚
+0x0014	em020_00	4	Foot (Right)	右脚
+0x0014	em020_00	5	Claw (Left)	左钳
+0x0014	em020_00	6	Claw (Right)	右钳
+0x0014	em020_00	7	Arms	手臂
+0x0015	em021_00	0	Head	头
+0x0015	em021_00	1	Torso	躯干
+0x0015	em021_00	2	Foreleg (Left)	左前肢
+0x0015	em021_00	3	Foreleg (Right)	右前肢
+0x0015	em021_00	4	Tail	尾巴
+0x0015	em021_00	5	Hind Leg (Left)	左后肢
+0x0015	em021_00	6	Hind Leg (Right)	右后肢
+0x0016	em022_00	0	Head	头
+0x0016	em022_00	1	Foreleg (Right)	右前肢
+0x0016	em022_00	2	Foreleg (Left)	左前肢
+0x0016	em022_00	3	Torso	躯干
+0x0016	em022_00	4	Tail	尾巴
+0x0016	em022_00	5	Hind Leg (Right)	右后肢
+0x0016	em022_00	6	Hind Leg (Left)	左后肢
+0x0017	em023_00	0	Head	头
+0x0017	em023_00	1	Foreleg (Right)	右前肢
+0x0017	em023_00	2	Foreleg (Left)	左前肢
+0x0017	em023_00	3	Torso	躯干
+0x0017	em023_00	4	Tail	尾巴
+0x0017	em023_00	5	Hind Leg (Right)	右后肢
+0x0017	em023_00	6	Hind Leg (Left)	左后肢
+0x0018	em024_00	0	Head	头
+0x0018	em024_00	1	Torso	躯干
+0x0018	em024_00	2	Tail	尾巴
+0x0018	em024_00	3	Legs (Left)	左腿
+0x0018	em024_00	4	Legs (Right)	右腿
+0x0018	em024_00	5	Wings	翼
+0x0019	em025_00	0	Head	头
+0x0019	em025_00	1	Stomach	腹部
+0x0019	em025_00	2	Foreleg (Left)	左前肢
+0x0019	em025_00	3	Foreleg (Right)	右前肢
+0x0019	em025_00	4	Hind Leg (Left)	左后肢
+0x0019	em025_00	5	Hind Leg (Right)	右后肢
+0x0019	em025_00	6	Tail	尾巴
+0x0019	em025_00	7	Back / Wings	背/翼
+0x001B	em027_00	0	Head	头
+0x001B	em027_00	1	Torso	躯干
+0x001B	em027_00	2	Tail	尾巴
+0x001B	em027_00	3	Foot (Left)	左脚
+0x001B	em027_00	4	Foot (Right)	右脚
+0x001B	em027_00	5	Wings	翼
+0x001E	em030_00	0	Torso	躯干
+0x0020	em032_00	0	Head	头
+0x0020	em032_00	1	Stomach	腹部
+0x0020	em032_00	2	Torso (Back)	躯干（背）
+0x0020	em032_00	3	Tail	尾巴
+0x0020	em032_00	4	Foreleg (Left)	左前肢
+0x0020	em032_00	5	Hind Leg (Left)	左后肢
+0x0020	em032_00	6	Foreleg (Right)	右前肢
+0x0020	em032_00	7	Hind Leg (Right)	右后肢
+0x0021	em033_00	0	Head	头
+0x0021	em033_00	1	Stomach	腹部
+0x0021	em033_00	2	Neck / Torso (Back)	颈/躯干（背）
+0x0021	em033_00	3	Tail	尾巴
+0x0021	em033_00	4	Foreleg (Left)	左前肢
+0x0021	em033_00	5	Hind Leg (Left)	左后肢
+0x0021	em033_00	6	Foreleg (Right)	右前肢
+0x0021	em033_00	7	Hind Leg (Right)	右后肢
+0x0022	em034_00	0	Head	头
+0x0022	em034_00	1	Torso	躯干
+0x0024	em036_00	0	Torso	躯干
+0x0024	em036_00	1	Wing (Left)	左翼
+0x0024	em036_00	2	Wing (Right)	右翼
+0x0024	em036_00	3	Foot (Left)	左脚
+0x0024	em036_00	4	Foot (Right)	右脚
+0x0024	em036_00	5	Neck / Stomach	颈/腹部
+0x0024	em036_00	6	Head	头
+0x0024	em036_00	7	Tail	尾巴
+0x0025	em037_00	0	Head	头
+0x0025	em037_00	1	Torso	躯干
+0x0025	em037_00	2	Wing Blade (Left)	左翼刃
+0x0025	em037_00	3	Tail	尾巴
+0x0025	em037_00	4	Forelegs	前肢
+0x0025	em037_00	5	Hind Leg (Left)	左后肢
+0x0025	em037_00	6	Wing Blade (Right)	右翼刃
+0x0025	em037_00	7	Hind Leg (Right)	右后肢
+0x0026	em038_00	0	Head	头
+0x0026	em038_00	1	Neck / Back	颈/背部
+0x0026	em038_00	2	Chest	胸部
+0x0026	em038_00	3	Tail	尾巴
+0x0026	em038_00	4	Foreleg (Left)	左前肢
+0x0026	em038_00	5	Hind Leg (Left)	左后肢
+0x0026	em038_00	6	Foreleg (Right)	右前肢
+0x0026	em038_00	7	Hind Leg (Right)	右后肢
+0x002A	em042_00	0	Head	头
+0x002A	em042_00	1	Neck / Torso	颈/躯干
+0x002A	em042_00	2	Wing (Left)	左翼
+0x002A	em042_00	3	Wing (Right)	右翼
+0x002A	em042_00	4	Forelegs	前肢
+0x002A	em042_00	5	Hind Leg (Left)	左后肢
+0x002A	em042_00	6	Hind Leg (Right)	右后肢
+0x002A	em042_00	7	Tail	尾巴
+0x002B	em043_00	0	Head	头
+0x002B	em043_00	1	Stomach	腹部
+0x002B	em043_00	2	Torso	躯干
+0x002B	em043_00	3	Forelegs	前肢
+0x002B	em043_00	4	Hind Leg (Right)	右后肢
+0x002B	em043_00	5	Hind Leg (Left)	左后肢
+0x002B	em043_00	6	Tail	尾巴
+0x002C	em044_00	0	Head	头
+0x002C	em044_00	1	Torso	躯干
+0x002C	em044_00	2	Arms	手臂
+0x002C	em044_00	3	Foot (Right)	右脚
+0x002C	em044_00	4	Foot (Left)	左脚
+0x002C	em044_00	5	Tail	尾巴
+0x002D	em045_00	0	Head	头
+0x002D	em045_00	1	Neck	颈
+0x002D	em045_00	2	Torso	躯干
+0x002D	em045_00	3	Forelegs	前肢
+0x002D	em045_00	4	Hind Leg (Left)	左后肢
+0x002D	em045_00	5	Hind Leg (Right)	右后肢
+0x002D	em045_00	6	Tail	尾巴
+0x002E	em046_00	0	Head	头
+0x002E	em046_00	1	Chest	胸部
+0x002E	em046_00	2	Torso	躯干
+0x002E	em046_00	3	Back	背部
+0x002E	em046_00	4	Forelegs	前肢
+0x002E	em046_00	5	Hind Legs	后肢
+0x002E	em046_00	6	Tail	尾巴
+0x002F	em047_00	0	Head	头
+0x002F	em047_00	1	Sponge	海绵
+0x002F	em047_00	2	Stomach	腹部
+0x002F	em047_00	3	Legs (Left)	左腿
+0x002F	em047_00	4	Legs (Right)	右腿
+0x002F	em047_00	5	Tail	尾巴
+0x0031	em049_00	0	Head	头
+0x0031	em049_00	1	Chest	胸部
+0x0031	em049_00	2	Foreleg (Right)	右前肢
+0x0031	em049_00	3	Foreleg (Left)	左前肢
+0x0031	em049_00	4	Hind Leg (Right)	右后肢
+0x0031	em049_00	5	Hind Leg (Left)	左后肢
+0x0031	em049_00	6	Torso	躯干
+0x0031	em049_00	7	Tail	尾巴
+0x0032	em050_00	0	Head	头
+0x0032	em050_00	1	Neck	颈
+0x0032	em050_00	2	Torso	躯干
+0x0032	em050_00	3	Wing (Right)	右翼
+0x0032	em050_00	4	Wing (Left)	左翼
+0x0032	em050_00	5	Legs (Right)	右腿
+0x0032	em050_00	6	Legs (Left)	左腿
+0x0032	em050_00	7	Tail	尾巴
+0x0037	em055_00	0	Head	头
+0x0037	em055_00	1	Torso	躯干
+0x0037	em055_00	2	Hump	驼峰
+0x0037	em055_00	3	Forelegs	前肢
+0x0037	em055_00	4	Hind Leg (Left)	左后肢
+0x0037	em055_00	5	Hind Leg (Right)	右后肢
+0x0037	em055_00	6	Tail	尾巴
+0x0037	em055_00	7	Tail (Tip)	尾尖
+0x0038	em056_00	0	Head	头
+0x0038	em056_00	1	Torso / Tail	躯干/尾巴
+0x0038	em056_00	2	Foreleg (Left)	左前肢
+0x0038	em056_00	3	Foreleg (Right)	右前肢
+0x0038	em056_00	4	Hind Leg (Left)	左后肢
+0x0038	em056_00	5	Hind Leg (Right)	右后肢
+0x0038	em056_00	6	Gills	鳃
+0x0038	em056_00	7	Uvula	口腔
+0x0039	em057_00	0	Head	头
+0x0039	em057_00	1	Torso	躯干
+0x0039	em057_00	2	Torso (Back)	躯干（背）
+0x0039	em057_00	3	Foreleg (Left)	左前肢
+0x0039	em057_00	4	Foreleg (Right)	右前肢
+0x0039	em057_00	5	Hind Leg (Left)	左后肢
+0x0039	em057_00	6	Hind Leg (Right)	右后肢
+0x0039	em057_00	7	Tail	尾巴
+0x003A	em058_00	0	Head	头
+0x003A	em058_00	1	Wing (Left)	左翼
+0x003A	em058_00	2	Wing (Right)	右翼
+0x003A	em058_00	3	Foot (Left)	左脚
+0x003A	em058_00	4	Foot (Right)	右脚
+0x003A	em058_00	5	Stomach	腹部
+0x003A	em058_00	6	Tail	尾巴
+0x003A	em058_00	7	Neck / Back	颈/背部
+0x003C	em060_00	0	Head	头
+0x003C	em060_00	1	Torso	躯干
+0x003C	em060_00	2	Forelegs	前肢
+0x003C	em060_00	3	Rear	臀部
+0x003C	em060_00	4	Hind Legs	后肢
+0x003D	em061_00	0	Head	头
+0x003D	em061_00	1	Torso	躯干
+0x003D	em061_00	2	Forelegs	前肢
+0x003D	em061_00	3	Rear	臀部
+0x003D	em061_00	4	Hind Legs	后肢
+0x003E	em062_00	0	Back	背部
+0x003E	em062_00	1	Head / Body	头/躯干
+0x003E	em062_00	2	Forelegs	前肢
+0x003E	em062_00	3	Rear	臀部
+0x003E	em062_00	4	Hind Legs	后肢
+0x003E	em062_00	5	Rolling	滚动部
+0x003F	em063_00	0	Head	头
+0x003F	em063_00	1	Torso	躯干
+0x003F	em063_00	2	Foreleg (Right)	右前肢
+0x003F	em063_00	3	Foreleg (Left)	左前肢
+0x003F	em063_00	4	Hind Leg (Right)	右后肢
+0x003F	em063_00	5	Hind Leg (Left)	左后肢
+0x003F	em063_00	6	Tail	尾巴
+0x0041	em065_00	0	Head	头
+0x0041	em065_00	1	Torso	躯干
+0x0041	em065_00	2	Forelegs	前肢
+0x0041	em065_00	3	Extra Part 3	额外部位 3
+0x0041	em065_00	4	Hind Legs	后肢
+0x0041	em065_00	5	Tail	尾巴
+0x0042	em066_00	0	Head	头
+0x0042	em066_00	1	Torso	躯干
+0x0042	em066_00	2	Foreleg (Left)	左前肢
+0x0042	em066_00	3	Foreleg (Right)	右前肢
+0x0042	em066_00	4	Hind Leg (Left)	左后肢
+0x0042	em066_00	5	Hind Leg (Right)	右后肢
+0x0042	em066_00	6	Tail	尾巴
+0x0042	em066_00	7	Rock	岩石
+0x0043	em067_00	0	Head	头
+0x0043	em067_00	1	Fin (Dorsal)	背鳍
+0x0043	em067_00	2	Foreleg (Left)	左前肢
+0x0043	em067_00	3	Foreleg (Right)	右前肢
+0x0043	em067_00	4	Hind Leg (Left)	左后肢
+0x0043	em067_00	5	Hind Leg (Right)	右后肢
+0x0043	em067_00	6	Tail	尾巴
+0x0043	em067_00	7	Torso	躯干
+0x0044	em068_00	0	Head	头
+0x0044	em068_00	1	Torso	躯干
+0x0044	em068_00	2	Resonating Organs (Back)	共鸣器官（背）
+0x0044	em068_00	3	Resonating Organs (Tail)	共鸣器官（尾）
+0x0044	em068_00	4	Foreleg (Right)	右前肢
+0x0044	em068_00	5	Foreleg (Left)	左前肢
+0x0044	em068_00	6	Hind Leg (Right)	右后肢
+0x0044	em068_00	7	Hind Leg (Left)	左后肢
+0x0045	em069_00	0	Torso	躯干
+0x0045	em069_00	1	Claws	爪
+0x0045	em069_00	2	Foreleg (Left)	左前肢
+0x0045	em069_00	3	Hind Leg (Left)	左后肢
+0x0045	em069_00	4	Foreleg (Right)	右前肢
+0x0045	em069_00	5	Hind Leg (Right)	右后肢
+0x0045	em069_00	6	Head	头
+0x0045	em069_00	7	Tail	尾巴
+0x0046	em070_00	0	Head	头
+0x0046	em070_00	1	Back Spines	背部毒棘
+0x0046	em070_00	2	Torso	躯干
+0x0046	em070_00	3	Stomach	腹部
+0x0046	em070_00	4	Claws	爪
+0x0046	em070_00	5	Legs (Left)	左腿
+0x0046	em070_00	6	Legs (Right)	右腿
+0x0047	em071_00	0	Head	头
+0x0047	em071_00	1	Torso	躯干
+0x0047	em071_00	2	Wings	翼
+0x0047	em071_00	3	Wing Legs	翼脚
+0x0047	em071_00	4	Forelegs	前肢
+0x0047	em071_00	5	Hind Legs	后肢
+0x0047	em071_00	6	Tail	尾巴
+0x0047	em071_00	7	Feeler	触角
+0x0048	em072_00	0	Head	头
+0x0048	em072_00	1	Torso	躯干
+0x0048	em072_00	2	Wings	翼
+0x0048	em072_00	3	Wing Legs	翼脚
+0x0048	em072_00	4	Forelegs	前肢
+0x0048	em072_00	5	Hind Legs	后肢
+0x0048	em072_00	6	Tail	尾巴
+0x004C	em076_00	0	Head	头
+0x004C	em076_00	1	Feet	脚
+0x004C	em076_00	2	Stomach	腹部
+0x004D	em077_00	0	Torso	躯干
+0x004D	em077_00	1	Wing (Left)	左翼
+0x004D	em077_00	2	Wing (Right)	右翼
+0x004D	em077_00	3	Foot (Left)	左脚
+0x004D	em077_00	4	Foot (Right)	右脚
+0x004D	em077_00	5	Neck	颈
+0x004D	em077_00	6	Head	头
+0x004D	em077_00	7	Tail	尾巴
+0x004F	em079_00	0	Head	头
+0x004F	em079_00	1	Torso	躯干
+0x004F	em079_00	2	Wing (Right)	右翼
+0x004F	em079_00	3	Wing (Left)	左翼
+0x004F	em079_00	4	Feet	脚
+0x004F	em079_00	5	Tail	尾巴
+0x0050	em080_00	0	Head	头
+0x0050	em080_00	1	Torso (Back)	躯干（背）
+0x0050	em080_00	2	Torso	躯干
+0x0050	em080_00	3	Forelegs	前肢
+0x0050	em080_00	4	Hind Leg (Right)	右后肢
+0x0050	em080_00	5	Hind Leg (Left)	左后肢
+0x0050	em080_00	6	Tail	尾巴
+0x0051	em081_00	0	Head	头
+0x0051	em081_00	1	Torso	躯干
+0x0051	em081_00	2	Wing (Left)	左翼
+0x0051	em081_00	3	Wing (Right)	右翼
+0x0051	em081_00	4	Foot (Left)	左脚
+0x0051	em081_00	5	Foot (Right)	右脚
+0x0051	em081_00	6	Tail (Base)	尾根
+0x0051	em081_00	7	Tail	尾巴
+0x0052	em082_00	0	Head	头
+0x0052	em082_00	1	Foreleg (Right)	右前肢
+0x0052	em082_00	2	Foreleg (Left)	左前肢
+0x0052	em082_00	3	Hind Leg (Left)	左后肢
+0x0052	em082_00	4	Neck / Torso	颈/躯干
+0x0052	em082_00	5	Tail	尾巴
+0x0052	em082_00	6	Fin (Dorsal)	背鳍
+0x0052	em082_00	7	Hind Leg (Right)	右后肢
+0x0053	em083_00	0	Head	头
+0x0053	em083_00	1	Trunk	鼻
+0x0053	em083_00	2	Foreleg (Left)	左前肢
+0x0053	em083_00	3	Foreleg (Right)	右前肢
+0x0053	em083_00	4	Hind Leg (Left)	左后肢
+0x0053	em083_00	5	Hind Leg (Right)	右后肢
+0x0053	em083_00	6	Tail	尾巴
+0x0053	em083_00	7	Torso	躯干
+0x0054	em084_00	0	Shell (Front)	背壳（前）
+0x0054	em084_00	1	Tentacle	触手
+0x0054	em084_00	2	Right Blowhole	右喷气孔
+0x0054	em084_00	3	Left Blowhole	左喷气孔
+0x0054	em084_00	4	Back (Weakpoint)	背部（弱点）
+0x0054	em084_00	5	Shell	背壳
+0x0054	em084_00	6	Head	头
+0x0054	em084_00	7	Fin / Body	鳍/身体
+0x0055	em085_00	0	Head	头
+0x0055	em085_00	1	Torso	躯干
+0x0055	em085_00	2	Tail	尾巴
+0x0056	em086_00	0	Head	头
+0x0056	em086_00	1	Torso	躯干
+0x0056	em086_00	2	Wing (Left)	左翼
+0x0056	em086_00	3	Wing (Right)	右翼
+0x0056	em086_00	4	Foreleg (Left)	左前肢
+0x0056	em086_00	5	Foreleg (Right)	右前肢
+0x0056	em086_00	6	Tail	尾巴
+0x0056	em086_00	7	Hind Legs	后肢
+0x0057	em087_00	0	Torso	躯干
+0x0057	em087_00	1	Mech Part 1	机甲部件 1
+0x0057	em087_00	2	Chest Cocoon	胸茧
+0x0057	em087_00	3	Foreleg (Left)	左前肢
+0x0057	em087_00	4	Foreleg (Right)	右前肢
+0x0057	em087_00	5	Head	头
+0x0057	em087_00	6	Tail	尾巴
+0x0057	em087_00	7	Leg Joints	腿部关节
+0x0057	em087_00	8	Cocoon (Right)	右茧
+0x0057	em087_00	9	Cocoon (Left)	左茧
+0x0057	em087_00	10	Cocoon (Back Right)	右后茧
+0x0057	em087_00	11	Cocoon (Back Left)	左后茧
+0x0057	em087_00	12	Cocoon (Center)	中茧
+0x0057	em087_00	13	Core (Back)	核心（后）
+0x0057	em087_00	14	Core (Front)	核心（前）
+0x0057	em087_00	15	Throne	王座
+0x0058	em088_00	0	Head	头
+0x0058	em088_00	1	Tail	尾巴
+0x0058	em088_00	2	Back	背部
+0x0058	em088_00	3	Claws	爪
+0x0058	em088_00	4	Legs (Right)	右腿
+0x0058	em088_00	5	Legs (Left)	左腿
+0x0058	em088_00	6	Torso	躯干
+0x0058	em088_00	7	Extra Part 7	额外部位 7
+0x0058	em088_00	8	Extra Part 8	额外部位 8
+0x0058	em088_00	9	Extra Part 9	额外部位 9
+0x0058	em088_00	10	Extra Part 10	额外部位 10
+0x0058	em088_00	11	Extra Part 11	额外部位 11
+0x0058	em088_00	12	Extra Part 12	额外部位 12
+0x0058	em088_00	13	Extra Part 13	额外部位 13
+0x0058	em088_00	14	Extra Part 14	额外部位 14
+0x0058	em088_00	15	Carried Object	拖拽物
+0x010D	em013_01	0	Torso	躯干
+0x010D	em013_01	1	Arms	手臂
+0x010D	em013_01	2	Hind Leg (Left)	左后肢
+0x010D	em013_01	3	Hind Leg (Right)	右后肢
+0x010D	em013_01	4	Neck	颈
+0x010D	em013_01	5	Head	头
+0x010D	em013_01	6	Tail	尾巴
+0x010D	em013_01	7	Wings	翼
+0x0201	em001_02	0	Torso	躯干
+0x0201	em001_02	1	Wing (Left)	左翼
+0x0201	em001_02	2	Wing (Right)	右翼
+0x0201	em001_02	3	Foot (Left)	左脚
+0x0201	em001_02	4	Foot (Right)	右脚
+0x0201	em001_02	5	Neck	颈
+0x0201	em001_02	6	Head	头
+0x0201	em001_02	7	Tail	尾巴
+0x0202	em002_02	0	Torso	躯干
+0x0202	em002_02	1	Wing (Left)	左翼
+0x0202	em002_02	2	Wing (Right)	右翼
+0x0202	em002_02	3	Foot (Left)	左脚
+0x0202	em002_02	4	Foot (Right)	右脚
+0x0202	em002_02	5	Neck	颈
+0x0202	em002_02	6	Head	头
+0x0202	em002_02	7	Tail	尾巴
+0x020D	em013_02	0	Torso	躯干
+0x020D	em013_02	1	Arms	手臂
+0x020D	em013_02	2	Hind Leg (Left)	左后肢
+0x020D	em013_02	3	Hind Leg (Right)	右后肢
+0x020D	em013_02	4	Neck	颈
+0x020D	em013_02	5	Head	头
+0x020D	em013_02	6	Tail	尾巴
+0x020D	em013_02	7	Wings	翼
+0x0401	em001_04	0	Torso	躯干
+0x0401	em001_04	1	Wing (Left)	左翼
+0x0401	em001_04	2	Wing (Right)	右翼
+0x0401	em001_04	3	Foot (Left)	左脚
+0x0401	em001_04	4	Foot (Right)	右脚
+0x0401	em001_04	5	Neck	颈
+0x0401	em001_04	6	Head	头
+0x0401	em001_04	7	Tail	尾巴
+0x0402	em002_04	0	Torso	躯干
+0x0402	em002_04	1	Wing (Left)	左翼
+0x0402	em002_04	2	Wing (Right)	右翼
+0x0402	em002_04	3	Foot (Left)	左脚
+0x0402	em002_04	4	Foot (Right)	右脚
+0x0402	em002_04	5	Neck	颈
+0x0402	em002_04	6	Head	头
+0x0402	em002_04	7	Tail	尾巴
+0x0407	em007_04	0	Torso	躯干
+0x0407	em007_04	1	Wing (Left)	左翼
+0x0407	em007_04	2	Wing (Right)	右翼
+0x0407	em007_04	3	Foot (Left)	左脚
+0x0407	em007_04	4	Foot (Right)	右脚
+0x0407	em007_04	5	Head	头
+0x0407	em007_04	6	Head (Horn)	头（角）
+0x0407	em007_04	7	Tail	尾巴
+0x0412	em018_04	0	Torso	躯干
+0x0412	em018_04	1	Wing (Left)	左翼
+0x0412	em018_04	2	Wing (Right)	右翼
+0x0412	em018_04	3	Foot (Left)	左脚
+0x0412	em018_04	4	Foot (Right)	右脚
+0x0412	em018_04	5	Neck	颈
+0x0412	em018_04	6	Head	头
+0x0412	em018_04	7	Tail	尾巴
+0x0413	em019_04	0	Head	头
+0x0413	em019_04	1	Torso	躯干
+0x0413	em019_04	2	Shell	背壳
+0x0413	em019_04	3	Foot (Left)	左脚
+0x0413	em019_04	4	Foot (Right)	右脚
+0x0413	em019_04	5	Scissor (Left)	左钳
+0x0413	em019_04	6	Scissor (Right)	右钳
+0x0413	em019_04	7	Arms	手臂
+0x0414	em020_04	0	Head	头
+0x0414	em020_04	1	Torso	躯干
+0x0414	em020_04	2	Shell	背壳
+0x0414	em020_04	3	Foot (Left)	左脚
+0x0414	em020_04	4	Foot (Right)	右脚
+0x0414	em020_04	5	Claw (Left)	左钳
+0x0414	em020_04	6	Claw (Right)	右钳
+0x0414	em020_04	7	Arms	手臂
+0x0420	em032_04	0	Head	头
+0x0420	em032_04	1	Stomach	腹部
+0x0420	em032_04	2	Torso (Back)	躯干（背）
+0x0420	em032_04	3	Tail	尾巴
+0x0420	em032_04	4	Foreleg (Left)	左前肢
+0x0420	em032_04	5	Hind Leg (Left)	左后肢
+0x0420	em032_04	6	Foreleg (Right)	右前肢
+0x0420	em032_04	7	Hind Leg (Right)	右后肢
+0x0425	em037_04	0	Head	头
+0x0425	em037_04	1	Torso	躯干
+0x0425	em037_04	2	Wing Blade (Left)	左翼刃
+0x0425	em037_04	3	Tail	尾巴
+0x0425	em037_04	4	Forelegs	前肢
+0x0425	em037_04	5	Hind Leg (Left)	左后肢
+0x0425	em037_04	6	Wing Blade (Right)	右翼刃
+0x0425	em037_04	7	Hind Leg (Right)	右后肢
+0x042D	em045_04	0	Head	头
+0x042D	em045_04	1	Neck	颈
+0x042D	em045_04	2	Torso	躯干
+0x042D	em045_04	3	Forelegs	前肢
+0x042D	em045_04	4	Hind Leg (Left)	左后肢
+0x042D	em045_04	5	Hind Leg (Right)	右后肢
+0x042D	em045_04	6	Tail	尾巴
+0x0439	em057_04	0	Head	头
+0x0439	em057_04	1	Torso	躯干
+0x0439	em057_04	2	Torso (Back)	躯干（背）
+0x0439	em057_04	3	Foreleg (Left)	左前肢
+0x0439	em057_04	4	Foreleg (Right)	右前肢
+0x0439	em057_04	5	Hind Leg (Left)	左后肢
+0x0439	em057_04	6	Hind Leg (Right)	右后肢
+0x0439	em057_04	7	Tail	尾巴
+0x043C	em060_04	0	Head	头
+0x043C	em060_04	1	Torso	躯干
+0x043C	em060_04	2	Forelegs	前肢
+0x043C	em060_04	3	Rear	臀部
+0x043C	em060_04	4	Hind Legs	后肢
+0x043D	em061_04	0	Head	头
+0x043D	em061_04	1	Torso	躯干
+0x043D	em061_04	2	Forelegs	前肢
+0x043D	em061_04	3	Rear	臀部
+0x043D	em061_04	4	Hind Legs	后肢
+0x0442	em066_04	0	Head	头
+0x0442	em066_04	1	Torso	躯干
+0x0442	em066_04	2	Foreleg (Left)	左前肢
+0x0442	em066_04	3	Foreleg (Right)	右前肢
+0x0442	em066_04	4	Hind Leg (Left)	左后肢
+0x0442	em066_04	5	Hind Leg (Right)	右后肢
+0x0442	em066_04	6	Tail	尾巴
+0x0442	em066_04	7	Rock	岩石
+0x044F	em079_04	0	Head	头
+0x044F	em079_04	1	Torso	躯干
+0x044F	em079_04	2	Wing (Right)	右翼
+0x044F	em079_04	3	Wing (Left)	左翼
+0x044F	em079_04	4	Feet	脚
+0x044F	em079_04	5	Tail	尾巴
+0x0450	em080_04	0	Head	头
+0x0450	em080_04	1	Torso (Back)	躯干（背）
+0x0450	em080_04	2	Torso	躯干
+0x0450	em080_04	3	Forelegs	前肢
+0x0450	em080_04	4	Hind Leg (Right)	右后肢
+0x0450	em080_04	5	Hind Leg (Left)	左后肢
+0x0450	em080_04	6	Tail	尾巴
+0x0451	em081_04	0	Head	头
+0x0451	em081_04	1	Torso	躯干
+0x0451	em081_04	2	Wing (Left)	左翼
+0x0451	em081_04	3	Wing (Right)	右翼
+0x0451	em081_04	4	Foot (Left)	左脚
+0x0451	em081_04	5	Foot (Right)	右脚
+0x0451	em081_04	6	Tail (Base)	尾根
+0x0451	em081_04	7	Tail	尾巴
+0x0452	em082_04	0	Head	头
+0x0452	em082_04	1	Foreleg (Right)	右前肢
+0x0452	em082_04	2	Foreleg (Left)	左前肢
+0x0452	em082_04	3	Hind Leg (Left)	左后肢
+0x0452	em082_04	4	Neck / Torso	颈/躯干
+0x0452	em082_04	5	Tail	尾巴
+0x0452	em082_04	6	Fin (Dorsal)	背鳍
+0x0452	em082_04	7	Hind Leg (Right)	右后肢
+0x0453	em083_04	0	Head	头
+0x0453	em083_04	1	Trunk	鼻
+0x0453	em083_04	2	Foreleg (Left)	左前肢
+0x0453	em083_04	3	Foreleg (Right)	右前肢
+0x0453	em083_04	4	Hind Leg (Left)	左后肢
+0x0453	em083_04	5	Hind Leg (Right)	右后肢
+0x0453	em083_04	6	Tail	尾巴
+0x0453	em083_04	7	Torso	躯干
+0x0517	em023_05	0	Head	头
+0x0517	em023_05	1	Foreleg (Right)	右前肢
+0x0517	em023_05	2	Foreleg (Left)	左前肢
+0x0517	em023_05	3	Torso	躯干
+0x0517	em023_05	4	Tail	尾巴
+0x0517	em023_05	5	Hind Leg (Right)	右后肢
+0x0517	em023_05	6	Hind Leg (Left)	左后肢
+0x052B	em043_05	0	Head	头
+0x052B	em043_05	1	Stomach	腹部
+0x052B	em043_05	2	Torso	躯干
+0x052B	em043_05	3	Forelegs	前肢
+0x052B	em043_05	4	Hind Leg (Right)	右后肢
+0x052B	em043_05	5	Hind Leg (Left)	左后肢
+0x052B	em043_05	6	Tail	尾巴
+0x053F	em063_05	0	Head	头
+0x053F	em063_05	1	Torso	躯干
+0x053F	em063_05	2	Foreleg (Right)	右前肢
+0x053F	em063_05	3	Foreleg (Left)	左前肢
+0x053F	em063_05	4	Hind Leg (Right)	右后肢
+0x053F	em063_05	5	Hind Leg (Left)	左后肢
+0x053F	em063_05	6	Tail	尾巴
+0x0547	em071_05	0	Head	头
+0x0547	em071_05	1	Torso	躯干
+0x0547	em071_05	2	Wings	翼
+0x0547	em071_05	3	Wing Leg (Left)	左翼脚
+0x0547	em071_05	4	Forelegs	前肢
+0x0547	em071_05	5	Hind Legs	后肢
+0x0547	em071_05	6	Tail	尾巴
+0x0547	em071_05	7	Wing Leg (Right)	右翼脚

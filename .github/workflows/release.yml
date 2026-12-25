@@ -1,0 +1,171 @@
+name: Build and Release Mods
+
+on:
+  push:
+    branches:
+      - main
+  pull_request:
+    branches:
+      - main
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: "Release tag to create or update (default: latest)"
+        required: false
+        default: "latest"
+        type: string
+      title:
+        description: "Optional Release title (leave blank for default)"
+        required: false
+        default: ""
+        type: string
+
+permissions:
+  contents: write
+
+concurrency:
+  group: build-and-release-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+jobs:
+  build-and-release:
+    name: Build, Verify & Release All Mods
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Rust toolchain (rust-toolchain.toml)
+        id: rust
+        shell: bash
+        run: |
+          set -euo pipefail
+          CHANNEL="$(python3 -c 'import tomllib, pathlib; print(tomllib.loads(pathlib.Path("rust-toolchain.toml").read_text(encoding="utf-8"))["toolchain"]["channel"])')"
+          rustup toolchain install "${CHANNEL}" --profile minimal --component rust-src
+          rustup show active-toolchain
+          rustc -Vv
+          cargo -V
+          RUSTC_HASH="$(rustc -Vv | sha256sum | cut -d' ' -f1)"
+          echo "rustc_hash=${RUSTC_HASH}" >> "$GITHUB_OUTPUT"
+          SYSROOT="$(rustc --print sysroot)"
+          HOST="$(rustc -vV | awk '/^host:/ {print $2}')"
+          ls -la "${SYSROOT}/lib/rustlib/${HOST}/bin/rust-lld"
+
+      - name: Ensure 7-Zip is installed
+        shell: bash
+        run: |
+          set -euo pipefail
+          if ! command -v 7z >/dev/null 2>&1; then
+            sudo apt-get update
+            sudo apt-get install -y --no-install-recommends p7zip-full
+          fi
+          7z i | head -n 5 || true
+
+      - name: Cache Cargo registry
+        uses: actions/cache@v4
+        with:
+          path: |
+            ~/.cargo/registry/index/
+            ~/.cargo/registry/cache/
+            ~/.cargo/git/db/
+          key: ${{ runner.os }}-cargo-reg-${{ hashFiles('mods/*/plugin/Cargo.lock') }}
+          restore-keys: |
+            ${{ runner.os }}-cargo-reg-
+
+      - name: Cache shared Cargo target directory
+        uses: actions/cache@v4
+        with:
+          path: target/
+          key: ${{ runner.os }}-forge-target-${{ steps.rust.outputs.rustc_hash }}-${{ hashFiles('rust-toolchain.toml', '.cargo/config.toml', 'common/forge/**', 'mods/*/plugin/Cargo.lock') }}
+          restore-keys: |
+            ${{ runner.os }}-forge-target-${{ steps.rust.outputs.rustc_hash }}-
+
+      - name: Build, verify, and package all mods
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 scripts/build_all.py \
+            --out-dir dist/release \
+            --bundle-name MHGURecomp-Mods-All.7z \
+            --notes-file dist/release-notes.md
+          ls -lh dist/release/
+          cat dist/release/SHA256SUMS.txt
+          cat dist/release-notes.md >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Verify SHA256SUMS
+        working-directory: dist/release
+        shell: bash
+        run: |
+          set -euo pipefail
+          sha256sum -c SHA256SUMS.txt
+
+      - name: Upload workflow artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: mhgurecomp-mods-${{ github.sha }}
+          path: dist/release/
+          if-no-files-found: error
+          retention-days: 14
+
+      - name: Publish rolling GitHub Release
+        if: github.event_name == 'workflow_dispatch' || (github.event_name == 'push' && github.ref == 'refs/heads/main')
+        shell: bash
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          RELEASE_TAG: ${{ inputs.tag || 'latest' }}
+          RELEASE_TITLE: ${{ inputs.title || '' }}
+        run: |
+          set -euo pipefail
+
+          TAG="${RELEASE_TAG:-latest}"
+          if [ -n "${RELEASE_TITLE}" ]; then
+            TITLE="${RELEASE_TITLE}"
+          elif [ "${TAG}" = "latest" ]; then
+            TITLE="MHGURecomp Mods (Latest)"
+          else
+            TITLE="MHGURecomp Mods (${TAG})"
+          fi
+
+          # Move/create the git tag at the exact commit built by this run
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git tag -f "${TAG}" "${GITHUB_SHA}"
+          git push -f origin "refs/tags/${TAG}"
+
+          shopt -s nullglob
+          ASSETS=(dist/release/*.7z dist/release/SHA256SUMS.txt)
+          if [ "${#ASSETS[@]}" -eq 0 ]; then
+            echo "No release assets found in dist/release/" >&2
+            exit 1
+          fi
+
+          if gh release view "${TAG}" >/dev/null 2>&1; then
+            echo "Updating existing release: ${TAG}"
+            gh release upload "${TAG}" "${ASSETS[@]}" --clobber
+
+            KEEP_FILE="$(mktemp)"
+            trap 'rm -f "${KEEP_FILE}"' EXIT
+            for asset in "${ASSETS[@]}"; do
+              basename "${asset}"
+            done > "${KEEP_FILE}"
+
+            while IFS= read -r name; do
+              [ -z "${name}" ] && continue
+              if ! grep -Fxq -- "${name}" "${KEEP_FILE}"; then
+                echo "Deleting stale release asset: ${name}"
+                gh release delete-asset "${TAG}" "${name}" --yes
+              fi
+            done < <(gh release view "${TAG}" --json assets --jq '.assets[].name')
+
+            gh release edit "${TAG}" \
+              --title "${TITLE}" \
+              --notes-file dist/release-notes.md \
+              --latest
+          else
+            echo "Creating new release: ${TAG}"
+            gh release create "${TAG}" "${ASSETS[@]}" \
+              --title "${TITLE}" \
+              --notes-file dist/release-notes.md \
+              --latest
+          fi

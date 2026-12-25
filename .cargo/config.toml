@@ -1,0 +1,23 @@
+# MHGU Forge 插件公共构建配置。
+#
+# cargo 从当前目录逐级向上查找 .cargo/config.toml, 因此所有 mods/*/plugin 构建时
+# 都会复用这里的设置与仓库根共享 target/ 目录(不再在每个插件下各建一份 plugin/target/)。
+# 目标描述、链接脚本和 build.rs 在 common/forge/ 下, ELF -> NRO 打包在 common/mhgu/forge_build.py,
+# 说明见 common/README.md 与 AGENTS.md。
+
+[build]
+# 配置文件里的相对路径以本文件所在 .cargo 目录的上一级(仓库根)为基准。
+target = "common/forge/armv7a-none-eabi.json"
+target-dir = "target"
+
+[unstable]
+build-std = ["core", "alloc"]
+build-std-features = ["compiler-builtins-mem"]
+json-target-spec = true
+
+# 用 Rust 自带的 rust-lld 链接, 无需安装 devkitARM / arm-none-eabi-gcc。
+# 只生成 SysV hash(与原版 gcc 链接的产物一致)。
+# 若要改用 devkitARM 的 arm-none-eabi-gcc(cargo-mhgu-forge 的默认方式), 删除下面整段并设置 DEVKITARM。
+[target.armv7a-none-eabi]
+linker = "rust-lld"
+rustflags = ["-C", "linker-flavor=ld.lld", "-C", "link-arg=--hash-style=sysv"]

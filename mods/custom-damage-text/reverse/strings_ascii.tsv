@@ -1,0 +1,248 @@
+offset	text
+0x0000140F	?333?333
+0x00001696	G?fff
+0x00008000	src/moves.rs
+0x0000800D	src/lib.rs
+0x00008018	src/state.rs
+0x00008025	.[ff14dmg] language: SDK module loaded at main+
+0x00008056	src/lang.rs
+0x00008062	$[ff14dmg] language: GOT slot = main+
+0x00008089	, not resolved
+0x00008098	src/probe.rs
+0x000080A6	[ff14dmg] src dmg=
+0x000080BA	 no resource path found
+0x000080DB	src/render.rs
+0x000080E9	app:/nativeNX/ff14dmg/ff14dmg-num.ttf
+0x0000810F	app:/nativeNX/ff14dmg/ff14dmg-name.ttf
+0x00008136	 [ff14dmg] imgui init, fonts num=
+0x00008159	 name=
+0x00008162	[ff14dmg] camera captured: 
+0x0000817F	 viewport 
+0x0000818E	FF14 Damage Text
+0x0000819F	Enabled##ff14dmg
+0x000081B0	Size##ff14dmg
+0x000081BE	Duration (s)##ff14dmg
+0x000081D4	Rise (px)##ff14dmg
+0x000081E7	Diagnostic log##ff14dmg
+0x000081FF	Move names: system language##ff14dmg
+0x00008224	Move names: English##ff14dmg
+0x00008241	Move names: Chinese##ff14dmg
+0x0000825E	Show test number##ff14dmg
+0x00008279	[ff14dmg] stats cam_calls=
+0x00008295	 cam_now=
+0x000082A0	 other_vt=main+
+0x000082B1	 other_vp=
+0x000082C0	 proj_ok=
+0x000082CB	 proj_fail=
+0x000082D8	&Mismatching singleton count. Expected 
+0x00008301	 got 
+0x00008308	/home/deck/AI-Workspace/runtimes/rust/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/mhgu-forge-1.4.1/src/singleton.rs
+0x00008384	/home/deck/AI-Workspace/runtimes/rust/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/mhgu-forge-1.4.1/src/os/thread.rs
+0x00008400	/home/deck/AI-Workspace/runtimes/rust/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/mhgu-forge-1.4.1/src/socket/tcp_stream.rs
+0x00008484	/home/deck/AI-Workspace/runtimes/rust/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/mhgu-forge-1.4.1/src/log/util.rs
+0x000084FF	/home/deck/AI-Workspace/runtimes/rust/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/log-0.4.34/src/__private_api.rs
+0x00008579	/home/deck/AI-Workspace/runtimes/rust/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/mhgu-forge-1.4.1/src/fs.rs
+0x000085EE	/home/deck/AI-Workspace/runtimes/rust/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/mhgu-forge-1.4.1/src/mt/dti.rs
+0x00008667	/home/deck/AI-Workspace/runtimes/rust/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/mhgu-forge-1.4.1/src/mt/property.rs
+0x000086E5	/home/deck/AI-Workspace/runtimes/rust/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/mhgu-forge-1.4.1/src/socket/tcp_server.rs
+0x00008773	/home/deck/AI-Workspace/runtimes/rust/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/mhgu-forge-1.4.1/src/imgui/context.rs
+0x000087F7	Could not find Dti: 
+0x0000880D	"""Could not create instance of type "
+0x00008832	/home/deck/AI-Workspace/runtimes/rust/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/mhgu-forge-1.4.1/src/os/mutex.rs
+0x000088AE	PANIC at '
+0x000088C7	/home/deck/AI-Workspace/runtimes/rust/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/mhgu-forge-rt-1.4.1/src/fmt.rs
+0x00008940	/home/deck/AI-Workspace/runtimes/rust/rustup/toolchains/nightly-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/core/src/unicode/unicode_data.rs
+0x000089D7	/home/deck/AI-Workspace/runtimes/rust/rustup/toolchains/nightly-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/core/src/str/mod.rs
+0x00008A62	start byte index 
+0x00008A74	& is not a char boundary; it is inside 
+0x00008A9D	 (bytes 
+0x00008AA7	 of string)
+0x00008AB4	end byte index 
+0x00008AC4	& is not a char boundary; it is inside 
+0x00008AED	 (bytes 
+0x00008AF7	 of string)
+0x00008B04	end byte index 
+0x00008B14	' is out of bounds for string of length 
+0x00008B3F	byte range starts at 
+0x00008B56	 but ends at 
+0x00008B66	start byte index 
+0x00008B78	' is out of bounds for string of length 
+0x00008BA3	range end index 
+0x00008BB4	""" out of range for slice of length "
+0x00008BDA	slice index starts at 
+0x00008BF2	 but ends at 
+0x00008C02	range start index 
+0x00008C15	""" out of range for slice of length "
+0x00008C3A	/home/deck/AI-Workspace/runtimes/rust/rustup/toolchains/nightly-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/core/src/str/lossy.rs
+0x00008CC6	/home/deck/AI-Workspace/runtimes/rust/rustup/toolchains/nightly-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/core/src/wtf8.rs
+0x00008D4E	byte index 
+0x00008D5B	 is not a code point boundary
+0x00008D7F	/home/deck/AI-Workspace/runtimes/rust/rustup/toolchains/nightly-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/core/src/slice/sort/shared/smallsort.rs
+0x00008E2E	invalid utf-8 sequence of 
+0x00008E4A	 bytes from index 
+0x00008E5E	*incomplete utf-8 byte sequence from index 
+0x00008E8B	Ffrom_ascii_bytes_radix: radix must lie in the range `[2, 36]` - found 
+0x00008ED4	/home/deck/AI-Workspace/runtimes/rust/rustup/toolchains/nightly-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/core/src/panicking.rs
+0x00008F60	 index out of bounds: the len is 
+0x00008F83	 but the index is 
+0x00008F98	assertion `left 
+0x00008FAA	 right` failed
+0x00008FB9	  left: 
+0x00008FC4	 right: 
+0x00008FCF	assertion `left 
+0x00008FE1	 right` failed: 
+0x00008FF4	  left: 
+0x00008FFF	 right: 
+0x00009009	/[ff14dmg] loaded, hooks installed at text base 
+0x00009041	ff14_damage_text0123456789abcdefconsole languagecamera: fallbackFinishing ThrustSpirit ReckoningSpirit Blade IIICharged Slash IIValor Charge IIIBackstep Counter0123456789ABCDEF
+0x000090F2	[ff14dmg] dmg=
+0x00009102	 local=
+0x0000910B	 kind=
+0x00009113	 atk=
+0x00009120	 part=
+0x00009128	 val=
+0x0000912F	 mode=
+0x00009149	[ff14dmg]   +
+0x00009162	game desired languageff14_damage_text::lang[ff14dmg] language: console language call failed
+0x000091C4	2[ff14dmg] language: SDK base check failed (slot - 
+0x000091FD	 = main+
+0x00009209	Move names: English (forced)Move names: Chinese (forced)Move names: language unreadable, using EnglishMove names: Chinese (console language)Move names: Chinese (game language)Move names: English (console language)?
+0x000092E0	[ff14dmg] language: 
+0x0000933C	'[ff14dmg] memory query self-test: heap 
+0x0000936C	 readable=
+0x00009378	ff14_damage_text::probe
+0x00009390	[ff14dmg] src dmg=
+0x000093A4	 atk+
+0x000093B5	 path=
+0x000093BE	[ff14dmg] src dmg=
+0x000093D2	 atk+
+0x000093E7	 path=
+0x00009401	ff14_damage_text::render
+0x0000942B	mainnoneaddrtrue(..)    fallbackBug Blowprojection: row-vectorprojection: column-vectorprojection: not yet determinedcamera: nonecamera: main![ff14dmg] projection: row-vector[ff14dmg] projection: column-vector
+0x0000950E	Reverse Sweep
+0x0000952D	Valor Charge Dash
+0x0000954A	Trance Slash
+0x00009568	Void Piercer
+0x00009580	Moonbreaker
+0x0000959A	Valor Sheathe Charge
+0x000095BD	Brimstone Slash
+0x000095D8	Energy Blade
+0x00009602	Aerial Slam
+0x00009616	Round Force
+0x00009630	Sakura Slash
+0x0000964E	Element Discharge
+0x0000966E	Demon Six-Way Slash
+0x00009699	Amped Element Discharge
+0x000096B9	Tornado Slash
+0x000096D5	Wild Sweep
+0x000096F1	Jumping Charge
+0x00009711	Lion's Maw
+0x00009730	Unhinged Spirit
+0x00009751	Element Discharge III
+0x00009775	Spirit Rushing Slash
+0x00009795	Chaos Oil
+0x000097A4	Demon Dance
+0x000097B8	Spiral Slice
+0x000097D3	Charged Double Slash
+0x000097FF	Valor Double Discharge
+0x00009821	Sword Dance
+0x0000983E	Aerial Spinning Slash
+0x00009862	Strong Charge
+0x0000987E	Charged Overhead Smash
+0x0000989D	Charged Slash
+0x000098B6	Hurricane Dance
+0x000098D7	Jumping Element Discharge
+0x000098F9	Golf Swing
+0x0000991E	Super Amped Element Discharge
+0x0000994D	Valor Charge II
+0x00009968	Counter Swipes
+0x0000998B	Valor Draw Charge
+0x000099BA	Adept Upswing Charge
+0x000099D7	Valor CounterSpirit Roundslash
+0x00009A07	Element Discharge II
+0x00009A2A	Strong Charged Slash II
+0x00009A4D	Counter-thrust
+0x00009A64	Ground Slash
+0x00009A82	Demon Flurry Rush
+0x00009AAE	Charged Slash I
+0x00009ACF	Element Discharge I
+0x00009AF4	Discharge Finisher
+0x00009B12	Spinning Bludgeon
+0x00009B3B	Typhoon Trigger
+0x00009B56	Corkscrew Jab
+0x00009B81	Aerial Amped Discharge
+0x00009BB5	Valor Encore
+0x00009BCD	Shield Assault
+0x00009BE7	Spinning Meteor
+0x00009C02	Spirit Blade II
+0x00009C23	Valor Sheathe Rush
+0x00009C44	Invigoration Recital
+0x00009C61	Ripper Shield
+0x00009C7D	Triple Swings
+0x00009C99	Valor Sheathe Slash
+0x00009CBB	Jumping Charged Slash
+0x00009CE1	Valor Spirit Blade II
+0x00009CFF	Shoryugeki
+0x00009D15	Valor Recital
+0x00009D2E	Strong Wide Slash
+0x00009D51	Strong Charged Upswing
+0x00009D78	Valor Spirit Blade I
+0x00009D9B	Strong Charged Slash III
+0x00009DDA	Aerial Spirit Blade
+0x00009DF9	Tempest Axe
+0x00009E10	Spirit Blade I
+0x00009E2D	Valor Sheathe Roundslash
+0x00009E54	Jumping Spirit Blade
+0x00009E79	Valor Morph Swing
+0x00009E93	Sonic Smash
+0x00009EAA	Blast Dash
+0x00009EC0	Charged Slash III
+0x00009EDD	Blood Wind
+0x00009EF3	Adept Slash
+0x00009F0D	Charged Upswing
+0x00009F2E	Valor Charge I
+0x00009F48	Critical Juncture
+0x00009F68	Strong Charged Slash I
+0x00009F90	Jumping Slashes
+0x00009FAE	Charged Side Swing
+0x00009FCC	Valor Double Roundslash
+0x00009FFE	Valor Demon Dance
+0x0000A021	Aerial Double Down
+0x0000A03F	Energy Charge
+0x0000A070	Aerial Triple ThrustSetLoggerError()Failed to initialize logger
+0x0000A0E1	false000102030405060708091011121314151617181920212223242526272829303132333435363738394041424344454647484950515253545556575859606162636465666768697071727374757677787980818283848586878889909192939495969798990x
+0x0000A641	_ITM_deregisterTMCloneTable
+0x0000A65D	_ITM_registerTMCloneTable
+0x0000A677	__deregister_frame_info
+0x0000A68F	__register_frame_info
+0x0000A6A5	forge_onImGuiFreeRender
+0x0000A6BD	forge_onImGuiInit
+0x0000A6CF	forge_onImGuiRender
+0x0000A6E3	forge_onInit
+0x0000A6F0	forge_onLoad
+0x0000A707	forge_hook_getContext
+0x0000A71D	ImFont_CalcTextSizeA
+0x0000A732	igSetCurrentContext
+0x0000A746	igSetAllocatorFunctions
+0x0000A75E	ImFontAtlas_AddFontFromFileTTF
+0x0000A77D	forge_hook_create
+0x0000A78F	forge_mem_getMainTextAddr
+0x0000A7A9	igGetIO_Nil
+0x0000A7B5	igGetFont
+0x0000A7BF	forge_mem_getMainHeapAddr
+0x0000A7D9	igGetBackgroundDrawList_Nil
+0x0000A7F5	ImDrawList_AddText_FontPtr
+0x0000A810	igTreePop
+0x0000A81A	igTreeNode_Str
+0x0000A829	igSliderFloat
+0x0000A837	igTextUnformatted
+0x0000A849	igRadioButton_IntPtr
+0x0000A85E	igButton
+0x0000A867	igCheckbox
+0x0000A872	forge_log_getLevel
+0x0000A885	forge_log
+0x0000D904	'Z2AK
+0x0000DA9C	LotOJ
+0x0000DB59	/FCUG
+0x0000DCF3	y&0{c
+0x0000DD9A	('#O~h

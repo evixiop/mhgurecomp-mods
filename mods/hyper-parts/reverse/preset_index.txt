@@ -1,0 +1,1738 @@
+MHGU 1.4.0 狞猛初始部位：原条目 → 独立 yuzu 模组
+
+每次只启用一个配置模组。下面重复出现的模组路径是原文件的重复条目。
+
+雄火龙：头＋脚 B；雷狼龙：前肢（手）B＋尾；电龙：头＋翼 B
+  金手指标题：雄火龙头/脚B;雷狼龙手B/尾;电龙头/翼B
+  原文件：3ds_cheats/hyper_parts/hyper_parts.txt
+  模组：yuzu_mods/000-三怪示例-雄火龙头＋脚B-雷狼龙手B＋尾-电龙头＋翼B
+
+恢复原生部位
+  金手指标题：MHGU 1.4.0 恢复原生狞猛部位
+  原文件：3ds_cheats/hyper_parts/hyper_parts.txt
+  模组：yuzu_mods/restore-native-恢复原生部位
+
+雄火龙：头＋脚 B；雷狼龙：前肢（手）B＋尾；电龙：头＋翼 B
+  金手指标题：雄火龙头/脚B;雷狼龙手B/尾;电龙头/翼B
+  原文件：3ds_cheats/0004000000197100.txt
+  模组：yuzu_mods/000-三怪示例-雄火龙头＋脚B-雷狼龙手B＋尾-电龙头＋翼B
+
+恢复原生部位
+  金手指标题：MHGU 1.4.0 恢复原生狞猛部位
+  原文件：3ds_cheats/0004000000197100.txt
+  模组：yuzu_mods/restore-native-恢复原生部位
+
+电龙：头＋翼 A
+  金手指标题：MHGU 1.4.0 电龙 头＋翼A ID1+4
+  原文件：3ds_cheats/hyper_parts/astalos_head_wing.txt
+  模组：yuzu_mods/001-电龙-头＋翼A-em081_00-ID-1-4
+
+电龙：头＋翼 B
+  金手指标题：MHGU 1.4.0 电龙 头＋翼B ID1+3
+  原文件：3ds_cheats/hyper_parts/hyper_parts_astalos_1_3.txt
+  模组：yuzu_mods/002-电龙-头＋翼B-em081_00-ID-1-3
+
+雌火龙：尾＋躯干（背/腹）
+  金手指标题：MHGU 1.4.0 雌火龙 尾＋躯干 ID1+2
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets.txt
+  模组：yuzu_mods/003-雌火龙-尾＋躯干-em001_00-ID-1-2
+
+雌火龙：尾＋翼 A
+  金手指标题：MHGU 1.4.0 雌火龙 尾＋翼A ID1+3
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets.txt
+  模组：yuzu_mods/004-雌火龙-尾＋翼A-em001_00-ID-1-3
+
+雌火龙：尾＋头
+  金手指标题：MHGU 1.4.0 雌火龙 尾＋头 ID1+4
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets.txt
+  模组：yuzu_mods/005-雌火龙-尾＋头-em001_00-ID-1-4
+
+雄火龙：头＋躯干（背/腹）
+  金手指标题：MHGU 1.4.0 雄火龙 头＋躯干 ID1+2
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets.txt
+  模组：yuzu_mods/006-雄火龙-头＋躯干-em002_00-ID-1-2
+
+雄火龙：头＋脚 B
+  金手指标题：MHGU 1.4.0 雄火龙 头＋脚B ID1+3
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets.txt
+  模组：yuzu_mods/007-雄火龙-头＋脚B-em002_00-ID-1-3
+
+雄火龙：头＋尾
+  金手指标题：MHGU 1.4.0 雄火龙 头＋尾 ID1+4
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets.txt
+  模组：yuzu_mods/008-雄火龙-头＋尾-em002_00-ID-1-4
+
+白电龙：头＋脚 B
+  金手指标题：MHGU 1.4.0 白电龙 头＋脚B ID1+2
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets.txt
+  模组：yuzu_mods/009-白电龙-头＋脚B-em003_00-ID-1-2
+
+白电龙：头＋脚 A
+  金手指标题：MHGU 1.4.0 白电龙 头＋脚A ID1+3
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets.txt
+  模组：yuzu_mods/010-白电龙-头＋脚A-em003_00-ID-1-3
+
+岩龙：头＋脚 B
+  金手指标题：MHGU 1.4.0 岩龙 头＋脚B ID1+2
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets.txt
+  模组：yuzu_mods/011-岩龙-头＋脚B-em004_00-ID-1-2
+
+岩龙：头＋脚 A
+  金手指标题：MHGU 1.4.0 岩龙 头＋脚A ID1+3
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets.txt
+  模组：yuzu_mods/012-岩龙-头＋脚A-em004_00-ID-1-3
+
+岩龙：头＋尾（含尾尖）
+  金手指标题：MHGU 1.4.0 岩龙 头＋尾 ID1+4
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets.txt
+  模组：yuzu_mods/013-岩龙-头＋尾-em004_00-ID-1-4
+
+铠龙：头＋脚 B
+  金手指标题：MHGU 1.4.0 铠龙 头＋脚B ID1+2
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets.txt
+  模组：yuzu_mods/014-铠龙-头＋脚B-em005_00-ID-1-2
+
+铠龙：头＋脚 A
+  金手指标题：MHGU 1.4.0 铠龙 头＋脚A ID1+3
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets.txt
+  模组：yuzu_mods/015-铠龙-头＋脚A-em005_00-ID-1-3
+
+铠龙：头＋尾
+  金手指标题：MHGU 1.4.0 铠龙 头＋尾 ID1+4
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets.txt
+  模组：yuzu_mods/016-铠龙-头＋尾-em005_00-ID-1-4
+
+角龙：头＋脚 A
+  金手指标题：MHGU 1.4.0 角龙 头＋脚A ID1+2
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets.txt
+  模组：yuzu_mods/017-角龙-头＋脚A-em007_00-ID-1-2
+
+角龙：头＋脚 B
+  金手指标题：MHGU 1.4.0 角龙 头＋脚B ID1+3
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets.txt
+  模组：yuzu_mods/018-角龙-头＋脚B-em007_00-ID-1-3
+
+角龙：头＋尾（含尾尖）
+  金手指标题：MHGU 1.4.0 角龙 头＋尾 ID1+4
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets.txt
+  模组：yuzu_mods/019-角龙-头＋尾-em007_00-ID-1-4
+
+怪鸟：头＋脚 B
+  金手指标题：MHGU 1.4.0 怪鸟 头＋脚B ID1+2
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets.txt
+  模组：yuzu_mods/020-怪鸟-头＋脚B-em008_00-ID-1-2
+
+怪鸟：头＋脚 A
+  金手指标题：MHGU 1.4.0 怪鸟 头＋脚A ID1+3
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets.txt
+  模组：yuzu_mods/021-怪鸟-头＋脚A-em008_00-ID-1-3
+
+毒怪鸟：头＋脚 B
+  金手指标题：MHGU 1.4.0 毒怪鸟 头＋脚B ID1+2
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets.txt
+  模组：yuzu_mods/022-毒怪鸟-头＋脚B-em009_00-ID-1-2
+
+毒怪鸟：头＋脚 A
+  金手指标题：MHGU 1.4.0 毒怪鸟 头＋脚A ID1+3
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets.txt
+  模组：yuzu_mods/023-毒怪鸟-头＋脚A-em009_00-ID-1-3
+
+水龙：头＋尾
+  金手指标题：MHGU 1.4.0 水龙 头＋尾 ID1+3
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets.txt
+  模组：yuzu_mods/024-水龙-头＋尾-em010_00-ID-1-3
+
+水龙：脚 B＋尾
+  金手指标题：MHGU 1.4.0 水龙 脚B＋尾 ID2+3
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets.txt
+  模组：yuzu_mods/025-水龙-脚B＋尾-em010_00-ID-2-3
+
+黑狼鸟：头＋脚 B
+  金手指标题：MHGU 1.4.0 黑狼鸟 头＋脚B ID1+2
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets.txt
+  模组：yuzu_mods/026-黑狼鸟-头＋脚B-em018_00-ID-1-2
+
+黑狼鸟：头＋脚 A
+  金手指标题：MHGU 1.4.0 黑狼鸟 头＋脚A ID1+3
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets.txt
+  模组：yuzu_mods/027-黑狼鸟-头＋脚A-em018_00-ID-1-3
+
+黑狼鸟：尾＋脚 B
+  金手指标题：MHGU 1.4.0 黑狼鸟 尾＋脚B ID4+2
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets.txt
+  模组：yuzu_mods/028-黑狼鸟-尾＋脚B-em018_00-ID-4-2
+
+黑狼鸟：尾＋脚 A
+  金手指标题：MHGU 1.4.0 黑狼鸟 尾＋脚A ID4+3
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets.txt
+  模组：yuzu_mods/029-黑狼鸟-尾＋脚A-em018_00-ID-4-3
+
+盾蟹：钳 B＋背壳
+  金手指标题：MHGU 1.4.0 盾蟹 钳B＋背壳 ID1+2
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets.txt
+  模组：yuzu_mods/030-盾蟹-钳B＋背壳-em019_00-ID-1-2
+
+盾蟹：钳 B＋脚 A
+  金手指标题：MHGU 1.4.0 盾蟹 钳B＋脚A ID1+3
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets.txt
+  模组：yuzu_mods/031-盾蟹-钳B＋脚A-em019_00-ID-1-3
+
+镰蟹：镰爪 B＋脚 B
+  金手指标题：MHGU 1.4.0 镰蟹 镰爪B＋脚B ID1+3
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets.txt
+  模组：yuzu_mods/032-镰蟹-镰爪B＋脚B-em020_00-ID-1-3
+
+镰蟹：镰爪 A＋脚 B
+  金手指标题：MHGU 1.4.0 镰蟹 镰爪A＋脚B ID2+3
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets.txt
+  模组：yuzu_mods/033-镰蟹-镰爪A＋脚B-em020_00-ID-2-3
+
+雪狮子：前肢（手）A＋前肢（手）B
+  金手指标题：MHGU 1.4.0 雪狮子 手A＋手B ID1+2
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets.txt
+  模组：yuzu_mods/034-雪狮子-手A＋手B-em022_00-ID-1-2
+
+轰龙：头＋尾
+  金手指标题：MHGU 1.4.0 轰龙 头＋尾 ID1+2
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets.txt
+  模组：yuzu_mods/035-轰龙-头＋尾-em032_00-ID-1-2
+
+轰龙：头＋前肢 B
+  金手指标题：MHGU 1.4.0 轰龙 头＋手B ID1+4
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets.txt
+  模组：yuzu_mods/036-轰龙-头＋手B-em032_00-ID-1-4
+
+轰龙：前肢 A＋尾
+  金手指标题：MHGU 1.4.0 轰龙 手A＋尾 ID3+2
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets.txt
+  模组：yuzu_mods/037-轰龙-手A＋尾-em032_00-ID-3-2
+
+轰龙：前肢 A＋前肢 B
+  金手指标题：MHGU 1.4.0 轰龙 手A＋手B ID3+4
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets.txt
+  模组：yuzu_mods/038-轰龙-手A＋手B-em032_00-ID-3-4
+
+溶岩龙：头/颈＋脚 B
+  金手指标题：MHGU 1.4.0 溶岩龙 头/颈＋脚B ID1+2
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets.txt
+  模组：yuzu_mods/039-溶岩龙-头／颈＋脚B-em036_00-ID-1-2
+
+溶岩龙：头/颈＋尾/尾根背部
+  金手指标题：MHGU 1.4.0 溶岩龙 头/颈＋尾/尾根背部 ID1+4
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets.txt
+  模组：yuzu_mods/040-溶岩龙-头／颈＋尾／尾根背部-em036_00-ID-1-4
+
+迅龙：刃翼 B＋刃翼 A
+  金手指标题：MHGU 1.4.0 迅龙 刃翼B＋刃翼A ID1+2
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets.txt
+  模组：yuzu_mods/041-迅龙-刃翼B＋刃翼A-em037_00-ID-1-2
+
+迅龙：刃翼 B＋后脚 B
+  金手指标题：MHGU 1.4.0 迅龙 刃翼B＋后脚B ID1+3
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets.txt
+  模组：yuzu_mods/042-迅龙-刃翼B＋后脚B-em037_00-ID-1-3
+
+迅龙：尾（含尾尖）＋刃翼 A
+  金手指标题：MHGU 1.4.0 迅龙 尾＋刃翼A ID5+2
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets.txt
+  模组：yuzu_mods/043-迅龙-尾＋刃翼A-em037_00-ID-5-2
+
+迅龙：尾（含尾尖）＋后脚 B
+  金手指标题：MHGU 1.4.0 迅龙 尾＋后脚B ID5+3
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets.txt
+  模组：yuzu_mods/044-迅龙-尾＋后脚B-em037_00-ID-5-3
+
+冰牙龙：头＋翼 B
+  金手指标题：MHGU 1.4.0 冰牙龙 头＋翼B ID1+3
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets.txt
+  模组：yuzu_mods/046-冰牙龙-头＋翼B-em042_00-ID-1-3
+
+冰牙龙：头＋尾
+  金手指标题：MHGU 1.4.0 冰牙龙 头＋尾 ID1+4
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets.txt
+  模组：yuzu_mods/045-冰牙龙-头＋尾-em042_00-ID-1-4
+
+冰牙龙：翼 A＋翼 B
+  金手指标题：MHGU 1.4.0 冰牙龙 翼A＋翼B ID2+3
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets.txt
+  模组：yuzu_mods/048-冰牙龙-翼A＋翼B-em042_00-ID-2-3
+
+冰牙龙：翼 A＋尾
+  金手指标题：MHGU 1.4.0 冰牙龙 翼A＋尾 ID2+4
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets.txt
+  模组：yuzu_mods/047-冰牙龙-翼A＋尾-em042_00-ID-2-4
+
+恐暴龙：头＋后脚 A
+  金手指标题：MHGU 1.4.0 恐暴龙 头＋后脚A ID1+2
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets.txt
+  模组：yuzu_mods/049-恐暴龙-头＋后脚A-em043_00-ID-1-2
+
+恐暴龙：头＋后脚 B
+  金手指标题：MHGU 1.4.0 恐暴龙 头＋后脚B ID1+3
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets.txt
+  模组：yuzu_mods/050-恐暴龙-头＋后脚B-em043_00-ID-1-3
+
+土沙龙：头＋脚 B
+  金手指标题：MHGU 1.4.0 土沙龙 头＋脚B ID1+2
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets.txt
+  模组：yuzu_mods/051-土沙龙-头＋脚B-em044_00-ID-1-2
+
+土沙龙：头＋尾
+  金手指标题：MHGU 1.4.0 土沙龙 头＋尾 ID1+4
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets.txt
+  模组：yuzu_mods/052-土沙龙-头＋尾-em044_00-ID-1-4
+
+爆锤龙：头＋尾（含尾尖）
+  金手指标题：MHGU 1.4.0 爆锤龙 头＋尾 ID1+3
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets.txt
+  模组：yuzu_mods/053-爆锤龙-头＋尾-em045_00-ID-1-3
+
+爆锤龙：躯干（背/腹）＋尾（含尾尖）
+  金手指标题：MHGU 1.4.0 爆锤龙 躯干＋尾 ID2+3
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets.txt
+  模组：yuzu_mods/054-爆锤龙-躯干＋尾-em045_00-ID-2-3
+
+海龙：头＋尾
+  金手指标题：MHGU 1.4.0 海龙 头＋尾 ID1+4
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets.txt
+  模组：yuzu_mods/055-海龙-头＋尾-em046_00-ID-1-4
+
+海龙：头＋背
+  金手指标题：MHGU 1.4.0 海龙 头＋背 ID1+5
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets.txt
+  模组：yuzu_mods/056-海龙-头＋背-em046_00-ID-1-5
+
+水兽：头＋脚 A（前脚/后脚）
+  金手指标题：MHGU 1.4.0 水兽 头＋脚A ID1+2
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets.txt
+  模组：yuzu_mods/057-水兽-头＋脚A-em047_00-ID-1-2
+
+水兽：头＋尾
+  金手指标题：MHGU 1.4.0 水兽 头＋尾 ID1+4
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets.txt
+  模组：yuzu_mods/058-水兽-头＋尾-em047_00-ID-1-4
+
+水兽：脚 B（前脚/后脚）＋脚 A（前脚/后脚）
+  金手指标题：MHGU 1.4.0 水兽 脚B＋脚A ID3+2
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets.txt
+  模组：yuzu_mods/059-水兽-脚B＋脚A-em047_00-ID-3-2
+
+水兽：脚 B（前脚/后脚）＋尾
+  金手指标题：MHGU 1.4.0 水兽 脚B＋尾 ID3+4
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets.txt
+  模组：yuzu_mods/060-水兽-脚B＋尾-em047_00-ID-3-4
+
+炎戈龙：头＋躯干（颈/背/胸）
+  金手指标题：MHGU 1.4.0 炎戈龙 头＋躯干 ID1+2
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets.txt
+  模组：yuzu_mods/061-炎戈龙-头＋躯干-em049_00-ID-1-2
+
+炎戈龙：头＋前肢 A
+  金手指标题：MHGU 1.4.0 炎戈龙 头＋手A ID1+4
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets.txt
+  模组：yuzu_mods/062-炎戈龙-头＋手A-em049_00-ID-1-4
+
+炎戈龙：前肢 B＋躯干（颈/背/胸）
+  金手指标题：MHGU 1.4.0 炎戈龙 手B＋躯干 ID3+2
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets.txt
+  模组：yuzu_mods/063-炎戈龙-手B＋躯干-em049_00-ID-3-2
+
+炎戈龙：前肢 B＋前肢 A
+  金手指标题：MHGU 1.4.0 炎戈龙 手B＋手A ID3+4
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets.txt
+  模组：yuzu_mods/064-炎戈龙-手B＋手A-em049_00-ID-3-4
+
+尾槌龙：头（含角）＋后脚 B
+  金手指标题：MHGU 1.4.0 尾槌龙 头＋后脚B ID1+2
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets.txt
+  模组：yuzu_mods/065-尾槌龙-头＋后脚B-em055_00-ID-1-2
+
+尾槌龙：头（含角）＋尾尖
+  金手指标题：MHGU 1.4.0 尾槌龙 头＋尾尖 ID1+4
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets.txt
+  模组：yuzu_mods/066-尾槌龙-头＋尾尖-em055_00-ID-1-4
+
+尾槌龙：后脚 A＋后脚 B
+  金手指标题：MHGU 1.4.0 尾槌龙 后脚A＋后脚B ID3+2
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets.txt
+  模组：yuzu_mods/067-尾槌龙-后脚A＋后脚B-em055_00-ID-3-2
+
+尾槌龙：后脚 A＋尾尖
+  金手指标题：MHGU 1.4.0 尾槌龙 后脚A＋尾尖 ID3+4
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets.txt
+  模组：yuzu_mods/068-尾槌龙-后脚A＋尾尖-em055_00-ID-3-4
+
+潜口龙：头（含鼻）＋前脚 B
+  金手指标题：MHGU 1.4.0 潜口龙 头＋前脚B ID1+2
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets.txt
+  模组：yuzu_mods/069-潜口龙-头＋前脚B-em056_00-ID-1-2
+
+潜口龙：头（含鼻）＋前脚 A
+  金手指标题：MHGU 1.4.0 潜口龙 头＋前脚A ID1+3
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets.txt
+  模组：yuzu_mods/070-潜口龙-头＋前脚A-em056_00-ID-1-3
+
+雷狼龙：头＋尾
+  金手指标题：MHGU 1.4.0 雷狼龙 头＋尾 ID1+4
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets.txt
+  模组：yuzu_mods/071-雷狼龙-头＋尾-em057_00-ID-1-4
+
+雷狼龙：前肢（手）B＋尾
+  金手指标题：MHGU 1.4.0 雷狼龙 手B＋尾 ID2+4
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets.txt
+  模组：yuzu_mods/072-雷狼龙-手B＋尾-em057_00-ID-2-4
+
+雷狼龙：前肢（手）A＋尾
+  金手指标题：MHGU 1.4.0 雷狼龙 手A＋尾 ID3+4
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets.txt
+  模组：yuzu_mods/073-雷狼龙-手A＋尾-em057_00-ID-3-4
+
+碎龙：头（含角）＋前脚 B（拳）
+  金手指标题：MHGU 1.4.0 碎龙 头＋前脚B ID1+3
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets.txt
+  模组：yuzu_mods/074-碎龙-头＋前脚B-em063_00-ID-1-3
+
+碎龙：头（含角）＋尾（含尾尖）
+  金手指标题：MHGU 1.4.0 碎龙 头＋尾 ID1+4
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets.txt
+  模组：yuzu_mods/075-碎龙-头＋尾-em063_00-ID-1-4
+
+碎龙：前脚 A（拳）＋前脚 B（拳）
+  金手指标题：MHGU 1.4.0 碎龙 前脚A＋前脚B ID2+3
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets.txt
+  模组：yuzu_mods/076-碎龙-前脚A＋前脚B-em063_00-ID-2-3
+
+碎龙：前脚 A（拳）＋尾（含尾尖）
+  金手指标题：MHGU 1.4.0 碎龙 前脚A＋尾 ID2+4
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets.txt
+  模组：yuzu_mods/077-碎龙-前脚A＋尾-em063_00-ID-2-4
+
+奇猿狐：头＋尾
+  金手指标题：MHGU 1.4.0 奇猿狐 头＋尾 ID1+2
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets.txt
+  模组：yuzu_mods/078-奇猿狐-头＋尾-em065_00-ID-1-2
+
+鬼蛙：头（含牙）＋后脚 A
+  金手指标题：MHGU 1.4.0 鬼蛙 头＋后脚A ID1+2
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets.txt
+  模组：yuzu_mods/079-鬼蛙-头＋后脚A-em066_00-ID-1-2
+
+鬼蛙：头（含牙）＋后脚 B
+  金手指标题：MHGU 1.4.0 鬼蛙 头＋后脚B ID1+3
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets.txt
+  模组：yuzu_mods/080-鬼蛙-头＋后脚B-em066_00-ID-1-3
+
+鬼鲛：头＋前脚 B
+  金手指标题：MHGU 1.4.0 鬼鲛 头＋前脚B ID3+1
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets.txt
+  模组：yuzu_mods/081-鬼鲛-头＋前脚B-em067_00-ID-3-1
+
+鬼鲛：头＋前脚 A
+  金手指标题：MHGU 1.4.0 鬼鲛 头＋前脚A ID3+2
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets.txt
+  模组：yuzu_mods/082-鬼鲛-头＋前脚A-em067_00-ID-3-2
+
+绞蛇龙：尾（含共鸣器官）＋前脚 A
+  金手指标题：MHGU 1.4.0 绞蛇龙 尾＋前脚A ID1+2
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets.txt
+  模组：yuzu_mods/083-绞蛇龙-尾＋前脚A-em068_00-ID-1-2
+
+绞蛇龙：后脚 B＋前脚 A
+  金手指标题：MHGU 1.4.0 绞蛇龙 后脚B＋前脚A ID3+2
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets.txt
+  模组：yuzu_mods/084-绞蛇龙-后脚B＋前脚A-em068_00-ID-3-2
+
+重甲虫：前脚 A / 腹部＋头
+  金手指标题：MHGU 1.4.0 重甲虫 前脚A/腹部＋头 ID1+3
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets.txt
+  模组：yuzu_mods/085-重甲虫-前脚A／腹部＋头-em069_00-ID-1-3
+
+重甲虫：前脚 A / 腹部＋尾（含尾尖）
+  金手指标题：MHGU 1.4.0 重甲虫 前脚A/腹部＋尾 ID1+4
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets.txt
+  模组：yuzu_mods/086-重甲虫-前脚A／腹部＋尾-em069_00-ID-1-4
+
+重甲虫：后脚 A / 腹部＋头
+  金手指标题：MHGU 1.4.0 重甲虫 后脚A/腹部＋头 ID2+3
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets.txt
+  模组：yuzu_mods/087-重甲虫-后脚A／腹部＋头-em069_00-ID-2-3
+
+重甲虫：后脚 A / 腹部＋尾（含尾尖）
+  金手指标题：MHGU 1.4.0 重甲虫 后脚A/腹部＋尾 ID2+4
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets.txt
+  模组：yuzu_mods/088-重甲虫-后脚A／腹部＋尾-em069_00-ID-2-4
+
+黑蚀龙：头/颈＋尾
+  金手指标题：MHGU 1.4.0 黑蚀龙 头/颈＋尾 ID1+2
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets.txt
+  模组：yuzu_mods/089-黑蚀龙-头／颈＋尾-em071_00-ID-1-2
+
+黑蚀龙：头/颈＋翼脚/前脚/翼
+  金手指标题：MHGU 1.4.0 黑蚀龙 头/颈＋翼脚/前脚/翼 ID1+5
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets.txt
+  模组：yuzu_mods/090-黑蚀龙-头／颈＋翼脚／前脚／翼-em071_00-ID-1-5
+
+黑蚀龙：翼脚/前脚/翼＋尾
+  金手指标题：MHGU 1.4.0 黑蚀龙 翼脚/前脚/翼＋尾 ID4+2
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets.txt
+  模组：yuzu_mods/091-黑蚀龙-翼脚／前脚／翼＋尾-em071_00-ID-4-2
+
+黑蚀龙：翼脚/前脚/翼＋翼脚/前脚/翼
+  金手指标题：黑蚀龙 翼脚/前脚/翼＋翼脚/前脚/翼 ID4+5
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets.txt
+  模组：yuzu_mods/092-黑蚀龙-翼脚／前脚／翼＋翼脚／前脚／翼-em071_00-ID-4-5
+
+千刃龙：头＋后脚 B
+  金手指标题：MHGU 1.4.0 千刃龙 头＋后脚B ID1+2
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets.txt
+  模组：yuzu_mods/093-千刃龙-头＋后脚B-em077_00-ID-1-2
+
+千刃龙：头＋后脚 A
+  金手指标题：MHGU 1.4.0 千刃龙 头＋后脚A ID1+3
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets.txt
+  模组：yuzu_mods/094-千刃龙-头＋后脚A-em077_00-ID-1-3
+
+夜鸟：翼 B（含翼爪）＋脚
+  金手指标题：MHGU 1.4.0 夜鸟 翼B＋脚 ID2+3
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets.txt
+  模组：yuzu_mods/095-夜鸟-翼B＋脚-em079_00-ID-2-3
+
+斩龙：头/喉＋尾（尾根/尾刃）
+  金手指标题：MHGU 1.4.0 斩龙 头/喉＋尾 ID1+2
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets.txt
+  模组：yuzu_mods/096-斩龙-头／喉＋尾-em080_00-ID-1-2
+
+斩龙：后脚 B＋尾（尾根/尾刃）
+  金手指标题：MHGU 1.4.0 斩龙 后脚B＋尾 ID3+2
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets.txt
+  模组：yuzu_mods/097-斩龙-后脚B＋尾-em080_00-ID-3-2
+
+电龙：头＋翼 B
+  金手指标题：MHGU 1.4.0 电龙 头＋翼B ID1+3
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets.txt
+  模组：yuzu_mods/002-电龙-头＋翼B-em081_00-ID-1-3
+
+电龙：头＋翼 A
+  金手指标题：MHGU 1.4.0 电龙 头＋翼A ID1+4
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets.txt
+  模组：yuzu_mods/001-电龙-头＋翼A-em081_00-ID-1-4
+
+泡狐龙：尾＋头
+  金手指标题：MHGU 1.4.0 泡狐龙 尾＋头 ID1+3
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets.txt
+  模组：yuzu_mods/098-泡狐龙-尾＋头-em082_00-ID-1-3
+
+泡狐龙：尾＋后脚 A
+  金手指标题：MHGU 1.4.0 泡狐龙 尾＋后脚A ID1+4
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets.txt
+  模组：yuzu_mods/099-泡狐龙-尾＋后脚A-em082_00-ID-1-4
+
+巨兽：鼻＋前脚 A
+  金手指标题：MHGU 1.4.0 巨兽 鼻＋前脚A ID1+3
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets.txt
+  模组：yuzu_mods/100-巨兽-鼻＋前脚A-em083_00-ID-1-3
+
+巨兽：鼻＋前脚 B
+  金手指标题：MHGU 1.4.0 巨兽 鼻＋前脚B ID1+4
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets.txt
+  模组：yuzu_mods/101-巨兽-鼻＋前脚B-em083_00-ID-1-4
+
+巨兽：头＋前脚 A
+  金手指标题：MHGU 1.4.0 巨兽 头＋前脚A ID2+3
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets.txt
+  模组：yuzu_mods/102-巨兽-头＋前脚A-em083_00-ID-2-3
+
+巨兽：头＋前脚 B
+  金手指标题：MHGU 1.4.0 巨兽 头＋前脚B ID2+4
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets.txt
+  模组：yuzu_mods/103-巨兽-头＋前脚B-em083_00-ID-2-4
+
+金火龙：尾（含尾尖）＋躯干（背/腹）
+  金手指标题：MHGU 1.4.0 金火龙 尾＋躯干 ID1+2
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets.txt
+  模组：yuzu_mods/104-金火龙-尾＋躯干-em001_02-ID-1-2
+
+金火龙：尾（含尾尖）＋翼 A
+  金手指标题：MHGU 1.4.0 金火龙 尾＋翼A ID1+3
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets.txt
+  模组：yuzu_mods/105-金火龙-尾＋翼A-em001_02-ID-1-3
+
+金火龙：尾（含尾尖）＋头
+  金手指标题：MHGU 1.4.0 金火龙 尾＋头 ID1+4
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets.txt
+  模组：yuzu_mods/106-金火龙-尾＋头-em001_02-ID-1-4
+
+银火龙：头＋躯干（背/腹）
+  金手指标题：MHGU 1.4.0 银火龙 头＋躯干 ID1+2
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets.txt
+  模组：yuzu_mods/107-银火龙-头＋躯干-em002_02-ID-1-2
+
+银火龙：头＋脚 B
+  金手指标题：MHGU 1.4.0 银火龙 头＋脚B ID1+3
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets.txt
+  模组：yuzu_mods/108-银火龙-头＋脚B-em002_02-ID-1-3
+
+银火龙：头＋尾（含尾尖）
+  金手指标题：MHGU 1.4.0 银火龙 头＋尾 ID1+4
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets.txt
+  模组：yuzu_mods/109-银火龙-头＋尾-em002_02-ID-1-4
+
+恢复原生部位
+  金手指标题：MHGU 1.4.0 恢复原生狞猛部位
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets.txt
+  模组：yuzu_mods/restore-native-恢复原生部位
+
+雌火龙：尾＋躯干（背/腹）
+  金手指标题：MHGU 1.4.0 雌火龙 尾＋躯干 ID1+2
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_g.txt
+  模组：yuzu_mods/003-雌火龙-尾＋躯干-em001_00-ID-1-2
+
+雌火龙：尾＋翼 A
+  金手指标题：MHGU 1.4.0 雌火龙 尾＋翼A ID1+3
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_g.txt
+  模组：yuzu_mods/004-雌火龙-尾＋翼A-em001_00-ID-1-3
+
+雌火龙：尾＋头
+  金手指标题：MHGU 1.4.0 雌火龙 尾＋头 ID1+4
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_g.txt
+  模组：yuzu_mods/005-雌火龙-尾＋头-em001_00-ID-1-4
+
+雄火龙：头＋躯干（背/腹）
+  金手指标题：MHGU 1.4.0 雄火龙 头＋躯干 ID1+2
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_g.txt
+  模组：yuzu_mods/006-雄火龙-头＋躯干-em002_00-ID-1-2
+
+雄火龙：头＋脚 B
+  金手指标题：MHGU 1.4.0 雄火龙 头＋脚B ID1+3
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_g.txt
+  模组：yuzu_mods/007-雄火龙-头＋脚B-em002_00-ID-1-3
+
+雄火龙：头＋尾
+  金手指标题：MHGU 1.4.0 雄火龙 头＋尾 ID1+4
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_g.txt
+  模组：yuzu_mods/008-雄火龙-头＋尾-em002_00-ID-1-4
+
+白电龙：头＋脚 B
+  金手指标题：MHGU 1.4.0 白电龙 头＋脚B ID1+2
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_g.txt
+  模组：yuzu_mods/009-白电龙-头＋脚B-em003_00-ID-1-2
+
+白电龙：头＋脚 A
+  金手指标题：MHGU 1.4.0 白电龙 头＋脚A ID1+3
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_g.txt
+  模组：yuzu_mods/010-白电龙-头＋脚A-em003_00-ID-1-3
+
+岩龙：头＋脚 B
+  金手指标题：MHGU 1.4.0 岩龙 头＋脚B ID1+2
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_g.txt
+  模组：yuzu_mods/011-岩龙-头＋脚B-em004_00-ID-1-2
+
+岩龙：头＋脚 A
+  金手指标题：MHGU 1.4.0 岩龙 头＋脚A ID1+3
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_g.txt
+  模组：yuzu_mods/012-岩龙-头＋脚A-em004_00-ID-1-3
+
+岩龙：头＋尾（含尾尖）
+  金手指标题：MHGU 1.4.0 岩龙 头＋尾 ID1+4
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_g.txt
+  模组：yuzu_mods/013-岩龙-头＋尾-em004_00-ID-1-4
+
+铠龙：头＋脚 B
+  金手指标题：MHGU 1.4.0 铠龙 头＋脚B ID1+2
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_g.txt
+  模组：yuzu_mods/014-铠龙-头＋脚B-em005_00-ID-1-2
+
+铠龙：头＋脚 A
+  金手指标题：MHGU 1.4.0 铠龙 头＋脚A ID1+3
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_g.txt
+  模组：yuzu_mods/015-铠龙-头＋脚A-em005_00-ID-1-3
+
+铠龙：头＋尾
+  金手指标题：MHGU 1.4.0 铠龙 头＋尾 ID1+4
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_g.txt
+  模组：yuzu_mods/016-铠龙-头＋尾-em005_00-ID-1-4
+
+角龙：头＋脚 A
+  金手指标题：MHGU 1.4.0 角龙 头＋脚A ID1+2
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_g.txt
+  模组：yuzu_mods/017-角龙-头＋脚A-em007_00-ID-1-2
+
+角龙：头＋脚 B
+  金手指标题：MHGU 1.4.0 角龙 头＋脚B ID1+3
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_g.txt
+  模组：yuzu_mods/018-角龙-头＋脚B-em007_00-ID-1-3
+
+角龙：头＋尾（含尾尖）
+  金手指标题：MHGU 1.4.0 角龙 头＋尾 ID1+4
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_g.txt
+  模组：yuzu_mods/019-角龙-头＋尾-em007_00-ID-1-4
+
+怪鸟：头＋脚 B
+  金手指标题：MHGU 1.4.0 怪鸟 头＋脚B ID1+2
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_g.txt
+  模组：yuzu_mods/020-怪鸟-头＋脚B-em008_00-ID-1-2
+
+怪鸟：头＋脚 A
+  金手指标题：MHGU 1.4.0 怪鸟 头＋脚A ID1+3
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_g.txt
+  模组：yuzu_mods/021-怪鸟-头＋脚A-em008_00-ID-1-3
+
+毒怪鸟：头＋脚 B
+  金手指标题：MHGU 1.4.0 毒怪鸟 头＋脚B ID1+2
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_g.txt
+  模组：yuzu_mods/022-毒怪鸟-头＋脚B-em009_00-ID-1-2
+
+毒怪鸟：头＋脚 A
+  金手指标题：MHGU 1.4.0 毒怪鸟 头＋脚A ID1+3
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_g.txt
+  模组：yuzu_mods/023-毒怪鸟-头＋脚A-em009_00-ID-1-3
+
+水龙：头＋尾
+  金手指标题：MHGU 1.4.0 水龙 头＋尾 ID1+3
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_g.txt
+  模组：yuzu_mods/024-水龙-头＋尾-em010_00-ID-1-3
+
+水龙：脚 B＋尾
+  金手指标题：MHGU 1.4.0 水龙 脚B＋尾 ID2+3
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_g.txt
+  模组：yuzu_mods/025-水龙-脚B＋尾-em010_00-ID-2-3
+
+黑狼鸟：头＋脚 B
+  金手指标题：MHGU 1.4.0 黑狼鸟 头＋脚B ID1+2
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_g.txt
+  模组：yuzu_mods/026-黑狼鸟-头＋脚B-em018_00-ID-1-2
+
+黑狼鸟：头＋脚 A
+  金手指标题：MHGU 1.4.0 黑狼鸟 头＋脚A ID1+3
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_g.txt
+  模组：yuzu_mods/027-黑狼鸟-头＋脚A-em018_00-ID-1-3
+
+黑狼鸟：尾＋脚 B
+  金手指标题：MHGU 1.4.0 黑狼鸟 尾＋脚B ID4+2
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_g.txt
+  模组：yuzu_mods/028-黑狼鸟-尾＋脚B-em018_00-ID-4-2
+
+黑狼鸟：尾＋脚 A
+  金手指标题：MHGU 1.4.0 黑狼鸟 尾＋脚A ID4+3
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_g.txt
+  模组：yuzu_mods/029-黑狼鸟-尾＋脚A-em018_00-ID-4-3
+
+盾蟹：钳 B＋背壳
+  金手指标题：MHGU 1.4.0 盾蟹 钳B＋背壳 ID1+2
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_g.txt
+  模组：yuzu_mods/030-盾蟹-钳B＋背壳-em019_00-ID-1-2
+
+盾蟹：钳 B＋脚 A
+  金手指标题：MHGU 1.4.0 盾蟹 钳B＋脚A ID1+3
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_g.txt
+  模组：yuzu_mods/031-盾蟹-钳B＋脚A-em019_00-ID-1-3
+
+镰蟹：镰爪 B＋脚 B
+  金手指标题：MHGU 1.4.0 镰蟹 镰爪B＋脚B ID1+3
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_g.txt
+  模组：yuzu_mods/032-镰蟹-镰爪B＋脚B-em020_00-ID-1-3
+
+镰蟹：镰爪 A＋脚 B
+  金手指标题：MHGU 1.4.0 镰蟹 镰爪A＋脚B ID2+3
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_g.txt
+  模组：yuzu_mods/033-镰蟹-镰爪A＋脚B-em020_00-ID-2-3
+
+桃毛兽：头＋尾
+  金手指标题：MHGU 1.4.0 桃毛兽 头＋尾 ID1+3
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_g.txt
+  模组：yuzu_mods/110-桃毛兽-头＋尾-em021_00-ID-1-3
+
+桃毛兽：躯干＋尾
+  金手指标题：MHGU 1.4.0 桃毛兽 躯干＋尾 ID2+3
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_g.txt
+  模组：yuzu_mods/111-桃毛兽-躯干＋尾-em021_00-ID-2-3
+
+雪狮子：前肢（手）A＋前肢（手）B
+  金手指标题：MHGU 1.4.0 雪狮子 手A＋手B ID1+2
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_g.txt
+  模组：yuzu_mods/034-雪狮子-手A＋手B-em022_00-ID-1-2
+
+金狮子：头＋前肢（手）A
+  金手指标题：MHGU 1.4.0 金狮子 头＋手A ID3+1
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_g.txt
+  模组：yuzu_mods/112-金狮子-头＋手A-em023_00-ID-3-1
+
+金狮子：头＋前肢（手）B
+  金手指标题：MHGU 1.4.0 金狮子 头＋手B ID3+2
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_g.txt
+  模组：yuzu_mods/113-金狮子-头＋手B-em023_00-ID-3-2
+
+轰龙：头＋尾
+  金手指标题：MHGU 1.4.0 轰龙 头＋尾 ID1+2
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_g.txt
+  模组：yuzu_mods/035-轰龙-头＋尾-em032_00-ID-1-2
+
+轰龙：头＋前肢 B
+  金手指标题：MHGU 1.4.0 轰龙 头＋手B ID1+4
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_g.txt
+  模组：yuzu_mods/036-轰龙-头＋手B-em032_00-ID-1-4
+
+轰龙：前肢 A＋尾
+  金手指标题：MHGU 1.4.0 轰龙 手A＋尾 ID3+2
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_g.txt
+  模组：yuzu_mods/037-轰龙-手A＋尾-em032_00-ID-3-2
+
+轰龙：前肢 A＋前肢 B
+  金手指标题：MHGU 1.4.0 轰龙 手A＋手B ID3+4
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_g.txt
+  模组：yuzu_mods/038-轰龙-手A＋手B-em032_00-ID-3-4
+
+溶岩龙：头/颈＋脚 B
+  金手指标题：MHGU 1.4.0 溶岩龙 头/颈＋脚B ID1+2
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_g.txt
+  模组：yuzu_mods/039-溶岩龙-头／颈＋脚B-em036_00-ID-1-2
+
+溶岩龙：头/颈＋尾/尾根背部
+  金手指标题：MHGU 1.4.0 溶岩龙 头/颈＋尾/尾根背部 ID1+4
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_g.txt
+  模组：yuzu_mods/040-溶岩龙-头／颈＋尾／尾根背部-em036_00-ID-1-4
+
+迅龙：刃翼 B＋刃翼 A
+  金手指标题：MHGU 1.4.0 迅龙 刃翼B＋刃翼A ID1+2
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_g.txt
+  模组：yuzu_mods/041-迅龙-刃翼B＋刃翼A-em037_00-ID-1-2
+
+迅龙：刃翼 B＋后脚 B
+  金手指标题：MHGU 1.4.0 迅龙 刃翼B＋后脚B ID1+3
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_g.txt
+  模组：yuzu_mods/042-迅龙-刃翼B＋后脚B-em037_00-ID-1-3
+
+迅龙：尾（含尾尖）＋刃翼 A
+  金手指标题：MHGU 1.4.0 迅龙 尾＋刃翼A ID5+2
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_g.txt
+  模组：yuzu_mods/043-迅龙-尾＋刃翼A-em037_00-ID-5-2
+
+迅龙：尾（含尾尖）＋后脚 B
+  金手指标题：MHGU 1.4.0 迅龙 尾＋后脚B ID5+3
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_g.txt
+  模组：yuzu_mods/044-迅龙-尾＋后脚B-em037_00-ID-5-3
+
+冰牙龙：头＋翼 B
+  金手指标题：MHGU 1.4.0 冰牙龙 头＋翼B ID1+3
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_g.txt
+  模组：yuzu_mods/046-冰牙龙-头＋翼B-em042_00-ID-1-3
+
+冰牙龙：头＋尾
+  金手指标题：MHGU 1.4.0 冰牙龙 头＋尾 ID1+4
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_g.txt
+  模组：yuzu_mods/045-冰牙龙-头＋尾-em042_00-ID-1-4
+
+冰牙龙：翼 A＋翼 B
+  金手指标题：MHGU 1.4.0 冰牙龙 翼A＋翼B ID2+3
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_g.txt
+  模组：yuzu_mods/048-冰牙龙-翼A＋翼B-em042_00-ID-2-3
+
+冰牙龙：翼 A＋尾
+  金手指标题：MHGU 1.4.0 冰牙龙 翼A＋尾 ID2+4
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_g.txt
+  模组：yuzu_mods/047-冰牙龙-翼A＋尾-em042_00-ID-2-4
+
+恐暴龙：头＋后脚 A
+  金手指标题：MHGU 1.4.0 恐暴龙 头＋后脚A ID1+2
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_g.txt
+  模组：yuzu_mods/049-恐暴龙-头＋后脚A-em043_00-ID-1-2
+
+恐暴龙：头＋后脚 B
+  金手指标题：MHGU 1.4.0 恐暴龙 头＋后脚B ID1+3
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_g.txt
+  模组：yuzu_mods/050-恐暴龙-头＋后脚B-em043_00-ID-1-3
+
+土沙龙：头＋脚 B
+  金手指标题：MHGU 1.4.0 土沙龙 头＋脚B ID1+2
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_g.txt
+  模组：yuzu_mods/051-土沙龙-头＋脚B-em044_00-ID-1-2
+
+土沙龙：头＋尾
+  金手指标题：MHGU 1.4.0 土沙龙 头＋尾 ID1+4
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_g.txt
+  模组：yuzu_mods/052-土沙龙-头＋尾-em044_00-ID-1-4
+
+爆锤龙：头＋尾（含尾尖）
+  金手指标题：MHGU 1.4.0 爆锤龙 头＋尾 ID1+3
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_g.txt
+  模组：yuzu_mods/053-爆锤龙-头＋尾-em045_00-ID-1-3
+
+爆锤龙：躯干（背/腹）＋尾（含尾尖）
+  金手指标题：MHGU 1.4.0 爆锤龙 躯干＋尾 ID2+3
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_g.txt
+  模组：yuzu_mods/054-爆锤龙-躯干＋尾-em045_00-ID-2-3
+
+海龙：头＋尾
+  金手指标题：MHGU 1.4.0 海龙 头＋尾 ID1+4
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_g.txt
+  模组：yuzu_mods/055-海龙-头＋尾-em046_00-ID-1-4
+
+海龙：头＋背
+  金手指标题：MHGU 1.4.0 海龙 头＋背 ID1+5
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_g.txt
+  模组：yuzu_mods/056-海龙-头＋背-em046_00-ID-1-5
+
+水兽：头＋脚 A（前脚/后脚）
+  金手指标题：MHGU 1.4.0 水兽 头＋脚A ID1+2
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_g.txt
+  模组：yuzu_mods/057-水兽-头＋脚A-em047_00-ID-1-2
+
+水兽：头＋尾
+  金手指标题：MHGU 1.4.0 水兽 头＋尾 ID1+4
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_g.txt
+  模组：yuzu_mods/058-水兽-头＋尾-em047_00-ID-1-4
+
+水兽：脚 B（前脚/后脚）＋脚 A（前脚/后脚）
+  金手指标题：MHGU 1.4.0 水兽 脚B＋脚A ID3+2
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_g.txt
+  模组：yuzu_mods/059-水兽-脚B＋脚A-em047_00-ID-3-2
+
+水兽：脚 B（前脚/后脚）＋尾
+  金手指标题：MHGU 1.4.0 水兽 脚B＋尾 ID3+4
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_g.txt
+  模组：yuzu_mods/060-水兽-脚B＋尾-em047_00-ID-3-4
+
+炎戈龙：头＋躯干（颈/背/胸）
+  金手指标题：MHGU 1.4.0 炎戈龙 头＋躯干 ID1+2
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_g.txt
+  模组：yuzu_mods/061-炎戈龙-头＋躯干-em049_00-ID-1-2
+
+炎戈龙：头＋前肢 A
+  金手指标题：MHGU 1.4.0 炎戈龙 头＋手A ID1+4
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_g.txt
+  模组：yuzu_mods/062-炎戈龙-头＋手A-em049_00-ID-1-4
+
+炎戈龙：前肢 B＋躯干（颈/背/胸）
+  金手指标题：MHGU 1.4.0 炎戈龙 手B＋躯干 ID3+2
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_g.txt
+  模组：yuzu_mods/063-炎戈龙-手B＋躯干-em049_00-ID-3-2
+
+炎戈龙：前肢 B＋前肢 A
+  金手指标题：MHGU 1.4.0 炎戈龙 手B＋手A ID3+4
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_g.txt
+  模组：yuzu_mods/064-炎戈龙-手B＋手A-em049_00-ID-3-4
+
+尾槌龙：头（含角）＋后脚 B
+  金手指标题：MHGU 1.4.0 尾槌龙 头＋后脚B ID1+2
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_g.txt
+  模组：yuzu_mods/065-尾槌龙-头＋后脚B-em055_00-ID-1-2
+
+尾槌龙：头（含角）＋尾尖
+  金手指标题：MHGU 1.4.0 尾槌龙 头＋尾尖 ID1+4
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_g.txt
+  模组：yuzu_mods/066-尾槌龙-头＋尾尖-em055_00-ID-1-4
+
+尾槌龙：后脚 A＋后脚 B
+  金手指标题：MHGU 1.4.0 尾槌龙 后脚A＋后脚B ID3+2
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_g.txt
+  模组：yuzu_mods/067-尾槌龙-后脚A＋后脚B-em055_00-ID-3-2
+
+尾槌龙：后脚 A＋尾尖
+  金手指标题：MHGU 1.4.0 尾槌龙 后脚A＋尾尖 ID3+4
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_g.txt
+  模组：yuzu_mods/068-尾槌龙-后脚A＋尾尖-em055_00-ID-3-4
+
+潜口龙：头（含鼻）＋前脚 B
+  金手指标题：MHGU 1.4.0 潜口龙 头＋前脚B ID1+2
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_g.txt
+  模组：yuzu_mods/069-潜口龙-头＋前脚B-em056_00-ID-1-2
+
+潜口龙：头（含鼻）＋前脚 A
+  金手指标题：MHGU 1.4.0 潜口龙 头＋前脚A ID1+3
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_g.txt
+  模组：yuzu_mods/070-潜口龙-头＋前脚A-em056_00-ID-1-3
+
+雷狼龙：头＋尾
+  金手指标题：MHGU 1.4.0 雷狼龙 头＋尾 ID1+4
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_g.txt
+  模组：yuzu_mods/071-雷狼龙-头＋尾-em057_00-ID-1-4
+
+雷狼龙：前肢（手）B＋尾
+  金手指标题：MHGU 1.4.0 雷狼龙 手B＋尾 ID2+4
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_g.txt
+  模组：yuzu_mods/072-雷狼龙-手B＋尾-em057_00-ID-2-4
+
+雷狼龙：前肢（手）A＋尾
+  金手指标题：MHGU 1.4.0 雷狼龙 手A＋尾 ID3+4
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_g.txt
+  模组：yuzu_mods/073-雷狼龙-手A＋尾-em057_00-ID-3-4
+
+碎龙：头（含角）＋前脚 B（拳）
+  金手指标题：MHGU 1.4.0 碎龙 头＋前脚B ID1+3
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_g.txt
+  模组：yuzu_mods/074-碎龙-头＋前脚B-em063_00-ID-1-3
+
+碎龙：头（含角）＋尾（含尾尖）
+  金手指标题：MHGU 1.4.0 碎龙 头＋尾 ID1+4
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_g.txt
+  模组：yuzu_mods/075-碎龙-头＋尾-em063_00-ID-1-4
+
+碎龙：前脚 A（拳）＋前脚 B（拳）
+  金手指标题：MHGU 1.4.0 碎龙 前脚A＋前脚B ID2+3
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_g.txt
+  模组：yuzu_mods/076-碎龙-前脚A＋前脚B-em063_00-ID-2-3
+
+碎龙：前脚 A（拳）＋尾（含尾尖）
+  金手指标题：MHGU 1.4.0 碎龙 前脚A＋尾 ID2+4
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_g.txt
+  模组：yuzu_mods/077-碎龙-前脚A＋尾-em063_00-ID-2-4
+
+奇猿狐：头＋尾
+  金手指标题：MHGU 1.4.0 奇猿狐 头＋尾 ID1+2
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_g.txt
+  模组：yuzu_mods/078-奇猿狐-头＋尾-em065_00-ID-1-2
+
+鬼蛙：头（含牙）＋后脚 A
+  金手指标题：MHGU 1.4.0 鬼蛙 头＋后脚A ID1+2
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_g.txt
+  模组：yuzu_mods/079-鬼蛙-头＋后脚A-em066_00-ID-1-2
+
+鬼蛙：头（含牙）＋后脚 B
+  金手指标题：MHGU 1.4.0 鬼蛙 头＋后脚B ID1+3
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_g.txt
+  模组：yuzu_mods/080-鬼蛙-头＋后脚B-em066_00-ID-1-3
+
+鬼鲛：头＋前脚 B
+  金手指标题：MHGU 1.4.0 鬼鲛 头＋前脚B ID3+1
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_g.txt
+  模组：yuzu_mods/081-鬼鲛-头＋前脚B-em067_00-ID-3-1
+
+鬼鲛：头＋前脚 A
+  金手指标题：MHGU 1.4.0 鬼鲛 头＋前脚A ID3+2
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_g.txt
+  模组：yuzu_mods/082-鬼鲛-头＋前脚A-em067_00-ID-3-2
+
+绞蛇龙：尾（含共鸣器官）＋前脚 A
+  金手指标题：MHGU 1.4.0 绞蛇龙 尾＋前脚A ID1+2
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_g.txt
+  模组：yuzu_mods/083-绞蛇龙-尾＋前脚A-em068_00-ID-1-2
+
+绞蛇龙：后脚 B＋前脚 A
+  金手指标题：MHGU 1.4.0 绞蛇龙 后脚B＋前脚A ID3+2
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_g.txt
+  模组：yuzu_mods/084-绞蛇龙-后脚B＋前脚A-em068_00-ID-3-2
+
+重甲虫：前脚 A / 腹部＋头
+  金手指标题：MHGU 1.4.0 重甲虫 前脚A/腹部＋头 ID1+3
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_g.txt
+  模组：yuzu_mods/085-重甲虫-前脚A／腹部＋头-em069_00-ID-1-3
+
+重甲虫：前脚 A / 腹部＋尾（含尾尖）
+  金手指标题：MHGU 1.4.0 重甲虫 前脚A/腹部＋尾 ID1+4
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_g.txt
+  模组：yuzu_mods/086-重甲虫-前脚A／腹部＋尾-em069_00-ID-1-4
+
+重甲虫：后脚 A / 腹部＋头
+  金手指标题：MHGU 1.4.0 重甲虫 后脚A/腹部＋头 ID2+3
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_g.txt
+  模组：yuzu_mods/087-重甲虫-后脚A／腹部＋头-em069_00-ID-2-3
+
+重甲虫：后脚 A / 腹部＋尾（含尾尖）
+  金手指标题：MHGU 1.4.0 重甲虫 后脚A/腹部＋尾 ID2+4
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_g.txt
+  模组：yuzu_mods/088-重甲虫-后脚A／腹部＋尾-em069_00-ID-2-4
+
+影蜘蛛：背部毒棘＋头
+  金手指标题：MHGU 1.4.0 影蜘蛛 背部毒棘＋头 ID4+1
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_g.txt
+  模组：yuzu_mods/114-影蜘蛛-背部毒棘＋头-em070_00-ID-4-1
+
+影蜘蛛：背部毒棘＋腹部
+  金手指标题：MHGU 1.4.0 影蜘蛛 背部毒棘＋腹部 ID4+2
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_g.txt
+  模组：yuzu_mods/115-影蜘蛛-背部毒棘＋腹部-em070_00-ID-4-2
+
+黑蚀龙：头/颈＋尾
+  金手指标题：MHGU 1.4.0 黑蚀龙 头/颈＋尾 ID1+2
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_g.txt
+  模组：yuzu_mods/089-黑蚀龙-头／颈＋尾-em071_00-ID-1-2
+
+黑蚀龙：头/颈＋翼脚/前脚/翼
+  金手指标题：MHGU 1.4.0 黑蚀龙 头/颈＋翼脚/前脚/翼 ID1+5
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_g.txt
+  模组：yuzu_mods/090-黑蚀龙-头／颈＋翼脚／前脚／翼-em071_00-ID-1-5
+
+黑蚀龙：翼脚/前脚/翼＋尾
+  金手指标题：MHGU 1.4.0 黑蚀龙 翼脚/前脚/翼＋尾 ID4+2
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_g.txt
+  模组：yuzu_mods/091-黑蚀龙-翼脚／前脚／翼＋尾-em071_00-ID-4-2
+
+黑蚀龙：翼脚/前脚/翼＋翼脚/前脚/翼
+  金手指标题：黑蚀龙 翼脚/前脚/翼＋翼脚/前脚/翼 ID4+5
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_g.txt
+  模组：yuzu_mods/092-黑蚀龙-翼脚／前脚／翼＋翼脚／前脚／翼-em071_00-ID-4-5
+
+千刃龙：头＋后脚 B
+  金手指标题：MHGU 1.4.0 千刃龙 头＋后脚B ID1+2
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_g.txt
+  模组：yuzu_mods/093-千刃龙-头＋后脚B-em077_00-ID-1-2
+
+千刃龙：头＋后脚 A
+  金手指标题：MHGU 1.4.0 千刃龙 头＋后脚A ID1+3
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_g.txt
+  模组：yuzu_mods/094-千刃龙-头＋后脚A-em077_00-ID-1-3
+
+夜鸟：翼 B（含翼爪）＋翼 A（含翼爪）
+  金手指标题：MHGU 1.4.0 夜鸟 翼B＋翼A ID2+1
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_g.txt
+  模组：yuzu_mods/116-夜鸟-翼B＋翼A-em079_00-ID-2-1
+
+夜鸟：翼 B（含翼爪）＋脚
+  金手指标题：MHGU 1.4.0 夜鸟 翼B＋脚 ID2+3
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_g.txt
+  模组：yuzu_mods/095-夜鸟-翼B＋脚-em079_00-ID-2-3
+
+斩龙：头/喉＋尾（尾根/尾刃）
+  金手指标题：MHGU 1.4.0 斩龙 头/喉＋尾 ID1+2
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_g.txt
+  模组：yuzu_mods/096-斩龙-头／喉＋尾-em080_00-ID-1-2
+
+斩龙：后脚 B＋尾（尾根/尾刃）
+  金手指标题：MHGU 1.4.0 斩龙 后脚B＋尾 ID3+2
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_g.txt
+  模组：yuzu_mods/097-斩龙-后脚B＋尾-em080_00-ID-3-2
+
+电龙：头＋翼 B
+  金手指标题：MHGU 1.4.0 电龙 头＋翼B ID1+3
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_g.txt
+  模组：yuzu_mods/002-电龙-头＋翼B-em081_00-ID-1-3
+
+电龙：头＋翼 A
+  金手指标题：MHGU 1.4.0 电龙 头＋翼A ID1+4
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_g.txt
+  模组：yuzu_mods/001-电龙-头＋翼A-em081_00-ID-1-4
+
+泡狐龙：尾＋头
+  金手指标题：MHGU 1.4.0 泡狐龙 尾＋头 ID1+3
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_g.txt
+  模组：yuzu_mods/098-泡狐龙-尾＋头-em082_00-ID-1-3
+
+泡狐龙：尾＋后脚 A
+  金手指标题：MHGU 1.4.0 泡狐龙 尾＋后脚A ID1+4
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_g.txt
+  模组：yuzu_mods/099-泡狐龙-尾＋后脚A-em082_00-ID-1-4
+
+巨兽：鼻＋前脚 A
+  金手指标题：MHGU 1.4.0 巨兽 鼻＋前脚A ID1+3
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_g.txt
+  模组：yuzu_mods/100-巨兽-鼻＋前脚A-em083_00-ID-1-3
+
+巨兽：鼻＋前脚 B
+  金手指标题：MHGU 1.4.0 巨兽 鼻＋前脚B ID1+4
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_g.txt
+  模组：yuzu_mods/101-巨兽-鼻＋前脚B-em083_00-ID-1-4
+
+巨兽：头＋前脚 A
+  金手指标题：MHGU 1.4.0 巨兽 头＋前脚A ID2+3
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_g.txt
+  模组：yuzu_mods/102-巨兽-头＋前脚A-em083_00-ID-2-3
+
+巨兽：头＋前脚 B
+  金手指标题：MHGU 1.4.0 巨兽 头＋前脚B ID2+4
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_g.txt
+  模组：yuzu_mods/103-巨兽-头＋前脚B-em083_00-ID-2-4
+
+金火龙：尾（含尾尖）＋躯干（背/腹）
+  金手指标题：MHGU 1.4.0 金火龙 尾＋躯干 ID1+2
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_g.txt
+  模组：yuzu_mods/104-金火龙-尾＋躯干-em001_02-ID-1-2
+
+金火龙：尾（含尾尖）＋翼 A
+  金手指标题：MHGU 1.4.0 金火龙 尾＋翼A ID1+3
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_g.txt
+  模组：yuzu_mods/105-金火龙-尾＋翼A-em001_02-ID-1-3
+
+金火龙：尾（含尾尖）＋头
+  金手指标题：MHGU 1.4.0 金火龙 尾＋头 ID1+4
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_g.txt
+  模组：yuzu_mods/106-金火龙-尾＋头-em001_02-ID-1-4
+
+银火龙：头＋躯干（背/腹）
+  金手指标题：MHGU 1.4.0 银火龙 头＋躯干 ID1+2
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_g.txt
+  模组：yuzu_mods/107-银火龙-头＋躯干-em002_02-ID-1-2
+
+银火龙：头＋脚 B
+  金手指标题：MHGU 1.4.0 银火龙 头＋脚B ID1+3
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_g.txt
+  模组：yuzu_mods/108-银火龙-头＋脚B-em002_02-ID-1-3
+
+银火龙：头＋尾（含尾尖）
+  金手指标题：MHGU 1.4.0 银火龙 头＋尾 ID1+4
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_g.txt
+  模组：yuzu_mods/109-银火龙-头＋尾-em002_02-ID-1-4
+
+恢复原生部位
+  金手指标题：MHGU 1.4.0 恢复原生狞猛部位
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_g.txt
+  模组：yuzu_mods/restore-native-恢复原生部位
+
+雌火龙：尾＋躯干（背/腹）
+  金手指标题：MHGU 1.4.0 雌火龙 尾＋躯干 ID1+2
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_high.txt
+  模组：yuzu_mods/003-雌火龙-尾＋躯干-em001_00-ID-1-2
+
+雌火龙：尾＋翼 A
+  金手指标题：MHGU 1.4.0 雌火龙 尾＋翼A ID1+3
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_high.txt
+  模组：yuzu_mods/004-雌火龙-尾＋翼A-em001_00-ID-1-3
+
+雌火龙：尾＋头
+  金手指标题：MHGU 1.4.0 雌火龙 尾＋头 ID1+4
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_high.txt
+  模组：yuzu_mods/005-雌火龙-尾＋头-em001_00-ID-1-4
+
+雄火龙：头＋躯干（背/腹）
+  金手指标题：MHGU 1.4.0 雄火龙 头＋躯干 ID1+2
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_high.txt
+  模组：yuzu_mods/006-雄火龙-头＋躯干-em002_00-ID-1-2
+
+雄火龙：头＋脚 B
+  金手指标题：MHGU 1.4.0 雄火龙 头＋脚B ID1+3
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_high.txt
+  模组：yuzu_mods/007-雄火龙-头＋脚B-em002_00-ID-1-3
+
+雄火龙：头＋尾
+  金手指标题：MHGU 1.4.0 雄火龙 头＋尾 ID1+4
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_high.txt
+  模组：yuzu_mods/008-雄火龙-头＋尾-em002_00-ID-1-4
+
+白电龙：头＋脚 B
+  金手指标题：MHGU 1.4.0 白电龙 头＋脚B ID1+2
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_high.txt
+  模组：yuzu_mods/009-白电龙-头＋脚B-em003_00-ID-1-2
+
+白电龙：头＋脚 A
+  金手指标题：MHGU 1.4.0 白电龙 头＋脚A ID1+3
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_high.txt
+  模组：yuzu_mods/010-白电龙-头＋脚A-em003_00-ID-1-3
+
+岩龙：头＋脚 B
+  金手指标题：MHGU 1.4.0 岩龙 头＋脚B ID1+2
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_high.txt
+  模组：yuzu_mods/011-岩龙-头＋脚B-em004_00-ID-1-2
+
+岩龙：头＋脚 A
+  金手指标题：MHGU 1.4.0 岩龙 头＋脚A ID1+3
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_high.txt
+  模组：yuzu_mods/012-岩龙-头＋脚A-em004_00-ID-1-3
+
+岩龙：头＋尾（含尾尖）
+  金手指标题：MHGU 1.4.0 岩龙 头＋尾 ID1+4
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_high.txt
+  模组：yuzu_mods/013-岩龙-头＋尾-em004_00-ID-1-4
+
+铠龙：头＋脚 B
+  金手指标题：MHGU 1.4.0 铠龙 头＋脚B ID1+2
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_high.txt
+  模组：yuzu_mods/014-铠龙-头＋脚B-em005_00-ID-1-2
+
+铠龙：头＋脚 A
+  金手指标题：MHGU 1.4.0 铠龙 头＋脚A ID1+3
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_high.txt
+  模组：yuzu_mods/015-铠龙-头＋脚A-em005_00-ID-1-3
+
+铠龙：头＋尾
+  金手指标题：MHGU 1.4.0 铠龙 头＋尾 ID1+4
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_high.txt
+  模组：yuzu_mods/016-铠龙-头＋尾-em005_00-ID-1-4
+
+角龙：头＋脚 A
+  金手指标题：MHGU 1.4.0 角龙 头＋脚A ID1+2
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_high.txt
+  模组：yuzu_mods/017-角龙-头＋脚A-em007_00-ID-1-2
+
+角龙：头＋脚 B
+  金手指标题：MHGU 1.4.0 角龙 头＋脚B ID1+3
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_high.txt
+  模组：yuzu_mods/018-角龙-头＋脚B-em007_00-ID-1-3
+
+角龙：头＋尾（含尾尖）
+  金手指标题：MHGU 1.4.0 角龙 头＋尾 ID1+4
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_high.txt
+  模组：yuzu_mods/019-角龙-头＋尾-em007_00-ID-1-4
+
+怪鸟：头＋脚 B
+  金手指标题：MHGU 1.4.0 怪鸟 头＋脚B ID1+2
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_high.txt
+  模组：yuzu_mods/020-怪鸟-头＋脚B-em008_00-ID-1-2
+
+怪鸟：头＋脚 A
+  金手指标题：MHGU 1.4.0 怪鸟 头＋脚A ID1+3
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_high.txt
+  模组：yuzu_mods/021-怪鸟-头＋脚A-em008_00-ID-1-3
+
+毒怪鸟：头＋脚 B
+  金手指标题：MHGU 1.4.0 毒怪鸟 头＋脚B ID1+2
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_high.txt
+  模组：yuzu_mods/022-毒怪鸟-头＋脚B-em009_00-ID-1-2
+
+毒怪鸟：头＋脚 A
+  金手指标题：MHGU 1.4.0 毒怪鸟 头＋脚A ID1+3
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_high.txt
+  模组：yuzu_mods/023-毒怪鸟-头＋脚A-em009_00-ID-1-3
+
+水龙：头＋尾
+  金手指标题：MHGU 1.4.0 水龙 头＋尾 ID1+3
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_high.txt
+  模组：yuzu_mods/024-水龙-头＋尾-em010_00-ID-1-3
+
+水龙：脚 B＋尾
+  金手指标题：MHGU 1.4.0 水龙 脚B＋尾 ID2+3
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_high.txt
+  模组：yuzu_mods/025-水龙-脚B＋尾-em010_00-ID-2-3
+
+黑狼鸟：头＋脚 B
+  金手指标题：MHGU 1.4.0 黑狼鸟 头＋脚B ID1+2
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_high.txt
+  模组：yuzu_mods/026-黑狼鸟-头＋脚B-em018_00-ID-1-2
+
+黑狼鸟：头＋脚 A
+  金手指标题：MHGU 1.4.0 黑狼鸟 头＋脚A ID1+3
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_high.txt
+  模组：yuzu_mods/027-黑狼鸟-头＋脚A-em018_00-ID-1-3
+
+黑狼鸟：尾＋脚 B
+  金手指标题：MHGU 1.4.0 黑狼鸟 尾＋脚B ID4+2
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_high.txt
+  模组：yuzu_mods/028-黑狼鸟-尾＋脚B-em018_00-ID-4-2
+
+黑狼鸟：尾＋脚 A
+  金手指标题：MHGU 1.4.0 黑狼鸟 尾＋脚A ID4+3
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_high.txt
+  模组：yuzu_mods/029-黑狼鸟-尾＋脚A-em018_00-ID-4-3
+
+盾蟹：钳 B＋背壳
+  金手指标题：MHGU 1.4.0 盾蟹 钳B＋背壳 ID1+2
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_high.txt
+  模组：yuzu_mods/030-盾蟹-钳B＋背壳-em019_00-ID-1-2
+
+盾蟹：钳 B＋脚 A
+  金手指标题：MHGU 1.4.0 盾蟹 钳B＋脚A ID1+3
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_high.txt
+  模组：yuzu_mods/031-盾蟹-钳B＋脚A-em019_00-ID-1-3
+
+镰蟹：镰爪 B＋脚 B
+  金手指标题：MHGU 1.4.0 镰蟹 镰爪B＋脚B ID1+3
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_high.txt
+  模组：yuzu_mods/032-镰蟹-镰爪B＋脚B-em020_00-ID-1-3
+
+镰蟹：镰爪 A＋脚 B
+  金手指标题：MHGU 1.4.0 镰蟹 镰爪A＋脚B ID2+3
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_high.txt
+  模组：yuzu_mods/033-镰蟹-镰爪A＋脚B-em020_00-ID-2-3
+
+雪狮子：前肢（手）A＋前肢（手）B
+  金手指标题：MHGU 1.4.0 雪狮子 手A＋手B ID1+2
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_high.txt
+  模组：yuzu_mods/034-雪狮子-手A＋手B-em022_00-ID-1-2
+
+金狮子：前肢（手）A＋前肢（手）B
+  金手指标题：MHGU 1.4.0 金狮子 手A＋手B ID1+2
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_high.txt
+  模组：yuzu_mods/117-金狮子-手A＋手B-em023_00-ID-1-2
+
+轰龙：头＋尾
+  金手指标题：MHGU 1.4.0 轰龙 头＋尾 ID1+2
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_high.txt
+  模组：yuzu_mods/035-轰龙-头＋尾-em032_00-ID-1-2
+
+轰龙：头＋前肢 B
+  金手指标题：MHGU 1.4.0 轰龙 头＋手B ID1+4
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_high.txt
+  模组：yuzu_mods/036-轰龙-头＋手B-em032_00-ID-1-4
+
+轰龙：前肢 A＋尾
+  金手指标题：MHGU 1.4.0 轰龙 手A＋尾 ID3+2
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_high.txt
+  模组：yuzu_mods/037-轰龙-手A＋尾-em032_00-ID-3-2
+
+轰龙：前肢 A＋前肢 B
+  金手指标题：MHGU 1.4.0 轰龙 手A＋手B ID3+4
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_high.txt
+  模组：yuzu_mods/038-轰龙-手A＋手B-em032_00-ID-3-4
+
+溶岩龙：头/颈＋脚 B
+  金手指标题：MHGU 1.4.0 溶岩龙 头/颈＋脚B ID1+2
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_high.txt
+  模组：yuzu_mods/039-溶岩龙-头／颈＋脚B-em036_00-ID-1-2
+
+溶岩龙：头/颈＋尾/尾根背部
+  金手指标题：MHGU 1.4.0 溶岩龙 头/颈＋尾/尾根背部 ID1+4
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_high.txt
+  模组：yuzu_mods/040-溶岩龙-头／颈＋尾／尾根背部-em036_00-ID-1-4
+
+迅龙：刃翼 B＋刃翼 A
+  金手指标题：MHGU 1.4.0 迅龙 刃翼B＋刃翼A ID1+2
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_high.txt
+  模组：yuzu_mods/041-迅龙-刃翼B＋刃翼A-em037_00-ID-1-2
+
+迅龙：刃翼 B＋后脚 B
+  金手指标题：MHGU 1.4.0 迅龙 刃翼B＋后脚B ID1+3
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_high.txt
+  模组：yuzu_mods/042-迅龙-刃翼B＋后脚B-em037_00-ID-1-3
+
+迅龙：尾（含尾尖）＋刃翼 A
+  金手指标题：MHGU 1.4.0 迅龙 尾＋刃翼A ID5+2
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_high.txt
+  模组：yuzu_mods/043-迅龙-尾＋刃翼A-em037_00-ID-5-2
+
+迅龙：尾（含尾尖）＋后脚 B
+  金手指标题：MHGU 1.4.0 迅龙 尾＋后脚B ID5+3
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_high.txt
+  模组：yuzu_mods/044-迅龙-尾＋后脚B-em037_00-ID-5-3
+
+冰牙龙：头＋翼 B
+  金手指标题：MHGU 1.4.0 冰牙龙 头＋翼B ID1+3
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_high.txt
+  模组：yuzu_mods/046-冰牙龙-头＋翼B-em042_00-ID-1-3
+
+冰牙龙：头＋尾
+  金手指标题：MHGU 1.4.0 冰牙龙 头＋尾 ID1+4
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_high.txt
+  模组：yuzu_mods/045-冰牙龙-头＋尾-em042_00-ID-1-4
+
+冰牙龙：翼 A＋翼 B
+  金手指标题：MHGU 1.4.0 冰牙龙 翼A＋翼B ID2+3
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_high.txt
+  模组：yuzu_mods/048-冰牙龙-翼A＋翼B-em042_00-ID-2-3
+
+冰牙龙：翼 A＋尾
+  金手指标题：MHGU 1.4.0 冰牙龙 翼A＋尾 ID2+4
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_high.txt
+  模组：yuzu_mods/047-冰牙龙-翼A＋尾-em042_00-ID-2-4
+
+恐暴龙：头＋后脚 A
+  金手指标题：MHGU 1.4.0 恐暴龙 头＋后脚A ID1+2
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_high.txt
+  模组：yuzu_mods/049-恐暴龙-头＋后脚A-em043_00-ID-1-2
+
+恐暴龙：头＋后脚 B
+  金手指标题：MHGU 1.4.0 恐暴龙 头＋后脚B ID1+3
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_high.txt
+  模组：yuzu_mods/050-恐暴龙-头＋后脚B-em043_00-ID-1-3
+
+土沙龙：头＋脚 B
+  金手指标题：MHGU 1.4.0 土沙龙 头＋脚B ID1+2
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_high.txt
+  模组：yuzu_mods/051-土沙龙-头＋脚B-em044_00-ID-1-2
+
+土沙龙：头＋尾
+  金手指标题：MHGU 1.4.0 土沙龙 头＋尾 ID1+4
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_high.txt
+  模组：yuzu_mods/052-土沙龙-头＋尾-em044_00-ID-1-4
+
+爆锤龙：头＋尾（含尾尖）
+  金手指标题：MHGU 1.4.0 爆锤龙 头＋尾 ID1+3
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_high.txt
+  模组：yuzu_mods/053-爆锤龙-头＋尾-em045_00-ID-1-3
+
+爆锤龙：躯干（背/腹）＋尾（含尾尖）
+  金手指标题：MHGU 1.4.0 爆锤龙 躯干＋尾 ID2+3
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_high.txt
+  模组：yuzu_mods/054-爆锤龙-躯干＋尾-em045_00-ID-2-3
+
+海龙：头＋尾
+  金手指标题：MHGU 1.4.0 海龙 头＋尾 ID1+4
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_high.txt
+  模组：yuzu_mods/055-海龙-头＋尾-em046_00-ID-1-4
+
+海龙：头＋背
+  金手指标题：MHGU 1.4.0 海龙 头＋背 ID1+5
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_high.txt
+  模组：yuzu_mods/056-海龙-头＋背-em046_00-ID-1-5
+
+水兽：头＋脚 A（前脚/后脚）
+  金手指标题：MHGU 1.4.0 水兽 头＋脚A ID1+2
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_high.txt
+  模组：yuzu_mods/057-水兽-头＋脚A-em047_00-ID-1-2
+
+水兽：头＋尾
+  金手指标题：MHGU 1.4.0 水兽 头＋尾 ID1+4
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_high.txt
+  模组：yuzu_mods/058-水兽-头＋尾-em047_00-ID-1-4
+
+水兽：脚 B（前脚/后脚）＋脚 A（前脚/后脚）
+  金手指标题：MHGU 1.4.0 水兽 脚B＋脚A ID3+2
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_high.txt
+  模组：yuzu_mods/059-水兽-脚B＋脚A-em047_00-ID-3-2
+
+水兽：脚 B（前脚/后脚）＋尾
+  金手指标题：MHGU 1.4.0 水兽 脚B＋尾 ID3+4
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_high.txt
+  模组：yuzu_mods/060-水兽-脚B＋尾-em047_00-ID-3-4
+
+炎戈龙：头＋躯干（颈/背/胸）
+  金手指标题：MHGU 1.4.0 炎戈龙 头＋躯干 ID1+2
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_high.txt
+  模组：yuzu_mods/061-炎戈龙-头＋躯干-em049_00-ID-1-2
+
+炎戈龙：头＋前肢 A
+  金手指标题：MHGU 1.4.0 炎戈龙 头＋手A ID1+4
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_high.txt
+  模组：yuzu_mods/062-炎戈龙-头＋手A-em049_00-ID-1-4
+
+炎戈龙：前肢 B＋躯干（颈/背/胸）
+  金手指标题：MHGU 1.4.0 炎戈龙 手B＋躯干 ID3+2
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_high.txt
+  模组：yuzu_mods/063-炎戈龙-手B＋躯干-em049_00-ID-3-2
+
+炎戈龙：前肢 B＋前肢 A
+  金手指标题：MHGU 1.4.0 炎戈龙 手B＋手A ID3+4
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_high.txt
+  模组：yuzu_mods/064-炎戈龙-手B＋手A-em049_00-ID-3-4
+
+尾槌龙：头（含角）＋后脚 B
+  金手指标题：MHGU 1.4.0 尾槌龙 头＋后脚B ID1+2
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_high.txt
+  模组：yuzu_mods/065-尾槌龙-头＋后脚B-em055_00-ID-1-2
+
+尾槌龙：头（含角）＋尾尖
+  金手指标题：MHGU 1.4.0 尾槌龙 头＋尾尖 ID1+4
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_high.txt
+  模组：yuzu_mods/066-尾槌龙-头＋尾尖-em055_00-ID-1-4
+
+尾槌龙：后脚 A＋后脚 B
+  金手指标题：MHGU 1.4.0 尾槌龙 后脚A＋后脚B ID3+2
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_high.txt
+  模组：yuzu_mods/067-尾槌龙-后脚A＋后脚B-em055_00-ID-3-2
+
+尾槌龙：后脚 A＋尾尖
+  金手指标题：MHGU 1.4.0 尾槌龙 后脚A＋尾尖 ID3+4
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_high.txt
+  模组：yuzu_mods/068-尾槌龙-后脚A＋尾尖-em055_00-ID-3-4
+
+潜口龙：头（含鼻）＋前脚 B
+  金手指标题：MHGU 1.4.0 潜口龙 头＋前脚B ID1+2
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_high.txt
+  模组：yuzu_mods/069-潜口龙-头＋前脚B-em056_00-ID-1-2
+
+潜口龙：头（含鼻）＋前脚 A
+  金手指标题：MHGU 1.4.0 潜口龙 头＋前脚A ID1+3
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_high.txt
+  模组：yuzu_mods/070-潜口龙-头＋前脚A-em056_00-ID-1-3
+
+雷狼龙：头＋尾
+  金手指标题：MHGU 1.4.0 雷狼龙 头＋尾 ID1+4
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_high.txt
+  模组：yuzu_mods/071-雷狼龙-头＋尾-em057_00-ID-1-4
+
+雷狼龙：前肢（手）B＋尾
+  金手指标题：MHGU 1.4.0 雷狼龙 手B＋尾 ID2+4
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_high.txt
+  模组：yuzu_mods/072-雷狼龙-手B＋尾-em057_00-ID-2-4
+
+雷狼龙：前肢（手）A＋尾
+  金手指标题：MHGU 1.4.0 雷狼龙 手A＋尾 ID3+4
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_high.txt
+  模组：yuzu_mods/073-雷狼龙-手A＋尾-em057_00-ID-3-4
+
+碎龙：头（含角）＋前脚 B（拳）
+  金手指标题：MHGU 1.4.0 碎龙 头＋前脚B ID1+3
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_high.txt
+  模组：yuzu_mods/074-碎龙-头＋前脚B-em063_00-ID-1-3
+
+碎龙：头（含角）＋尾（含尾尖）
+  金手指标题：MHGU 1.4.0 碎龙 头＋尾 ID1+4
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_high.txt
+  模组：yuzu_mods/075-碎龙-头＋尾-em063_00-ID-1-4
+
+碎龙：前脚 A（拳）＋前脚 B（拳）
+  金手指标题：MHGU 1.4.0 碎龙 前脚A＋前脚B ID2+3
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_high.txt
+  模组：yuzu_mods/076-碎龙-前脚A＋前脚B-em063_00-ID-2-3
+
+碎龙：前脚 A（拳）＋尾（含尾尖）
+  金手指标题：MHGU 1.4.0 碎龙 前脚A＋尾 ID2+4
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_high.txt
+  模组：yuzu_mods/077-碎龙-前脚A＋尾-em063_00-ID-2-4
+
+奇猿狐：头＋尾
+  金手指标题：MHGU 1.4.0 奇猿狐 头＋尾 ID1+2
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_high.txt
+  模组：yuzu_mods/078-奇猿狐-头＋尾-em065_00-ID-1-2
+
+鬼蛙：头（含牙）＋后脚 A
+  金手指标题：MHGU 1.4.0 鬼蛙 头＋后脚A ID1+2
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_high.txt
+  模组：yuzu_mods/079-鬼蛙-头＋后脚A-em066_00-ID-1-2
+
+鬼蛙：头（含牙）＋后脚 B
+  金手指标题：MHGU 1.4.0 鬼蛙 头＋后脚B ID1+3
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_high.txt
+  模组：yuzu_mods/080-鬼蛙-头＋后脚B-em066_00-ID-1-3
+
+鬼鲛：头＋前脚 B
+  金手指标题：MHGU 1.4.0 鬼鲛 头＋前脚B ID3+1
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_high.txt
+  模组：yuzu_mods/081-鬼鲛-头＋前脚B-em067_00-ID-3-1
+
+鬼鲛：头＋前脚 A
+  金手指标题：MHGU 1.4.0 鬼鲛 头＋前脚A ID3+2
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_high.txt
+  模组：yuzu_mods/082-鬼鲛-头＋前脚A-em067_00-ID-3-2
+
+绞蛇龙：尾（含共鸣器官）＋前脚 A
+  金手指标题：MHGU 1.4.0 绞蛇龙 尾＋前脚A ID1+2
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_high.txt
+  模组：yuzu_mods/083-绞蛇龙-尾＋前脚A-em068_00-ID-1-2
+
+绞蛇龙：后脚 B＋前脚 A
+  金手指标题：MHGU 1.4.0 绞蛇龙 后脚B＋前脚A ID3+2
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_high.txt
+  模组：yuzu_mods/084-绞蛇龙-后脚B＋前脚A-em068_00-ID-3-2
+
+重甲虫：前脚 A / 腹部＋头
+  金手指标题：MHGU 1.4.0 重甲虫 前脚A/腹部＋头 ID1+3
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_high.txt
+  模组：yuzu_mods/085-重甲虫-前脚A／腹部＋头-em069_00-ID-1-3
+
+重甲虫：前脚 A / 腹部＋尾（含尾尖）
+  金手指标题：MHGU 1.4.0 重甲虫 前脚A/腹部＋尾 ID1+4
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_high.txt
+  模组：yuzu_mods/086-重甲虫-前脚A／腹部＋尾-em069_00-ID-1-4
+
+重甲虫：后脚 A / 腹部＋头
+  金手指标题：MHGU 1.4.0 重甲虫 后脚A/腹部＋头 ID2+3
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_high.txt
+  模组：yuzu_mods/087-重甲虫-后脚A／腹部＋头-em069_00-ID-2-3
+
+重甲虫：后脚 A / 腹部＋尾（含尾尖）
+  金手指标题：MHGU 1.4.0 重甲虫 后脚A/腹部＋尾 ID2+4
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_high.txt
+  模组：yuzu_mods/088-重甲虫-后脚A／腹部＋尾-em069_00-ID-2-4
+
+黑蚀龙：头/颈＋尾
+  金手指标题：MHGU 1.4.0 黑蚀龙 头/颈＋尾 ID1+2
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_high.txt
+  模组：yuzu_mods/089-黑蚀龙-头／颈＋尾-em071_00-ID-1-2
+
+黑蚀龙：头/颈＋翼脚/前脚/翼
+  金手指标题：MHGU 1.4.0 黑蚀龙 头/颈＋翼脚/前脚/翼 ID1+5
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_high.txt
+  模组：yuzu_mods/090-黑蚀龙-头／颈＋翼脚／前脚／翼-em071_00-ID-1-5
+
+黑蚀龙：翼脚/前脚/翼＋尾
+  金手指标题：MHGU 1.4.0 黑蚀龙 翼脚/前脚/翼＋尾 ID4+2
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_high.txt
+  模组：yuzu_mods/091-黑蚀龙-翼脚／前脚／翼＋尾-em071_00-ID-4-2
+
+黑蚀龙：翼脚/前脚/翼＋翼脚/前脚/翼
+  金手指标题：黑蚀龙 翼脚/前脚/翼＋翼脚/前脚/翼 ID4+5
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_high.txt
+  模组：yuzu_mods/092-黑蚀龙-翼脚／前脚／翼＋翼脚／前脚／翼-em071_00-ID-4-5
+
+千刃龙：头＋后脚 B
+  金手指标题：MHGU 1.4.0 千刃龙 头＋后脚B ID1+2
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_high.txt
+  模组：yuzu_mods/093-千刃龙-头＋后脚B-em077_00-ID-1-2
+
+千刃龙：头＋后脚 A
+  金手指标题：MHGU 1.4.0 千刃龙 头＋后脚A ID1+3
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_high.txt
+  模组：yuzu_mods/094-千刃龙-头＋后脚A-em077_00-ID-1-3
+
+夜鸟：翼 A（含翼爪）＋脚
+  金手指标题：MHGU 1.4.0 夜鸟 翼A＋脚 ID1+3
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_high.txt
+  模组：yuzu_mods/118-夜鸟-翼A＋脚-em079_00-ID-1-3
+
+夜鸟：翼 B（含翼爪）＋脚
+  金手指标题：MHGU 1.4.0 夜鸟 翼B＋脚 ID2+3
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_high.txt
+  模组：yuzu_mods/095-夜鸟-翼B＋脚-em079_00-ID-2-3
+
+斩龙：头/喉＋尾（尾根/尾刃）
+  金手指标题：MHGU 1.4.0 斩龙 头/喉＋尾 ID1+2
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_high.txt
+  模组：yuzu_mods/096-斩龙-头／喉＋尾-em080_00-ID-1-2
+
+斩龙：后脚 B＋尾（尾根/尾刃）
+  金手指标题：MHGU 1.4.0 斩龙 后脚B＋尾 ID3+2
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_high.txt
+  模组：yuzu_mods/097-斩龙-后脚B＋尾-em080_00-ID-3-2
+
+电龙：头＋翼 B
+  金手指标题：MHGU 1.4.0 电龙 头＋翼B ID1+3
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_high.txt
+  模组：yuzu_mods/002-电龙-头＋翼B-em081_00-ID-1-3
+
+电龙：头＋翼 A
+  金手指标题：MHGU 1.4.0 电龙 头＋翼A ID1+4
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_high.txt
+  模组：yuzu_mods/001-电龙-头＋翼A-em081_00-ID-1-4
+
+泡狐龙：尾＋头
+  金手指标题：MHGU 1.4.0 泡狐龙 尾＋头 ID1+3
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_high.txt
+  模组：yuzu_mods/098-泡狐龙-尾＋头-em082_00-ID-1-3
+
+泡狐龙：尾＋后脚 A
+  金手指标题：MHGU 1.4.0 泡狐龙 尾＋后脚A ID1+4
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_high.txt
+  模组：yuzu_mods/099-泡狐龙-尾＋后脚A-em082_00-ID-1-4
+
+巨兽：鼻＋前脚 A
+  金手指标题：MHGU 1.4.0 巨兽 鼻＋前脚A ID1+3
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_high.txt
+  模组：yuzu_mods/100-巨兽-鼻＋前脚A-em083_00-ID-1-3
+
+巨兽：鼻＋前脚 B
+  金手指标题：MHGU 1.4.0 巨兽 鼻＋前脚B ID1+4
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_high.txt
+  模组：yuzu_mods/101-巨兽-鼻＋前脚B-em083_00-ID-1-4
+
+巨兽：头＋前脚 A
+  金手指标题：MHGU 1.4.0 巨兽 头＋前脚A ID2+3
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_high.txt
+  模组：yuzu_mods/102-巨兽-头＋前脚A-em083_00-ID-2-3
+
+巨兽：头＋前脚 B
+  金手指标题：MHGU 1.4.0 巨兽 头＋前脚B ID2+4
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_high.txt
+  模组：yuzu_mods/103-巨兽-头＋前脚B-em083_00-ID-2-4
+
+金火龙：尾（含尾尖）＋躯干（背/腹）
+  金手指标题：MHGU 1.4.0 金火龙 尾＋躯干 ID1+2
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_high.txt
+  模组：yuzu_mods/104-金火龙-尾＋躯干-em001_02-ID-1-2
+
+金火龙：尾（含尾尖）＋翼 A
+  金手指标题：MHGU 1.4.0 金火龙 尾＋翼A ID1+3
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_high.txt
+  模组：yuzu_mods/105-金火龙-尾＋翼A-em001_02-ID-1-3
+
+金火龙：尾（含尾尖）＋头
+  金手指标题：MHGU 1.4.0 金火龙 尾＋头 ID1+4
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_high.txt
+  模组：yuzu_mods/106-金火龙-尾＋头-em001_02-ID-1-4
+
+银火龙：头＋躯干（背/腹）
+  金手指标题：MHGU 1.4.0 银火龙 头＋躯干 ID1+2
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_high.txt
+  模组：yuzu_mods/107-银火龙-头＋躯干-em002_02-ID-1-2
+
+银火龙：头＋脚 B
+  金手指标题：MHGU 1.4.0 银火龙 头＋脚B ID1+3
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_high.txt
+  模组：yuzu_mods/108-银火龙-头＋脚B-em002_02-ID-1-3
+
+银火龙：头＋尾（含尾尖）
+  金手指标题：MHGU 1.4.0 银火龙 头＋尾 ID1+4
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_high.txt
+  模组：yuzu_mods/109-银火龙-头＋尾-em002_02-ID-1-4
+
+恢复原生部位
+  金手指标题：MHGU 1.4.0 恢复原生狞猛部位
+  原文件：3ds_cheats/hyper_parts/hyper_parts_presets_high.txt
+  模组：yuzu_mods/restore-native-恢复原生部位
+
+雄火龙：头＋脚 B
+  金手指标题：MHGU 1.4.0 雄火龙 头＋脚B ID1+3
+  原文件：3ds_cheats/hyper_parts/rathalos_head_leg.txt
+  模组：yuzu_mods/007-雄火龙-头＋脚B-em002_00-ID-1-3
+
+恢复原生部位
+  金手指标题：MHGU 1.4.0 恢复原生狞猛部位
+  原文件：3ds_cheats/hyper_parts/restore_hyper_parts.txt
+  模组：yuzu_mods/restore-native-恢复原生部位

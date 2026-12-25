@@ -1,0 +1,19 @@
+[package]
+name = "quest_reset"
+version = "0.1.0"
+edition = "2024"
+build = "../../../common/forge/build.rs"
+description = "MHGU 1.4.0 Forge plugin: restart the current quest / return to the hub"
+license = "MIT"
+publish = false
+
+[lib]
+crate-type = ["cdylib"]
+test = false
+doctest = false
+bench = false
+
+[dependencies]
+# 锁定 =2.0.0(带 `=`), 面向 Forge 2.0.0 / 新版 MHGURecomp。见 AGENTS.md §3.1。
+# imgui: 菜单与每帧回调; config: savedata:/quest_reset.ini 读写(common/forge/config.rs)。
+mhgu-forge = { version = "=2.0.0", features = ["imgui", "config"] }

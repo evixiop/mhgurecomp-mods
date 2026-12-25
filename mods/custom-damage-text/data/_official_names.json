@@ -1,0 +1,4115 @@
+[
+{
+"label": "WC_SS_commandnote_1",
+"weapon": "SS",
+"kind": "commandnote",
+"index": 1,
+"en": "Chop",
+"sc": "劈斩",
+"tc": "斬"
+},
+{
+"label": "WC_SS_commandnote_2",
+"weapon": "SS",
+"kind": "commandnote",
+"index": 2,
+"en": "Lateral Slash",
+"sc": "水平斩",
+"tc": "水平斬"
+},
+{
+"label": "WC_SS_commandnote_3",
+"weapon": "SS",
+"kind": "commandnote",
+"index": 3,
+"en": "Use Item (Apply Oil)",
+"sc": "使用道具（附加刃药）",
+"tc": "使用道具（附加刃藥）"
+},
+{
+"label": "WC_SS_commandnote_4",
+"weapon": "SS",
+"kind": "commandnote",
+"index": 4,
+"en": "Guard Slash",
+"sc": "格挡斩",
+"tc": "格擋斬"
+},
+{
+"label": "WC_TAC_commandnote_1",
+"weapon": "TAC",
+"kind": "commandnote",
+"index": 1,
+"en": "Spirit Blade",
+"sc": "气刃斩",
+"tc": "氣刃斬"
+},
+{
+"label": "WC_TAC_commandnote_2",
+"weapon": "TAC",
+"kind": "commandnote",
+"index": 2,
+"en": "Jumping Spirit Blade",
+"sc": "跳跃气刃斩",
+"tc": "跳躍氣刃斬"
+},
+{
+"label": "WC_TAC_commandnote_3",
+"weapon": "TAC",
+"kind": "commandnote",
+"index": 3,
+"en": "Left Sidestep Slash",
+"sc": "左移斩",
+"tc": "左移斬"
+},
+{
+"label": "WC_TAC_commandnote_4",
+"weapon": "TAC",
+"kind": "commandnote",
+"index": 4,
+"en": "Step Slash",
+"sc": "踏步斩",
+"tc": "踏步斬"
+},
+{
+"label": "WC_TAC_commandnote_5",
+"weapon": "TAC",
+"kind": "commandnote",
+"index": 5,
+"en": "Fade Slash",
+"sc": "纵斩",
+"tc": "縱斬"
+},
+{
+"label": "WC_TAC_commandnote_6",
+"weapon": "TAC",
+"kind": "commandnote",
+"index": 6,
+"en": "Sidestep Slash",
+"sc": "移动斩",
+"tc": "移動斬"
+},
+{
+"label": "WC_TAC_commandnote_8",
+"weapon": "TAC",
+"kind": "commandnote",
+"index": 8,
+"en": "Special Draw (Midair Only)",
+"sc": "特殊拔刀（仅限空中时）",
+"tc": "特殊拔刀（僅限空中時）"
+},
+{
+"label": "WC_TAC_commandnote_9",
+"weapon": "TAC",
+"kind": "commandnote",
+"index": 9,
+"en": "Fade Slash (Valor State Only)",
+"sc": "纵斩：仅限英勇状态",
+"tc": "縱斬：僅限英勇狀態"
+},
+{
+"label": "WC_TAC_commandnote_10",
+"weapon": "TAC",
+"kind": "commandnote",
+"index": 10,
+"en": "Sidestep Slash (Valor State Only)",
+"sc": "移动斩：仅限英勇状态",
+"tc": "移動斬：僅限英勇狀態"
+},
+{
+"label": "WC_GS_commandnote_1",
+"weapon": "GS",
+"kind": "commandnote",
+"index": 1,
+"en": "Jumping Charged Slash",
+"sc": "跳跃蓄力斩",
+"tc": "跳躍蓄力斬"
+},
+{
+"label": "WC_GS_commandnote_2",
+"weapon": "GS",
+"kind": "commandnote",
+"index": 2,
+"en": "Strong Charged Slash (Valor State Only)",
+"sc": "强蓄力斩：仅限英勇状态",
+"tc": "強蓄力斬：僅限英勇狀態"
+},
+{
+"label": "WC_IG_commandnote_1",
+"weapon": "IG",
+"kind": "commandnote",
+"index": 1,
+"en": "Rising Slash Combo",
+"sc": "连续捞斩",
+"tc": "連續上撈斬"
+},
+{
+"label": "WC_IG_commandnote_2",
+"weapon": "IG",
+"kind": "commandnote",
+"index": 2,
+"en": "Kinsect: Harvest Extract",
+"sc": "操虫【采集精华】",
+"tc": "操蟲【採集萃取液】"
+},
+{
+"label": "WC_IG_commandnote_3",
+"weapon": "IG",
+"kind": "commandnote",
+"index": 3,
+"en": "Kinsect: Recall",
+"sc": "操虫【引虫】",
+"tc": "操蟲【召回獵蟲】"
+},
+{
+"label": "WC_IG_commandnote_4",
+"weapon": "IG",
+"kind": "commandnote",
+"index": 4,
+"en": "Vault",
+"sc": "跳跃",
+"tc": "跳躍"
+},
+{
+"label": "WC_IG_commandnote_5",
+"weapon": "IG",
+"kind": "commandnote",
+"index": 5,
+"en": "Forward Vault",
+"sc": "前方跳跃",
+"tc": "前方跳躍"
+},
+{
+"label": "WC_IG_commandnote_6",
+"weapon": "IG",
+"kind": "commandnote",
+"index": 6,
+"en": "Mark Target",
+"sc": "印弹",
+"tc": "印記彈"
+},
+{
+"label": "WC_IG_commandnote_7",
+"weapon": "IG",
+"kind": "commandnote",
+"index": 7,
+"en": "Vault (Valor State Only)",
+"sc": "跳跃：仅限英勇状态",
+"tc": "跳躍：僅限英勇狀態"
+},
+{
+"label": "WC_DB_commandnote_1",
+"weapon": "DB",
+"kind": "commandnote",
+"index": 1,
+"en": "Double Slash (Circle Slash)",
+"sc": "二连斩（车轮斩：鬼人化）",
+"tc": "二連斬（車輪斬：鬼人化）"
+},
+{
+"label": "WC_DB_commandnote_2",
+"weapon": "DB",
+"kind": "commandnote",
+"index": 2,
+"en": "R. Dbl. Slash (R. Dbl. Roundslash)",
+"sc": "右二连斩（右二回旋斩：鬼人化）",
+"tc": "右二連斬（右二迴旋斬：鬼人化）"
+},
+{
+"label": "WC_DB_commandnote_3",
+"weapon": "DB",
+"kind": "commandnote",
+"index": 3,
+"en": "Lunging Strike (Blade Dance)",
+"sc": "挥斩（乱舞：鬼人化）",
+"tc": "揮斬（亂舞：鬼人化）"
+},
+{
+"label": "WC_DB_commandnote_4",
+"weapon": "DB",
+"kind": "commandnote",
+"index": 4,
+"en": "Demon Mode On/Off",
+"sc": "鬼人化/解除鬼人化",
+"tc": "鬼人化/解除鬼人化"
+},
+{
+"label": "WC_DB_commandnote_5",
+"weapon": "DB",
+"kind": "commandnote",
+"index": 5,
+"en": "Forward Dodge (Demon Dodge)",
+"sc": "前滚闪避（鬼人闪避：鬼人化）",
+"tc": "前滾迴避（鬼人迴避：鬼人化）"
+},
+{
+"label": "WC_DB_commandnote_6",
+"weapon": "DB",
+"kind": "commandnote",
+"index": 6,
+"en": "Aerial Dodge (Aerial Demon Dodge)",
+"sc": "空中闪避（鬼人空中闪避：鬼人化）",
+"tc": "空中迴避（鬼人空中迴避：鬼人化）"
+},
+{
+"label": "WC_DB_commandnote_7",
+"weapon": "DB",
+"kind": "commandnote",
+"index": 7,
+"en": "Lunging Strike (Demon Flurry Rush)",
+"sc": "挥斩（鬼人突进连斩：鬼人化）",
+"tc": "揮斬（鬼人突進連斬：鬼人化）"
+},
+{
+"label": "WC_DB_commandnote_8",
+"weapon": "DB",
+"kind": "commandnote",
+"index": 8,
+"en": "Demon Dash",
+"sc": "鬼人冲刺",
+"tc": "鬼人奔跑"
+},
+{
+"label": "WC_DB_commandnote_9",
+"weapon": "DB",
+"kind": "commandnote",
+"index": 9,
+"en": "Forward Dodge (Demon Dodge)",
+"sc": "前滚闪避（鬼人闪避：鬼人强化）",
+"tc": "前滾迴避（鬼人迴避：鬼人強化）"
+},
+{
+"label": "WC_DB_commandnote_10",
+"weapon": "DB",
+"kind": "commandnote",
+"index": 10,
+"en": "Lunging Strike (Demon Flurry Rush)",
+"sc": "挥斩（鬼人突进连斩：鬼人强化）",
+"tc": "揮斬（鬼人突進連斬：鬼人強化）"
+},
+{
+"label": "WC_BOW_commandnote_1",
+"weapon": "BOW",
+"kind": "commandnote",
+"index": 1,
+"en": "Draw String (Release to Fire)",
+"sc": "拉紧弓弦（松开后发射）",
+"tc": "拉緊弓弦（鬆開後發射）"
+},
+{
+"label": "WC_BOW_commandnote_2",
+"weapon": "BOW",
+"kind": "commandnote",
+"index": 2,
+"en": "Melee Attack",
+"sc": "近身攻击",
+"tc": "近身攻擊"
+},
+{
+"label": "WC_BOW_commandnote_3",
+"weapon": "BOW",
+"kind": "commandnote",
+"index": 3,
+"en": "Melee Attack (Midair: Downward Shot)",
+"sc": "近身攻击（空中：跳跃向下发射）",
+"tc": "近身攻擊（空中：跳躍向下發射）"
+},
+{
+"label": "WC_BOW_commandnote_4",
+"weapon": "BOW",
+"kind": "commandnote",
+"index": 4,
+"en": "Select Coating",
+"sc": "选择瓶",
+"tc": "選擇瓶"
+},
+{
+"label": "WC_BOW_commandnote_5",
+"weapon": "BOW",
+"kind": "commandnote",
+"index": 5,
+"en": "Apply Coating (Midair: Melee Attack)",
+"sc": "装备瓶（空中：近身攻击）",
+"tc": "裝備瓶（空中：近身攻擊）"
+},
+{
+"label": "WC_BOW_commandnote_6",
+"weapon": "BOW",
+"kind": "commandnote",
+"index": 6,
+"en": "Take Aim",
+"sc": "瞄准目标",
+"tc": "瞄準目標"
+},
+{
+"label": "WC_BOW_commandnote_7",
+"weapon": "BOW",
+"kind": "commandnote",
+"index": 7,
+"en": "Jump Shot",
+"sc": "跳跃发射",
+"tc": "跳躍發射"
+},
+{
+"label": "WC_BOW_commandnote_8",
+"weapon": "BOW",
+"kind": "commandnote",
+"index": 8,
+"en": "Apply Coating",
+"sc": "装备瓶",
+"tc": "裝備瓶"
+},
+{
+"label": "WC_BOW_commandnote_9",
+"weapon": "BOW",
+"kind": "commandnote",
+"index": 9,
+"en": "Take Aim (Midair: Melee Attack)",
+"sc": "瞄准目标（空中：近身攻击）",
+"tc": "瞄準目標（空中：近身攻擊）"
+},
+{
+"label": "WC_SAX_commandnote_1",
+"weapon": "SAX",
+"kind": "commandnote",
+"index": 1,
+"en": "Axe: Overhead Slash",
+"sc": "斧：直斩",
+"tc": "斧：直斬"
+},
+{
+"label": "WC_SAX_commandnote_2",
+"weapon": "SAX",
+"kind": "commandnote",
+"index": 2,
+"en": "Axe: Side Slash",
+"sc": "斧：横斩",
+"tc": "斧：橫斬"
+},
+{
+"label": "WC_SAX_commandnote_3",
+"weapon": "SAX",
+"kind": "commandnote",
+"index": 3,
+"en": "Axe: Forward Slash",
+"sc": "斧：突进斩",
+"tc": "斧：突進斬"
+},
+{
+"label": "WC_SAX_commandnote_4",
+"weapon": "SAX",
+"kind": "commandnote",
+"index": 4,
+"en": "Morph (Reload When Gauge is Purple)",
+"sc": "变形（装填：槽为紫色时）",
+"tc": "變形（裝填：計量表為紫色時）"
+},
+{
+"label": "WC_SAX_commandnote_5",
+"weapon": "SAX",
+"kind": "commandnote",
+"index": 5,
+"en": "Sword: Overhead Slash",
+"sc": "剑：直斩",
+"tc": "劍：直斬"
+},
+{
+"label": "WC_SAX_commandnote_6",
+"weapon": "SAX",
+"kind": "commandnote",
+"index": 6,
+"en": "Sword: Side Slash",
+"sc": "剑：横斩",
+"tc": "劍：橫斬"
+},
+{
+"label": "WC_SAX_commandnote_7",
+"weapon": "SAX",
+"kind": "commandnote",
+"index": 7,
+"en": "Sword: Element Discharge",
+"sc": "剑：属性解放突刺",
+"tc": "劍：屬性解放突刺"
+},
+{
+"label": "WC_SAX_commandnote_8",
+"weapon": "SAX",
+"kind": "commandnote",
+"index": 8,
+"en": "Morph",
+"sc": "变形",
+"tc": "變形"
+},
+{
+"label": "WC_SAX_commandnote_9",
+"weapon": "SAX",
+"kind": "commandnote",
+"index": 9,
+"en": "Sword: Jumping Element Discharge",
+"sc": "剑：跳跃属性解放突刺",
+"tc": "劍：跳躍屬性解放突刺"
+},
+{
+"label": "WC_GLA_commandnote_1",
+"weapon": "GLA",
+"kind": "commandnote",
+"index": 1,
+"en": "Forward Jump",
+"sc": "空中垫步",
+"tc": "空中墊步"
+},
+{
+"label": "WC_GLA_commandnote_2",
+"weapon": "GLA",
+"kind": "commandnote",
+"index": 2,
+"en": "Forward Thrust",
+"sc": "前方突刺",
+"tc": "前方突刺"
+},
+{
+"label": "WC_GLA_commandnote_3",
+"weapon": "GLA",
+"kind": "commandnote",
+"index": 3,
+"en": "Fire Shell",
+"sc": "炮击",
+"tc": "砲擊"
+},
+{
+"label": "WC_GLA_commandnote_4",
+"weapon": "GLA",
+"kind": "commandnote",
+"index": 4,
+"en": "Rising Slash",
+"sc": "捞斩",
+"tc": "上撈斬"
+},
+{
+"label": "WC_GLA_commandnote_5",
+"weapon": "GLA",
+"kind": "commandnote",
+"index": 5,
+"en": "Upward Thrust",
+"sc": "上方突刺",
+"tc": "上方突刺"
+},
+{
+"label": "WC_GLA_commandnote_6",
+"weapon": "GLA",
+"kind": "commandnote",
+"index": 6,
+"en": "Charged Shot",
+"sc": "蓄力炮击",
+"tc": "蓄力砲擊"
+},
+{
+"label": "WC_GLA_commandnote_7",
+"weapon": "GLA",
+"kind": "commandnote",
+"index": 7,
+"en": "Fire (Valor Shot)",
+"sc": "炮击（英勇炮击：英勇状态）",
+"tc": "砲擊（英勇砲擊：英勇狀態）"
+},
+{
+"label": "WC_GLA_commandnote_8",
+"weapon": "GLA",
+"kind": "commandnote",
+"index": 8,
+"en": "Quick Reload",
+"sc": "迅速装填",
+"tc": "迅速裝填"
+},
+{
+"label": "WC_GLA_commandnote_9",
+"weapon": "GLA",
+"kind": "commandnote",
+"index": 9,
+"en": "Valor Wyvern's Fire (Valor State Only)",
+"sc": "英勇龙击炮：仅限英勇状态",
+"tc": "英勇龍擊砲：僅限英勇狀態"
+},
+{
+"label": "WC_LA_commandnote_1",
+"weapon": "LA",
+"kind": "commandnote",
+"index": 1,
+"en": "Mid Thrust",
+"sc": "中段突刺",
+"tc": "中段突刺"
+},
+{
+"label": "WC_LA_commandnote_2",
+"weapon": "LA",
+"kind": "commandnote",
+"index": 2,
+"en": "High Thrust",
+"sc": "上段突刺",
+"tc": "上段突刺"
+},
+{
+"label": "WC_LA_commandnote_3",
+"weapon": "LA",
+"kind": "commandnote",
+"index": 3,
+"en": "Counter-thrust",
+"sc": "反击突刺",
+"tc": "反擊突刺"
+},
+{
+"label": "WC_LA_commandnote_4",
+"weapon": "LA",
+"kind": "commandnote",
+"index": 4,
+"en": "Block-advance",
+"sc": "格挡前进",
+"tc": "格擋前進"
+},
+{
+"label": "WC_LA_commandnote_5",
+"weapon": "LA",
+"kind": "commandnote",
+"index": 5,
+"en": "Dash Attack",
+"sc": "突进",
+"tc": "突進"
+},
+{
+"label": "WC_LA_commandnote_7",
+"weapon": "LA",
+"kind": "commandnote",
+"index": 7,
+"en": "Shield Smash (Valor State Only)",
+"sc": "挥盾攻击：仅限英勇状态",
+"tc": "揮盾攻擊：僅限英勇狀態"
+},
+{
+"label": "WC_HORN_commandnote_1",
+"weapon": "HORN",
+"kind": "commandnote",
+"index": 1,
+"en": "Note 1: Left Swing",
+"sc": "左挥：音色1",
+"tc": "左揮：音色1"
+},
+{
+"label": "WC_HORN_commandnote_2",
+"weapon": "HORN",
+"kind": "commandnote",
+"index": 2,
+"en": "Note 1: Forward Smash",
+"sc": "前方攻击：音色1",
+"tc": "前方攻擊：音色1"
+},
+{
+"label": "WC_HORN_commandnote_3",
+"weapon": "HORN",
+"kind": "commandnote",
+"index": 3,
+"en": "Note 2: Hilt Stab",
+"sc": "把柄攻击：音色2",
+"tc": "把柄攻擊：音色2"
+},
+{
+"label": "WC_HORN_commandnote_4",
+"weapon": "HORN",
+"kind": "commandnote",
+"index": 4,
+"en": "Note 2: Right Swing",
+"sc": "右挥：音色2",
+"tc": "右揮：音色2"
+},
+{
+"label": "WC_HORN_commandnote_5",
+"weapon": "HORN",
+"kind": "commandnote",
+"index": 5,
+"en": "Note 3: Backward Strike",
+"sc": "后方攻击：音色3",
+"tc": "後方攻擊：音色3"
+},
+{
+"label": "WC_HORN_commandnote_6",
+"weapon": "HORN",
+"kind": "commandnote",
+"index": 6,
+"en": "Note 3: Spin Smash",
+"sc": "敲打：音色3",
+"tc": "敲打：音色3"
+},
+{
+"label": "WC_HORN_commandnote_7",
+"weapon": "HORN",
+"kind": "commandnote",
+"index": 7,
+"en": "Flourish",
+"sc": "连音攻击",
+"tc": "連音攻擊"
+},
+{
+"label": "WC_HORN_commandnote_8",
+"weapon": "HORN",
+"kind": "commandnote",
+"index": 8,
+"en": "Perform",
+"sc": "演奏",
+"tc": "演奏"
+},
+{
+"label": "WC_HORN_commandnote_9",
+"weapon": "HORN",
+"kind": "commandnote",
+"index": 9,
+"en": "Note 1: Right Swing",
+"sc": "右挥：音色1",
+"tc": "右揮：音色1"
+},
+{
+"label": "WC_HAM_commandnote_1",
+"weapon": "HAM",
+"kind": "commandnote",
+"index": 1,
+"en": "Ground Smash",
+"sc": "直挥",
+"tc": "直揮"
+},
+{
+"label": "WC_HAM_commandnote_2",
+"weapon": "HAM",
+"kind": "commandnote",
+"index": 2,
+"en": "Side Smash",
+"sc": "横挥",
+"tc": "橫揮"
+},
+{
+"label": "WC_HAM_commandnote_3",
+"weapon": "HAM",
+"kind": "commandnote",
+"index": 3,
+"en": "Charge (Midair Only)",
+"sc": "蓄力（空中亦可）",
+"tc": "蓄力（空中可行）"
+},
+{
+"label": "WC_HAM_commandnote_4",
+"weapon": "HAM",
+"kind": "commandnote",
+"index": 4,
+"en": "Charged Draw",
+"sc": "出招蓄力",
+"tc": "抽出武器接著蓄力"
+},
+{
+"label": "WC_HAM_commandnote_5",
+"weapon": "HAM",
+"kind": "commandnote",
+"index": 5,
+"en": "Charge",
+"sc": "蓄力",
+"tc": "蓄力"
+},
+{
+"label": "WC_HAM_commandnote_6",
+"weapon": "HAM",
+"kind": "commandnote",
+"index": 6,
+"en": "Jumping Smash",
+"sc": "跳跃敲打",
+"tc": "跳躍敲打"
+},
+{
+"label": "WC_HAM_commandnote_7",
+"weapon": "HAM",
+"kind": "commandnote",
+"index": 7,
+"en": "Jumping Smash Combo",
+"sc": "跳跃连续敲打",
+"tc": "跳躍連續敲打"
+},
+{
+"label": "WC_HAM_commandnote_8",
+"weapon": "HAM",
+"kind": "commandnote",
+"index": 8,
+"en": "Side Dodge",
+"sc": "侧滚闪避",
+"tc": "側滾迴避"
+},
+{
+"label": "WC_HAM_commandnote_9",
+"weapon": "HAM",
+"kind": "commandnote",
+"index": 9,
+"en": "Side Dodge / (Valor State) Sidestep",
+"sc": "侧滚闪避（垫步：英勇状态）",
+"tc": "側滾迴避（墊步：英勇狀態）"
+},
+{
+"label": "WC_CAX_commandnote_1",
+"weapon": "CAX",
+"kind": "commandnote",
+"index": 1,
+"en": "Sword: Weak Slash",
+"sc": "剑：牵制斩",
+"tc": "劍：牽制斬"
+},
+{
+"label": "WC_CAX_commandnote_2",
+"weapon": "CAX",
+"kind": "commandnote",
+"index": 2,
+"en": "Sword: Charge",
+"sc": "剑：蓄力",
+"tc": "劍：蓄力"
+},
+{
+"label": "WC_CAX_commandnote_3",
+"weapon": "CAX",
+"kind": "commandnote",
+"index": 3,
+"en": "Sword: Forward Slash",
+"sc": "剑：突进斩",
+"tc": "劍：突進斬"
+},
+{
+"label": "WC_CAX_commandnote_4",
+"weapon": "CAX",
+"kind": "commandnote",
+"index": 4,
+"en": "Sword: Charge Phials",
+"sc": "剑：填充",
+"tc": "劍：填充"
+},
+{
+"label": "WC_CAX_commandnote_5",
+"weapon": "CAX",
+"kind": "commandnote",
+"index": 5,
+"en": "Sword: Block",
+"sc": "剑：格挡",
+"tc": "劍：格擋"
+},
+{
+"label": "WC_CAX_commandnote_6",
+"weapon": "CAX",
+"kind": "commandnote",
+"index": 6,
+"en": "Sword: Rising Slash",
+"sc": "剑：捞斩",
+"tc": "劍：上撈斬"
+},
+{
+"label": "WC_CAX_commandnote_7",
+"weapon": "CAX",
+"kind": "commandnote",
+"index": 7,
+"en": "Sword: Insta-Block",
+"sc": "剑：精准格挡",
+"tc": "劍：精準格擋"
+},
+{
+"label": "WC_CAX_commandnote_8",
+"weapon": "CAX",
+"kind": "commandnote",
+"index": 8,
+"en": "Sword: Guard Charge",
+"sc": "剑：格挡蓄力",
+"tc": "劍：格擋蓄力"
+},
+{
+"label": "WC_CAX_commandnote_9",
+"weapon": "CAX",
+"kind": "commandnote",
+"index": 9,
+"en": "Axe: Morph Slash",
+"sc": "斧：变形斩",
+"tc": "斧：變形斬"
+},
+{
+"label": "WC_CAX_commandnote_10",
+"weapon": "CAX",
+"kind": "commandnote",
+"index": 10,
+"en": "Sword: Morph Slash",
+"sc": "剑：变形斩",
+"tc": "劍：變形斬"
+},
+{
+"label": "WC_CAX_commandnote_11",
+"weapon": "CAX",
+"kind": "commandnote",
+"index": 11,
+"en": "Axe: Element Discharge",
+"sc": "斧：属性解放斩",
+"tc": "斧：屬性解放斬"
+},
+{
+"label": "WC_CAX_commandnote_12",
+"weapon": "CAX",
+"kind": "commandnote",
+"index": 12,
+"en": "Axe: Rushing Element Discharge",
+"sc": "斧：突进属性解放斩",
+"tc": "斧：突進屬性解放斬"
+},
+{
+"label": "WC_CAX_commandnote_13",
+"weapon": "CAX",
+"kind": "commandnote",
+"index": 13,
+"en": "Axe: Amped Element Discharge",
+"sc": "斧：高输出属性解放斩",
+"tc": "斧：高出力屬性解放斬"
+},
+{
+"label": "WC_CAX_commandnote_14",
+"weapon": "CAX",
+"kind": "commandnote",
+"index": 14,
+"en": "Sword: Charged Double Slash",
+"sc": "剑：蓄力二连斩",
+"tc": "劍：蓄力二連斬"
+},
+{
+"label": "WC_CAX_commandnote_15",
+"weapon": "CAX",
+"kind": "commandnote",
+"index": 15,
+"en": "Sword: Morph Slash (Valor State Only)",
+"sc": "剑：变形斩（仅限英勇状态）",
+"tc": "劍：變形斬（僅限英勇狀態）"
+},
+{
+"label": "WC_CAX_commandnote_16",
+"weapon": "CAX",
+"kind": "commandnote",
+"index": 16,
+"en": "Axe: Morph Slash (Valor State Only)",
+"sc": "斧：变形斩（仅限英勇状态）",
+"tc": "斧：變形斬（僅限英勇狀態）"
+},
+{
+"label": "WC_HB_commandnote_1",
+"weapon": "HB",
+"kind": "commandnote",
+"index": 1,
+"en": "Reload (Possible in Midair)",
+"sc": "装填（空中亦可）",
+"tc": "裝填（空中可行）"
+},
+{
+"label": "WC_HB_commandnote_2",
+"weapon": "HB",
+"kind": "commandnote",
+"index": 2,
+"en": "Crouching Fire",
+"sc": "蹲下射击",
+"tc": "蹲下射擊"
+},
+{
+"label": "WC_HB_commandnote_3",
+"weapon": "HB",
+"kind": "commandnote",
+"index": 3,
+"en": "Crouching Fire (Midair: Downward Shot)",
+"sc": "蹲下射击（空中：向下发射）",
+"tc": "蹲下射擊（空中：向下發射）"
+},
+{
+"label": "WC_HB_commandnote_4",
+"weapon": "HB",
+"kind": "commandnote",
+"index": 4,
+"en": "Forward Dodge (Cancels C. Fire)",
+"sc": "前滚闪避（解除蹲下射击）",
+"tc": "前滾迴避（解除蹲下射擊）"
+},
+{
+"label": "WC_HB_commandnote_5",
+"weapon": "HB",
+"kind": "commandnote",
+"index": 5,
+"en": "Aerial Dodge (Cancels C. Fire)",
+"sc": "空中闪避（解除蹲下射击）",
+"tc": "空中迴避（解除蹲下射擊）"
+},
+{
+"label": "WC_HB_commandnote_6",
+"weapon": "HB",
+"kind": "commandnote",
+"index": 6,
+"en": "Fire (Midair: Jump Shot)",
+"sc": "发射（空中：跳跃发射）",
+"tc": "發射（空中：跳躍發射）"
+},
+{
+"label": "WC_HB_commandnote_7",
+"weapon": "HB",
+"kind": "commandnote",
+"index": 7,
+"en": "Sheathed Reload (Midair: Downward Shot)",
+"sc": "收刀填装子弹（空中：向下发射）",
+"tc": "收刀接著填裝子彈（空中：向下發射）"
+},
+{
+"label": "WC_HB_commandnote_8",
+"weapon": "HB",
+"kind": "commandnote",
+"index": 8,
+"en": "Crouching Fire (Valor State Only)",
+"sc": "蹲下射击：仅限英勇状态",
+"tc": "蹲下射擊：僅限英勇狀態"
+},
+{
+"label": "WC_HB_commandnote_9",
+"weapon": "HB",
+"kind": "commandnote",
+"index": 9,
+"en": "Power Run (Valor State Only)",
+"sc": "强力冲刺：仅限英勇状态",
+"tc": "力量衝刺：僅限英勇狀態"
+},
+{
+"label": "WC_LB_commandnote_1",
+"weapon": "LB",
+"kind": "commandnote",
+"index": 1,
+"en": "Downward Shot",
+"sc": "跳跃向下发射",
+"tc": "跳躍向下發射"
+},
+{
+"label": "WC_LB_combotitle_1",
+"weapon": "LB",
+"kind": "combotitle",
+"index": 1,
+"en": "Post-Insta-Evade Quick Retreat",
+"sc": "【精准闪避后迅速拉开距离】",
+"tc": "【精準迴避後迅速拉開距離】"
+},
+{
+"label": "WC_LB_combotitle_2",
+"weapon": "LB",
+"kind": "combotitle",
+"index": 2,
+"en": "Dodge After Firing",
+"sc": "【发射后的闪避】",
+"tc": "【發射後的迴避】"
+},
+{
+"label": "WC_LB_combotitle_3",
+"weapon": "LB",
+"kind": "combotitle",
+"index": 3,
+"en": "Sidestep After Firing",
+"sc": "【发射后的闪避垫步】",
+"tc": "【發射後的迴避墊步】"
+},
+{
+"label": "WC_LB_combotitle_4",
+"weapon": "LB",
+"kind": "combotitle",
+"index": 4,
+"en": "Backstep After Firing",
+"sc": "【发射后的闪避垫步Ⅱ】",
+"tc": "【發射後的迴避墊步Ⅱ】"
+},
+{
+"label": "WC_LB_combotitle_5",
+"weapon": "LB",
+"kind": "combotitle",
+"index": 5,
+"en": "Post-Aerial Dodge Multi-Shot",
+"sc": "【空中闪避后的连续射击】",
+"tc": "【空中迴避後的連續射擊】"
+},
+{
+"label": "WC_LB_combotitle_6",
+"weapon": "LB",
+"kind": "combotitle",
+"index": 6,
+"en": "Downward Shot Into Midair Reload",
+"sc": "【跳跃向下发射后空中装填】",
+"tc": "【跳躍向下發射接著於空中裝填】"
+},
+{
+"label": "WC_LB_combotitle_7",
+"weapon": "LB",
+"kind": "combotitle",
+"index": 7,
+"en": "Post-Insta-Evade Combo",
+"sc": "【精准闪避后的连段】",
+"tc": "【精準迴避後的連段】"
+},
+{
+"label": "WC_LB_combotitle_8",
+"weapon": "LB",
+"kind": "combotitle",
+"index": 8,
+"en": "Fire Then Use Alchemy Barrel",
+"sc": "【发射后使用奇异炼金桶】",
+"tc": "【發射後使用摩訶鍊金桶】"
+},
+{
+"label": "WC_LB_combotitle_9",
+"weapon": "LB",
+"kind": "combotitle",
+"index": 9,
+"en": "Ledge Jump Reload",
+"sc": "【高低差跳跃中装填】",
+"tc": "【高低差跳躍中裝填】"
+},
+{
+"label": "WC_LB_combotitle_10",
+"weapon": "LB",
+"kind": "combotitle",
+"index": 10,
+"en": "Ledge Jump Reload: Zero Bullets Left",
+"sc": "【高低差跳跃中装填：装填数为0时】",
+"tc": "【高低差跳躍中裝填：裝填數為0時】"
+},
+{
+"label": "WC_LB_combotitle_11",
+"weapon": "LB",
+"kind": "combotitle",
+"index": 11,
+"en": "Valor Gauge-Building Combo",
+"sc": "【累积英勇槽的连段】",
+"tc": "【累積英勇計量表的連段】"
+},
+{
+"label": "WC_LB_combotitle_12",
+"weapon": "LB",
+"kind": "combotitle",
+"index": 12,
+"en": "Sidestep Shot Combo (Valor State)",
+"sc": "【英勇状态中搭配垫步发射的连段】",
+"tc": "【英勇狀態中搭配墊步發射的連段】"
+},
+{
+"label": "WC_HB_combotitle_1",
+"weapon": "HB",
+"kind": "combotitle",
+"index": 1,
+"en": "Transition from Normal to Crouching Fire",
+"sc": "【通常发射后往蹲下射击的连段】",
+"tc": "【通常發射後往蹲下射擊的連段】"
+},
+{
+"label": "WC_HB_combotitle_2",
+"weapon": "HB",
+"kind": "combotitle",
+"index": 2,
+"en": "Post-Aerial Dodge Crouching Fire",
+"sc": "【空中闪避后的蹲下射击】",
+"tc": "【空中迴避後的蹲下射擊】"
+},
+{
+"label": "WC_HB_combotitle_3",
+"weapon": "HB",
+"kind": "combotitle",
+"index": 3,
+"en": "Downward Shot Into Crouching Fire",
+"sc": "【跳跃向下发射接着蹲下射击】",
+"tc": "【跳躍向下發射接著蹲下射擊】"
+},
+{
+"label": "WC_HB_combotitle_4",
+"weapon": "HB",
+"kind": "combotitle",
+"index": 4,
+"en": "Post-Insta-Evade Crouching Fire",
+"sc": "【精准闪避后的蹲下射击】",
+"tc": "【精準迴避後的蹲下射擊】"
+},
+{
+"label": "WC_HB_combotitle_5",
+"weapon": "HB",
+"kind": "combotitle",
+"index": 5,
+"en": "Power Reload Between Crouching Fires",
+"sc": "【解除蹲下射击后立刻蹲下射击】",
+"tc": "【解除蹲下射擊後立刻蹲下射擊】"
+},
+{
+"label": "WC_HB_combotitle_6",
+"weapon": "HB",
+"kind": "combotitle",
+"index": 6,
+"en": "Sheathe And Shrug Off Combo",
+"sc": "【搭配收刀闪避的连段】",
+"tc": "【搭配收刀抵擋的連段】"
+},
+{
+"label": "WC_HB_combotitle_7",
+"weapon": "HB",
+"kind": "combotitle",
+"index": 7,
+"en": "Crouching Fire Combo (Valor State)",
+"sc": "【英勇状态中搭配蹲下射击的连段】",
+"tc": "【英勇狀態中搭配蹲下射擊的連段】"
+},
+{
+"label": "WC_CAX_combotitle_1",
+"weapon": "CAX",
+"kind": "combotitle",
+"index": 1,
+"en": "Sword: Charge Gauge-Building Combo",
+"sc": "【剑：累积填充槽的连段】",
+"tc": "【劍：累積填充計量表的連段】"
+},
+{
+"label": "WC_CAX_combotitle_2",
+"weapon": "CAX",
+"kind": "combotitle",
+"index": 2,
+"en": "Axe: Combo For Reaching High Targets",
+"sc": "【斧：瞄准位置较高部位的连段】",
+"tc": "【斧：瞄準位置較高的部位的連段】"
+},
+{
+"label": "WC_CAX_combotitle_3",
+"weapon": "CAX",
+"kind": "combotitle",
+"index": 3,
+"en": "Sword: Yellow Elem Up Combo (Uses Phial)",
+"sc": "【剑：连接属性强化（黄）的连段（使用瓶）】",
+"tc": "【劍：連接屬性強化（黃）的連段（使用瓶）】"
+},
+{
+"label": "WC_CAX_combotitle_4",
+"weapon": "CAX",
+"kind": "combotitle",
+"index": 4,
+"en": "Sword: Red Elem Up Combo (Uses Phial)",
+"sc": "【剑：连接属性强化（红）的连段（使用瓶）】",
+"tc": "【劍：連接屬性強化（紅）的連段（使用瓶）】"
+},
+{
+"label": "WC_CAX_combotitle_5",
+"weapon": "CAX",
+"kind": "combotitle",
+"index": 5,
+"en": "Sword: Fierce Combo (Needs Phial, Elem Up)",
+"sc": "【剑：高火力连段（使用瓶･属性强化状态）】",
+"tc": "【劍：高火力連段（使用瓶･屬性強化狀態）】"
+},
+{
+"label": "WC_CAX_combotitle_6",
+"weapon": "CAX",
+"kind": "combotitle",
+"index": 6,
+"en": "Sword: Post-Boost Jump Charge-Building",
+"sc": "【剑：踩踏跳跃后累积填充槽的连段】",
+"tc": "【劍：踩踏跳躍後累積填充計量表的連段】"
+},
+{
+"label": "WC_CAX_combotitle_7",
+"weapon": "CAX",
+"kind": "combotitle",
+"index": 7,
+"en": "Axe: Jumping Element Discharge (Uses Phial)",
+"sc": "【斧：于空中的属性解放斩（使用瓶）】",
+"tc": "【斧：於空中的屬性解放斬（使用瓶）】"
+},
+{
+"label": "WC_CAX_combotitle_8",
+"weapon": "CAX",
+"kind": "combotitle",
+"index": 8,
+"en": "Axe: Post-Insta-Evade Discharge (Uses Phial)",
+"sc": "【斧：精准闪避后的属性解放斩（使用瓶）】",
+"tc": "【斧：精準迴避後的屬性解放斬（使用瓶）】"
+},
+{
+"label": "WC_CAX_combotitle_9",
+"weapon": "CAX",
+"kind": "combotitle",
+"index": 9,
+"en": "Axe: Red Elem Up Combo (Uses Phial)",
+"sc": "【斧：连接属性强化（红）的连段（使用瓶）】",
+"tc": "【斧：連接屬性強化（紅）的連段（使用瓶）】"
+},
+{
+"label": "WC_CAX_combotitle_10",
+"weapon": "CAX",
+"kind": "combotitle",
+"index": 10,
+"en": "Axe: Alchemy Gauge-Building Combo (Uses Phial)",
+"sc": "【斧：累积炼金槽的连段（使用瓶）】",
+"tc": "【斧：累積鍊金計量表的連段（使用瓶）】"
+},
+{
+"label": "WC_CAX_combotitle_14",
+"weapon": "CAX",
+"kind": "combotitle",
+"index": 14,
+"en": "Sword: Sidestep Combo (Valor State)",
+"sc": "【剑：英勇状态中搭配垫步的连段】",
+"tc": "【劍：英勇狀態中搭配墊步的連段】"
+},
+{
+"label": "WC_CAX_combotitle_15",
+"weapon": "CAX",
+"kind": "combotitle",
+"index": 15,
+"en": "Axe: Combo (Valor State)",
+"sc": "【斧：英勇状态中的连段】",
+"tc": "【斧：英勇狀態中的連段】"
+},
+{
+"label": "WC_HAM_combotitle_1",
+"weapon": "HAM",
+"kind": "combotitle",
+"index": 1,
+"en": "Go-For-Broke Combo",
+"sc": "【抓住机会的连段攻击】",
+"tc": "【伺機攻擊連段】"
+},
+{
+"label": "WC_HAM_combotitle_2",
+"weapon": "HAM",
+"kind": "combotitle",
+"index": 2,
+"en": "Spinning Bludgeon",
+"sc": "【回旋攻击】",
+"tc": "【迴旋攻擊】"
+},
+{
+"label": "WC_HAM_combotitle_3",
+"weapon": "HAM",
+"kind": "combotitle",
+"index": 3,
+"en": "Monster-Stunning Combo",
+"sc": "【造成昏厥的连段攻击】",
+"tc": "【會造成昏厥的連段攻擊】"
+},
+{
+"label": "WC_HAM_combotitle_4",
+"weapon": "HAM",
+"kind": "combotitle",
+"index": 4,
+"en": "Post-Aerial Dodge Overhead Combo",
+"sc": "【空中闪避后的连段】",
+"tc": "【空中迴避後的連段】"
+},
+{
+"label": "WC_HAM_combotitle_5",
+"weapon": "HAM",
+"kind": "combotitle",
+"index": 5,
+"en": "Fierce Power Charge Combo",
+"sc": "【使用强蓄力的高火力连段】",
+"tc": "【使用強蓄力的高火力連段】"
+},
+{
+"label": "WC_HAM_combotitle_6",
+"weapon": "HAM",
+"kind": "combotitle",
+"index": 6,
+"en": "Sheathing Stance Combo (Valor State)",
+"sc": "【英勇状态中搭配收刀持续的连段】",
+"tc": "【英勇狀態中搭配收刀持續的連段】"
+},
+{
+"label": "WC_HORN_combotitle_1",
+"weapon": "HORN",
+"kind": "combotitle",
+"index": 1,
+"en": "Stationary Combo",
+"sc": "【临时连段】",
+"tc": "【定點連段】"
+},
+{
+"label": "WC_HORN_combotitle_2",
+"weapon": "HORN",
+"kind": "combotitle",
+"index": 2,
+"en": "Strong Go-For-Broke Combo",
+"sc": "【抓住机会的高火力连段】",
+"tc": "【伺機攻擊高火力連段】"
+},
+{
+"label": "WC_HORN_combotitle_3",
+"weapon": "HORN",
+"kind": "combotitle",
+"index": 3,
+"en": "Self-Improvement Combo and Encore",
+"sc": "【搭配自我强化演奏的连段和重复演奏】",
+"tc": "【搭配演奏自我強化的連段和重複演奏】"
+},
+{
+"label": "WC_HORN_combotitle_4",
+"weapon": "HORN",
+"kind": "combotitle",
+"index": 4,
+"en": "Strong Go-For-Broke Combo",
+"sc": "【抓住机会的高火力连段】",
+"tc": "【伺機攻擊高火力連段】"
+},
+{
+"label": "WC_HORN_combotitle_5",
+"weapon": "HORN",
+"kind": "combotitle",
+"index": 5,
+"en": "Triple Hilt Stab Combo",
+"sc": "【连接三连续把柄攻击的连段】",
+"tc": "【連接三連續把柄攻擊的連段】"
+},
+{
+"label": "WC_HORN_combotitle_6",
+"weapon": "HORN",
+"kind": "combotitle",
+"index": 6,
+"en": "Post-Aerial Dodge Jumping Medley",
+"sc": "【空中闪避后的连音攻击】",
+"tc": "【空中迴避後的連音攻擊】"
+},
+{
+"label": "WC_HORN_combotitle_7",
+"weapon": "HORN",
+"kind": "combotitle",
+"index": 7,
+"en": "Medley",
+"sc": "【三连音攻击】",
+"tc": "【三連音攻擊】"
+},
+{
+"label": "WC_HORN_combotitle_8",
+"weapon": "HORN",
+"kind": "combotitle",
+"index": 8,
+"en": "Sidestep Combo (Valor State)",
+"sc": "【英勇状态中搭配垫步的连段】",
+"tc": "【英勇狀態中搭配墊步的連段】"
+},
+{
+"label": "WC_LA_combotitle_2",
+"weapon": "LA",
+"kind": "combotitle",
+"index": 2,
+"en": "Guarded Distance-Closing Combo",
+"sc": "【格挡状态中拉近距离的连段】",
+"tc": "【格擋狀態中拉近距離的連段】"
+},
+{
+"label": "WC_LA_combotitle_3",
+"weapon": "LA",
+"kind": "combotitle",
+"index": 3,
+"en": "Repeating Thrust Combo",
+"sc": "【连续不断突刺的连段】",
+"tc": "【連續不斷突刺的連段】"
+},
+{
+"label": "WC_LA_combotitle_4",
+"weapon": "LA",
+"kind": "combotitle",
+"index": 4,
+"en": "Shrug Off an Attack and Counter",
+"sc": "【闪避怪物的攻击后反击的连段】",
+"tc": "【招架魔物的攻擊來反擊的連段】"
+},
+{
+"label": "WC_LA_combotitle_5",
+"weapon": "LA",
+"kind": "combotitle",
+"index": 5,
+"en": "Jumping Power Thrust Combo",
+"sc": "【使出跳跃强突刺的连段】",
+"tc": "【使用跳躍強突刺的連段】"
+},
+{
+"label": "WC_LA_combotitle_6",
+"weapon": "LA",
+"kind": "combotitle",
+"index": 6,
+"en": "Post-Jumping Dash Attack Combo",
+"sc": "【跳跃突进后的连段】",
+"tc": "【跳躍突進後的連段】"
+},
+{
+"label": "WC_LA_combotitle_7",
+"weapon": "LA",
+"kind": "combotitle",
+"index": 7,
+"en": "Post-Insta-Block Combo",
+"sc": "【精准格挡后的连段】",
+"tc": "【精準格擋後的連段】"
+},
+{
+"label": "WC_LA_combotitle_8",
+"weapon": "LA",
+"kind": "combotitle",
+"index": 8,
+"en": "Shield Smash Combo (Valor State)",
+"sc": "【英勇状态中搭配挥盾攻击的连段】",
+"tc": "【英勇狀態中搭配揮盾攻擊的連段】"
+},
+{
+"label": "WC_LA_combotitle_9",
+"weapon": "LA",
+"kind": "combotitle",
+"index": 9,
+"en": "Dash Attack Combo (Valor State)",
+"sc": "【英勇状态中搭配突进的连段】",
+"tc": "【英勇狀態中搭配突進的連段】"
+},
+{
+"label": "WC_LA_combotitle_10",
+"weapon": "LA",
+"kind": "combotitle",
+"index": 10,
+"en": "Sidestep Then Use Alchemy Barrel",
+"sc": "【垫步后使用奇异炼金桶】",
+"tc": "【墊步後使用摩訶鍊金桶】"
+},
+{
+"label": "WC_LA_combotitle_11",
+"weapon": "LA",
+"kind": "combotitle",
+"index": 11,
+"en": "Cancel Thrust Combo (Valor State)",
+"sc": "【英勇状态中搭配取消突刺的连段】",
+"tc": "【英勇狀態中搭配取消突刺的連段】"
+},
+{
+"label": "WC_GLA_combotitle_1",
+"weapon": "GLA",
+"kind": "combotitle",
+"index": 1,
+"en": "Basic Distance-Closing Combo",
+"sc": "【拉近距离的基本连段】",
+"tc": "【拉近距離的基本連段】"
+},
+{
+"label": "WC_GLA_combotitle_2",
+"weapon": "GLA",
+"kind": "combotitle",
+"index": 2,
+"en": "Heat Gauge-Building Fire Shell Combo",
+"sc": "【累积热量槽的炮击中心连段】",
+"tc": "【以砲擊為主快速累積灼熱計量表的連段】"
+},
+{
+"label": "WC_GLA_combotitle_3",
+"weapon": "GLA",
+"kind": "combotitle",
+"index": 3,
+"en": "Heat Gauge-Building Fierce Combo",
+"sc": "【累积热量槽的高火力连段】",
+"tc": "【累積灼熱計量表的高火力連段】"
+},
+{
+"label": "WC_GLA_combotitle_4",
+"weapon": "GLA",
+"kind": "combotitle",
+"index": 4,
+"en": "Wyvern's Fire Combo",
+"sc": "【搭配龙击炮的连段】",
+"tc": "【搭配龍擊砲的連段】"
+},
+{
+"label": "WC_GLA_combotitle_5",
+"weapon": "GLA",
+"kind": "combotitle",
+"index": 5,
+"en": "Heat Gauge-Building Fire Shell Combo",
+"sc": "【累积热量槽的炮击中心连段】",
+"tc": "【以砲擊為主快速累積灼熱計量表的連段】"
+},
+{
+"label": "WC_GLA_combotitle_6",
+"weapon": "GLA",
+"kind": "combotitle",
+"index": 6,
+"en": "Post-Forward Jump Combo",
+"sc": "【空中垫步后的连段】",
+"tc": "【空中墊步後的連段】"
+},
+{
+"label": "WC_GLA_combotitle_7",
+"weapon": "GLA",
+"kind": "combotitle",
+"index": 7,
+"en": "Burst Fire Combo",
+"sc": "【连接全弹发射的连段】",
+"tc": "【連接全彈發射的連段】"
+},
+{
+"label": "WC_GLA_combotitle_8",
+"weapon": "GLA",
+"kind": "combotitle",
+"index": 8,
+"en": "Valor Shot Combo",
+"sc": "【英勇状态中搭配英勇炮击的连段】",
+"tc": "【英勇狀態中搭配英勇砲擊的連段】"
+},
+{
+"label": "WC_GLA_combotitle_9",
+"weapon": "GLA",
+"kind": "combotitle",
+"index": 9,
+"en": "Valor Shot Into Sidestep Combo",
+"sc": "【英勇炮击后搭配垫步的连段】",
+"tc": "【英勇砲擊後搭配墊步的連段】"
+},
+{
+"label": "WC_BOW_combotitle_1",
+"weapon": "BOW",
+"kind": "combotitle",
+"index": 1,
+"en": "Arc Shot",
+"sc": "【曲射】",
+"tc": "【曲射】"
+},
+{
+"label": "WC_BOW_combotitle_2",
+"weapon": "BOW",
+"kind": "combotitle",
+"index": 2,
+"en": "Power Shot",
+"sc": "【刚射】",
+"tc": "【剛射】"
+},
+{
+"label": "WC_BOW_combotitle_3",
+"weapon": "BOW",
+"kind": "combotitle",
+"index": 3,
+"en": "Backroll Charged Shot",
+"sc": "【利用后滚的蓄力发射】",
+"tc": "【利用後滾的蓄力發射】"
+},
+{
+"label": "WC_BOW_combotitle_4",
+"weapon": "BOW",
+"kind": "combotitle",
+"index": 4,
+"en": "Post-Aerial Dodge Multi-Shot",
+"sc": "【空中闪避后的连续发射】",
+"tc": "【空中迴避後的連續發射】"
+},
+{
+"label": "WC_BOW_combotitle_5",
+"weapon": "BOW",
+"kind": "combotitle",
+"index": 5,
+"en": "Post-Insta-Evade Multi-Shot",
+"sc": "【精准闪避后的连续发射】",
+"tc": "【精準迴避後的連續發射】"
+},
+{
+"label": "WC_BOW_combotitle_6",
+"weapon": "BOW",
+"kind": "combotitle",
+"index": 6,
+"en": "Dodge While Charging",
+"sc": "【蓄力中闪避】",
+"tc": "【蓄力中迴避】"
+},
+{
+"label": "WC_BOW_combotitle_7",
+"weapon": "BOW",
+"kind": "combotitle",
+"index": 7,
+"en": "Valor State Combo I",
+"sc": "【英勇状态中的连段Ⅰ】",
+"tc": "【英勇狀態中的連段Ⅰ】"
+},
+{
+"label": "WC_BOW_combotitle_8",
+"weapon": "BOW",
+"kind": "combotitle",
+"index": 8,
+"en": "Valor State Combo II",
+"sc": "【英勇状态中的连段Ⅱ】",
+"tc": "【英勇狀態中的連段Ⅱ】"
+},
+{
+"label": "WC_BOW_combotitle_9",
+"weapon": "BOW",
+"kind": "combotitle",
+"index": 9,
+"en": "Dodge While Charging (Valor State)",
+"sc": "【英勇状态时蓄力中闪避】",
+"tc": "【英勇狀態時蓄力中迴避】"
+},
+{
+"label": "WC_SAX_combotitle_1",
+"weapon": "SAX",
+"kind": "combotitle",
+"index": 1,
+"en": "Axe: Basic Combo",
+"sc": "【斧：基本连段】",
+"tc": "【斧：基本連段】"
+},
+{
+"label": "WC_SAX_combotitle_2",
+"weapon": "SAX",
+"kind": "combotitle",
+"index": 2,
+"en": "Axe: Strong Combo",
+"sc": "【斧：高火力连段】",
+"tc": "【斧：高火力的連段】"
+},
+{
+"label": "WC_SAX_combotitle_3",
+"weapon": "SAX",
+"kind": "combotitle",
+"index": 3,
+"en": "Sword: Go-For-Broke Combo",
+"sc": "【剑：抓住机会的连段攻击】",
+"tc": "【劍：伺機攻擊連段】"
+},
+{
+"label": "WC_SAX_combotitle_5",
+"weapon": "SAX",
+"kind": "combotitle",
+"index": 5,
+"en": "Sword: Post-Aerial Dodge Combo",
+"sc": "【剑：空中闪避后的连段】",
+"tc": "【劍：空中迴避後的連段】"
+},
+{
+"label": "WC_SAX_combotitle_6",
+"weapon": "SAX",
+"kind": "combotitle",
+"index": 6,
+"en": "Axe: Post-Insta-Evade Combo",
+"sc": "【斧：精准闪避后的连段】",
+"tc": "【斧：精準迴避後連段】"
+},
+{
+"label": "WC_SAX_combotitle_7",
+"weapon": "SAX",
+"kind": "combotitle",
+"index": 7,
+"en": "Axe: Sword Mode Morph Combo",
+"sc": "【斧：变形为剑模式的连段】",
+"tc": "【斧：變形為劍模式的連段】"
+},
+{
+"label": "WC_SAX_combotitle_8",
+"weapon": "SAX",
+"kind": "combotitle",
+"index": 8,
+"en": "Axe: Post-Aerial Dodge Morph Combo",
+"sc": "【斧：空中闪避后变形为剑模式的连段】",
+"tc": "【斧：空中迴避後，變形為劍模式的連段】"
+},
+{
+"label": "WC_SAX_combotitle_9",
+"weapon": "SAX",
+"kind": "combotitle",
+"index": 9,
+"en": "Strong Combo (Valor State)",
+"sc": "【英勇状态中的高火力连段】",
+"tc": "【英勇狀態中高火力連段】"
+},
+{
+"label": "WC_SAX_combotitle_10",
+"weapon": "SAX",
+"kind": "combotitle",
+"index": 10,
+"en": "Axe: Basic Sheathing Stance Combo",
+"sc": "【斧：搭配收刀持续的基本连段】",
+"tc": "【斧：搭配收刀持續的基本連段】"
+},
+{
+"label": "WC_SAX_combotitle_11",
+"weapon": "SAX",
+"kind": "combotitle",
+"index": 11,
+"en": "Sword: Basic Sheathing Stance Combo",
+"sc": "【剑：搭配收刀持续的基本连段】",
+"tc": "【劍：搭配收刀持續的基本連段】"
+},
+{
+"label": "WC_SAX_combotitle_12",
+"weapon": "SAX",
+"kind": "combotitle",
+"index": 12,
+"en": "Axe: Valor Gauge-Building Combo",
+"sc": "【斧：累积英勇槽的连段】",
+"tc": "【斧：累積英勇計量表的連段】"
+},
+{
+"label": "WC_SAX_combotitle_13",
+"weapon": "SAX",
+"kind": "combotitle",
+"index": 13,
+"en": "Sword: Valor Gauge-Building Combo",
+"sc": "【剑：累积英勇槽的连段】",
+"tc": "【劍：累積英勇計量表的連段】"
+},
+{
+"label": "WC_SAX_combotitle_14",
+"weapon": "SAX",
+"kind": "combotitle",
+"index": 14,
+"en": "Sword/Axe: Valor Gauge-Building Combo",
+"sc": "【剑、斧都可：累积英勇槽的连段】",
+"tc": "【劍、斧都可：累積英勇計量表的連段】"
+},
+{
+"label": "WC_SAX_combotitle_15",
+"weapon": "SAX",
+"kind": "combotitle",
+"index": 15,
+"en": "Axe: Heavy Morph Slash Combo (Valor State)",
+"sc": "【斧：英勇状态中搭配强变形斩的连段】",
+"tc": "【斧：英勇狀態中搭配強變形斬的連段】"
+},
+{
+"label": "WC_SAX_combotitle_16",
+"weapon": "SAX",
+"kind": "combotitle",
+"index": 16,
+"en": "Sword: Heavy Morph Slash Combo (Valor State)",
+"sc": "【剑：英勇状态中垫步后的高火力连段】",
+"tc": "【劍：英勇狀態中墊步後的高火力連段】"
+},
+{
+"label": "WC_SAX_combotitle_17",
+"weapon": "SAX",
+"kind": "combotitle",
+"index": 17,
+"en": "Axe: Hack 'n' Slash Combo",
+"sc": "【斧：搭配挥舞的连段】",
+"tc": "【斧：搭配揮舞的連段】"
+},
+{
+"label": "WC_SAX_combotitle_18",
+"weapon": "SAX",
+"kind": "combotitle",
+"index": 18,
+"en": "Axe: Alchemy Gauge-Building Combo",
+"sc": "【斧：累积炼金槽的连段】",
+"tc": "【斧：累積鍊金計量表的連段】"
+},
+{
+"label": "WC_SAX_combotitle_19",
+"weapon": "SAX",
+"kind": "combotitle",
+"index": 19,
+"en": "Sword/Axe: Dodge Then Use Alchemy Barrel",
+"sc": "【剑、斧都可：闪避后使用奇异炼金桶】",
+"tc": "【劍、斧都可：迴避後使用摩訶鍊金桶】"
+},
+{
+"label": "WC_SAX_combotitle_20",
+"weapon": "SAX",
+"kind": "combotitle",
+"index": 20,
+"en": "Sword: Axe Mode Morph Combo",
+"sc": "【剑：变形为斧模式的连段】",
+"tc": "【劍：變形為斧模式的連段】"
+},
+{
+"label": "WC_DB_combotitle_1",
+"weapon": "DB",
+"kind": "combotitle",
+"index": 1,
+"en": "Distance-Closing Combo for High Targets",
+"sc": "【拉近距离瞄准高部位的连段】",
+"tc": "【拉近距離瞄準高部位的連段】"
+},
+{
+"label": "WC_DB_combotitle_2",
+"weapon": "DB",
+"kind": "combotitle",
+"index": 2,
+"en": "Demon Mode Combo",
+"sc": "【鬼人化状态的连段】",
+"tc": "【鬼人化狀態的連段】"
+},
+{
+"label": "WC_DB_combotitle_3",
+"weapon": "DB",
+"kind": "combotitle",
+"index": 3,
+"en": "Archdemon Mode Combo",
+"sc": "【鬼人强化中的连段】",
+"tc": "【鬼人強化中的連段】"
+},
+{
+"label": "WC_DB_combotitle_4",
+"weapon": "DB",
+"kind": "combotitle",
+"index": 4,
+"en": "Below-the-Belt Demon Mode Combo",
+"sc": "【鬼人化中，瞄准脚下的连段】",
+"tc": "【鬼人化中，瞄準腳下的連段】"
+},
+{
+"label": "WC_DB_combotitle_5",
+"weapon": "DB",
+"kind": "combotitle",
+"index": 5,
+"en": "Distance-Closing Blade Dance Combo",
+"sc": "【拉近距离瞄准乱舞的连段】",
+"tc": "【拉近距離瞄準亂舞的連段】"
+},
+{
+"label": "WC_DB_combotitle_6",
+"weapon": "DB",
+"kind": "combotitle",
+"index": 6,
+"en": "Archdemon Flurry Combo",
+"sc": "【鬼人强化中搭配鬼人连斩的连段】",
+"tc": "【鬼人強化中搭配鬼人連斬的連段】"
+},
+{
+"label": "WC_DB_combotitle_7",
+"weapon": "DB",
+"kind": "combotitle",
+"index": 7,
+"en": "Fierce Demon Mode Combo",
+"sc": "【鬼人化中的高火力连段】",
+"tc": "【鬼人化中的高火力連段】"
+},
+{
+"label": "WC_DB_combotitle_8",
+"weapon": "DB",
+"kind": "combotitle",
+"index": 8,
+"en": "Demon Mode Midair Blade Whirl Combo",
+"sc": "【搭配鬼人化中空中回旋乱舞的连段】",
+"tc": "【搭配鬼人化中空中迴旋亂舞的連段】"
+},
+{
+"label": "WC_DB_combotitle_9",
+"weapon": "DB",
+"kind": "combotitle",
+"index": 9,
+"en": "Alchemy Gauge-Building Combo (Archdemon Mode)",
+"sc": "【累积炼金槽的连段（鬼人强化中）】",
+"tc": "【累積鍊金計量表的連段（鬼人強化中）】"
+},
+{
+"label": "WC_DB_combotitle_10",
+"weapon": "DB",
+"kind": "combotitle",
+"index": 10,
+"en": "Valor State Combo",
+"sc": "【英勇状态中的连段】",
+"tc": "【英勇狀態中的連段】"
+},
+{
+"label": "WC_DB_combotitle_11",
+"weapon": "DB",
+"kind": "combotitle",
+"index": 11,
+"en": "Demon Dash Combo (Valor State)",
+"sc": "【英勇状态中搭配真鬼人冲刺的连段】",
+"tc": "【英勇狀態中搭配真鬼人奔跑的連段】"
+},
+{
+"label": "WC_IG_combotitle_1",
+"weapon": "IG",
+"kind": "combotitle",
+"index": 1,
+"en": "Quick Combo",
+"sc": "【怪物破绽较小时的连段】",
+"tc": "【魔物破綻小時的連段】"
+},
+{
+"label": "WC_IG_combotitle_2",
+"weapon": "IG",
+"kind": "combotitle",
+"index": 2,
+"en": "Red Extract: Basic Combo",
+"sc": "【红色精华积蓄时：基本连段】",
+"tc": "【持有紅色萃取液時：基本連段】"
+},
+{
+"label": "WC_IG_combotitle_3",
+"weapon": "IG",
+"kind": "combotitle",
+"index": 3,
+"en": "Red Extract: Fierce Combo",
+"sc": "【红色精华积蓄时：高火力连段】",
+"tc": "【持有紅色萃取液時：高火力連段】"
+},
+{
+"label": "WC_IG_combotitle_4",
+"weapon": "IG",
+"kind": "combotitle",
+"index": 4,
+"en": "Red Extract: Midair Combo",
+"sc": "【红色精华积蓄时：于空中的连段】",
+"tc": "【持有紅色萃取液時：於空中的連段】"
+},
+{
+"label": "WC_IG_combotitle_5",
+"weapon": "IG",
+"kind": "combotitle",
+"index": 5,
+"en": "Kinsect Combo Strike",
+"sc": "【猎虫同步斩】",
+"tc": "【獵蟲同時斬】"
+},
+{
+"label": "WC_IG_combotitle_6",
+"weapon": "IG",
+"kind": "combotitle",
+"index": 6,
+"en": "Kinsect Bonus Attack/Recall Combo I (Valor State)",
+"sc": "【英勇状态中搭配猎虫回应･返回的连段Ⅰ】",
+"tc": "【英勇狀態中搭配獵蟲回應攻擊･返回的連段Ⅰ】"
+},
+{
+"label": "WC_IG_combotitle_7",
+"weapon": "IG",
+"kind": "combotitle",
+"index": 7,
+"en": "Kinsect Bonus Attack/Recall Combo II (Valor State)",
+"sc": "【英勇状态中搭配猎虫回应･返回的连段Ⅱ】",
+"tc": "【英勇狀態中搭配獵蟲回應攻擊･返回的連段Ⅱ】"
+},
+{
+"label": "WC_IG_combotitle_9",
+"weapon": "IG",
+"kind": "combotitle",
+"index": 9,
+"en": "Valor Gauge-Building Combo III",
+"sc": "【累积英勇槽的连段Ⅲ】",
+"tc": "【累積英勇計量表的連段Ⅲ】"
+},
+{
+"label": "WC_SS_combotitle_1",
+"weapon": "SS",
+"kind": "combotitle",
+"index": 1,
+"en": "Sword and Shield Combo",
+"sc": "【搭配剑盾连击的连段】",
+"tc": "【搭配劍盾連擊的連段】"
+},
+{
+"label": "WC_SS_combotitle_2",
+"weapon": "SS",
+"kind": "combotitle",
+"index": 2,
+"en": "Charged Slash Combo",
+"sc": "【搭配蓄力斩的连段】",
+"tc": "【搭配蓄力斬的連段】"
+},
+{
+"label": "WC_SS_combotitle_3",
+"weapon": "SS",
+"kind": "combotitle",
+"index": 3,
+"en": "No Knockback Item Use",
+"sc": "【于硬直无效状态使用道具】",
+"tc": "【於硬直無效狀態使用道具】"
+},
+{
+"label": "WC_SS_combotitle_4",
+"weapon": "SS",
+"kind": "combotitle",
+"index": 4,
+"en": "Forward Slash Combo",
+"sc": "【从突进斩起手的连段】",
+"tc": "【從突進斬起始的連段】"
+},
+{
+"label": "WC_SS_combotitle_5",
+"weapon": "SS",
+"kind": "combotitle",
+"index": 5,
+"en": "Post-Insta-Evade Combo",
+"sc": "【精准闪避后的连段】",
+"tc": "【精準迴避後的連段】"
+},
+{
+"label": "WC_SS_combotitle_6",
+"weapon": "SS",
+"kind": "combotitle",
+"index": 6,
+"en": "Backstep Combo",
+"sc": "【搭配后跳的连段】",
+"tc": "【搭配後跳的連段】"
+},
+{
+"label": "WC_GS_combotitle_1",
+"weapon": "GS",
+"kind": "combotitle",
+"index": 1,
+"en": "Strong Overhead Charged Slash Combo",
+"sc": "【搭配强蓄力斩的连段】",
+"tc": "【搭配強蓄力斬的連段】"
+},
+{
+"label": "WC_GS_combotitle_2",
+"weapon": "GS",
+"kind": "combotitle",
+"index": 2,
+"en": "Strong Side Charged Slash Combo",
+"sc": "【搭配强蓄力斩的连段Ⅱ】",
+"tc": "【搭配強蓄力斬的連段Ⅱ】"
+},
+{
+"label": "WC_GS_combotitle_3",
+"weapon": "GS",
+"kind": "combotitle",
+"index": 3,
+"en": "Stationary Combo",
+"sc": "【不改变位置持续攻击的连段】",
+"tc": "【不改變站立位置發動攻擊的連段】"
+},
+{
+"label": "WC_GS_combotitle_4",
+"weapon": "GS",
+"kind": "combotitle",
+"index": 4,
+"en": "Side Blow (Blunt Damage) Combo",
+"sc": "【以打击（横拍）为起手的连段】",
+"tc": "【以打擊（橫打）為起始的連段】"
+},
+{
+"label": "WC_GS_combotitle_5",
+"weapon": "GS",
+"kind": "combotitle",
+"index": 5,
+"en": "Combo For Reaching High Targets",
+"sc": "【瞄准位置较高部位的连段】",
+"tc": "【瞄準位置較高的部位的連段】"
+},
+{
+"label": "WC_GS_combotitle_6",
+"weapon": "GS",
+"kind": "combotitle",
+"index": 6,
+"en": "Basic Combo",
+"sc": "【基本连段】",
+"tc": "【基本連段】"
+},
+{
+"label": "WC_GS_combotitle_7",
+"weapon": "GS",
+"kind": "combotitle",
+"index": 7,
+"en": "Post-Aerial Dodge Overhead Combo",
+"sc": "【空中闪避后的连段】",
+"tc": "【空中迴避後的連段】"
+},
+{
+"label": "WC_GS_combotitle_8",
+"weapon": "GS",
+"kind": "combotitle",
+"index": 8,
+"en": "Post-Aerial Dodge Side Combo",
+"sc": "【空中闪避后的连段Ⅱ】",
+"tc": "【空中迴避後的連段Ⅱ】"
+},
+{
+"label": "WC_GS_combotitle_9",
+"weapon": "GS",
+"kind": "combotitle",
+"index": 9,
+"en": "Alchemy Gauge-Building Combo",
+"sc": "【累积炼金槽的连段】",
+"tc": "【累積鍊金計量表的連段】"
+},
+{
+"label": "WC_GS_combotitle_10",
+"weapon": "GS",
+"kind": "combotitle",
+"index": 10,
+"en": "Valor Gauge-Building Combo I",
+"sc": "【累积英勇槽的连段Ⅰ】",
+"tc": "【累積英勇計量表的連段Ⅰ】"
+},
+{
+"label": "WC_GS_combotitle_11",
+"weapon": "GS",
+"kind": "combotitle",
+"index": 11,
+"en": "Valor Gauge-Building Combo II",
+"sc": "【累积英勇槽的连段Ⅱ】",
+"tc": "【累積英勇計量表的連段Ⅱ】"
+},
+{
+"label": "WC_GS_combotitle_12",
+"weapon": "GS",
+"kind": "combotitle",
+"index": 12,
+"en": "Charged Slash Combo",
+"sc": "【搭配蓄力斩的连段】",
+"tc": "【搭配蓄力斬的連段】"
+},
+{
+"label": "WC_GS_combotitle_13",
+"weapon": "GS",
+"kind": "combotitle",
+"index": 13,
+"en": "Valor State Combo",
+"sc": "【英勇状态中的连段】",
+"tc": "【英勇狀態中的連段】"
+},
+{
+"label": "WC_GS_combotitle_14",
+"weapon": "GS",
+"kind": "combotitle",
+"index": 14,
+"en": "Distance-Closing Combo (Valor State)",
+"sc": "【英勇状态中拉近距离的连段】",
+"tc": "【英勇狀態中拉近距離的連段】"
+},
+{
+"label": "WC_GS_combotitle_15",
+"weapon": "GS",
+"kind": "combotitle",
+"index": 15,
+"en": "Basic Sheathing Stance Combo",
+"sc": "【搭配收刀持续的基本连段】",
+"tc": "【搭配收刀持續的基本連段】"
+},
+{
+"label": "WC_GS_combotitle_16",
+"weapon": "GS",
+"kind": "combotitle",
+"index": 16,
+"en": "Dodge Then Use Alchemy Barrel",
+"sc": "【闪避后使用奇异炼金桶】",
+"tc": "【迴避後使用摩訶鍊金桶】"
+},
+{
+"label": "WC_TAC_combotitle_2",
+"weapon": "TAC",
+"kind": "combotitle",
+"index": 2,
+"en": "Spirit Blade (Requires Spirit Energy)",
+"sc": "【气刃斩（需要练气槽）】",
+"tc": "【氣刃斬（需要練氣計量表）】"
+},
+{
+"label": "WC_TAC_combotitle_3",
+"weapon": "TAC",
+"kind": "combotitle",
+"index": 3,
+"en": "Sidestep Slash Combo (Requires Spirit Energy)",
+"sc": "【移动斩连段（需要练气槽）】",
+"tc": "【移動斬連段（需要練氣計量表）】"
+},
+{
+"label": "WC_TAC_combotitle_4",
+"weapon": "TAC",
+"kind": "combotitle",
+"index": 4,
+"en": "Aerial Dodge Combo (Requires Spirit Energy)",
+"sc": "【空中闪避后的连段（需要练气槽）】",
+"tc": "【空中迴避後的連段（需要練氣計量表）】"
+},
+{
+"label": "WC_TAC_combotitle_5",
+"weapon": "TAC",
+"kind": "combotitle",
+"index": 5,
+"en": "Aerial Dodge Combo (White Gauge or Higher)",
+"sc": "【空中闪避后的连段Ⅱ（练气槽白色以上）】",
+"tc": "【空中迴避後的連段Ⅱ（練氣計量表白色以上）】"
+},
+{
+"label": "WC_TAC_combotitle_6",
+"weapon": "TAC",
+"kind": "combotitle",
+"index": 6,
+"en": "Post-Insta-Evade Combo (Requires Spirit Energy)",
+"sc": "【精准闪避后的连段（需要练气槽）】",
+"tc": "【精準迴避後的連段（需要練氣計量表）】"
+},
+{
+"label": "WC_TAC_combotitle_7",
+"weapon": "TAC",
+"kind": "combotitle",
+"index": 7,
+"en": "Sidestep Slash Combo",
+"sc": "【移动斩的连段】",
+"tc": "【移動斬連段】"
+},
+{
+"label": "WC_TAC_combotitle_8",
+"weapon": "TAC",
+"kind": "combotitle",
+"index": 8,
+"en": "Valor State Combo (Requires Spirit Energy)",
+"sc": "【英勇状态中的连段（需要练气槽）】",
+"tc": "【英勇狀態中的連段（需要練氣計量表）】"
+},
+{
+"label": "WC_TAC_combotitle_9",
+"weapon": "TAC",
+"kind": "combotitle",
+"index": 9,
+"en": "Alchemy Gauge-Building Combo (Requires Spirit Energy)",
+"sc": "【累积炼金槽的连段（需要练气槽）】",
+"tc": "【累積鍊金計量表的連段（需要練氣計量表）】"
+},
+{
+"label": "WC_TAC_combotitle_10",
+"weapon": "TAC",
+"kind": "combotitle",
+"index": 10,
+"en": "Sidestep Slash Combo (Valor State)",
+"sc": "【英勇状态中搭配移动斩的连段】",
+"tc": "【英勇狀態中搭配移動斬的連段】"
+},
+{
+"label": "WC_style_skilltitle_1",
+"weapon": "style",
+"kind": "skilltitle",
+"index": 1,
+"en": "Post-A. Dodge\\r\\nBoost Jump",
+"sc": "空中闪避后\\r\\n踩踏跳跃",
+"tc": "空中迴避後\\r\\n踩踏跳躍"
+},
+{
+"label": "WC_style_skilltitle_2",
+"weapon": "style",
+"kind": "skilltitle",
+"index": 2,
+"en": "Insta-Evade",
+"sc": "精准闪避",
+"tc": "精準迴避"
+},
+{
+"label": "WC_style_skilltitle_3",
+"weapon": "style",
+"kind": "skilltitle",
+"index": 3,
+"en": "Insta-Block",
+"sc": "精准格挡",
+"tc": "精準格擋"
+},
+{
+"label": "WC_style_skilltitle_4",
+"weapon": "style",
+"kind": "skilltitle",
+"index": 4,
+"en": "Use Alchemy\\r\\nBarrel",
+"sc": "使用\\r\\n奇异炼金桶",
+"tc": "使用\\r\\n摩訶鍊金桶"
+},
+{
+"label": "WC_style_skilltitle_5",
+"weapon": "style",
+"kind": "skilltitle",
+"index": 5,
+"en": "Sheathing\\r\\nStance",
+"sc": "收刀持续",
+"tc": "收刀持續"
+},
+{
+"label": "WC_LB_skilltitle_1",
+"weapon": "LB",
+"kind": "skilltitle",
+"index": 1,
+"en": "Sidestep\\r\\n(Directional)",
+"sc": "侧跳\\r\\n（左右方向）",
+"tc": "側跳\\r\\n（左右方向）"
+},
+{
+"label": "WC_LB_skilltitle_2",
+"weapon": "LB",
+"kind": "skilltitle",
+"index": 2,
+"en": "Side Dodge\\r\\n(Directional)",
+"sc": "侧滚闪避\\r\\n（左右方向）",
+"tc": "側滾迴避\\r\\n（左右方向）"
+},
+{
+"label": "WC_LB_skilltitle_4",
+"weapon": "LB",
+"kind": "skilltitle",
+"index": 4,
+"en": "Midair\\r\\nReload",
+"sc": "空中装填",
+"tc": "空中裝填"
+},
+{
+"label": "WC_LB_skilltitle_5",
+"weapon": "LB",
+"kind": "skilltitle",
+"index": 5,
+"en": "Power\\r\\nReload",
+"sc": "强力装填",
+"tc": "力量裝填"
+},
+{
+"label": "WC_LB_skilltitle_6",
+"weapon": "LB",
+"kind": "skilltitle",
+"index": 6,
+"en": "Power\\r\\nRun",
+"sc": "强力冲刺",
+"tc": "力量衝刺"
+},
+{
+"label": "WC_LB_skilltitle_7",
+"weapon": "LB",
+"kind": "skilltitle",
+"index": 7,
+"en": "Fwd Dodge\\r\\n(Off Ledge)",
+"sc": "前滚闪避\\r\\n（高低差开始）",
+"tc": "前滾迴避\\r\\n（跳下高低差）"
+},
+{
+"label": "WC_LB_skilltitle_8",
+"weapon": "LB",
+"kind": "skilltitle",
+"index": 8,
+"en": "Valor Reload",
+"sc": "英勇\\r\\n装填",
+"tc": "英勇\\r\\n裝填"
+},
+{
+"label": "WC_LB_skilltitle_9",
+"weapon": "LB",
+"kind": "skilltitle",
+"index": 9,
+"en": "Sidestep Shot\\r\\n(Directional)",
+"sc": "垫步发射\\r\\n（左右方向）",
+"tc": "墊步發射\\r\\n（左右方向）"
+},
+{
+"label": "WC_LB_skilltitle_10",
+"weapon": "LB",
+"kind": "skilltitle",
+"index": 10,
+"en": "Sidestep Shot\\r\\n(Backward)",
+"sc": "垫步发射\\r\\n（后方方向）",
+"tc": "墊步發射\\r\\n（後方方向）"
+},
+{
+"label": "WC_HB_skilltitle_1",
+"weapon": "HB",
+"kind": "skilltitle",
+"index": 1,
+"en": "Crouching\\r\\nFire (Cont.)",
+"sc": "蹲下射击\\r\\n（连续发射）",
+"tc": "蹲下射擊\\r\\n（連續發射）"
+},
+{
+"label": "WC_HB_skilltitle_2",
+"weapon": "HB",
+"kind": "skilltitle",
+"index": 2,
+"en": "Slide\\r\\n(Forward)",
+"sc": "滑行\\r\\n（前方）",
+"tc": "滑行\\r\\n（前方方向）"
+},
+{
+"label": "WC_HB_skilltitle_3",
+"weapon": "HB",
+"kind": "skilltitle",
+"index": 3,
+"en": "Shrug Off\\r\\nAttack",
+"sc": "闪避",
+"tc": "抵擋"
+},
+{
+"label": "WC_HB_skilltitle_4",
+"weapon": "HB",
+"kind": "skilltitle",
+"index": 4,
+"en": "Dodge Draw",
+"sc": "闪避拔刀",
+"tc": "迴避拔刀"
+},
+{
+"label": "WC_AXE_skilltitle_1",
+"weapon": "AXE",
+"kind": "skilltitle",
+"index": 1,
+"en": "Morph\\r\\nSlash",
+"sc": "变形斩",
+"tc": "變形斬"
+},
+{
+"label": "WC_CAX_skilltitle_1",
+"weapon": "CAX",
+"kind": "skilltitle",
+"index": 1,
+"en": "Charged\\r\\nDouble Slash",
+"sc": "蓄力二连斩",
+"tc": "蓄力二連斬"
+},
+{
+"label": "WC_CAX_skilltitle_2",
+"weapon": "CAX",
+"kind": "skilltitle",
+"index": 2,
+"en": "Roundslash",
+"sc": "回旋斩",
+"tc": "迴旋斬"
+},
+{
+"label": "WC_CAX_skilltitle_3",
+"weapon": "CAX",
+"kind": "skilltitle",
+"index": 3,
+"en": "Overhead\\r\\nSmash",
+"sc": "敲打",
+"tc": "敲打"
+},
+{
+"label": "WC_CAX_skilltitle_4",
+"weapon": "CAX",
+"kind": "skilltitle",
+"index": 4,
+"en": "Shield\\r\\nThrust",
+"sc": "盾突击",
+"tc": "盾突擊"
+},
+{
+"label": "WC_CAX_skilltitle_5",
+"weapon": "CAX",
+"kind": "skilltitle",
+"index": 5,
+"en": "Elem Up\\r\\nRoundslash",
+"sc": "属性强化\\r\\n回旋斩",
+"tc": "屬性強化\\r\\n迴旋斬"
+},
+{
+"label": "WC_CAX_skilltitle_6",
+"weapon": "CAX",
+"kind": "skilltitle",
+"index": 6,
+"en": "Guarded\\r\\nForward Slash",
+"sc": "格挡突进斩",
+"tc": "格擋突進斬"
+},
+{
+"label": "WC_CAX_skilltitle_7",
+"weapon": "CAX",
+"kind": "skilltitle",
+"index": 7,
+"en": "Jumping\\r\\nSweep Strike",
+"sc": "跳跃\\r\\n挥斩",
+"tc": "跳躍\\r\\n揮斬"
+},
+{
+"label": "WC_CAX_skilltitle_8",
+"weapon": "CAX",
+"kind": "skilltitle",
+"index": 8,
+"en": "Element\\r\\nDischarge II",
+"sc": "属性解放斩Ⅱ",
+"tc": "屬性解放斬Ⅱ"
+},
+{
+"label": "WC_CAX_skilltitle_9",
+"weapon": "CAX",
+"kind": "skilltitle",
+"index": 9,
+"en": "Amped Element\\r\\nDischarge",
+"sc": "高输出\\r\\n属性解放斩",
+"tc": "高出力\\r\\n屬性解放斬"
+},
+{
+"label": "WC_CAX_skilltitle_10",
+"weapon": "CAX",
+"kind": "skilltitle",
+"index": 10,
+"en": "Ultra Element\\r\\nDischarge",
+"sc": "超高输出\\r\\n属性解放斩",
+"tc": "超高出力\\r\\n屬性解放斬"
+},
+{
+"label": "WC_CAX_skilltitle_11",
+"weapon": "CAX",
+"kind": "skilltitle",
+"index": 11,
+"en": "Element\\r\\nCompress",
+"sc": "属性压缩",
+"tc": "屬性壓縮"
+},
+{
+"label": "WC_CAX_skilltitle_12",
+"weapon": "CAX",
+"kind": "skilltitle",
+"index": 12,
+"en": "Weak\\r\\nSlash",
+"sc": "牵制斩",
+"tc": "牽制斬"
+},
+{
+"label": "WC_CAX_skilltitle_13",
+"weapon": "CAX",
+"kind": "skilltitle",
+"index": 13,
+"en": "Easy Elem Up\\r\\nRoundslash",
+"sc": "简易属性\\r\\n强化回旋斩",
+"tc": "簡易屬性\\r\\n強化迴旋斬"
+},
+{
+"label": "WC_CAX_skilltitle_14",
+"weapon": "CAX",
+"kind": "skilltitle",
+"index": 14,
+"en": "Element\\r\\nDischarge III",
+"sc": "属性解放斩Ⅲ",
+"tc": "屬性解放斬Ⅲ"
+},
+{
+"label": "WC_CAX_skilltitle_15",
+"weapon": "CAX",
+"kind": "skilltitle",
+"index": 15,
+"en": "Sidestep",
+"sc": "垫步",
+"tc": "墊步"
+},
+{
+"label": "WC_CAX_skilltitle_16",
+"weapon": "CAX",
+"kind": "skilltitle",
+"index": 16,
+"en": "Charge",
+"sc": "填充",
+"tc": "填充"
+},
+{
+"label": "WC_HAM_skilltitle_3",
+"weapon": "HAM",
+"kind": "skilltitle",
+"index": 3,
+"en": "Upswing",
+"sc": "撩击",
+"tc": "上鉤"
+},
+{
+"label": "WC_HAM_skilltitle_4",
+"weapon": "HAM",
+"kind": "skilltitle",
+"index": 4,
+"en": "Spinning Bludgeon\\r\\n(Chg. Lv.3)",
+"sc": "回旋攻击\\r\\n（蓄力阶段3）",
+"tc": "迴旋攻擊\\r\\n（蓄力階段3）"
+},
+{
+"label": "WC_HAM_skilltitle_5",
+"weapon": "HAM",
+"kind": "skilltitle",
+"index": 5,
+"en": "Spinning\\r\\nBludgeon v.2",
+"sc": "回旋攻击Ⅱ",
+"tc": "迴旋攻擊Ⅱ"
+},
+{
+"label": "WC_HAM_skilltitle_6",
+"weapon": "HAM",
+"kind": "skilltitle",
+"index": 6,
+"en": "Charged Attack\\r\\nLv.2",
+"sc": "蓄力Ⅱ攻击",
+"tc": "蓄力Ⅱ攻擊"
+},
+{
+"label": "WC_HAM_skilltitle_7",
+"weapon": "HAM",
+"kind": "skilltitle",
+"index": 7,
+"en": "Jumping Smash\\r\\nSecond Hit",
+"sc": "跳跃连续\\r\\n敲打第2击",
+"tc": "連續跳躍\\r\\n敲打第2發"
+},
+{
+"label": "WC_HAM_skilltitle_8",
+"weapon": "HAM",
+"kind": "skilltitle",
+"index": 8,
+"en": "Jumping Smash",
+"sc": "跳跃连续\\r\\n敲打",
+"tc": "連續跳躍\\r\\n敲打"
+},
+{
+"label": "WC_HAM_skilltitle_9",
+"weapon": "HAM",
+"kind": "skilltitle",
+"index": 9,
+"en": "Strong Charged\\r\\nAttack Lv.2",
+"sc": "强蓄力Ⅱ攻击",
+"tc": "強蓄力Ⅱ攻擊"
+},
+{
+"label": "WC_HAM_skilltitle_10",
+"weapon": "HAM",
+"kind": "skilltitle",
+"index": 10,
+"en": "Swing\\r\\nStrike",
+"sc": "挥舞攻击",
+"tc": "揮舞攻擊"
+},
+{
+"label": "WC_HAM_skilltitle_11",
+"weapon": "HAM",
+"kind": "skilltitle",
+"index": 11,
+"en": "Power Charge",
+"sc": "刚蓄力",
+"tc": "剛蓄力"
+},
+{
+"label": "WC_HAM_skilltitle_12",
+"weapon": "HAM",
+"kind": "skilltitle",
+"index": 12,
+"en": "Super Charged\\r\\nAttack",
+"sc": "真蓄力",
+"tc": "真蓄力"
+},
+{
+"label": "WC_HAM_skilltitle_13",
+"weapon": "HAM",
+"kind": "skilltitle",
+"index": 13,
+"en": "Charged\\r\\nAttack III",
+"sc": "蓄力Ⅲ攻击",
+"tc": "蓄力Ⅲ攻擊"
+},
+{
+"label": "WC_HAM_skilltitle_14",
+"weapon": "HAM",
+"kind": "skilltitle",
+"index": 14,
+"en": "Charged Power\\r\\nAttack II",
+"sc": "刚蓄力Ⅱ攻击",
+"tc": "剛蓄力Ⅱ攻擊"
+},
+{
+"label": "WC_HAM_skilltitle_15",
+"weapon": "HAM",
+"kind": "skilltitle",
+"index": 15,
+"en": "Charged\\r\\nAttack I",
+"sc": "蓄力Ⅰ攻击",
+"tc": "蓄力Ⅰ攻擊"
+},
+{
+"label": "WC_HAM_skilltitle_16",
+"weapon": "HAM",
+"kind": "skilltitle",
+"index": 16,
+"en": "Charged Power\\r\\nAttack I",
+"sc": "刚蓄力Ⅰ攻击",
+"tc": "剛蓄力Ⅰ攻擊"
+},
+{
+"label": "WC_HORN_skilltitle_1",
+"weapon": "HORN",
+"kind": "skilltitle",
+"index": 1,
+"en": "Right\\r\\nSwing",
+"sc": "右挥",
+"tc": "右揮"
+},
+{
+"label": "WC_HORN_skilltitle_2",
+"weapon": "HORN",
+"kind": "skilltitle",
+"index": 2,
+"en": "Left\\r\\nSwing",
+"sc": "左挥",
+"tc": "左揮"
+},
+{
+"label": "WC_HORN_skilltitle_3",
+"weapon": "HORN",
+"kind": "skilltitle",
+"index": 3,
+"en": "Backwards\\r\\nStrike",
+"sc": "后方攻击",
+"tc": "後方攻擊"
+},
+{
+"label": "WC_HORN_skilltitle_4",
+"weapon": "HORN",
+"kind": "skilltitle",
+"index": 4,
+"en": "Forward\\r\\nSmash",
+"sc": "前方攻击",
+"tc": "前方攻擊"
+},
+{
+"label": "WC_HORN_skilltitle_5",
+"weapon": "HORN",
+"kind": "skilltitle",
+"index": 5,
+"en": "Hilt Stab",
+"sc": "把柄攻击",
+"tc": "把柄攻擊"
+},
+{
+"label": "WC_HORN_skilltitle_6",
+"weapon": "HORN",
+"kind": "skilltitle",
+"index": 6,
+"en": "Jumping\\r\\nFlourish",
+"sc": "跳跃\\r\\n连音攻击",
+"tc": "跳躍\\r\\n連音攻擊"
+},
+{
+"label": "WC_HORN_skilltitle_7",
+"weapon": "HORN",
+"kind": "skilltitle",
+"index": 7,
+"en": "J. Flourish\\r\\nSecond Hit",
+"sc": "跳跃\\r\\n连音攻击第2击",
+"tc": "跳躍\\r\\n連音攻擊第2發"
+},
+{
+"label": "WC_HORN_skilltitle_8",
+"weapon": "HORN",
+"kind": "skilltitle",
+"index": 8,
+"en": "Medley\\r\\nFirst Hit",
+"sc": "三连音攻击\\r\\n第1击",
+"tc": "三連音攻擊\\r\\n第1發"
+},
+{
+"label": "WC_HORN_skilltitle_9",
+"weapon": "HORN",
+"kind": "skilltitle",
+"index": 9,
+"en": "Medley\\r\\nSecond Hit",
+"sc": "三连音攻击\\r\\n第2击",
+"tc": "三連音攻擊\\r\\n第2發"
+},
+{
+"label": "WC_HORN_skilltitle_10",
+"weapon": "HORN",
+"kind": "skilltitle",
+"index": 10,
+"en": "Medley\\r\\nThird Hit",
+"sc": "三连音攻击\\r\\n第3击",
+"tc": "三連音攻擊\\r\\n第3發"
+},
+{
+"label": "WC_HORN_skilltitle_11",
+"weapon": "HORN",
+"kind": "skilltitle",
+"index": 11,
+"en": "Bravura\\r\\nPerformance",
+"sc": "强演奏攻击",
+"tc": "強演奏攻擊"
+},
+{
+"label": "WC_HORN_skilltitle_12",
+"weapon": "HORN",
+"kind": "skilltitle",
+"index": 12,
+"en": "Encore",
+"sc": "重复演奏",
+"tc": "重複演奏"
+},
+{
+"label": "WC_HORN_skilltitle_13",
+"weapon": "HORN",
+"kind": "skilltitle",
+"index": 13,
+"en": "Flourish",
+"sc": "连音攻击",
+"tc": "連音攻擊"
+},
+{
+"label": "WC_HORN_skilltitle_14",
+"weapon": "HORN",
+"kind": "skilltitle",
+"index": 14,
+"en": "Flourish\\r\\nSecond Hit",
+"sc": "连音攻击\\r\\n第2击",
+"tc": "連音攻擊\\r\\n第2發"
+},
+{
+"label": "WC_LA_skilltitle_1",
+"weapon": "LA",
+"kind": "skilltitle",
+"index": 1,
+"en": "Mid\\r\\nThrust v.1",
+"sc": "中段突刺Ⅰ",
+"tc": "中段突刺Ⅰ"
+},
+{
+"label": "WC_LA_skilltitle_2",
+"weapon": "LA",
+"kind": "skilltitle",
+"index": 2,
+"en": "Mid\\r\\nThrust v.2",
+"sc": "中段突刺Ⅱ",
+"tc": "中段突刺Ⅱ"
+},
+{
+"label": "WC_LA_skilltitle_3",
+"weapon": "LA",
+"kind": "skilltitle",
+"index": 3,
+"en": "Strong\\r\\nMid Thrust",
+"sc": "中段强突刺",
+"tc": "中段強突刺"
+},
+{
+"label": "WC_LA_skilltitle_4",
+"weapon": "LA",
+"kind": "skilltitle",
+"index": 4,
+"en": "Block-advance\\r\\nShield Attack",
+"sc": "盾攻击\\r\\n格挡前进",
+"tc": "盾攻擊\\r\\n格擋前進"
+},
+{
+"label": "WC_LA_skilltitle_5",
+"weapon": "LA",
+"kind": "skilltitle",
+"index": 5,
+"en": "Cancel Thrust",
+"sc": "取消突刺",
+"tc": "取消突刺"
+},
+{
+"label": "WC_LA_skilltitle_6",
+"weapon": "LA",
+"kind": "skilltitle",
+"index": 6,
+"en": "Finishing\\r\\nThrust",
+"sc": "终结\\r\\n突刺",
+"tc": "終結\\r\\n突刺"
+},
+{
+"label": "WC_LA_skilltitle_7",
+"weapon": "LA",
+"kind": "skilltitle",
+"index": 7,
+"en": "Jumping\\r\\nDash",
+"sc": "跳跃突进",
+"tc": "跳躍突進"
+},
+{
+"label": "WC_LA_skilltitle_8",
+"weapon": "LA",
+"kind": "skilltitle",
+"index": 8,
+"en": "Reverse Attack",
+"sc": "回头攻击",
+"tc": "回頭攻擊"
+},
+{
+"label": "WC_LA_skilltitle_9",
+"weapon": "LA",
+"kind": "skilltitle",
+"index": 9,
+"en": "Cross Sweep",
+"sc": "十字扫",
+"tc": "十字掃"
+},
+{
+"label": "WC_LA_skilltitle_10",
+"weapon": "LA",
+"kind": "skilltitle",
+"index": 10,
+"en": "High\\r\\nThrust v.2",
+"sc": "上段突刺Ⅱ",
+"tc": "上段突刺Ⅱ"
+},
+{
+"label": "WC_LA_skilltitle_11",
+"weapon": "LA",
+"kind": "skilltitle",
+"index": 11,
+"en": "Jumping\\r\\nPower Thrust",
+"sc": "跳跃强突刺",
+"tc": "跳躍強突刺"
+},
+{
+"label": "WC_LA_skilltitle_12",
+"weapon": "LA",
+"kind": "skilltitle",
+"index": 12,
+"en": "Mid\\r\\nThrust v.3",
+"sc": "中段突刺Ⅲ",
+"tc": "中段突刺Ⅲ"
+},
+{
+"label": "WC_LA_skilltitle_13",
+"weapon": "LA",
+"kind": "skilltitle",
+"index": 13,
+"en": "Forward Jump\\r\\nBoost Jump",
+"sc": "空中垫步后\\r\\n踩踏跳跃",
+"tc": "空中墊步後\\r\\n踩踏跳躍"
+},
+{
+"label": "WC_LA_skilltitle_14",
+"weapon": "LA",
+"kind": "skilltitle",
+"index": 14,
+"en": "High Thrust v.1",
+"sc": "上段突刺Ⅰ",
+"tc": "上段突刺Ⅰ"
+},
+{
+"label": "WC_LA_skilltitle_16",
+"weapon": "LA",
+"kind": "skilltitle",
+"index": 16,
+"en": "Shield Smash",
+"sc": "挥盾攻击",
+"tc": "揮盾攻擊"
+},
+{
+"label": "WC_LA_skilltitle_17",
+"weapon": "LA",
+"kind": "skilltitle",
+"index": 17,
+"en": "Guard Thrust",
+"sc": "格挡突刺",
+"tc": "格擋突刺"
+},
+{
+"label": "WC_LA_skilltitle_18",
+"weapon": "LA",
+"kind": "skilltitle",
+"index": 18,
+"en": "Strong High\\r\\nThrust",
+"sc": "上段强突刺",
+"tc": "上段強突刺"
+},
+{
+"label": "WC_GLA_skilltitle_1",
+"weapon": "GLA",
+"kind": "skilltitle",
+"index": 1,
+"en": "Lunging\\r\\nUpward Thrust",
+"sc": "踏步\\r\\n上突刺",
+"tc": "踏步\\r\\n上突刺"
+},
+{
+"label": "WC_GLA_skilltitle_2",
+"weapon": "GLA",
+"kind": "skilltitle",
+"index": 2,
+"en": "Lunging\\r\\nShell Fire",
+"sc": "踏步炮击",
+"tc": "踏步砲擊"
+},
+{
+"label": "WC_GLA_skilltitle_3",
+"weapon": "GLA",
+"kind": "skilltitle",
+"index": 3,
+"en": "Quick\\r\\nReload",
+"sc": "迅速\\r\\n装填",
+"tc": "迅速\\r\\n裝填"
+},
+{
+"label": "WC_GLA_skilltitle_4",
+"weapon": "GLA",
+"kind": "skilltitle",
+"index": 4,
+"en": "Smash",
+"sc": "敲打",
+"tc": "敲打"
+},
+{
+"label": "WC_GLA_skilltitle_5",
+"weapon": "GLA",
+"kind": "skilltitle",
+"index": 5,
+"en": "Burst Fire",
+"sc": "全弹发射",
+"tc": "全彈發射"
+},
+{
+"label": "WC_GLA_skilltitle_6",
+"weapon": "GLA",
+"kind": "skilltitle",
+"index": 6,
+"en": "Wyvern's Fire",
+"sc": "龙击炮",
+"tc": "龍擊砲"
+},
+{
+"label": "WC_GLA_skilltitle_7",
+"weapon": "GLA",
+"kind": "skilltitle",
+"index": 7,
+"en": "Jumping\\r\\nSmash",
+"sc": "跳跃\\r\\n敲打",
+"tc": "跳躍\\r\\n敲打"
+},
+{
+"label": "WC_GLA_skilltitle_8",
+"weapon": "GLA",
+"kind": "skilltitle",
+"index": 8,
+"en": "Jumping\\r\\nShell Fire",
+"sc": "跳跃炮击",
+"tc": "跳躍砲擊"
+},
+{
+"label": "WC_GLA_skilltitle_9",
+"weapon": "GLA",
+"kind": "skilltitle",
+"index": 9,
+"en": "Strong\\r\\nSmash",
+"sc": "强敲打",
+"tc": "強敲打"
+},
+{
+"label": "WC_GLA_skilltitle_10",
+"weapon": "GLA",
+"kind": "skilltitle",
+"index": 10,
+"en": "Upward Thrust\\r\\nReload",
+"sc": "上突刺\\r\\n装填",
+"tc": "上突刺\\r\\n裝填"
+},
+{
+"label": "WC_GLA_skilltitle_11",
+"weapon": "GLA",
+"kind": "skilltitle",
+"index": 11,
+"en": "Valor Shot\\r\\n1st Blast",
+"sc": "英勇炮击\\r\\n第1发",
+"tc": "英勇砲擊\\r\\n第1發"
+},
+{
+"label": "WC_GLA_skilltitle_12",
+"weapon": "GLA",
+"kind": "skilltitle",
+"index": 12,
+"en": "Valor Shot\\r\\n2nd Blast",
+"sc": "英勇炮击\\r\\n第2发",
+"tc": "英勇砲擊\\r\\n第2發"
+},
+{
+"label": "WC_GLA_skilltitle_13",
+"weapon": "GLA",
+"kind": "skilltitle",
+"index": 13,
+"en": "Forward\\r\\nThrust I",
+"sc": "前方突刺Ⅰ",
+"tc": "前方突刺Ⅰ"
+},
+{
+"label": "WC_GLA_skilltitle_14",
+"weapon": "GLA",
+"kind": "skilltitle",
+"index": 14,
+"en": "Forward\\r\\nThrust II",
+"sc": "前方突刺Ⅱ",
+"tc": "前方突刺Ⅱ"
+},
+{
+"label": "WC_GLA_skilltitle_15",
+"weapon": "GLA",
+"kind": "skilltitle",
+"index": 15,
+"en": "Forward\\r\\nThrust III",
+"sc": "前方突刺Ⅲ",
+"tc": "前方突刺Ⅲ"
+},
+{
+"label": "WC_GLA_skilltitle_16",
+"weapon": "GLA",
+"kind": "skilltitle",
+"index": 16,
+"en": "Valor\\r\\nBurst Fire",
+"sc": "英勇\\r\\n全弹发射",
+"tc": "英勇\\r\\n全彈發射"
+},
+{
+"label": "WC_BOW_skilltitle_1",
+"weapon": "BOW",
+"kind": "skilltitle",
+"index": 1,
+"en": "Draw\\r\\nBow",
+"sc": "拉紧弓弦",
+"tc": "拉緊弓弦"
+},
+{
+"label": "WC_BOW_skilltitle_2",
+"weapon": "BOW",
+"kind": "skilltitle",
+"index": 2,
+"en": "Arc Shot",
+"sc": "曲射",
+"tc": "曲射"
+},
+{
+"label": "WC_BOW_skilltitle_3",
+"weapon": "BOW",
+"kind": "skilltitle",
+"index": 3,
+"en": "Backroll",
+"sc": "后滚",
+"tc": "後滾"
+},
+{
+"label": "WC_BOW_skilltitle_4",
+"weapon": "BOW",
+"kind": "skilltitle",
+"index": 4,
+"en": "Charged\\r\\nShot Lv.3",
+"sc": "发射\\r\\n（蓄力阶段3）",
+"tc": "發射\\r\\n（蓄力階段3）"
+},
+{
+"label": "WC_BOW_skilltitle_5",
+"weapon": "BOW",
+"kind": "skilltitle",
+"index": 5,
+"en": "Power Shot\\r\\n(Press Quickly)",
+"sc": "刚射\\r\\n（迅速输入）",
+"tc": "剛射\\r\\n（迅速輸入）"
+},
+{
+"label": "WC_BOW_skilltitle_6",
+"weapon": "BOW",
+"kind": "skilltitle",
+"index": 6,
+"en": "Power\\r\\nCharged Shot",
+"sc": "刚蓄力发射",
+"tc": "剛蓄力發射"
+},
+{
+"label": "WC_BOW_skilltitle_7",
+"weapon": "BOW",
+"kind": "skilltitle",
+"index": 7,
+"en": "Power\\r\\nVolley",
+"sc": "刚连射",
+"tc": "剛連射"
+},
+{
+"label": "WC_BOW_skilltitle_8",
+"weapon": "BOW",
+"kind": "skilltitle",
+"index": 8,
+"en": "Power Shot",
+"sc": "刚射",
+"tc": "剛射"
+},
+{
+"label": "WC_BOW_skilltitle_9",
+"weapon": "BOW",
+"kind": "skilltitle",
+"index": 9,
+"en": "Backroll\\r\\n(Directional)",
+"sc": "后滚\\r\\n（任意方向）",
+"tc": "後滾\\r\\n（任意方向）"
+},
+{
+"label": "WC_BOW_skilltitle_10",
+"weapon": "BOW",
+"kind": "skilltitle",
+"index": 10,
+"en": "Super Power\\r\\nShot",
+"sc": "真刚射",
+"tc": "真剛射"
+},
+{
+"label": "WC_SAX_skilltitle_4",
+"weapon": "SAX",
+"kind": "skilltitle",
+"index": 4,
+"en": "Hack 'n\\r\\nSlash",
+"sc": "挥舞",
+"tc": "揮舞"
+},
+{
+"label": "WC_SAX_skilltitle_5",
+"weapon": "SAX",
+"kind": "skilltitle",
+"index": 5,
+"en": "Finishing\\r\\nSweep",
+"sc": "横扫斩\\r\\n终结",
+"tc": "橫掃斬\\r\\n終結"
+},
+{
+"label": "WC_SAX_skilltitle_6",
+"weapon": "SAX",
+"kind": "skilltitle",
+"index": 6,
+"en": "Double\\r\\nSlash",
+"sc": "二连斩",
+"tc": "二連斬"
+},
+{
+"label": "WC_SAX_skilltitle_7",
+"weapon": "SAX",
+"kind": "skilltitle",
+"index": 7,
+"en": "Element\\r\\nDischarge",
+"sc": "属性解放突刺",
+"tc": "屬性解放突刺"
+},
+{
+"label": "WC_SAX_skilltitle_8",
+"weapon": "SAX",
+"kind": "skilltitle",
+"index": 8,
+"en": "Finishing\\r\\nDischarge",
+"sc": "属性解放\\r\\n终结",
+"tc": "屬性解放\\r\\n終結"
+},
+{
+"label": "WC_SAX_skilltitle_10",
+"weapon": "SAX",
+"kind": "skilltitle",
+"index": 10,
+"en": "Aerial Dodge\\r\\nTrample Slash",
+"sc": "空中闪避后\\r\\n踩踏斩",
+"tc": "空中迴避後\\r\\n踩踏斬"
+},
+{
+"label": "WC_SAX_skilltitle_11",
+"weapon": "SAX",
+"kind": "skilltitle",
+"index": 11,
+"en": "Jumping\\r\\nE. Discharge",
+"sc": "跳跃\\r\\n属性解放突刺",
+"tc": "跳躍\\r\\n屬性解放突刺"
+},
+{
+"label": "WC_SAX_skilltitle_15",
+"weapon": "SAX",
+"kind": "skilltitle",
+"index": 15,
+"en": "Sword:\\r\\nDouble Slash",
+"sc": "剑：二连斩",
+"tc": "劍：二連斬"
+},
+{
+"label": "WC_SAX_skilltitle_16",
+"weapon": "SAX",
+"kind": "skilltitle",
+"index": 16,
+"en": "Axe: Heavy\\r\\nMorph Slash",
+"sc": "斧：强变形斩",
+"tc": "斧：強變形斬"
+},
+{
+"label": "WC_SAX_skilltitle_17",
+"weapon": "SAX",
+"kind": "skilltitle",
+"index": 17,
+"en": "Sword: Heavy\\r\\nMorph Slash",
+"sc": "剑：强变形斩",
+"tc": "劍：強變形斬"
+},
+{
+"label": "WC_SAX_skilltitle_18",
+"weapon": "SAX",
+"kind": "skilltitle",
+"index": 18,
+"en": "Dbl. Finishing\\r\\nDischarge",
+"sc": "属性解放二连\\r\\n终结",
+"tc": "屬性解放二連\\r\\n終結"
+},
+{
+"label": "WC_DB_skilltitle_1",
+"weapon": "DB",
+"kind": "skilltitle",
+"index": 1,
+"en": "Double Slash\\r\\nReturn Stroke",
+"sc": "二连回斩",
+"tc": "二連回斬"
+},
+{
+"label": "WC_DB_skilltitle_2",
+"weapon": "DB",
+"kind": "skilltitle",
+"index": 2,
+"en": "Right\\r\\nRoundslash",
+"sc": "右回旋斩",
+"tc": "右迴旋斬"
+},
+{
+"label": "WC_DB_skilltitle_3",
+"weapon": "DB",
+"kind": "skilltitle",
+"index": 3,
+"en": "Circle Slash",
+"sc": "车轮斩",
+"tc": "車輪斬"
+},
+{
+"label": "WC_DB_skilltitle_4",
+"weapon": "DB",
+"kind": "skilltitle",
+"index": 4,
+"en": "Hexaslash",
+"sc": "六连斩",
+"tc": "六連斬"
+},
+{
+"label": "WC_DB_skilltitle_5",
+"weapon": "DB",
+"kind": "skilltitle",
+"index": 5,
+"en": "Blade Dance",
+"sc": "乱舞",
+"tc": "亂舞"
+},
+{
+"label": "WC_DB_skilltitle_6",
+"weapon": "DB",
+"kind": "skilltitle",
+"index": 6,
+"en": "Demon Flurry\\r\\nRush",
+"sc": "鬼人突进连斩",
+"tc": "鬼人突進連斬"
+},
+{
+"label": "WC_DB_skilltitle_7",
+"weapon": "DB",
+"kind": "skilltitle",
+"index": 7,
+"en": "Demon\\r\\nDodge",
+"sc": "鬼人闪避",
+"tc": "鬼人迴避"
+},
+{
+"label": "WC_DB_skilltitle_8",
+"weapon": "DB",
+"kind": "skilltitle",
+"index": 8,
+"en": "Right Double\\r\\nRoundslash",
+"sc": "右二回旋斩",
+"tc": "右二迴旋斬"
+},
+{
+"label": "WC_DB_skilltitle_9",
+"weapon": "DB",
+"kind": "skilltitle",
+"index": 9,
+"en": "Demon Flurry\\r\\nRush (Quickly)",
+"sc": "鬼人突进连斩\\r\\n（迅速输入）",
+"tc": "鬼人突進連斬\\r\\n（迅速輸入）"
+},
+{
+"label": "WC_DB_skilltitle_10",
+"weapon": "DB",
+"kind": "skilltitle",
+"index": 10,
+"en": "Demon Mode",
+"sc": "鬼人化",
+"tc": "鬼人化"
+},
+{
+"label": "WC_DB_skilltitle_11",
+"weapon": "DB",
+"kind": "skilltitle",
+"index": 11,
+"en": "Aerial Dodge\\r\\nDemon Whirl",
+"sc": "空中闪避后\\r\\n鬼人回天连斩",
+"tc": "空中迴避後\\r\\n鬼人回天連斬"
+},
+{
+"label": "WC_DB_skilltitle_12",
+"weapon": "DB",
+"kind": "skilltitle",
+"index": 12,
+"en": "Blade\\r\\nWhirl",
+"sc": "回旋乱舞\\r\\n终结",
+"tc": "迴旋亂舞\\r\\n終結"
+},
+{
+"label": "WC_DB_skilltitle_13",
+"weapon": "DB",
+"kind": "skilltitle",
+"index": 13,
+"en": "Demon Flurry",
+"sc": "鬼人连斩",
+"tc": "鬼人連斬"
+},
+{
+"label": "WC_DB_skilltitle_14",
+"weapon": "DB",
+"kind": "skilltitle",
+"index": 14,
+"en": "Double Slash",
+"sc": "二连斩",
+"tc": "二連斬"
+},
+{
+"label": "WC_DB_skilltitle_15",
+"weapon": "DB",
+"kind": "skilltitle",
+"index": 15,
+"en": "Lunging\\r\\nStrike",
+"sc": "挥斩",
+"tc": "揮斬"
+},
+{
+"label": "WC_DB_skilltitle_16",
+"weapon": "DB",
+"kind": "skilltitle",
+"index": 16,
+"en": "Right Dbl. Slash",
+"sc": "右二连斩",
+"tc": "右二連斬"
+},
+{
+"label": "WC_DB_skilltitle_17",
+"weapon": "DB",
+"kind": "skilltitle",
+"index": 17,
+"en": "Midair Blade\\r\\nWhirl (Auto)",
+"sc": "空中回旋乱舞\\r\\n（自动发动）",
+"tc": "空中迴旋亂舞\\r\\n（自動發動）"
+},
+{
+"label": "WC_DB_skilltitle_18",
+"weapon": "DB",
+"kind": "skilltitle",
+"index": 18,
+"en": "D. Flurry Rush\\r\\n(Off Ledge)",
+"sc": "鬼人突进连斩\\r\\n（高低差开始）",
+"tc": "鬼人突進連斬\\r\\n（跳下高低差）"
+},
+{
+"label": "WC_DB_skilltitle_19",
+"weapon": "DB",
+"kind": "skilltitle",
+"index": 19,
+"en": "True Demon\\r\\nDance",
+"sc": "真鬼人乱舞",
+"tc": "真鬼人亂舞"
+},
+{
+"label": "WC_DB_skilltitle_20",
+"weapon": "DB",
+"kind": "skilltitle",
+"index": 20,
+"en": "True Demon\\r\\nDash",
+"sc": "真鬼人冲刺",
+"tc": "真鬼人奔跑"
+},
+{
+"label": "WC_DB_skilltitle_21",
+"weapon": "DB",
+"kind": "skilltitle",
+"index": 21,
+"en": "Scouring\\r\\nSweep",
+"sc": "磨砺挥斩",
+"tc": "磨礪揮斬"
+},
+{
+"label": "WC_SS_skilltitle_2",
+"weapon": "SS",
+"kind": "skilltitle",
+"index": 2,
+"en": "Sword/Shield Combo",
+"sc": "剑盾连击",
+"tc": "劍盾連擊"
+},
+{
+"label": "WC_SS_skilltitle_3",
+"weapon": "SS",
+"kind": "skilltitle",
+"index": 3,
+"en": "Charged Slash",
+"sc": "蓄力斩",
+"tc": "蓄力斬"
+},
+{
+"label": "WC_SS_skilltitle_4",
+"weapon": "SS",
+"kind": "skilltitle",
+"index": 4,
+"en": "Shield Bash",
+"sc": "反打",
+"tc": "反打"
+},
+{
+"label": "WC_SS_skilltitle_5",
+"weapon": "SS",
+"kind": "skilltitle",
+"index": 5,
+"en": "Use Item\\r\\n(Apply Oil)",
+"sc": "使用道具\\r\\n（附加刃药）",
+"tc": "使用道具\\r\\n（附加刃藥）"
+},
+{
+"label": "WC_SS_skilltitle_6",
+"weapon": "SS",
+"kind": "skilltitle",
+"index": 6,
+"en": "Jumping\\r\\nRising Slash",
+"sc": "跳跃\\r\\n捞斩",
+"tc": "跳躍\\r\\n上撈斬"
+},
+{
+"label": "WC_SS_skilltitle_7",
+"weapon": "SS",
+"kind": "skilltitle",
+"index": 7,
+"en": "Jumping Double\\r\\nForward Slash",
+"sc": "跳跃\\r\\n突进二连斩",
+"tc": "跳躍\\r\\n突進二連斬"
+},
+{
+"label": "WC_SS_skilltitle_8",
+"weapon": "SS",
+"kind": "skilltitle",
+"index": 8,
+"en": "Jumping Slash",
+"sc": "跳跃斩",
+"tc": "跳躍斬"
+},
+{
+"label": "WC_SS_skilltitle_9",
+"weapon": "SS",
+"kind": "skilltitle",
+"index": 9,
+"en": "Jumping\\r\\nMulti-Attack",
+"sc": "跳跃连击",
+"tc": "跳躍連擊"
+},
+{
+"label": "WC_SS_skilltitle_10",
+"weapon": "SS",
+"kind": "skilltitle",
+"index": 10,
+"en": "Backstep\\r\\nBarrage",
+"sc": "后跳\\r\\n连击",
+"tc": "後跳\\r\\n連擊"
+},
+{
+"label": "WC_SS_skilltitle_12",
+"weapon": "SS",
+"kind": "skilltitle",
+"index": 12,
+"en": "Super\\r\\nRoundslash",
+"sc": "真回旋斩",
+"tc": "真迴旋斬"
+},
+{
+"label": "WC_GS_skilltitle_2",
+"weapon": "GS",
+"kind": "skilltitle",
+"index": 2,
+"en": "Side Blow",
+"sc": "横拍",
+"tc": "橫打"
+},
+{
+"label": "WC_GS_skilltitle_3",
+"weapon": "GS",
+"kind": "skilltitle",
+"index": 3,
+"en": "Strong Charged\\r\\nSlash",
+"sc": "强蓄力斩",
+"tc": "強蓄力斬"
+},
+{
+"label": "WC_GS_skilltitle_4",
+"weapon": "GS",
+"kind": "skilltitle",
+"index": 4,
+"en": "Strong Wide\\r\\nSlash",
+"sc": "强横扫斩",
+"tc": "強橫掃斬"
+},
+{
+"label": "WC_GS_skilltitle_5",
+"weapon": "GS",
+"kind": "skilltitle",
+"index": 5,
+"en": "Kick",
+"sc": "踢",
+"tc": "踢"
+},
+{
+"label": "WC_GS_skilltitle_6",
+"weapon": "GS",
+"kind": "skilltitle",
+"index": 6,
+"en": "Overhead Slash\\r\\n(Charged)",
+"sc": "直斩\\r\\n（蓄力斩）",
+"tc": "直斬\\r\\n（蓄力斬）"
+},
+{
+"label": "WC_GS_skilltitle_7",
+"weapon": "GS",
+"kind": "skilltitle",
+"index": 7,
+"en": "Leaping Slash\\r\\n(Sheathed)",
+"sc": "飞踏斩\\r\\n（收刀时）",
+"tc": "飛踏斬\\r\\n（收刀時）"
+},
+{
+"label": "WC_GS_skilltitle_8",
+"weapon": "GS",
+"kind": "skilltitle",
+"index": 8,
+"en": "Jumping\\r\\nCharged Slash",
+"sc": "跳跃\\r\\n蓄力斩",
+"tc": "跳躍\\r\\n蓄力斬"
+},
+{
+"label": "WC_GS_skilltitle_9",
+"weapon": "GS",
+"kind": "skilltitle",
+"index": 9,
+"en": "Running\\r\\nRising Slash",
+"sc": "冲刺\\r\\n捞斩",
+"tc": "衝刺\\r\\n上撈斬"
+},
+{
+"label": "WC_GS_skilltitle_10",
+"weapon": "GS",
+"kind": "skilltitle",
+"index": 10,
+"en": "Quick\\r\\nCharged Slash",
+"sc": "高速强蓄力斩",
+"tc": "高速強蓄力斬"
+},
+{
+"label": "WC_GS_skilltitle_11",
+"weapon": "GS",
+"kind": "skilltitle",
+"index": 11,
+"en": "Quick Charged\\r\\nSlash (Draw)",
+"sc": "高速强蓄力斩\\r\\n（拔刀攻击）",
+"tc": "高速強蓄力斬\\r\\n（拔刀攻擊）"
+},
+{
+"label": "WC_GS_skilltitle_12",
+"weapon": "GS",
+"kind": "skilltitle",
+"index": 12,
+"en": "Str. Charged\\r\\nSidestep Slash",
+"sc": "强蓄力移动斩",
+"tc": "強蓄力移動斬"
+},
+{
+"label": "WC_GS_skilltitle_13",
+"weapon": "GS",
+"kind": "skilltitle",
+"index": 13,
+"en": "Draw Attack\\r\\n(Sheathed)",
+"sc": "拔刀攻击\\r\\n（收刀时）",
+"tc": "拔刀攻擊\\r\\n（收刀時）"
+},
+{
+"label": "WC_GS_skilltitle_14",
+"weapon": "GS",
+"kind": "skilltitle",
+"index": 14,
+"en": "Sidestep\\r\\n(Directional)",
+"sc": "垫步\\r\\n（左右方向）",
+"tc": "墊步\\r\\n（左右方向）"
+},
+{
+"label": "WC_TAC_skilltitle_2",
+"weapon": "TAC",
+"kind": "skilltitle",
+"index": 2,
+"en": "Spirit\\r\\nRoundslash",
+"sc": "气刃\\r\\n大回旋斩",
+"tc": "氣刃\\r\\n大迴旋斬"
+},
+{
+"label": "WC_TAC_skilltitle_3",
+"weapon": "TAC",
+"kind": "skilltitle",
+"index": 3,
+"en": "Spirit\\r\\nBlade I",
+"sc": "气刃斩Ⅰ",
+"tc": "氣刃斬Ⅰ"
+},
+{
+"label": "WC_TAC_skilltitle_4",
+"weapon": "TAC",
+"kind": "skilltitle",
+"index": 4,
+"en": "Spirit\\r\\nBlade II",
+"sc": "气刃斩Ⅱ",
+"tc": "氣刃斬Ⅱ"
+},
+{
+"label": "WC_TAC_skilltitle_5",
+"weapon": "TAC",
+"kind": "skilltitle",
+"index": 5,
+"en": "Spirit\\r\\nBlade III",
+"sc": "气刃斩Ⅲ",
+"tc": "氣刃斬Ⅲ"
+},
+{
+"label": "WC_TAC_skilltitle_6",
+"weapon": "TAC",
+"kind": "skilltitle",
+"index": 6,
+"en": "Spirit Step\\r\\nSlash",
+"sc": "气刃\\r\\n踏步斩",
+"tc": "氣刃\\r\\n踏步斬"
+},
+{
+"label": "WC_TAC_skilltitle_7",
+"weapon": "TAC",
+"kind": "skilltitle",
+"index": 7,
+"en": "Jumping\\r\\nSpirit Blade",
+"sc": "跳跃\\r\\n气刃斩",
+"tc": "跳躍\\r\\n氣刃斬"
+},
+{
+"label": "WC_TAC_skilltitle_8",
+"weapon": "TAC",
+"kind": "skilltitle",
+"index": 8,
+"en": "Jumping Triple\\r\\nSpirit Blade",
+"sc": "跳跃\\r\\n气刃三连斩",
+"tc": "跳躍\\r\\n氣刃三連斬"
+},
+{
+"label": "WC_TAC_skilltitle_9",
+"weapon": "TAC",
+"kind": "skilltitle",
+"index": 9,
+"en": "Spirit\\r\\nRoundslash",
+"sc": "气刃\\r\\n大回旋斩",
+"tc": "氣刃\\r\\n大迴旋斬"
+},
+{
+"label": "WC_TAC_skilltitle_10",
+"weapon": "TAC",
+"kind": "skilltitle",
+"index": 10,
+"en": "Dividing\\r\\nSlash",
+"sc": "一字斩",
+"tc": "一字斬"
+},
+{
+"label": "WC_TAC_skilltitle_11",
+"weapon": "TAC",
+"kind": "skilltitle",
+"index": 11,
+"en": "Spirit\\r\\nReckoning",
+"sc": "气刃无双斩",
+"tc": "氣刃無雙斬"
+},
+{
+"label": "WC_TAC_skilltitle_12",
+"weapon": "TAC",
+"kind": "skilltitle",
+"index": 12,
+"en": "Sidestep Slash\\r\\n(Directional)",
+"sc": "移动斩\\r\\n（左右方向）",
+"tc": "移動斬\\r\\n（左右方向）"
+},
+{
+"label": "WC_TAC_skilltitle_13",
+"weapon": "TAC",
+"kind": "skilltitle",
+"index": 13,
+"en": "Power Spirit\\r\\nBlade I",
+"sc": "刚･气刃斩Ⅰ",
+"tc": "剛･氣刃斬Ⅰ"
+},
+{
+"label": "WC_TAC_skilltitle_14",
+"weapon": "TAC",
+"kind": "skilltitle",
+"index": 14,
+"en": "Power Spirit\\r\\nBlade II",
+"sc": "刚･气刃斩Ⅱ",
+"tc": "剛･氣刃斬Ⅱ"
+},
+{
+"label": "WC_TAC_skilltitle_15",
+"weapon": "TAC",
+"kind": "skilltitle",
+"index": 15,
+"en": "Power Spirit\\r\\nBlade III",
+"sc": "刚･气刃斩Ⅲ",
+"tc": "剛･氣刃斬Ⅲ"
+},
+{
+"label": "WC_Nyan_commandnote_1",
+"weapon": "Nyan",
+"kind": "commandnote",
+"index": 1,
+"en": "Side Swipe",
+"sc": "横挥",
+"tc": "橫揮"
+},
+{
+"label": "WC_Nyan_commandnote_2",
+"weapon": "Nyan",
+"kind": "commandnote",
+"index": 2,
+"en": "Boomerang",
+"sc": "回力标",
+"tc": "迴力鏢"
+},
+{
+"label": "WC_Nyan_commandnote_3",
+"weapon": "Nyan",
+"kind": "commandnote",
+"index": 3,
+"en": "Select Support Move",
+"sc": "选择支援行动",
+"tc": "選擇支援行動"
+},
+{
+"label": "WC_Nyan_commandnote_4",
+"weapon": "Nyan",
+"kind": "commandnote",
+"index": 4,
+"en": "Activate Support Move",
+"sc": "发动支援行动",
+"tc": "發動支援行動"
+},
+{
+"label": "WC_Nyan_commandnote_5",
+"weapon": "Nyan",
+"kind": "commandnote",
+"index": 5,
+"en": "Block",
+"sc": "格挡",
+"tc": "格擋"
+},
+{
+"label": "WC_Nyan_commandnote_6",
+"weapon": "Nyan",
+"kind": "commandnote",
+"index": 6,
+"en": "Dodge",
+"sc": "闪避",
+"tc": "迴避"
+},
+{
+"label": "WC_Nyan_commandnote_7",
+"weapon": "Nyan",
+"kind": "commandnote",
+"index": 7,
+"en": "Dash With Weapon Drawn",
+"sc": "拔刀冲刺",
+"tc": "拔刀衝刺"
+},
+{
+"label": "WC_Nyan_commandnote_8",
+"weapon": "Nyan",
+"kind": "commandnote",
+"index": 8,
+"en": "Sheathe",
+"sc": "收刀",
+"tc": "收刀"
+},
+{
+"label": "WC_Nyan_commandnote_9",
+"weapon": "Nyan",
+"kind": "commandnote",
+"index": 9,
+"en": "Burrow (While Sheathed)",
+"sc": "钻地（仅限收刀时）",
+"tc": "鑽地（僅限收刀時）"
+},
+{
+"label": "WC_Nyan_commandnote_10",
+"weapon": "Nyan",
+"kind": "commandnote",
+"index": 10,
+"en": "Lunging Claw",
+"sc": "踏步爪",
+"tc": "踏步爪"
+},
+{
+"label": "WC_Nyan_commandnote_11",
+"weapon": "Nyan",
+"kind": "commandnote",
+"index": 11,
+"en": "Pouncing Claw",
+"sc": "飞扑爪",
+"tc": "飛撲爪"
+},
+{
+"label": "WC_Nyan_commandnote_12",
+"weapon": "Nyan",
+"kind": "commandnote",
+"index": 12,
+"en": "Back Dodge",
+"sc": "后翻闪避",
+"tc": "後翻迴避"
+},
+{
+"label": "WC_Nyan_skilltitle_1",
+"weapon": "Nyan",
+"kind": "skilltitle",
+"index": 1,
+"en": "Side Swipe",
+"sc": "横挥",
+"tc": "橫揮"
+},
+{
+"label": "WC_Nyan_skilltitle_2",
+"weapon": "Nyan",
+"kind": "skilltitle",
+"index": 2,
+"en": "Spin Swipe",
+"sc": "回旋斩",
+"tc": "迴旋斬"
+},
+{
+"label": "WC_Nyan_skilltitle_3",
+"weapon": "Nyan",
+"kind": "skilltitle",
+"index": 3,
+"en": "Boomerush",
+"sc": "回力标连击",
+"tc": "迴力鏢連擊"
+},
+{
+"label": "WC_Nyan_skilltitle_4",
+"weapon": "Nyan",
+"kind": "skilltitle",
+"index": 4,
+"en": "Overhead\\r\\nSmash",
+"sc": "敲打",
+"tc": "敲打"
+},
+{
+"label": "WC_Nyan_skilltitle_5",
+"weapon": "Nyan",
+"kind": "skilltitle",
+"index": 5,
+"en": "High Swipe",
+"sc": "升喵一击",
+"tc": "爬昇上揮"
+},
+{
+"label": "WC_Nyan_skilltitle_6",
+"weapon": "Nyan",
+"kind": "skilltitle",
+"index": 6,
+"en": "Furris\\r\\nWheel",
+"sc": "猫咪大风车",
+"tc": "貓咪大風車"
+},
+{
+"label": "WC_Nyan_skilltitle_7",
+"weapon": "Nyan",
+"kind": "skilltitle",
+"index": 7,
+"en": "Boomerang",
+"sc": "回力标",
+"tc": "迴力鏢"
+},
+{
+"label": "WC_Nyan_skilltitle_8",
+"weapon": "Nyan",
+"kind": "skilltitle",
+"index": 8,
+"en": "Boomerang\\r\\n(2nd Hit)",
+"sc": "回力标\\r\\n（第2击）",
+"tc": "迴力鏢\\r\\n（第2發）"
+},
+{
+"label": "WC_Nyan_skilltitle_9",
+"weapon": "Nyan",
+"kind": "skilltitle",
+"index": 9,
+"en": "Fur-ward\\r\\nThrust",
+"sc": "飞踏突刺",
+"tc": "飛踏突刺"
+},
+{
+"label": "WC_Nyan_skilltitle_10",
+"weapon": "Nyan",
+"kind": "skilltitle",
+"index": 10,
+"en": "Furr-ious\\r\\nFlurry",
+"sc": "愤怒狂舞",
+"tc": "憤怒狂舞"
+},
+{
+"label": "WC_Nyan_skilltitle_11",
+"weapon": "Nyan",
+"kind": "skilltitle",
+"index": 11,
+"en": "Furr-ious\\r\\nFlurry (Tap)",
+"sc": "愤怒狂舞\\r\\n（连击）",
+"tc": "憤怒狂舞\\r\\n（連擊）"
+},
+{
+"label": "WC_Nyan_skilltitle_12",
+"weapon": "Nyan",
+"kind": "skilltitle",
+"index": 12,
+"en": "Furr-ious\\r\\nFinisher",
+"sc": "愤怒狂舞\\r\\n终结",
+"tc": "憤怒狂舞\\r\\n終結"
+},
+{
+"label": "WC_Nyan_skilltitle_14",
+"weapon": "Nyan",
+"kind": "skilltitle",
+"index": 14,
+"en": "Drawn Dash",
+"sc": "拔刀冲刺",
+"tc": "拔刀衝刺"
+},
+{
+"label": "WC_Nyan_skilltitle_15",
+"weapon": "Nyan",
+"kind": "skilltitle",
+"index": 15,
+"en": "Triple\\r\\nSuffuring",
+"sc": "三连爪攻击",
+"tc": "三連爪攻擊"
+},
+{
+"label": "WC_Nyan_skilltitle_16",
+"weapon": "Nyan",
+"kind": "skilltitle",
+"index": 16,
+"en": "Mewnsault\\r\\nSlash",
+"sc": "空翻\\r\\n爪攻击",
+"tc": "空翻\\r\\n爪攻擊"
+},
+{
+"label": "WC_Nyan_skilltitle_17",
+"weapon": "Nyan",
+"kind": "skilltitle",
+"index": 17,
+"en": "Assault and\\r\\nCattery",
+"sc": "回旋爪突击",
+"tc": "迴旋爪突擊"
+},
+{
+"label": "WC_Nyan_skilltitle_18",
+"weapon": "Nyan",
+"kind": "skilltitle",
+"index": 18,
+"en": "Claw-some\\r\\nFinisher",
+"sc": "利爪终结",
+"tc": "利爪終結"
+},
+{
+"label": "WC_Nyan_skilltitle_19",
+"weapon": "Nyan",
+"kind": "skilltitle",
+"index": 19,
+"en": "Side Dodge\\r\\n(Directional)",
+"sc": "侧面闪避\\r\\n（左右方向）",
+"tc": "側面迴避\\r\\n（左右方向）"
+},
+{
+"label": "WC_Nyan_skilltitle_20",
+"weapon": "Nyan",
+"kind": "skilltitle",
+"index": 20,
+"en": "Beast\\r\\nFurris Wheel",
+"sc": "野兽\\r\\n大风车",
+"tc": "野獸\\r\\n大風車"
+}
+]

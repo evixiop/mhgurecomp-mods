@@ -1,0 +1,2513 @@
+{
+ "em001_04": {
+  "name": "Dreadqueen Rathian",
+  "url": "https://mhgu.kiranico.com/monster/76946",
+  "body_parts": [
+   "Torso",
+   "Wing (Left)",
+   "Wing (Right)",
+   "Foot (Left)",
+   "Foot (Right)",
+   "Neck",
+   "Head",
+   "Tail"
+  ],
+  "hit_data": [
+   "Head",
+   "Neck",
+   "Back",
+   "Stomach",
+   "Tail",
+   "Wings",
+   "Feet",
+   "Tail Tip",
+   "Head",
+   "Neck",
+   "Back",
+   "Stomach",
+   "Tail",
+   "Wings",
+   "Feet",
+   "Tail Tip"
+  ]
+ },
+ "em001_00": {
+  "name": "Rathian",
+  "url": "https://mhgu.kiranico.com/monster/464d6",
+  "body_parts": [
+   "Torso",
+   "Wing (Left)",
+   "Wing (Right)",
+   "Foot (Left)",
+   "Foot (Right)",
+   "Neck",
+   "Head",
+   "Tail"
+  ],
+  "hit_data": [
+   "Head",
+   "Neck",
+   "Back",
+   "Stomach",
+   "Tail",
+   "Wings",
+   "Feet"
+  ]
+ },
+ "em002_00": {
+  "name": "Rathalos",
+  "url": "https://mhgu.kiranico.com/monster/d6576",
+  "body_parts": [
+   "Torso",
+   "Wing (Left)",
+   "Wing (Right)",
+   "Foot (Left)",
+   "Foot (Right)",
+   "Neck",
+   "Head",
+   "Tail"
+  ],
+  "hit_data": [
+   "Head",
+   "Neck",
+   "Back",
+   "Stomach",
+   "Tail",
+   "Wings",
+   "Feet"
+  ]
+ },
+ "em001_02": {
+  "name": "Gold Rathian",
+  "url": "https://mhgu.kiranico.com/monster/06eb6",
+  "body_parts": [
+   "Torso",
+   "Wing (Left)",
+   "Wing (Right)",
+   "Foot (Left)",
+   "Foot (Right)",
+   "Neck",
+   "Head",
+   "Tail"
+  ],
+  "hit_data": [
+   "Head",
+   "Neck",
+   "Back",
+   "Stomach",
+   "Tail",
+   "Wings",
+   "Feet",
+   "Tail Tip",
+   "Head",
+   "Neck",
+   "Back",
+   "Stomach",
+   "Tail",
+   "Wings",
+   "Feet",
+   "Tail Tip"
+  ]
+ },
+ "em003_00": {
+  "name": "Khezu",
+  "url": "https://mhgu.kiranico.com/monster/d6d86",
+  "body_parts": [
+   "Torso",
+   "Wing (Left)",
+   "Wing (Right)",
+   "Foot (Left)",
+   "Foot (Right)",
+   "Neck",
+   "Head",
+   "Tail"
+  ],
+  "hit_data": [
+   "Head",
+   "Neck",
+   "Body",
+   "Feet",
+   "Tail",
+   "Wings",
+   "Head",
+   "Neck",
+   "Body",
+   "Feet",
+   "Tail",
+   "Wings"
+  ]
+ },
+ "em002_02": {
+  "name": "Silver Rathalos",
+  "url": "https://mhgu.kiranico.com/monster/06036",
+  "body_parts": [
+   "Torso",
+   "Wing (Left)",
+   "Wing (Right)",
+   "Foot (Left)",
+   "Foot (Right)",
+   "Neck",
+   "Head",
+   "Tail"
+  ],
+  "hit_data": [
+   "Head",
+   "Neck",
+   "Back",
+   "Stomach",
+   "Tail",
+   "Wings",
+   "Feet",
+   "Tail Tip",
+   "Head",
+   "Neck",
+   "Back",
+   "Stomach",
+   "Tail",
+   "Wings",
+   "Feet",
+   "Tail Tip"
+  ]
+ },
+ "em002_04": {
+  "name": "Dreadking Rathalos",
+  "url": "https://mhgu.kiranico.com/monster/d6846",
+  "body_parts": [
+   "Torso",
+   "Wing (Left)",
+   "Wing (Right)",
+   "Foot (Left)",
+   "Foot (Right)",
+   "Neck",
+   "Head",
+   "Tail"
+  ],
+  "hit_data": [
+   "Head",
+   "Neck",
+   "Back",
+   "Stomach",
+   "Tail",
+   "Wings",
+   "Feet",
+   "Tail Tip",
+   "Head",
+   "Neck",
+   "Back",
+   "Stomach",
+   "Tail",
+   "Wings",
+   "Feet",
+   "Tail Tip"
+  ]
+ },
+ "em004_00": {
+  "name": "Basarios",
+  "url": "https://mhgu.kiranico.com/monster/6eed6",
+  "body_parts": [
+   "Torso",
+   "Wing (Left)",
+   "Wing (Right)",
+   "Foot (Left)",
+   "Foot (Right)",
+   "Head",
+   "Stomach",
+   "Tail"
+  ],
+  "hit_data": [
+   "Head",
+   "Neck",
+   "Back",
+   "Stomach",
+   "Tail (Base)",
+   "Wings",
+   "Feet",
+   "Tail Tip",
+   "Head",
+   "Neck",
+   "Back",
+   "Stomach",
+   "Tail (Base)",
+   "Wings",
+   "Feet",
+   "Tail Tip"
+  ]
+ },
+ "em007_00": {
+  "name": "Diablos",
+  "url": "https://mhgu.kiranico.com/monster/65836",
+  "body_parts": [
+   "Torso",
+   "Wing (Left)",
+   "Wing (Right)",
+   "Foot (Left)",
+   "Foot (Right)",
+   "Head",
+   "NO DATA",
+   "Tail"
+  ],
+  "hit_data": [
+   "Head",
+   "Neck",
+   "Back",
+   "Stomach",
+   "Wings",
+   "Feet",
+   "Tail",
+   "Tail Tip"
+  ]
+ },
+ "em005_00": {
+  "name": "Gravios",
+  "url": "https://mhgu.kiranico.com/monster/69596",
+  "body_parts": [
+   "Torso (Back)",
+   "Wing (Left)",
+   "Wing (Right)",
+   "Foot (Left)",
+   "Foot (Right)",
+   "Head",
+   "Torso",
+   "Tail"
+  ],
+  "hit_data": [
+   "Head",
+   "Stomach",
+   "Back",
+   "Chest",
+   "Wing",
+   "Wing",
+   "Feet (Left)",
+   "Feet (Right)",
+   "Head",
+   "Stomach",
+   "Back",
+   "Chest",
+   "Wing",
+   "Wing",
+   "Feet (Left)",
+   "Feet (Right)"
+  ]
+ },
+ "em007_04": {
+  "name": "Bloodbath Diablos",
+  "url": "https://mhgu.kiranico.com/monster/60806",
+  "body_parts": [
+   "Torso",
+   "Wing (Left)",
+   "Wing (Right)",
+   "Foot (Left)",
+   "Foot (Right)",
+   "Head",
+   "NO DATA",
+   "Tail"
+  ],
+  "hit_data": [
+   "Horn",
+   "Head",
+   "Back",
+   "Stomach",
+   "Wings",
+   "Feet",
+   "Tail",
+   "Tail Tip",
+   "Horn",
+   "Horn",
+   "Horn",
+   "Stomach",
+   "Wings",
+   "Feet",
+   "Tail",
+   "Tail Tip"
+  ]
+ },
+ "em008_00": {
+  "name": "Yian Kut-Ku",
+  "url": "https://mhgu.kiranico.com/monster/a67b6",
+  "body_parts": [
+   "Head",
+   "Neck",
+   "Torso",
+   "Wing (Left)",
+   "Wing (Right)",
+   "Foot (Left)",
+   "Foot (Right)",
+   "Tail"
+  ],
+  "hit_data": [
+   "Head",
+   "Neck",
+   "Back",
+   "Stomach",
+   "Tail",
+   "Wings",
+   "Feet"
+  ]
+ },
+ "em011_00": {
+  "name": "Kirin",
+  "url": "https://mhgu.kiranico.com/monster/63d06",
+  "body_parts": [
+   "Head",
+   "Torso",
+   "Torso (Below)"
+  ],
+  "hit_data": [
+   "Head",
+   "Body",
+   "Lower Body",
+   "Forelegs",
+   "Head",
+   "Body",
+   "Lower Body",
+   "Forelegs"
+  ]
+ },
+ "em009_00": {
+  "name": "Gypceros",
+  "url": "https://mhgu.kiranico.com/monster/a6b96",
+  "body_parts": [
+   "Head",
+   "Neck",
+   "Torso",
+   "Wing (Left)",
+   "Wing (Right)",
+   "Foot (Left)",
+   "Foot (Right)",
+   "Tail"
+  ],
+  "hit_data": [
+   "Head",
+   "Neck",
+   "Back",
+   "Stomach",
+   "Tail",
+   "Wings",
+   "Feet",
+   "Head",
+   "Neck",
+   "Back",
+   "Stomach",
+   "Tail",
+   "Wings",
+   "Feet"
+  ]
+ },
+ "em010_00": {
+  "name": "Plesioth",
+  "url": "https://mhgu.kiranico.com/monster/76a56",
+  "body_parts": [
+   "Head",
+   "Neck",
+   "Torso",
+   "Wing (Left)",
+   "Wing (Right)",
+   "Foot (Left)",
+   "Foot (Right)",
+   "Tail"
+  ],
+  "hit_data": [
+   "Head",
+   "Neck",
+   "Back",
+   "Stomach",
+   "Wings",
+   "Feet",
+   "Tail"
+  ]
+ },
+ "em012_00": {
+  "name": "Lao-Shan Lung",
+  "url": "https://mhgu.kiranico.com/monster/68e56",
+  "body_parts": [
+   "Head",
+   "Torso (Back)",
+   "Forelegs",
+   "Hind Legs",
+   "Tail",
+   "NO DATA",
+   "NO DATA",
+   "Stomach"
+  ],
+  "hit_data": [
+   "Head",
+   "Neck",
+   "Uvula",
+   "Back",
+   "NO DATA",
+   "Stomach",
+   "NO DATA",
+   "Feet",
+   "Back"
+  ]
+ },
+ "em013_00": {
+  "name": "Fatalis",
+  "url": "https://mhgu.kiranico.com/monster/6d3e6",
+  "body_parts": [
+   "Torso",
+   "Arms",
+   "Feet",
+   "Wings",
+   "Neck",
+   "Head",
+   "Torso (Back)",
+   "Tail"
+  ],
+  "hit_data": [
+   "Head",
+   "Head",
+   "Neck",
+   "Chest",
+   "Tail",
+   "Back",
+   "Stomach / Hind Legs",
+   "NO DATA"
+  ]
+ },
+ "em013_01": {
+  "name": "Fatalis (Crimson)",
+  "url": "https://mhgu.kiranico.com/monster/67306",
+  "body_parts": [
+   "Torso",
+   "Arms",
+   "Feet",
+   "Wings",
+   "Neck",
+   "Head",
+   "Torso (Back)",
+   "Tail"
+  ],
+  "hit_data": [
+   "Head",
+   "Head",
+   "Neck",
+   "Chest",
+   "Tail",
+   "Back",
+   "Stomach / Hind Legs",
+   "NO DATA",
+   "Head",
+   "Head",
+   "Neck",
+   "Chest",
+   "Tail",
+   "Back",
+   "Stomach / Hind Legs",
+   "NO DATA"
+  ]
+ },
+ "em013_02": {
+  "name": "Fatalis (Old)",
+  "url": "https://mhgu.kiranico.com/monster/6b886",
+  "body_parts": [
+   "Torso",
+   "Arms",
+   "Feet",
+   "Wings",
+   "Neck",
+   "Head",
+   "Torso (Back)",
+   "Tail"
+  ],
+  "hit_data": [
+   "Head",
+   "Head",
+   "Neck",
+   "Chest",
+   "Tail",
+   "Back",
+   "Stomach / Hind Legs",
+   "NO DATA",
+   "Head",
+   "Head",
+   "Neck",
+   "Chest",
+   "Tail",
+   "Back",
+   "Stomach / Hind Legs",
+   "NO DATA"
+  ]
+ },
+ "em014_00": {
+  "name": "Velocidrome",
+  "url": "https://mhgu.kiranico.com/monster/64dd6",
+  "body_parts": [
+   "Head",
+   "Torso"
+  ],
+  "hit_data": [
+   "Head",
+   "Body"
+  ]
+ },
+ "em015_00": {
+  "name": "Gendrome",
+  "url": "https://mhgu.kiranico.com/monster/6eab6",
+  "body_parts": [
+   "Head",
+   "Torso"
+  ],
+  "hit_data": [
+   "Head",
+   "Body"
+  ]
+ },
+ "em016_00": {
+  "name": "Iodrome",
+  "url": "https://mhgu.kiranico.com/monster/69846",
+  "body_parts": [
+   "Head",
+   "Torso"
+  ],
+  "hit_data": [
+   "Head",
+   "Body"
+  ]
+ },
+ "em017_00": {
+  "name": "Cephadrome",
+  "url": "https://mhgu.kiranico.com/monster/65e76",
+  "body_parts": [
+   "Head",
+   "Neck",
+   "Torso",
+   "Wing (Left)",
+   "Wing (Right)",
+   "Foot (Left)",
+   "Foot (Right)",
+   "Tail"
+  ],
+  "hit_data": [
+   "Head",
+   "Neck",
+   "Back",
+   "Body",
+   "Wings",
+   "Feet",
+   "Tail"
+  ]
+ },
+ "em018_00": {
+  "name": "Yian Garuga",
+  "url": "https://mhgu.kiranico.com/monster/60736",
+  "body_parts": [
+   "Head",
+   "Neck",
+   "Torso",
+   "Wing (Left)",
+   "Wing (Right)",
+   "Foot (Left)",
+   "Foot (Right)",
+   "Tail"
+  ],
+  "hit_data": [
+   "Head",
+   "Neck",
+   "Back",
+   "Stomach",
+   "Tail",
+   "Wings",
+   "Feet"
+  ]
+ },
+ "em018_04": {
+  "name": "Deadeye Yian Garuga",
+  "url": "https://mhgu.kiranico.com/monster/68046",
+  "body_parts": [
+   "Head",
+   "Neck",
+   "Torso",
+   "Wing (Left)",
+   "Wing (Right)",
+   "Foot (Left)",
+   "Foot (Right)",
+   "Tail"
+  ],
+  "hit_data": [
+   "Head",
+   "Neck",
+   "Back",
+   "Stomach",
+   "Tail",
+   "Wings",
+   "Feet",
+   "Head",
+   "Neck",
+   "Back",
+   "Stomach",
+   "Tail",
+   "Wings",
+   "Feet"
+  ]
+ },
+ "em019_00": {
+  "name": "Daimyo Hermitaur",
+  "url": "https://mhgu.kiranico.com/monster/6da86",
+  "body_parts": [
+   "Head",
+   "Torso",
+   "Shell",
+   "Foot (Left)",
+   "Foot (Right)",
+   "Scissor (Left)",
+   "Scissor (Right)",
+   "Arms"
+  ],
+  "hit_data": [
+   "Head",
+   "Torso",
+   "Shell",
+   "Feet",
+   "Scissors",
+   "Arms",
+   "Head",
+   "Torso",
+   "Shell",
+   "Feet",
+   "Scissors",
+   "Arms",
+   "Shell Flesh",
+   "NO DATA"
+  ]
+ },
+ "em019_04": {
+  "name": "Stonefist Hermitaur",
+  "url": "https://mhgu.kiranico.com/monster/67db6",
+  "body_parts": [
+   "Head",
+   "Torso",
+   "Shell",
+   "Foot (Left)",
+   "Foot (Right)",
+   "Scissor (Left)",
+   "Scissor (Right)",
+   "Arms"
+  ],
+  "hit_data": [
+   "Head",
+   "Torso",
+   "Shell",
+   "Feet (Left)",
+   "Scissor (Right)",
+   "Arms",
+   "Scissor (Left)",
+   "Feet (Right)",
+   "Shell",
+   "Feet (Left)",
+   "Feet (Right)",
+   "Scissor (Right)",
+   "Scissor (Left)"
+  ]
+ },
+ "em020_00": {
+  "name": "Shogun Ceanataur",
+  "url": "https://mhgu.kiranico.com/monster/6bb96",
+  "body_parts": [
+   "Head",
+   "Torso",
+   "Shell",
+   "Foot (Left)",
+   "Foot (Right)",
+   "Claw (Left)",
+   "Claw (Right)",
+   "Arms"
+  ],
+  "hit_data": [
+   "Head",
+   "Torso",
+   "Shell",
+   "Feet",
+   "Claws",
+   "Arms",
+   "Shell Flesh",
+   "Shell",
+   "Shell"
+  ]
+ },
+ "em020_04": {
+  "name": "Rustrazor Ceanataur",
+  "url": "https://mhgu.kiranico.com/monster/6a044",
+  "body_parts": [
+   "Head",
+   "Torso",
+   "Shell",
+   "Foot (Left)",
+   "Foot (Right)",
+   "Claw (Left)",
+   "Claw (Right)",
+   "Arms"
+  ],
+  "hit_data": [
+   "Head",
+   "Torso",
+   "Shell",
+   "Forelegs",
+   "Claws",
+   "Arms",
+   "Shell Flesh",
+   "Hind Legs",
+   "Shell",
+   "Forelegs",
+   "Claws",
+   "Shell Flesh",
+   "Hind Legs"
+  ]
+ },
+ "em022_00": {
+  "name": "Blangonga",
+  "url": "https://mhgu.kiranico.com/monster/6a056",
+  "body_parts": [
+   "Head",
+   "Foreleg (Left)",
+   "Foreleg (Right)",
+   "Torso",
+   "Tail",
+   "Hind Leg (Left)",
+   "Hind Leg (Right)"
+  ],
+  "hit_data": [
+   "Head",
+   "Forelegs",
+   "Hind Legs",
+   "Body",
+   "Tail"
+  ]
+ },
+ "em021_00": {
+  "name": "Congalala",
+  "url": "https://mhgu.kiranico.com/monster/63d0d",
+  "body_parts": [
+   "Head",
+   "Torso",
+   "Foreleg (Left)",
+   "Foreleg (Right)",
+   "Tail",
+   "Hind Leg (Left)",
+   "Hind Leg (Right)"
+  ],
+  "hit_data": [
+   "Head",
+   "Forelegs",
+   "Hind Legs",
+   "Torso",
+   "Tail",
+   "Head",
+   "Forelegs",
+   "Hind Legs",
+   "Torso",
+   "Tail"
+  ]
+ },
+ "em023_00": {
+  "name": "Rajang",
+  "url": "https://mhgu.kiranico.com/monster/63306",
+  "body_parts": [
+   "Head",
+   "Foreleg (Left)",
+   "Foreleg (Right)",
+   "Torso",
+   "Tail",
+   "Hind Leg (Left)",
+   "Hind Leg (Right)"
+  ],
+  "hit_data": [
+   "Head",
+   "Forelegs",
+   "Hind Legs",
+   "Torso",
+   "Tail",
+   "Head",
+   "Forelegs",
+   "Hind Legs",
+   "Torso",
+   "Tail"
+  ]
+ },
+ "em023_05": {
+  "name": "Furious Rajang",
+  "url": "https://mhgu.kiranico.com/monster/644d6",
+  "body_parts": [
+   "Head",
+   "Foreleg (Left)",
+   "Foreleg (Right)",
+   "Torso",
+   "Tail",
+   "Hind Leg (Left)",
+   "Hind Leg (Right)"
+  ],
+  "hit_data": [
+   "Head",
+   "Forelegs",
+   "Hind Legs",
+   "Torso",
+   "Tail",
+   "Head",
+   "Forelegs",
+   "Hind Legs",
+   "Torso",
+   "Tail"
+  ]
+ },
+ "em024_00": {
+  "name": "Kushala Daora",
+  "url": "https://mhgu.kiranico.com/monster/6ebb6",
+  "body_parts": [
+   "Head",
+   "Torso",
+   "Tail",
+   "Legs (Left)",
+   "Legs (Right)",
+   "Wings"
+  ],
+  "hit_data": [
+   "Head",
+   "Neck",
+   "Stomach",
+   "Back",
+   "Tail",
+   "Forelegs",
+   "Hind Legs",
+   "Wings",
+   "Head",
+   "Neck",
+   "Stomach",
+   "Back",
+   "Tail",
+   "Forelegs",
+   "Hind Legs",
+   "Wings"
+  ]
+ },
+ "em025_00": {
+  "name": "Chameleos",
+  "url": "https://mhgu.kiranico.com/monster/69346",
+  "body_parts": [
+   "Head",
+   "Stomach",
+   "Foreleg (Left)",
+   "Foreleg (Right)",
+   "Hind Leg (Left)",
+   "Hind Leg (Right)",
+   "Tail",
+   "Back / Wings"
+  ],
+  "hit_data": [
+   "Head",
+   "Stomach",
+   "Back",
+   "Forelegs",
+   "Hind Legs",
+   "Wings",
+   "Tail",
+   "Head",
+   "Stomach",
+   "Back",
+   "Forelegs",
+   "Hind Legs",
+   "Wings",
+   "Tail"
+  ]
+ },
+ "em027_00": {
+  "name": "Teostra",
+  "url": "https://mhgu.kiranico.com/monster/65a76",
+  "body_parts": [
+   "Head",
+   "Torso",
+   "Tail",
+   "Foot (Left)",
+   "Foot (Right)",
+   "Wings"
+  ],
+  "hit_data": [
+   "Head",
+   "Neck / Stomach",
+   "Back",
+   "Tail",
+   "Forelegs",
+   "Hind Legs",
+   "Wings",
+   "Head",
+   "Neck / Stomach",
+   "Back",
+   "Tail",
+   "Forelegs",
+   "Hind Legs",
+   "Wings"
+  ]
+ },
+ "em032_00": {
+  "name": "Tigrex",
+  "url": "https://mhgu.kiranico.com/monster/68746",
+  "body_parts": [
+   "Head",
+   "Stomach",
+   "Torso (Back)",
+   "Tail",
+   "Foreleg (Left)",
+   "Foreleg (Right)",
+   "Hind Leg (Left)",
+   "Hind Leg (Right)"
+  ],
+  "hit_data": [
+   "Head",
+   "Neck",
+   "Stomach",
+   "Back",
+   "Tail",
+   "Forelegs",
+   "Hind Legs",
+   "Head",
+   "Neck",
+   "Stomach",
+   "Back",
+   "Tail",
+   "Forelegs",
+   "Hind Legs"
+  ]
+ },
+ "em030_00": {
+  "name": "Bulldrome",
+  "url": "https://mhgu.kiranico.com/monster/60b36",
+  "body_parts": [
+   "Torso"
+  ],
+  "hit_data": [
+   "Head",
+   "Body"
+  ]
+ },
+ "em032_04": {
+  "name": "Grimclaw Tigrex",
+  "url": "https://mhgu.kiranico.com/monster/6d486",
+  "body_parts": [
+   "Head",
+   "Stomach",
+   "Torso (Back)",
+   "Tail",
+   "Foreleg (Left)",
+   "Foreleg (Right)",
+   "Hind Leg (Left)",
+   "Hind Leg (Right)"
+  ],
+  "hit_data": [
+   "Head",
+   "Neck",
+   "Stomach",
+   "Back",
+   "Tail",
+   "Forelegs",
+   "Hind Legs",
+   "Claws",
+   "Head",
+   "Neck",
+   "Stomach",
+   "Back",
+   "Tail",
+   "Forelegs",
+   "Hind Legs",
+   "Claws"
+  ]
+ },
+ "em033_00": {
+  "name": "Akantor",
+  "url": "https://mhgu.kiranico.com/monster/678b6",
+  "body_parts": [
+   "Head",
+   "Stomach",
+   "Neck / Torso (Back)",
+   "Tail",
+   "Foreleg (Left)",
+   "Foreleg (Right)",
+   "Hind Leg (Left)",
+   "Hind Leg (Right)"
+  ],
+  "hit_data": [
+   "Head",
+   "Neck",
+   "Stomach",
+   "Back",
+   "Tail",
+   "Forelegs",
+   "Hind Legs",
+   "Head",
+   "Neck",
+   "Stomach",
+   "Back",
+   "Tail",
+   "Forelegs",
+   "Hind Legs"
+  ]
+ },
+ "em034_00": {
+  "name": "Giadrome",
+  "url": "https://mhgu.kiranico.com/monster/64d84",
+  "body_parts": [
+   "Head",
+   "Torso"
+  ],
+  "hit_data": [
+   "Head",
+   "Body"
+  ]
+ },
+ "em036_00": {
+  "name": "Lavasioth",
+  "url": "https://mhgu.kiranico.com/monster/6ba96",
+  "body_parts": [
+   "Head",
+   "Neck",
+   "Torso",
+   "Wing (Left)",
+   "Wing (Right)",
+   "Foot (Left)",
+   "Foot (Right)",
+   "Tail"
+  ],
+  "hit_data": [
+   "Head",
+   "Neck",
+   "Back",
+   "Stomach",
+   "Tail",
+   "Wings",
+   "Feet"
+  ]
+ },
+ "em037_00": {
+  "name": "Nargacuga",
+  "url": "https://mhgu.kiranico.com/monster/6a856",
+  "body_parts": [
+   "Head",
+   "Torso",
+   "Wing Blade (Left)",
+   "Tail",
+   "Forelegs",
+   "Hind Leg (Left)",
+   "Wing Blade (Left)",
+   "Hind Leg (Right)"
+  ],
+  "hit_data": [
+   "Head",
+   "Neck / Back",
+   "Stomach",
+   "Wing Blades",
+   "Forelegs",
+   "Hind Legs",
+   "Tail",
+   "Tail Tip",
+   "Head",
+   "Neck / Back",
+   "Stomach",
+   "Wing Blades",
+   "Forelegs",
+   "Hind Legs",
+   "Tail",
+   "Tail Tip"
+  ]
+ },
+ "em037_04": {
+  "name": "Silverwind Nargacuga",
+  "url": "https://mhgu.kiranico.com/monster/63506",
+  "body_parts": [
+   "Head",
+   "Torso",
+   "Wing Blade (Left)",
+   "Tail",
+   "Forelegs",
+   "Hind Leg (Left)",
+   "Wing Blade (Left)",
+   "Hind Leg (Right)"
+  ],
+  "hit_data": [
+   "Head",
+   "Neck / Back",
+   "Stomach",
+   "Wing Blades",
+   "Forelegs",
+   "Hind Legs",
+   "Tail",
+   "Tail Tip",
+   "Head",
+   "Neck / Back",
+   "Stomach",
+   "Wing Blades",
+   "Forelegs",
+   "Hind Legs",
+   "Tail",
+   "Tail Tip"
+  ]
+ },
+ "em038_00": {
+  "name": "Ukanlos",
+  "url": "https://mhgu.kiranico.com/monster/640d6",
+  "body_parts": [
+   "Head",
+   "Stomach",
+   "Neck / Torso (Back)",
+   "Tail",
+   "Foreleg (Left)",
+   "Foreleg (Right)",
+   "Hind Leg (Left)",
+   "Hind Leg (Right)"
+  ],
+  "hit_data": [
+   "Head",
+   "Neck / Back",
+   "Chest",
+   "Forelegs",
+   "Hind Legs",
+   "Stomach",
+   "Tail",
+   "Head",
+   "Neck / Back",
+   "Chest",
+   "Forelegs",
+   "Hind Legs",
+   "Stomach",
+   "Tail"
+  ]
+ },
+ "em042_00": {
+  "name": "Barioth",
+  "url": "https://mhgu.kiranico.com/monster/6ea4d",
+  "body_parts": [
+   "Head",
+   "Neck / Torso",
+   "Wing (Left)",
+   "Wing (Right)",
+   "Forelegs",
+   "Hind Leg (Left)",
+   "Hind Leg (Right)",
+   "Tail"
+  ],
+  "hit_data": [
+   "Head",
+   "Neck / Back",
+   "Stomach",
+   "Wings",
+   "Claws",
+   "Hind Legs",
+   "Tail"
+  ]
+ },
+ "em043_00": {
+  "name": "Deviljho",
+  "url": "https://mhgu.kiranico.com/monster/6edb6",
+  "body_parts": [
+   "Head",
+   "Stomach",
+   "Torso",
+   "Forelegs",
+   "Hind Leg (Left)",
+   "Hind Leg (Right)",
+   "Tail"
+  ],
+  "hit_data": [
+   "Head",
+   "Chest",
+   "Body",
+   "Forelegs",
+   "Hind Legs",
+   "Tail",
+   "Head",
+   "Chest",
+   "Body",
+   "Forelegs",
+   "Hind Legs",
+   "Tail"
+  ]
+ },
+ "em043_05": {
+  "name": "Savage Deviljho",
+  "url": "https://mhgu.kiranico.com/monster/69446",
+  "body_parts": [
+   "Head",
+   "Stomach",
+   "Torso",
+   "Forelegs",
+   "Hind Leg (Left)",
+   "Hind Leg (Right)",
+   "Tail"
+  ],
+  "hit_data": [
+   "Head",
+   "Chest",
+   "Body",
+   "Forelegs",
+   "Hind Legs",
+   "Tail",
+   "Head",
+   "Chest",
+   "Body",
+   "Forelegs",
+   "Hind Legs",
+   "Tail"
+  ]
+ },
+ "em045_00": {
+  "name": "Uragaan",
+  "url": "https://mhgu.kiranico.com/monster/65076",
+  "body_parts": [
+   "Head",
+   "Neck",
+   "Torso",
+   "Forelegs",
+   "Hind Leg (Left)",
+   "Hind Leg (Right)",
+   "Tail"
+  ],
+  "hit_data": [
+   "Head",
+   "Neck",
+   "Back",
+   "Stomach",
+   "Forelegs",
+   "Hind Legs",
+   "Tail",
+   "Tail Tip",
+   "Head",
+   "Neck",
+   "Back",
+   "Stomach",
+   "Forelegs",
+   "Hind Legs",
+   "Tail",
+   "Tail Tip"
+  ]
+ },
+ "em044_00": {
+  "name": "Barroth",
+  "url": "https://mhgu.kiranico.com/monster/69879",
+  "body_parts": [
+   "Head",
+   "Torso",
+   "Arms",
+   "Foot (Left)",
+   "Foot (Right)",
+   "Tail"
+  ],
+  "hit_data": [
+   "Head",
+   "Body",
+   "Claws",
+   "Feet (Left)",
+   "Feet (Right)",
+   "Tail",
+   "Head",
+   "Body",
+   "Claws",
+   "Feet (Left)",
+   "Feet (Right)",
+   "Tail"
+  ]
+ },
+ "em045_04": {
+  "name": "Crystalbeard Uragaan",
+  "url": "https://mhgu.kiranico.com/monster/60436",
+  "body_parts": [
+   "Head",
+   "Neck",
+   "Torso",
+   "Forelegs",
+   "Hind Leg (Left)",
+   "Hind Leg (Right)",
+   "Tail"
+  ],
+  "hit_data": [
+   "Head",
+   "Neck",
+   "Back",
+   "Stomach",
+   "Forelegs",
+   "Hind Legs",
+   "Tail",
+   "Tail Tip",
+   "Head",
+   "Neck",
+   "Back",
+   "Stomach",
+   "Forelegs",
+   "Hind Legs",
+   "Tail",
+   "Tail Tip"
+  ]
+ },
+ "em046_00": {
+  "name": "Lagiacrus",
+  "url": "https://mhgu.kiranico.com/monster/68346",
+  "body_parts": [
+   "Head",
+   "Neck",
+   "Torso (Back)",
+   "Neck / Torso (Back)",
+   "Forelegs",
+   "Hind Legs",
+   "Tail"
+  ],
+  "hit_data": [
+   "Head",
+   "Chest",
+   "Body",
+   "Back",
+   "Forelegs",
+   "Tail",
+   "Hind Legs"
+  ]
+ },
+ "em047_00": {
+  "name": "Royal Ludroth",
+  "url": "https://mhgu.kiranico.com/monster/6d586",
+  "body_parts": [
+   "Head",
+   "Sponge",
+   "Stomach",
+   "Legs (Left)",
+   "Legs (Right)",
+   "Tail"
+  ],
+  "hit_data": [
+   "Head",
+   "Stomach",
+   "Sponge",
+   "Back",
+   "Forelegs",
+   "Hind Legs",
+   "Tail"
+  ]
+ },
+ "em049_00": {
+  "name": "Agnaktor",
+  "url": "https://mhgu.kiranico.com/monster/677b6",
+  "body_parts": [
+   "Head",
+   "Stomach",
+   "Foreleg (Left)",
+   "Foreleg (Right)",
+   "Hind Leg (Left)",
+   "Hind Leg (Right)",
+   "Torso",
+   "Tail"
+  ],
+  "hit_data": [
+   "Head",
+   "Neck",
+   "Chest",
+   "Stomach",
+   "Back",
+   "Forelegs",
+   "Hind Legs",
+   "Tail",
+   "Head",
+   "Neck",
+   "Chest",
+   "Stomach",
+   "Back",
+   "Forelegs",
+   "Hind Legs",
+   "Tail"
+  ]
+ },
+ "em050_00": {
+  "name": "Alatreon",
+  "url": "https://mhgu.kiranico.com/monster/6bd96",
+  "body_parts": [
+   "Head",
+   "Neck",
+   "Torso",
+   "Wing (Left)",
+   "Wing (Right)",
+   "Forelegs",
+   "Hind Legs",
+   "Tail"
+  ],
+  "hit_data": [
+   "Head",
+   "Neck",
+   "Body",
+   "Wings",
+   "Feet",
+   "Tail",
+   "Head",
+   "Neck",
+   "Body",
+   "Wings",
+   "Feet",
+   "Tail"
+  ]
+ },
+ "em055_00": {
+  "name": "Duramboros",
+  "url": "https://mhgu.kiranico.com/monster/6ab56",
+  "body_parts": [
+   "Head",
+   "Torso",
+   "Hump",
+   "Forelegs",
+   "Hind Leg (Left)",
+   "Hind Leg (Right)",
+   "Tail",
+   "Tail (Tip)"
+  ],
+  "hit_data": [
+   "Horn",
+   "Head",
+   "Torso",
+   "Hump",
+   "Forelegs",
+   "Hind Legs",
+   "Tail",
+   "Tail Tip",
+   "Horn",
+   "Head",
+   "Torso",
+   "Hump",
+   "Forelegs",
+   "Hind Legs",
+   "Tail",
+   "Tail Tip"
+  ]
+ },
+ "em056_00": {
+  "name": "Nibelsnarf",
+  "url": "https://mhgu.kiranico.com/monster/63706",
+  "body_parts": [
+   "Head",
+   "Torso / Tail",
+   "Foreleg (Left)",
+   "Foreleg (Right)",
+   "Hind Leg (Left)",
+   "Hind Leg (Right)",
+   "Gills",
+   "Uvula"
+  ],
+  "hit_data": [
+   "Head",
+   "Torso / Tail",
+   "Torso (Back)",
+   "Feet",
+   "Nose (Enraged)",
+   "Stomach",
+   "Gills",
+   "Uvula",
+   "Head",
+   "Torso / Tail",
+   "Torso (Back)",
+   "Feet",
+   "Nose (Enraged)",
+   "Stomach",
+   "Gills",
+   "Uvula"
+  ]
+ },
+ "em057_00": {
+  "name": "Zinogre",
+  "url": "https://mhgu.kiranico.com/monster/647d6",
+  "body_parts": [
+   "Head",
+   "Torso",
+   "Torso (Back)",
+   "Foreleg (Left)",
+   "Foreleg (Right)",
+   "Hind Leg (Left)",
+   "Hind Leg (Right)",
+   "Tail"
+  ],
+  "hit_data": [
+   "Head",
+   "Torso",
+   "Back",
+   "Forelegs",
+   "Hind Legs",
+   "Shoulders",
+   "Tail",
+   "Tail Tip",
+   "Head",
+   "Torso",
+   "Back",
+   "Forelegs",
+   "Hind Legs",
+   "Shoulders",
+   "Tail",
+   "Tail Tip"
+  ]
+ },
+ "em057_04": {
+  "name": "Thunderlord Zinogre",
+  "url": "https://mhgu.kiranico.com/monster/6e0b6",
+  "body_parts": [
+   "Head",
+   "Torso",
+   "Torso (Back)",
+   "Foreleg (Left)",
+   "Foreleg (Right)",
+   "Hind Leg (Left)",
+   "Hind Leg (Right)",
+   "Tail"
+  ],
+  "hit_data": [
+   "Head",
+   "Torso",
+   "Back",
+   "Forelegs",
+   "Hind Legs",
+   "Shoulders",
+   "Tail",
+   "Tail Tip",
+   "Head",
+   "Torso",
+   "Back",
+   "Forelegs",
+   "Hind Legs",
+   "Shoulders",
+   "Tail",
+   "Tail Tip"
+  ]
+ },
+ "em058_00": {
+  "name": "Amatsu",
+  "url": "https://mhgu.kiranico.com/monster/69946",
+  "body_parts": [
+   "Head",
+   "Wing (Left)",
+   "Wing (Right)",
+   "Foot (Left)",
+   "Foot (Right)",
+   "Neck / Torso (Back)",
+   "Tail",
+   "Stomach"
+  ],
+  "hit_data": [
+   "Head",
+   "Neck",
+   "Back",
+   "Wings",
+   "Feet",
+   "Stomach",
+   "Tail",
+   "Head",
+   "Neck",
+   "Back",
+   "Wings",
+   "Feet",
+   "Stomach",
+   "Tail"
+  ]
+ },
+ "em060_00": {
+  "name": "Arzuros",
+  "url": "https://mhgu.kiranico.com/monster/65776",
+  "body_parts": [
+   "Head",
+   "Torso",
+   "Forelegs",
+   "Torso (Below)",
+   "Hind Legs"
+  ],
+  "hit_data": [
+   "Head",
+   "Body",
+   "Forelegs",
+   "Rear",
+   "Stomach / Hind Legs",
+   "Head",
+   "Body",
+   "Forelegs",
+   "Rear",
+   "Stomach / Hind Legs"
+  ]
+ },
+ "em060_04": {
+  "name": "Redhelm Arzuros",
+  "url": "https://mhgu.kiranico.com/monster/60e36",
+  "body_parts": [
+   "Head",
+   "Torso",
+   "Forelegs",
+   "Torso (Below)",
+   "Hind Legs"
+  ],
+  "hit_data": [
+   "Head",
+   "Body",
+   "Forelegs",
+   "Rear",
+   "Stomach / Hind Legs",
+   "Head",
+   "Body",
+   "Forelegs",
+   "Rear",
+   "Stomach / Hind Legs"
+  ]
+ },
+ "em061_04": {
+  "name": "Snowbaron Lagombi",
+  "url": "https://mhgu.kiranico.com/monster/6db86",
+  "body_parts": [
+   "Head",
+   "Torso",
+   "Forelegs",
+   "Torso (Back)",
+   "Hind Legs"
+  ],
+  "hit_data": [
+   "Head",
+   "Body",
+   "Forelegs",
+   "Rear",
+   "Stomach / Hind Legs"
+  ]
+ },
+ "em061_00": {
+  "name": "Lagombi",
+  "url": "https://mhgu.kiranico.com/monster/68a46",
+  "body_parts": [
+   "Head",
+   "Torso",
+   "Forelegs",
+   "Torso (Back)",
+   "Hind Legs"
+  ],
+  "hit_data": [
+   "Head",
+   "Body",
+   "Forelegs",
+   "Rear",
+   "Stomach / Hind Legs"
+  ]
+ },
+ "em062_00": {
+  "name": "Volvidon",
+  "url": "https://mhgu.kiranico.com/monster/674b6",
+  "body_parts": [
+   "Torso",
+   "Torso (Back)",
+   "Forelegs",
+   "Rear",
+   "Hind Legs",
+   "Rolling"
+  ],
+  "hit_data": [
+   "Head",
+   "Body",
+   "Forelegs",
+   "Rear",
+   "Stomach / Hind Legs",
+   "Rolling",
+   "Back"
+  ]
+ },
+ "em063_00": {
+  "name": "Brachydios",
+  "url": "https://mhgu.kiranico.com/monster/6b096",
+  "body_parts": [
+   "Head",
+   "Torso",
+   "Foreleg (Left)",
+   "Foreleg (Right)",
+   "Hind Leg (Left)",
+   "Hind Leg (Right)",
+   "Tail"
+  ],
+  "hit_data": [
+   "Horn",
+   "Head",
+   "Body",
+   "Forelegs",
+   "Hind Legs",
+   "Tail",
+   "Tail Tip"
+  ]
+ },
+ "em063_05": {
+  "name": "Raging Brachydios",
+  "url": "https://mhgu.kiranico.com/monster/65ed3",
+  "body_parts": [
+   "Head",
+   "Torso",
+   "Foreleg (Left)",
+   "Foreleg (Right)",
+   "Hind Leg (Left)",
+   "Hind Leg (Right)",
+   "Tail"
+  ],
+  "hit_data": [
+   "Horn",
+   "Head",
+   "NO DATA",
+   "NO DATA",
+   "NO DATA",
+   "NO DATA",
+   "NO DATA",
+   "NO DATA",
+   "NO DATA",
+   "NO DATA",
+   "NO DATA",
+   "NO DATA",
+   "NO DATA",
+   "NO DATA",
+   "NO DATA",
+   "NO DATA"
+  ]
+ },
+ "em065_00": {
+  "name": "Kecha Wacha",
+  "url": "https://mhgu.kiranico.com/monster/6a756",
+  "body_parts": [
+   "Head",
+   "Torso",
+   "Forelegs",
+   "Hind Legs",
+   "Tail"
+  ],
+  "hit_data": [
+   "Head",
+   "Torso",
+   "Forelegs",
+   "Claws",
+   "Hind Legs",
+   "Tail",
+   "Head",
+   "Torso",
+   "Forelegs",
+   "Claws",
+   "Hind Legs",
+   "Tail"
+  ]
+ },
+ "em066_00": {
+  "name": "Tetsucabra",
+  "url": "https://mhgu.kiranico.com/monster/63906",
+  "body_parts": [
+   "Head",
+   "Torso",
+   "Foreleg (Left)",
+   "Foreleg (Right)",
+   "Hind Leg (Left)",
+   "Hind Leg (Right)",
+   "Tail",
+   "Tail"
+  ],
+  "hit_data": [
+   "Head",
+   "Fangs",
+   "Torso",
+   "Forelegs",
+   "Hind Legs",
+   "Tail",
+   "Rock",
+   "Head",
+   "Fangs",
+   "Torso",
+   "Forelegs",
+   "Hind Legs",
+   "Tail",
+   "Rock"
+  ]
+ },
+ "em066_04": {
+  "name": "Drilltusk Tetsucabra",
+  "url": "https://mhgu.kiranico.com/monster/64ad6",
+  "body_parts": [
+   "Head",
+   "Torso",
+   "Foreleg (Left)",
+   "Foreleg (Right)",
+   "Hind Leg (Left)",
+   "Hind Leg (Right)",
+   "Tail",
+   "Tail"
+  ],
+  "hit_data": [
+   "Head",
+   "Fangs",
+   "Torso",
+   "Forelegs",
+   "Hind Legs",
+   "Tail",
+   "Rock",
+   "Head",
+   "Fangs",
+   "Torso",
+   "Forelegs",
+   "Hind Legs",
+   "Tail",
+   "Rock"
+  ]
+ },
+ "em067_00": {
+  "name": "Zamtrios",
+  "url": "https://mhgu.kiranico.com/monster/6e7b6",
+  "body_parts": [
+   "Head",
+   "Fin (Dorsal)",
+   "Foreleg (Left)",
+   "Foreleg (Right)",
+   "Hind Leg (Left)",
+   "Hind Leg (Right)",
+   "Tail",
+   "Torso"
+  ],
+  "hit_data": [
+   "Head",
+   "Torso",
+   "Back",
+   "Foreleg (Left)",
+   "Foreleg (Right)",
+   "Hind Legs",
+   "Tail",
+   "Stomach",
+   "Head",
+   "Torso",
+   "Back",
+   "Foreleg (Left)",
+   "Foreleg (Right)",
+   "Hind Legs",
+   "Tail",
+   "Stomach"
+  ]
+ },
+ "em068_00": {
+  "name": "Najarala",
+  "url": "https://mhgu.kiranico.com/monster/69a46",
+  "body_parts": [
+   "Head",
+   "Torso",
+   "Resonating Organs (Back)",
+   "Resonating Organs (Tail)",
+   "Foreleg (Left)",
+   "Foreleg (Right)",
+   "Hind Leg (Left)",
+   "Hind Leg (Right)"
+  ],
+  "hit_data": [
+   "Head",
+   "Neck",
+   "Body",
+   "Resonating Organs",
+   "Tail",
+   "Forelegs",
+   "Hind Legs",
+   "Head",
+   "Neck",
+   "Body",
+   "Resonating Organs",
+   "Tail",
+   "Forelegs",
+   "Hind Legs"
+  ]
+ },
+ "em069_00": {
+  "name": "Seltas Queen",
+  "url": "https://mhgu.kiranico.com/monster/65376",
+  "body_parts": [
+   "Torso",
+   "Claws",
+   "Foreleg (Left)",
+   "Foreleg (Right)",
+   "Hind Leg (Left)",
+   "Hind Leg (Right)",
+   "Head",
+   "Tail"
+  ],
+  "hit_data": [
+   "Head",
+   "Torso / Tail",
+   "Stomach",
+   "Tail (Tip)",
+   "Foreleg (Left)",
+   "Foreleg (Right)",
+   "Hind Leg (Left)",
+   "Hind Leg (Right)",
+   "Head",
+   "Torso / Tail",
+   "Stomach",
+   "Tail (Tip)",
+   "Foreleg (Left)",
+   "Foreleg (Right)",
+   "Hind Leg (Left)",
+   "Hind Leg (Right)"
+  ]
+ },
+ "em070_00": {
+  "name": "Nerscylla",
+  "url": "https://mhgu.kiranico.com/monster/60750",
+  "body_parts": [
+   "Head",
+   "NO DATA",
+   "Torso",
+   "Torso (Back)",
+   "Claws",
+   "Legs (Left)",
+   "Legs (Right)"
+  ],
+  "hit_data": [
+   "Head",
+   "NO DATA",
+   "Body",
+   "Stomach",
+   "Claws",
+   "NO DATA",
+   "NO DATA",
+   "Head",
+   "NO DATA",
+   "Body",
+   "Stomach",
+   "Claws",
+   "NO DATA",
+   "NO DATA"
+  ]
+ },
+ "em071_00": {
+  "name": "Gore Magala",
+  "url": "https://mhgu.kiranico.com/monster/60336",
+  "body_parts": [
+   "Head",
+   "Torso",
+   "Wings",
+   "Wing Legs",
+   "Forelegs",
+   "Hind Legs",
+   "Tail",
+   "Feeler"
+  ],
+  "hit_data": [
+   "Head",
+   "Neck",
+   "Body",
+   "Wing Legs",
+   "Forelegs",
+   "Hind Legs",
+   "Wings",
+   "Tail",
+   "Head",
+   "Neck",
+   "Body",
+   "Wing Legs",
+   "Forelegs",
+   "Hind Legs",
+   "Wings",
+   "Tail"
+  ]
+ },
+ "em071_05": {
+  "name": "Chaotic Gore Magala",
+  "url": "https://mhgu.kiranico.com/monster/680d5",
+  "body_parts": [
+   "Head",
+   "Torso",
+   "Wings",
+   "Wing Legs",
+   "Forelegs",
+   "Hind Legs",
+   "Tail",
+   "Feeler"
+  ],
+  "hit_data": [
+   "Head",
+   "Wing Legs",
+   "Body",
+   "Wing Legs",
+   "Forelegs",
+   "Hind Legs",
+   "Wings",
+   "Tail",
+   "Head",
+   "Wing Legs",
+   "Body",
+   "Wing Legs",
+   "Forelegs",
+   "Hind Legs",
+   "Wings",
+   "Tail"
+  ]
+ },
+ "em072_00": {
+  "name": "Shagaru Magala",
+  "url": "https://mhgu.kiranico.com/monster/68946",
+  "body_parts": [
+   "Head",
+   "Torso",
+   "Wings",
+   "Wing Legs",
+   "Forelegs",
+   "Hind Legs",
+   "Tail"
+  ],
+  "hit_data": [
+   "Head",
+   "Neck",
+   "Torso",
+   "Wing Legs",
+   "Forelegs",
+   "Hind Legs",
+   "Wings",
+   "Tail",
+   "Head",
+   "Neck",
+   "Torso",
+   "Wing Legs",
+   "Forelegs",
+   "Hind Legs",
+   "Wings",
+   "Tail"
+  ]
+ },
+ "em076_00": {
+  "name": "Seltas",
+  "url": "https://mhgu.kiranico.com/monster/6d786",
+  "body_parts": [
+   "Head",
+   "Feet",
+   "Stomach"
+  ],
+  "hit_data": [
+   "Head",
+   "Horn",
+   "Claws",
+   "Feet",
+   "Body"
+  ]
+ },
+ "em077_00": {
+  "name": "Seregios",
+  "url": "https://mhgu.kiranico.com/monster/67eb6",
+  "body_parts": [
+   "Torso",
+   "Neck",
+   "Wing (Left)",
+   "Wing (Right)",
+   "Foot (Left)",
+   "Foot (Right)",
+   "Head",
+   "Tail"
+  ],
+  "hit_data": [
+   "Head",
+   "Neck",
+   "Back",
+   "Stomach",
+   "Tail",
+   "Wingclaw",
+   "Hind Legs",
+   "Wings",
+   "Head",
+   "Neck",
+   "Back",
+   "Stomach",
+   "Tail",
+   "Wingclaw",
+   "Hind Legs",
+   "Wings"
+  ]
+ },
+ "em079_00": {
+  "name": "Malfestio",
+  "url": "https://mhgu.kiranico.com/monster/6b796",
+  "body_parts": [
+   "Head",
+   "Torso",
+   "Wing (Left)",
+   "Wing (Right)",
+   "Feet",
+   "Tail"
+  ],
+  "hit_data": [
+   "Head",
+   "Torso",
+   "Wings",
+   "Wing Claws",
+   "Feet",
+   "Tail"
+  ]
+ },
+ "em079_04": {
+  "name": "Nightcloak Malfestio",
+  "url": "https://mhgu.kiranico.com/monster/6dade",
+  "body_parts": [
+   "Head",
+   "Torso",
+   "Wing (Left)",
+   "Wing (Right)",
+   "Feet",
+   "Tail"
+  ],
+  "hit_data": [
+   "Head",
+   "Torso",
+   "Wings",
+   "Wing Claws",
+   "Feet",
+   "Tail"
+  ]
+ },
+ "em080_00": {
+  "name": "Glavenus",
+  "url": "https://mhgu.kiranico.com/monster/6aa56",
+  "body_parts": [
+   "Head",
+   "Torso (Back)",
+   "Torso",
+   "Forelegs",
+   "Hind Leg (Left)",
+   "Hind Leg (Right)",
+   "Tail"
+  ],
+  "hit_data": [
+   "Head",
+   "Throat",
+   "Back",
+   "Body",
+   "Forelegs",
+   "Hind Legs",
+   "Tail (Base)",
+   "Tail (Blade)",
+   "Tail (Blade)",
+   "Tail (Blade)",
+   "Tail (Blade)",
+   "Head",
+   "Throat"
+  ]
+ },
+ "em080_04": {
+  "name": "Hellblade Glavenus",
+  "url": "https://mhgu.kiranico.com/monster/63a06",
+  "body_parts": [
+   "Head",
+   "Torso (Back)",
+   "Torso",
+   "Forelegs",
+   "Hind Leg (Left)",
+   "Hind Leg (Right)",
+   "Tail"
+  ],
+  "hit_data": [
+   "Head",
+   "Throat",
+   "Back",
+   "Body",
+   "Forelegs",
+   "Hind Legs",
+   "Tail (Base)",
+   "Tail (Blade)",
+   "Head",
+   "Throat",
+   "Back",
+   "Body",
+   "Forelegs",
+   "Hind Legs",
+   "Tail (Base)",
+   "Tail (Blade)"
+  ]
+ },
+ "em081_00": {
+  "name": "Astalos",
+  "url": "https://mhgu.kiranico.com/monster/649d6",
+  "body_parts": [
+   "Head",
+   "Wing (Left)",
+   "Wing (Right)",
+   "Torso",
+   "Foot (Left)",
+   "Foot (Right)",
+   "Tail (Base)",
+   "Tail"
+  ],
+  "hit_data": [
+   "Head",
+   "Stomach",
+   "Back",
+   "Wings",
+   "Feet",
+   "Tail",
+   "Tail Tip",
+   "Wings",
+   "Head",
+   "Back",
+   "Wings",
+   "Back",
+   "Tail Tip",
+   "Head",
+   "Wings",
+   "Tail Tip"
+  ]
+ },
+ "em081_04": {
+  "name": "Boltreaver Astalos",
+  "url": "https://mhgu.kiranico.com/monster/67d50",
+  "body_parts": [
+   "Head",
+   "Wing (Left)",
+   "Wing (Right)",
+   "Torso",
+   "Foot (Left)",
+   "Foot (Right)",
+   "Tail (Base)",
+   "Tail"
+  ],
+  "hit_data": [
+   "Head",
+   "Stomach",
+   "Neck",
+   "Wings",
+   "Feet",
+   "Tail",
+   "Tail Tip",
+   "Head",
+   "Wings",
+   "Tail",
+   "Head",
+   "Wings",
+   "Tail"
+  ]
+ },
+ "em082_00": {
+  "name": "Mizutsune",
+  "url": "https://mhgu.kiranico.com/monster/6e5b6",
+  "body_parts": [
+   "Head",
+   "Foreleg (Left)",
+   "Foreleg (Right)",
+   "Hind Leg (Left)",
+   "Neck / Torso",
+   "Tail",
+   "Fin (Dorsal)",
+   "Hind Leg (Right)"
+  ],
+  "hit_data": [
+   "Head",
+   "Foreleg (Left)",
+   "Hind Legs",
+   "Torso",
+   "Tail",
+   "Foreleg (Right)",
+   "Neck",
+   "Fin",
+   "Head",
+   "Foreleg (Left)",
+   "Hind Legs",
+   "Torso",
+   "Tail",
+   "Foreleg (Right)",
+   "Neck",
+   "Fin"
+  ]
+ },
+ "em082_04": {
+  "name": "Soulseer Mizutsune",
+  "url": "https://mhgu.kiranico.com/monster/6bbe8",
+  "body_parts": [
+   "Head",
+   "Foreleg (Left)",
+   "Foreleg (Right)",
+   "Hind Leg (Left)",
+   "Neck / Torso",
+   "Tail",
+   "Fin (Dorsal)",
+   "Hind Leg (Right)"
+  ],
+  "hit_data": [
+   "Head",
+   "Foreleg (Left)",
+   "Hind Legs",
+   "Torso",
+   "Tail",
+   "Foreleg (Right)",
+   "Neck",
+   "Fin",
+   "Head",
+   "Foreleg (Left)",
+   "Tail",
+   "Foreleg (Right)",
+   "Fin",
+   "Foreleg (Left)",
+   "Tail",
+   "Foreleg (Right)"
+  ]
+ },
+ "em083_00": {
+  "name": "Gammoth",
+  "url": "https://mhgu.kiranico.com/monster/69e46",
+  "body_parts": [
+   "Head",
+   "Trunk",
+   "Foreleg (Left)",
+   "Foreleg (Right)",
+   "Hind Leg (Left)",
+   "Hind Leg (Right)",
+   "Tail",
+   "Torso"
+  ],
+  "hit_data": [
+   "Head",
+   "Trunk",
+   "Foreleg (Left)",
+   "Foreleg (Right)",
+   "Hind Leg (Left)",
+   "Hind Leg (Right)",
+   "Tail",
+   "Body",
+   "Head",
+   "Trunk",
+   "Foreleg (Left)",
+   "Foreleg (Right)",
+   "Hind Leg (Left)",
+   "Hind Leg (Right)",
+   "Tail",
+   "Body"
+  ]
+ },
+ "em083_04": {
+  "name": "Elderfrost Gammoth",
+  "url": "https://mhgu.kiranico.com/monster/6a004",
+  "body_parts": [
+   "Head",
+   "Trunk",
+   "Foreleg (Left)",
+   "Foreleg (Right)",
+   "Hind Leg (Left)",
+   "Hind Leg (Right)",
+   "Tail",
+   "Torso"
+  ],
+  "hit_data": [
+   "Head",
+   "Trunk",
+   "Foreleg (Left)",
+   "Foreleg (Right)",
+   "Hind Leg (Left)",
+   "Hind Leg (Right)",
+   "Tail",
+   "Body",
+   "Head",
+   "Trunk",
+   "Foreleg (Left)",
+   "Foreleg (Right)"
+  ]
+ },
+ "em084_00": {
+  "name": "Nakarkos",
+  "url": "https://mhgu.kiranico.com/monster/65576",
+  "body_parts": [
+   "Left Feeler",
+   "Right Feeler",
+   "Torso (Back)",
+   "Left Blowhole",
+   "Right Blowhole",
+   "Shell Exposure",
+   "Head",
+   "Fin / Body"
+  ],
+  "hit_data": [
+   "Back",
+   "Shell",
+   "Head",
+   "Fin",
+   "Body",
+   "Blowhole",
+   "Back Weakness",
+   "Back",
+   "Shell",
+   "Head",
+   "Fin",
+   "Body",
+   "Blowhole",
+   "Back Weakness"
+  ]
+ },
+ "em086_00": {
+  "name": "Valstrax",
+  "url": "https://mhgu.kiranico.com/monster/63ddd",
+  "body_parts": [
+   "Head",
+   "Torso",
+   "Wing (Left)",
+   "Wing (Right)",
+   "Foreleg (Left)",
+   "Foreleg (Right)",
+   "Tail",
+   "Hind Legs"
+  ],
+  "hit_data": [
+   "Head",
+   "Neck",
+   "Body",
+   "Wing Legs",
+   "Forelegs",
+   "Hind Legs",
+   "Wings",
+   "Tail",
+   "Head",
+   "Neck",
+   "Body",
+   "Wing Legs",
+   "Forelegs",
+   "Hind Legs",
+   "Wings",
+   "Tail"
+  ]
+ },
+ "em085_00": {
+  "name": "Great Maccao",
+  "url": "https://mhgu.kiranico.com/monster/60036",
+  "body_parts": [
+   "Head",
+   "Torso",
+   "Tail"
+  ],
+  "hit_data": [
+   "Head",
+   "Torso",
+   "Tail"
+  ]
+ },
+ "em087_00": {
+  "name": "Ahtal-Neset",
+  "url": "https://mhgu.kiranico.com/monster/64dd4",
+  "body_parts": [
+   "Torso",
+   "NO DATA",
+   "NO DATA",
+   "Foreleg (Left)",
+   "Foreleg (Right)",
+   "Head",
+   "Tail",
+   "NO DATA"
+  ],
+  "hit_data": [
+   "NO DATA",
+   "NO DATA",
+   "NO DATA",
+   "NO DATA",
+   "NO DATA",
+   "NO DATA",
+   "NO DATA",
+   "NO DATA",
+   "NO DATA",
+   "NO DATA"
+  ]
+ },
+ "em088_00": {
+  "name": "Ahtal-Ka",
+  "url": "https://mhgu.kiranico.com/monster/6eaad",
+  "body_parts": [
+   "Claws",
+   "Tail",
+   "Head",
+   "Torso (Back)",
+   "Legs (Left)",
+   "Legs (Right)",
+   "Torso"
+  ],
+  "hit_data": [
+   "Head",
+   "Claws",
+   "Arms",
+   "Back",
+   "Body",
+   "Feet",
+   "Tail"
+  ]
+ }
+}

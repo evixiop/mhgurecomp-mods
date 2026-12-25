@@ -1,0 +1,18 @@
+[package]
+name = "toadversary_training"
+version = "0.1.0"
+edition = "2024"
+build = "../../../common/forge/build.rs"
+description = "MHGU 1.4.0 Toadversary Training room under Training Quests (0030109)"
+license = "MIT"
+publish = false
+
+[lib]
+crate-type = ["cdylib"]
+test = false
+doctest = false
+bench = false
+
+[dependencies]
+# 锁定 =2.0.0(见 AGENTS.md §3)。默认特性 mt 提供 MtFile; imgui: 菜单与悬浮窗; config: savedata INI。
+mhgu-forge = { version = "=2.0.0", features = ["imgui", "config"] }

@@ -1,0 +1,28 @@
+{
+  "mode": "custom",
+  "source": {
+    "file": "NotoSansSC-Medium.otf",
+    "sha256": "7633f5a016d4dd95e685a69633d818aabc4644c4b08e26bd35b1b30c45ed5dda"
+  },
+  "names": {
+    "file": "dmgtext-name.ttf",
+    "family": "Noto Sans SC Medium",
+    "bytes": 2128516,
+    "sha256": "75b867bc7be4a864855dafc7c77ef0486626d77dabb87871688b0b09062e8d67",
+    "characters": 6989,
+    "glyphs": 6990,
+    "format": "glyf",
+    "aliases": {}
+  },
+  "digits": {
+    "file": "dmgtext-num.ttf",
+    "family": "Noto Sans SC Medium",
+    "bytes": 16064,
+    "sha256": "9d4c42888fa84f90a0872a6ad244c4c8bf5a4485f5cd537db39877988ea48871",
+    "characters": 95,
+    "glyphs": 96,
+    "format": "glyf",
+    "aliases": {}
+  },
+  "notice": "Subset made from a user-supplied TTF/OTF. Check that font's licence before redistributing."
+}

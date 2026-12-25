@@ -1,0 +1,19 @@
+{
+  "we00": {"en": "Great Sword", "zh": "大剑", "controls": "GS", "confidence": "high", "note": "Charge Lv0-3 / Moonbreaker / Brimstone Slash"},
+  "we01": {"en": "Sword & Shield", "zh": "片手剑", "controls": "SS", "confidence": "high", "note": "Chop / Shield Bash / Roundslash; weapon01MsgData confirms the default Sword and Shield"},
+  "we02": {"en": "Hammer", "zh": "大锤", "controls": "HAM", "confidence": "high", "note": "Side Smash / Golfswing / Spinning Bludgeon"},
+  "we03": {"en": "Lance", "zh": "长枪", "controls": "LA", "confidence": "high", "note": "Mid/High Thrust / Guard Thrust / Wide Sweep"},
+  "we04": {"en": "Heavy Bowgun (melee)", "zh": "重弩", "controls": "HB", "confidence": "high", "note": "Melee Attack + Void Piercer I-III; weapon04MsgData confirms Heavy Bowgun. Shots are not in the player hit tables"},
+  "we05": {"en": "Unused weapon slot", "zh": "未使用", "controls": null, "confidence": "high", "note": "MHGU 1.4.0 ships no w05 model, weapon05MsgData, or pl_we05_hitdata table"},
+  "we06": {"en": "Light Bowgun", "zh": "轻弩", "controls": "LB", "confidence": "high", "note": "weapon06MsgData confirms Light Bowgun; there is no pl_we06_hitdata table and shots use the ranged/shell path"},
+  "we07": {"en": "Long Sword", "zh": "太刀", "controls": "TAC", "confidence": "high", "note": "Draw Slash / Thrust / Spirit Slash I-III / Sakura Slash"},
+  "we08": {"en": "Switch Axe", "zh": "斩击斧", "controls": "SAX", "confidence": "high", "note": "Axe:/Sword: labels"},
+  "we09": {"en": "Gunlance", "zh": "铳枪", "controls": "GLA", "confidence": "high", "note": "Thrust I-III / Guard Thrust / Slam"},
+  "we10": {"en": "Bow (melee)", "zh": "弓", "controls": "BOW", "confidence": "low", "note": "Melee Attack 1/2 + Jumping Arrow Attack; arrow hits are not in these tables"},
+  "we11": {"en": "Dual Blades", "zh": "双剑", "controls": "DB", "confidence": "high", "note": "Double Slash / Circle Slash / Demon Dance"},
+  "we12": {"en": "Hunting Horn", "zh": "狩猎笛", "controls": "HORN", "confidence": "high", "note": "Forward Slam / Encore / Recital"},
+  "we13": {"en": "Insect Glaive", "zh": "操虫棍", "controls": "IG", "confidence": "high", "note": "Reaping Slash / Rising Slash / Overhead Slam"},
+  "we14": {"en": "Charge Blade", "zh": "盾斧", "controls": "CAX", "confidence": "high", "note": "Sword:/Axe: labels"},
+  "we15_slash": {"en": "Prowler (slash)", "zh": "猎猫·斩", "controls": "Nyan", "confidence": "medium", "note": "Furr-ious Flurry / Felyne Comet - palico weapon moves"},
+  "we15_strike": {"en": "Prowler (blunt)", "zh": "猎猫·打", "controls": "Nyan", "confidence": "medium", "note": "palico weapon moves, blunt type"}
+}

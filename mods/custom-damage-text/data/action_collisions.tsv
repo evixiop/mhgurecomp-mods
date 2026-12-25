@@ -1,0 +1,685 @@
+weapon	key	source	mv	records	display_names	shown	ambiguous
+airou_com	271F253022533B8C	plain	15	#9 | #10	Prowler Dash Attack	Prowler Dash Attack	
+airou_com	3C6E0C31D99F548D	plain	10	#12 | #13	Prowler Evade Hit	Prowler Evade Hit	
+airou_com	5DFB381A024A110E	plain	1	#1 | #2	Prowler Shadowbox	Prowler Shadowbox	
+airou_com	7581132D05A86B4C	plain	7	#7 | #8	Climbing Knife	Climbing Knife	
+airou_com	A26380CE4CC0DB6D	plain	40	#6	Mount Topple	Mount Topple	
+airou_com	D9442FFCE16716D2	plain	2	#4	Prowler Kick	Kick	
+airou_com	FC9302F132BF778C	plain	2	#3	Prowler Kick	Prowler Kick	
+airou_com	FD383E2C3E5C9F1F	plain	10	#5	Mount Finisher	Mount Finisher	
+com	676E904BD3FA0E07	plain	1	#12 | #13	Shadowbox	Shadowbox	
+com	7581132D05A86B4C	plain	7	#2 | #10	Carving Knife | Climbing Knife	Climbing Knife	yes
+com	A26380CE4CC0DB6D	plain	40	#16	Mount Topple	Mount Topple	
+com	B1F3CD9631515927	plain	10	#5 | #11	Climbing Knife Slash | Jumping Knife	Jumping Knife	yes
+com	D9442FFCE16716D2	plain	2	#1	Kick	Kick	
+com	FD383E2C3E5C9F1F	plain	10	#4	Mount Finisher	Mount Finisher	
+we00	042CB89A122C1C79	signature	81	#52	Valor Charge Dash Lv2	Valor Charge Dash	
+we00	06220BDF2EA86B16	signature	10	#44	Moonbreaker III	Moonbreaker	
+we00	0745DFBEAC14067B	signature	80	#42	Valor Sheathe Charge Lv2	Valor Sheathe Charge	
+we00	0A0AB821F3643D67	signature	190	#38	Brimstone Slash Lv3	Brimstone Slash	
+we00	0AD69E0E88778A64	signature	65	#41	Valor Sheathe Charge Lv1	Valor Sheathe Charge	
+we00	138B9DC86CB563E5	signature	115	#53	Valor Charge Dash Lv3	Valor Charge Dash	
+we00	179BC522B7FD8FB2	signature	66	#26	Lions Maw III	Lion's Maw	
+we00	1C724A0F8719873B	signature	100	#43	Valor Sheathe Charge Lv3	Valor Sheathe Charge	
+we00	23E9C51779F51E8A	signature	65	#51 | #58	Valor Charge Dash Lv1 | Valor Draw Charge Lv1	Charged Slash	yes
+we00	2CE015E0A75A17C7	signature	81	#59	Valor Draw Charge Lv2	Valor Draw Charge	
+we00	307FA74D948F48DD	signature	78	#56	Adept Upswing Charge Lv3	Adept Upswing Charge	
+we00	340B9AE37D23B468	signature	12	#45	Moonbreaker II/III	Moonbreaker	
+we00	3447A5E5A76838E4	signature	90	#13	Strong Charged Slash II	Strong Charged Slash II	
+we00	35FFADF8D1973219	signature	22	#34	Ground Slash III	Ground Slash	
+we00	3A13ED6A5AC5C3B2	signature	65	#2	Charged Slash I	Charged Slash I	
+we00	40E24CBA6EDDF46E	signature	52	#25	Lions Maw II	Lion's Maw	
+we00	4EF9B8EEE63EA573	signature	80	#3	Charged Slash II	Charged Slash II	
+we00	5196E9E8AC85BCBF	signature	60	#46	Moonbreaker I	Moonbreaker	
+we00	5ED6C2385AE850C7	signature	70	#47	Moonbreaker II	Moonbreaker	
+we00	6103402EB96A3F33	plain	32	#6	Side Slash	Side Slash	
+we00	6ADD63E641B7358E	signature	75	#30	Jumping Charged Slash Lv3	Jumping Charged Slash	
+we00	6BA0AEF001CE7623	plain	48	#39	Alchemy Side Slash	Alchemy Side Slash	
+we00	6D2D78D8DD717B56	signature	50	#21 | #22 | #23	Ground Slash I | Ground Slash II | Ground Slash III	Ground Slash	yes
+we00	701180B10F40CABA	signature	80	#18	Strong Wide Slash Lv3	Strong Wide Slash	
+we00	77C06B06EC370F52	signature	120	#14	Strong Charged Slash III	Strong Charged Slash III	
+we00	7D2A4A0961EF0210	signature	48	#27	Jumping Charged Slash Lv0	Jumping Charged Slash	
+we00	82B9F5451D9C69A7	plain	44	#5	Rising Slash	Rising Slash	
+we00	887D2E024F5199FE	signature	130	#35	Brimstone Slash Lv0	Brimstone Slash	
+we00	89D8C54D8FF12E41	signature	57	#28	Jumping Charged Slash Lv1	Jumping Charged Slash	
+we00	8CC0DE91700F4734	signature	52	#55	Adept Upswing Charge Lv2	Adept Upswing Charge	
+we00	904F2F8BDF032566	signature	150	#36	Brimstone Slash Lv1	Brimstone Slash	
+we00	93C9A567A3D2D903	plain	48	#31	Aerial Draw Slash	Aerial Draw Slash	
+we00	94634626CBFE2EC7	signature	100	#4	Charged Slash III	Charged Slash III	
+we00	98864731F3A7FA1A	signature	112	#60	Valor Draw Charge Lv3	Valor Draw Charge	
+we00	9B23041AA2115CAA	signature	26	#20	Adept Upswing Charge Lv0	Adept Upswing Charge	
+we00	A21AD3D69BA9DBBF	signature	39	#54	Adept Upswing Charge Lv1	Adept Upswing Charge	
+we00	AAD8D5F0A86887E3	plain	48	#1 | #11	Charged Slash Lv0 | Overhead Slash	Overhead Slash	yes
+we00	AB8845A05B09223F	signature	80	#48	Moonbreaker III	Moonbreaker	
+we00	AC0BC8F98640510B	signature	72	#12	Strong Charged Slash I	Strong Charged Slash I	
+we00	AD5A31940654CD30	plain	48	#7	Jumping Slash	Jumping Slash	
+we00	B07C1722F0B48127	signature	52	#16 | #50 | #57	Strong Wide Slash Lv1 | Valor Charge Dash Lv0 | Valor Draw Charge Lv0	Charged Slash	yes
+we00	B4D9D3868E235E04	signature	48	#40	Valor Sheathe Charge Lv0	Valor Sheathe Charge	
+we00	B59F73622D2102F4	signature	48	#24	Lions Maw I	Lion's Maw	
+we00	BF447781D91A7076	signature	175	#37	Brimstone Slash Lv2	Brimstone Slash	
+we00	C88ED0652AB10EC9	signature	20	#32	Ground Slash I	Ground Slash	
+we00	CA329A5B45F27382	plain	18	#19	Roll Side Slash	Roll Side Slash	
+we00	D042FE4CFA43A221	signature	21	#33	Ground Slash II	Ground Slash	
+we00	D3B52CE17F975FA8	plain	18	#9	Side Blow	Side Blow	
+we00	D67A6EC39475C701	signature	66	#29	Jumping Charged Slash Lv2	Jumping Charged Slash	
+we00	DEE936ACE32C1DBF	plain	52	#10	Strong Charged Slash Lv0	Strong Charged Slash	
+we00	E5F8DDD428A5F894	plain	32	#49	Valor Sheath Side Swing	Valor Sheath Side Swing	
+we00	E9A849BCB3E57037	plain	2	#8	Kick	Kick	
+we00	EAB6BF85056A4252	signature	60	#17	Strong Wide Slash Lv2	Strong Wide Slash	
+we00	F3701D752E414A83	signature	48	#15	Strong Wide Slash Lv0	Strong Wide Slash	
+we01	028434C64C9F6E69	signature	30	#59	Round Force	Round Force	
+we01	0B418B2042B2837E	plain	16	#64	Valor Backflip Followup	Valor Backflip Followup	
+we01	0D95BBE2BC66DF13	plain	20	#8 | #14	Jumping Rising Slash | Jumping Slash	Jumping Slash	yes
+we01	1D4ECF316BB6553A	plain	21	#21	Adept Lunging Slashes	Adept Lunging Slashes	
+we01	1FCC400F25459ECB	plain	10	#3	Sword/Shield Combo	Sword/Shield Combo	
+we01	2258E39021630D17	plain	19	#22	Adept Lunging Slashes	Adept Lunging Slashes	
+we01	22ADAB5D428E1674	signature	15	#35 | #40 | #41 | #47 | #48	Sword Dance	Sword Dance	
+we01	23F6CD6FD8D330E1	signature	30	#62	Chaos Oil	Chaos Oil	
+we01	26047F8C9074515E	plain	16	#10	Shield Thrust	Shield Thrust	
+we01	3A84A201D6CB6FBE	signature	20	#51	Sword Dance	Sword Dance	
+we01	3D37F3BB0B6CAB9B	plain	14	#1 | #11	Another Chop | Chop	Chop	yes
+we01	4070B3EF7A6F3FC5	signature	15	#36 | #43 | #50	Sword Dance	Sword Dance	
+we01	428E765D4D7A5078	plain	21	#6	Strong Side Slash	Strong Side Slash	
+we01	5AF269009F7F71B8	signature	14	#67	Valor Sheathe Rush	Valor Sheathe Rush	
+we01	5CF12C67FF0C0BF9	signature	7	#52	Sword Dance	Sword Dance	
+we01	6141DEC266CC2A36	signature	20	#55	Round Force	Round Force	
+we01	67B64AC6E43ECBFE	plain	24	#13	Roundslash	Roundslash	
+we01	6BB11D605CBF8AD0	signature	10	#24 | #25 | #26	Shoryugeki	Shoryugeki	
+we01	70E0CB9CD72F9A95	plain	19	#12	Strong Up Slash	Strong Up Slash	
+we01	73DC43F6A3AB0FDC	signature	20	#57 | #58	Round Force	Round Force	
+we01	7AC2EB0012DC8F8C	plain	20	#4	Sword/Shield Combo	Sword/Shield Combo	
+we01	80ADA64D8EB50EBC	signature	45	#53	Sword Dance	Sword Dance	
+we01	87806D1FC0E6AE60	signature	24	#68	Valor Sheathe Roundslash	Valor Sheathe Roundslash	
+we01	8BB13D57E55ABD57	signature	30	#32	Shoryugeki	Shoryugeki	
+we01	9B5A8F42F9C7F521	plain	14	#63	Valor Backflip Slash	Valor Backflip Slash	
+we01	A2277B3552DEDD0B	plain	18	#15	Jumping Double Forward Slash	Jumping Double Forward Slash	
+we01	AD9E804BEB00ECEF	signature	30	#54	Round Force	Round Force	
+we01	AEBCECA4DE8B34BA	plain	9	#70	Valor Rushing Slashes	Valor Rushing Slashes	
+we01	B5C15FFAC62EB08C	signature	18	#19	Jumping Slashes	Jumping Slashes	
+we01	BE59D6DE19F9A324	plain	10	#69	Valor Rushing Slashes	Valor Rushing Slashes	
+we01	C17C951D990F163F	signature	18	#73	Valor Double Roundslash	Valor Double Roundslash	
+we01	C2B58DD883C6923C	plain	9	#71	Valor Rushing Slashes	Valor Rushing Slashes	
+we01	C339E00AFDB9A16C	plain	25	#18	Aerial Rising Slash	Aerial Rising Slash	
+we01	C33E04D08A9F863A	signature	35	#28 | #29	Shoryugeki	Shoryugeki	
+we01	C702CB252FA71151	signature	42	#23	Backstep Counter	Backstep Counter	
+we01	C8008A0BCF36293A	signature	20	#65	Valor Sheathe Rush	Valor Sheathe Rush	
+we01	C808C1838C651C6E	plain	18	#5	Draw Slash	Draw Slash	
+we01	CB541BE47CF5ADA5	signature	14	#34 | #39 | #42 | #46 | #49	Sword Dance	Sword Dance	
+we01	CEFB81B82A5B569B	signature	30	#61	Chaos Oil	Chaos Oil	
+we01	D072A16685134A06	signature	30	#56	Round Force	Round Force	
+we01	D2BBAC38B58EDD42	signature	20	#66	Valor Sheathe Rush	Valor Sheathe Rush	
+we01	D79E51F1A4775A84	signature	14	#72	Valor Double Roundslash	Valor Double Roundslash	
+we01	DE556B7EFDBDD102	signature	20	#16	Charged Slash	Charged Slash	
+we01	E3B2512735AF25D9	signature	60	#27 | #30 | #31	Shoryugeki	Shoryugeki	
+we01	E941E5B533D603B7	plain	8	#9	Shield Bash	Shield Bash	
+we01	EB62995A879FB956	signature	20	#20	Jumping Slashes	Jumping Slashes	
+we01	ED59A43EADEF5135	signature	30	#60	Chaos Oil	Chaos Oil	
+we01	F0BB46B7566EC762	signature	25	#33 | #38 | #45	Sword Dance	Sword Dance	
+we01	F2BEBFABE91B2C14	plain	13	#2	Lateral Slash	Lateral Slash	
+we01	F64DC661A0F75D39	plain	14	#7	Draw Chop	Draw Chop	
+we01	FA24559801FB4C45	signature	34	#17	Charged Slash	Charged Slash	
+we01	FC1590CBE12EE93D	signature	40	#37 | #44	Sword Dance	Sword Dance	
+we02	0E56CE995AF61E23	plain	38	#75 | #104	Adept Rushing Side Swing | Adept Strong Charged Side Swing	Adept Rushing Side Swing	yes
+we02	0EADAF1F9F58A333	plain	42	#2	Overhead Smash	Overhead Smash	
+we02	13334F4BFE649CB1	plain	60	#72	Striker Finishing Pound	Striker Finishing Pound	
+we02	13CC1ADB0FF56921	plain	20	#7 | #83 | #85	Adept Charged Brutal Overhead Smash | Adept Strong Charged Brutal Overhead Smash | Charged Followup	Charged Followup	yes
+we02	144DF0DF3258136E	signature	80	#20	Jumping Charge Lv3	Jumping Charge	
+we02	15DAA20E6A307C87	plain	20	#4 | #5 | #16 | #21 | #26	Charged Followup/Draw Attack | Draw Upswing | Weak Pound	Weak Pound	yes
+we02	1D3761F9D66E2D43	signature	75	#87	Adept Jump Charge Lv1	Jumping Charge	
+we02	1E0CFC837E78CF84	signature	90	#98	Valor Jump Charge Lv3	Jumping Charge	
+we02	23208D2A79EF8FBA	signature	90	#84 | #89	Adept Jump Charge Lv3 | Adept Strong Charged Brutal Overhead Smash	Strong Charge	yes
+we02	239343728628AA72	signature	15	#8	Charged Overhead Smash	Charged Overhead Smash	
+we02	25B538E033666802	signature	70	#102	Valor Sheath Golfswing	Golf Swing	
+we02	282C79D6B4BAD53A	plain	76	#35	Alchemy Charged Overhead Smash	Alchemy Charged Overhead Smash	
+we02	28F9B2203A461697	signature	65	#97	Valor Strong Charged Upswing	Valor Charge II	
+we02	2B12100A59F192C7	signature	76	#107	Charged Overhead Smash	Charged Overhead Smash	
+we02	2B4518A5A7668A3F	signature	76	#9	Charged Overhead Smash	Charged Overhead Smash	
+we02	33BB5CD8194638BF	plain	6	#93 | #110	Impact Press Shockwave	Impact Press Shockwave	
+we02	34DE48469EC9624B	plain	65	#92	Alchemy Strong Charged Upswing	Alchemy Strong Charged Upswing	
+we02	3DFD0FF176998AC7	signature	60	#13	Spinning Bludgeon Hook	Spinning Bludgeon	
+we02	44559946A1AB31A9	signature	50	#67	Typhoon Trigger Overcharge	Typhoon Trigger	
+we02	579218CA07E302BA	signature	100	#99	Valor Strong Jump Charge Lv3	Jumping Charge	
+we02	58D3712B1D530DF5	signature	15	#43	Spinning Meteor II	Spinning Meteor	
+we02	5B2A12A8E9BDA389	plain	60	#74 | #81 | #105	Adept Strong Charged Brutal Upswing | Aerial Strong Charged Upswing	Aerial Strong Charged Upswing	yes
+we02	6291A943DC473385	plain	45	#50	Provoke	Provoke	
+we02	637B302679F8EA9E	signature	90	#27	Spinning Bludgeon Golfswing	Golf Swing	
+we02	663CB2FAAB82D806	plain	42	#17	Jumping Smash	Jumping Smash	
+we02	6BF505AAF4431FB0	signature	80	#86 | #88	Adept Charged Brutal Overhead Smash | Adept Jump Charge Lv2	Strong Charge	yes
+we02	6D8DDBA1E930453D	plain	40	#22	Charged Upswing	Charged Upswing	
+we02	756901F51FCB068C	signature	20	#10	Spinning Bludgeon	Spinning Bludgeon	
+we02	75F7C3EF225C6137	signature	50	#80	Strong Charged Upswing	Strong Charged Upswing	
+we02	7689E1F193403647	signature	165	#49	Spinning Meteor III Finisher	Spinning Meteor	
+we02	7B91A293EAEDF33E	plain	15	#103	Valor Sheath Side Smash	Valor Sheath Side Smash	
+we02	7C1879F53BED8536	signature	20	#95	Valor Strong Charged Overhead Smash	Valor Charge III	
+we02	7F93B135554513E0	signature	60	#66	Typhoon Trigger Lv2 Finisher	Typhoon Trigger	
+we02	85BD0CCA72D8F36D	signature	80	#68	Typhoon Trigger Lv3 Finisher	Typhoon Trigger	
+we02	89AA48F98B22B235	signature	86	#73 | #109	Striker Charged Overhead Smash	Charged Overhead Smash	
+we02	98F2B347F457E884	signature	70	#19	Jumping Charge Lv2	Jumping Charge	
+we02	99FD942A785CF3AC	signature	15	#48	Spinning Meteor III	Spinning Meteor	
+we02	9DCBA60558B27EDB	signature	40	#15	Charged Upswing	Charged Upswing	
+we02	9F0FE92705F706C3	signature	40	#91	Valor Charge I	Valor Charge I	
+we02	9F4737BB85256CCD	signature	20	#39 | #40 | #41 | #42	Spinning Meteor II	Spinning Meteor	
+we02	A0CAD5B5FB56B64C	signature	15	#106	Charged Overhead Smash	Charged Overhead Smash	
+we02	A42BDBBA9D6587E0	signature	40	#14	Spinning Bludgeon Weak Finisher	Spinning Bludgeon	
+we02	A7A2FECB88507C12	signature	5	#53 | #54 | #55	Typhoon Trigger	Typhoon Trigger	
+we02	BA990B861A647898	signature	25	#6 | #90	Charged Side Swing | Valor Charged Side Swing	Charged Side Swing	yes
+we02	BD87BBC43BF69A57	signature	125	#51	Spinning Meteor II Finisher	Spinning Meteor	
+we02	C34C554537E8F8C8	signature	50	#65	Typhoon Trigger Lv1 Finisher	Typhoon Trigger	
+we02	CA9F595C7AF47BEF	signature	20	#69 | #70 | #71	Typhoon Trigger	Typhoon Trigger	
+we02	CE749E9CE54ED46B	signature	35	#78 | #111	Aerial Double Down	Aerial Double Down	
+we02	D2128950C2E94B36	signature	20	#36 | #37	Spinning Meteor I	Spinning Meteor	
+we02	D45DC9CD88D036E2	signature	50	#79	Aerial Double Down	Aerial Double Down	
+we02	DC44D06127B15AF5	signature	65	#18	Jumping Charge Lv1	Jumping Charge	
+we02	DCEB204C67B42A92	signature	10	#11 | #12	Spinning Bludgeon	Spinning Bludgeon	
+we02	DD34B464ED8EEAF7	signature	45	#96	Valor Charged Upswing	Valor Charge II	
+we02	E0E381CF422B2409	signature	85	#100	Valor Charged Overhead Smash	Valor Charge III	
+we02	E1CD2798F91DDDE8	signature	20	#44 | #45 | #46 | #47	Spinning Meteor III	Spinning Meteor	
+we02	E497271CD4A9700E	plain	15	#1	Side Smash	Side Smash	
+we02	E5F0E1E5778D0F34	signature	105	#101	Valor Strong Charged Overhead Smash	Valor Charge III	
+we02	E7726161CC3729A5	signature	5	#62 | #63 | #64	Typhoon Trigger	Typhoon Trigger	
+we02	E7CE9D557CA6FB43	signature	90	#3	Golf Swing	Golf Swing	
+we02	E97B87C0E88B801E	signature	19	#76 | #77 | #108	Striker Charged Overhead Smash	Charged Overhead Smash	
+we02	EE03014BF12968A7	signature	5	#56 | #57 | #58 | #59 | #60 | #61	Typhoon Trigger	Typhoon Trigger	
+we02	F3B0EAAEC8844EFB	signature	15	#38	Spinning Meteor I	Spinning Meteor	
+we02	F40C4432095E9A62	signature	110	#52	Spinning Meteor I Finisher	Spinning Meteor	
+we02	F52FF277AFD81D05	signature	15	#94	Valor Charged Overhead Smash	Valor Charge III	
+we03	022550B146FE2986	signature	50	#16	Reverse Attack	Reverse Sweep	
+we03	0C07F443470EB8F2	signature	50	#8	Finishing Thrust	Finishing Thrust	
+we03	1B815CD07FDC5305	plain	30	#9	Jumping Thrust	Jumping Thrust	
+we03	23CAB0BB0018252A	signature	50	#34	Valor Sheath Reverse Sweep	Reverse Sweep	
+we03	24A0A45B7336F8DE	signature	50	#33	Valor Sheath Finishing Thrust	Finishing Thrust	
+we03	2AAE9F2671A8BD2D	signature	36	#23	Counter Swipes	Counter Swipes	
+we03	35AB688AB1F95E94	signature	50	#12	Counter-thrust	Counter-thrust	
+we03	3FBBBDF03D9007DF	plain	20	#1 | #6	Guard Thrust | Mid Thrust v.1	Guard Thrust	yes
+we03	4B03A933A6BCE451	plain	14	#14	Shield Smash	Shield Smash	
+we03	5887EB20150D6B4B	signature	30	#25	Shield Assault	Shield Assault	
+we03	784B01CA2191A8AA	signature	50	#24	Shield Assault	Shield Assault	
+we03	7C598479D930F9CC	plain	20	#13	Cross Sweep	Cross Sweep	
+we03	8ECA753C4AF39D1F	plain	20	#30	Valor Shield Bash	Valor Shield Bash	
+we03	8EFD7A3CCAAE8826	plain	16	#7 | #15	Dash Attack	Dash Attack	
+we03	8F33D8AE8843BD19	signature	45	#27	Corkscrew Jab I	Corkscrew Jab	
+we03	8F634CF843547E39	signature	10	#21 | #26	Shield Assault	Shield Assault	
+we03	981A6081E85F5936	plain	20	#32	Valor Sheath Double Swipe	Valor Sheath Double Swipe	
+we03	9B29D6DFA0202929	plain	22	#4	High Thrust v.1	High Thrust v.1	
+we03	A206BE5E311C11C2	plain	25	#3	Mid Thrust v.3	Mid Thrust v.3	
+we03	A96172618F7EE820	signature	32	#28	Corkscrew Jab II	Corkscrew Jab	
+we03	AA65B1431732C8C1	signature	50	#11	Jumping Finishing Thrust	Finishing Thrust	
+we03	B72730CEC28CBBC6	plain	27	#2	Draw Thrust	Draw Thrust	
+we03	C2B779F886E276DF	plain	25	#10	Jumping Dash	Jumping Dash	
+we03	C32F6205CD0C1D38	plain	16	#17 | #18	Strong High Thrust | Strong Mid Thrust	Strong Mid Thrust	yes
+we03	C5E1440CE774C7AA	signature	41	#22	Counter Swipes	Counter Swipes	
+we03	D0EE5C7CF69E45CF	signature	67	#19	Striker Finishing Thrust	Finishing Thrust	
+we03	D38FF7F06141C45D	signature	50	#35	Valor Sheath Jumping Finishing Thrust	Finishing Thrust	
+we03	D4B8522AEC1E81CB	signature	27	#29	Corkscrew Jab III	Corkscrew Jab	
+we03	F118D0D23D7A0DEC	signature	15	#20	Aerial Triple Thrust	Aerial Triple Thrust	
+we03	F1ED82082F005ECD	plain	30	#31	Valor Sheath Double Swipe	Valor Sheath Double Swipe	
+we03	FAC7045DCD07FA14	plain	27	#5	High Thrust v.3	High Thrust v.3	
+we04	02AC1C14970CF5B4	plain	2	#1	Melee Attack	Melee Attack	
+we04	05559789B5B6C2F9	signature	170	#5	Void Piercer	Void Piercer	
+we04	13B6A7DEA603F7ED	signature	90	#3	Void Piercer	Void Piercer	
+we04	303F3D98FE404532	signature	120	#4	Void Piercer	Void Piercer	
+we04	7107476A41029D60	plain	5	#2	Jumping Melee Attack	Jumping Melee Attack	
+we07	03415AEF87CF942B	plain	14	#2 | #4	Mid-Spirit Thrust | Thrust	Thrust	yes
+we07	069C0BD3E22625C3	plain	20	#20	Jumping Spiritless Slash II	Jumping Spiritless Slash	
+we07	0D9F80A395E3A22F	signature	10	#36	Sakura Slash III	Sakura Slash	
+we07	17DE3497C36DFCA2	signature	42	#41	Unhinged Spirit II	Unhinged Spirit	
+we07	1A4736E40514631E	signature	30	#22	Spirit Rushing Slash	Spirit Rushing Slash	
+we07	1B8639DE8608F5D9	plain	6	#58	Aerial Spiritless Slash III	Aerial Spiritless Slash	
+we07	2027332D1F6C45ED	plain	25	#53	Aerial Slashes	Aerial Slashes	
+we07	20AC1F4ADD9A38BC	signature	42	#42	Unhinged Spirit III	Unhinged Spirit	
+we07	27238E5835281BE9	signature	20	#46 | #47	Sakura Slash II	Sakura Slash	
+we07	28D4658476585637	plain	24	#7 | #26 | #27	Sidestep Slash	Sidestep Slash	
+we07	2FA433651AD82902	plain	18	#6	Spirit Rising Slash	Spirit Rising Slash	
+we07	33B32B02759A5226	plain	26	#70	Step Slash	Step Slash	
+we07	33E1DE2C3A1E366F	signature	42	#78	Alchemy Spirit Roundslash	Spirit Roundslash	
+we07	38D64178E63520C7	signature	35	#68	Valor Spirit Reckoning	Spirit Reckoning	
+we07	4330F15A2FD35875	signature	12	#75	Alchemy Spirit Slash III	Spirit Blade III	
+we07	466F86D5EAC57AFA	plain	15	#60 | #61	Aerial Spiritless Slash III	Aerial Spiritless Slash	
+we07	4D09E25573CAE92B	signature	40	#37 | #38 | #39	Sakura Slash I | Sakura Slash II | Sakura Slash III	Sakura Slash	yes
+we07	55741BBDCD20DF87	signature	14	#76	Alchemy Spirit Slash III	Spirit Blade III	
+we07	55C42EA849B853AF	plain	16	#9	Spiritless Slash I	Spiritless Slash	
+we07	56023B2F39C3EA5B	plain	18	#5	Rising Slash	Rising Slash	
+we07	590CFC656F557D8C	signature	30	#74	Alchemy Spirit Slash II	Spirit Blade II	
+we07	687E4F232728005F	signature	18	#84	Valor Sheath Spiritless Rushing Slash	Valor Sheathe Slash	
+we07	6B3AA1085A79CCC2	signature	30	#82	Valor Spirit Blade II	Valor Spirit Blade II	
+we07	6CDBD21F161DF7E1	signature	24	#71 | #72 | #73	Valor Sheath Fade Slash	Valor Sheathe Slash	
+we07	70ED6F78EA9533AB	plain	16	#16	Jumping Spiritless Slash I	Jumping Spiritless Slash	
+we07	743CCA5D1346161D	plain	24	#28	Fade Slash	Fade Slash	
+we07	761CB9E42C99169F	signature	80	#64	Spirit Reckoning	Spirit Reckoning	
+we07	7749E9CFAAA3BC90	signature	28	#81	Valor Spirit Blade I	Valor Spirit Blade I	
+we07	7F04B0873073091D	signature	10	#33	Sakura Slash II	Sakura Slash	
+we07	7FE0002390D51F4E	signature	20	#66 | #67	Valor Sheath Upslash	Valor Sheathe Slash	
+we07	8644B564104BEFC8	signature	28	#8	Spirit Blade I	Spirit Blade I	
+we07	89A34525C65D15D7	signature	30	#15	Jumping Spirit Blade	Jumping Spirit Blade	
+we07	8EC7F44CE376F9F9	plain	18	#23	Spiritless Rushing Slash	Spiritless Rushing Slash	
+we07	965C8CEEB1791187	signature	36	#18	Jumping Spirit Blade II	Jumping Spirit Blade	
+we07	96901E689A8AE2DD	signature	34	#77	Alchemy Spirit Slash III	Spirit Blade III	
+we07	9998AB4EA62FDC96	signature	60	#69	Valor Spirit Reckoning	Spirit Reckoning	
+we07	9DC9551252F75439	signature	25	#62	Adept Slash	Adept Slash	
+we07	9F8ED28257652A0F	signature	140	#44	Critical Juncture II	Critical Juncture	
+we07	A667D24447FF5E4C	signature	15	#48 | #49 | #50 | #51	Sakura Slash III	Sakura Slash	
+we07	AEA9702651BEE354	signature	180	#45	Critical Juncture III	Critical Juncture	
+we07	B5BE1AEE08686FBD	signature	100	#43	Critical Juncture I	Critical Juncture	
+we07	B8D745D90A0A1CFC	signature	34	#56 | #57	Aerial Spirit Blade	Aerial Spirit Blade	
+we07	B9C1A6167D84F3DD	signature	51	#80	Valor Counter	Valor Counter	
+we07	BB71BB3BDC6CF688	signature	42	#40	Unhinged Spirit I	Unhinged Spirit	
+we07	BCF0E61B96A35925	signature	42	#29	Spirit Roundslash	Spirit Roundslash	
+we07	C24418C88F404763	plain	24	#24	Fade Slash	Fade Slash	
+we07	C4C479D577FC090E	signature	30	#83	Valor Sheath Spirit Rushing Slash	Spirit Rushing Slash	
+we07	C624B132C4A0698D	signature	14	#55	Aerial Spirit Blade	Aerial Spirit Blade	
+we07	C9DE44AB5412D645	signature	14	#12	Spirit Blade III	Spirit Blade III	
+we07	CF7322118E549079	plain	10	#52	Aerial Slashes	Aerial Slashes	
+we07	D4E7524AA414124B	plain	6	#59	Aerial Spiritless Slash III	Aerial Spiritless Slash	
+we07	D9CEF88351D3D79F	plain	18	#21	Spirit Rising Slash	Spirit Rising Slash	
+we07	DDEFC2DFE8D8A6D7	plain	8	#19	Jumping Spiritless Slash II	Jumping Spiritless Slash	
+we07	DFBC8D0D4017EE0A	signature	30	#10	Spirit Blade II	Spirit Blade II	
+we07	E3DD8B5576AFF732	plain	26	#3	Step Slash	Step Slash	
+we07	E3F352C2C3F7710D	signature	12	#11	Spirit Blade III	Spirit Blade III	
+we07	E5A74DF15A64A44E	signature	10	#31 | #32	Sakura Slash I	Sakura Slash	
+we07	E6EA48F3CBF83652	plain	26	#1	Draw Slash	Draw Slash	
+we07	E8B159FFF4364C31	signature	34	#13	Spirit Blade III	Spirit Blade III	
+we07	EB5710608F7DAE44	signature	30	#63	Spirit Reckoning	Spirit Reckoning	
+we07	EC9FF557F1CD4D89	signature	42	#30	Spirit Roundslash	Spirit Roundslash	
+we07	ED7030C2E6B96ABC	signature	10	#34 | #35	Sakura Slash II | Sakura Slash III	Sakura Slash	yes
+we07	EF71A1A3D1BA36E9	signature	12	#17	Jumping Spirit Blade II	Jumping Spirit Blade	
+we07	F44ECD7750DB9A4D	plain	18	#65	Rising Slash	Rising Slash	
+we07	F8E0797C1948221D	plain	26	#14	Jumping Slash	Jumping Slash	
+we07	FDF0DAACD6C531BF	signature	12	#54	Aerial Spirit Blade	Aerial Spirit Blade	
+we08	01F9129B5407C1C3	plain	36	#17	Sword: Double Slash	Sword: Double Slash	
+we08	0BC48D461A5103D5	signature	100	#105	Trance Slash III	Trance Slash	
+we08	0D9BB3C7C8A630B1	plain	25	#13	Sword: Adept Double Upswing	Sword: Adept Double Upswing	
+we08	0DD9258F4D132858	signature	13	#14	Element Discharge	Element Discharge	
+we08	139BEDB9345F1E3F	signature	20	#69	Axe: Valor Sheath Wild Sweep	Wild Sweep	
+we08	18B2CE6CBE5F18CD	plain	15	#37	Axe: Heavy Slam	Axe: Heavy Slam	
+we08	1A170CB2B8BA1F03	plain	28	#74	Sword: Valor Sheath Double Slash	Sword: Valor Sheath Double Slash	
+we08	1ECBADDB54231176	signature	60	#98	Valor Double Discharge	Valor Double Discharge	
+we08	224C2F828357748F	signature	40	#29	Trance Slash III	Trance Slash	
+we08	25886E86FB6DC3BB	signature	40	#23	Jumping Element Discharge	Jumping Element Discharge	
+we08	2A1B807E6070D003	plain	28	#11 | #15	Sword: Element Discharge | Sword: Side Slash	Sword: Side Slash	yes
+we08	2B5B3AE6ADFD6EB4	signature	15	#41	Trance Slash II	Trance Slash	
+we08	37123E9FFC1C075B	signature	90	#102	Trance Slash II	Trance Slash	
+we08	3720EA2EB9447AE0	plain	32	#64 | #65 | #114	Axe: Upswing | Axe: Valor Morph Wild Swing	Axe: Valor Morph Wild Swing	yes
+we08	3CADDB429E330CFF	signature	60	#99	Valor Double Discharge	Valor Double Discharge	
+we08	3D98BC5E765306D7	signature	80	#92	Discharge Finisher	Discharge Finisher	
+we08	3F3F081C96A0DE81	signature	40	#57	Trance Slash III	Trance Slash	
+we08	40C86AB3E5F1BA01	signature	80	#101	Trance Slash I	Trance Slash	
+we08	44530A3C622AD371	plain	30	#39	Sword: Jumping Downward Slash	Sword: Jumping Downward Slash	
+we08	47A1EB5E2182E272	plain	50	#90	Axe: Valor State Overhead Slash	Axe: Valor State Overhead Slash	
+we08	48F04F9066CF858D	plain	32	#76	Axe: Valor Sheath Morph Slash	Axe: Valor Sheath Morph Slash	
+we08	4D7EB0E0DCDD3CD7	signature	28	#51	Trance Slash III	Trance Slash	
+we08	4EF840468C3907E6	signature	80	#93	Discharge Finisher	Discharge Finisher	
+we08	4F32490E0000574A	signature	40	#86	Valor Double Discharge	Valor Double Discharge	
+we08	4F5B9A46C0E1C597	signature	40	#96	Valor Double Discharge	Valor Double Discharge	
+we08	4F746F4C03905837	signature	30	#55 | #60	Trance Slash I | Trance Slash III	Trance Slash	yes
+we08	511FFC1408B7CF9E	signature	70	#61	Trance Slash I	Trance Slash	
+we08	57ED475543462F96	signature	13	#40	Trance Slash I	Trance Slash	
+we08	5823733E3DE7F1D7	plain	32	#9	Sword: Overhead Slash	Sword: Overhead Slash	
+we08	5A27F58E072BBAFE	signature	50	#94	Finishing Discharge	Discharge Finisher	
+we08	5CD20BDBF901CF5D	signature	22	#47	Trance Slash II	Trance Slash	
+we08	63C69E857143A7EF	signature	40	#111	Trance Slash III	Trance Slash	
+we08	64E8E7C7CCDB3C13	signature	100	#26	Trance Slash III	Trance Slash	
+we08	6726CB4F8E56C46B	plain	36	#75	Sword: Valor Sheath Double Slash	Sword: Valor Sheath Double Slash	
+we08	6893D87259CDCE86	signature	29	#53	Trance Slash II	Trance Slash	
+we08	6E481DCD00645AF3	plain	36	#78	Axe: Valor Strong Morph Slash	Axe: Valor Strong Morph Slash	
+we08	6F72890481CC75F5	signature	100	#104	Trance Slash III	Trance Slash	
+we08	73E6D82CDF848403	signature	10	#82 | #83 | #84	Trance Slash I/II/III	Trance Slash	
+we08	759BC850A30B3FED	plain	23	#2 | #30	Axe: Side Slash	Axe: Side Slash	
+we08	7675846CE09569C0	signature	25	#59	Trance Slash II	Trance Slash	
+we08	790211DFEABABFE1	plain	22	#112	Sword: Valor State Dodge Double Slash	Sword: Valor State Dodge Double Slash	
+we08	88DCD6EB31B1C8C1	plain	55	#38	Axe: Heavy Slam	Axe: Heavy Slam	
+we08	893818BCB8DD6D8B	plain	28	#16	Sword: Double Slash	Sword: Double Slash	
+we08	8964184A8E4A903F	signature	20	#46 | #49	Trance Slash I	Trance Slash	
+we08	8A707E3DB5B84043	signature	20	#106	Trance Slash I	Trance Slash	
+we08	8BEF5A2979F1498C	plain	50	#1	Axe: Overhead Slash	Axe: Overhead Slash	
+we08	8D07FF0B771895C5	signature	32	#67	Valor Morph Swing	Valor Morph Swing	
+we08	8ED4332952B6F139	plain	30	#113	Sword: Valor State Dodge Double Slash	Sword: Valor State Dodge Double Slash	
+we08	92175164F6505AD2	signature	22	#88 | #89	Tempest Axe I/II/III	Tempest Axe	
+we08	9299FD785B12E059	signature	30	#109	Trance Slash II	Trance Slash	
+we08	9343E890F921FB3D	signature	90	#25	Trance Slash II	Trance Slash	
+we08	9AAC444517F62DF9	signature	16	#81	Trance Slash I/II/III	Trance Slash	
+we08	9D876A807550EF8B	signature	17	#44	Trance Slash II	Trance Slash	
+we08	9DF6157961220756	signature	25	#34 | #35 | #36	Energy Charge I | Energy Charge II | Energy Charge III	Energy Charge	yes
+we08	9E6E1092B3242383	signature	60	#87	Valor Double Discharge	Valor Double Discharge	
+we08	9EE5B1D685C8AC54	signature	80	#62	Trance Slash II	Trance Slash	
+we08	A0A690BD258B5BDB	signature	34	#85	Trance Slash I/II/III	Trance Slash	
+we08	A18BBA5E695CF1FB	signature	90	#103	Trance Slash II	Trance Slash	
+we08	A1F81ED5F7EA5B64	signature	25	#20	Finishing Sweep	Wild Sweep	
+we08	A52CD7593C63EE63	signature	30	#21	Finishing Sweep	Wild Sweep	
+we08	A9ECD3E4015C50BC	plain	35	#33	Sword: Aerial Upslash	Sword: Aerial Upslash	
+we08	AB4D9E19D0D3CFD1	signature	22	#66	Axe: Valor Morph Wild Swing	Valor Morph Swing	
+we08	ABB2D44A7475D7B1	plain	40	#18	Axe: Jumping Slash	Axe: Jumping Slash	
+we08	ABC803A4C64268E4	plain	25	#10	Sword: Upward Slash	Sword: Upward Slash	
+we08	AFB2FB0EB2C6851A	signature	35	#56	Trance Slash II	Trance Slash	
+we08	B0098AF93229CE83	signature	20	#27	Trance Slash I	Trance Slash	
+we08	B1E1DFBFCF7187F9	signature	30	#28	Trance Slash II	Trance Slash	
+we08	B882B324BB2699BC	signature	25	#70	Axe: Valor Sheath Wild Sweep	Wild Sweep	
+we08	BB0B5488833A71EC	plain	25	#68	Sword: Alchemy Reload	Sword: Alchemy Reload	
+we08	BB83A4F69EF67D7B	plain	28	#77	Axe: Valor Strong Morph Slash	Axe: Valor Strong Morph Slash	
+we08	BBDDBE4B98BACD97	plain	25	#12	Sword: Adept Double Upswing	Sword: Adept Double Upswing	
+we08	BBFF26E6A0325733	plain	30	#19	Sword: Jumping Downward Slash	Sword: Jumping Downward Slash	
+we08	BC8D3DD67DEEA482	signature	50	#32	Finishing Discharge	Discharge Finisher	
+we08	C38B5DB736BDE5E2	signature	40	#71	Axe: Valor Sheath Wild Sweep	Wild Sweep	
+we08	CBEAED40A3A473A3	signature	20	#107	Trance Slash I	Trance Slash	
+we08	CCF83179A3082047	signature	80	#24	Trance Slash I	Trance Slash	
+we08	CD6C25E68B8FD128	plain	25	#73	Sword: Valor Sheath Upward Slash	Sword: Valor Sheath Upward Slash	
+we08	D414EC7B48FFED39	signature	30	#108	Trance Slash II	Trance Slash	
+we08	D6A3401D742B1013	signature	24	#50	Trance Slash II	Trance Slash	
+we08	D6DE7BBA5F9340FA	signature	33	#54	Trance Slash III	Trance Slash	
+we08	E24545B52EDED0E1	signature	50	#95	Finishing Discharge	Discharge Finisher	
+we08	E44E9144C69134F1	plain	23	#72	Sword: Valor Sheath Morph Slash	Sword: Valor Sheath Morph Slash	
+we08	E4EAAB6CF5EC3680	signature	90	#63	Trance Slash III	Trance Slash	
+we08	E6F953CC5F1932F1	plain	32	#91	Axe: Valor State Upswing	Axe: Valor State Upswing	
+we08	EAA127EB74E08F75	signature	15	#43	Trance Slash I	Trance Slash	
+we08	EBFB2E721F312319	signature	40	#22	Finishing Sweep	Wild Sweep	
+we08	ECC21B1896151B19	signature	18	#42	Trance Slash III	Trance Slash	
+we08	EDD53C7D3B815042	signature	40	#97	Valor Double Discharge	Valor Double Discharge	
+we08	EF32BF2955D4E31D	plain	22	#5 | #6 | #7 | #8	Axe: Left Wild Swing | Axe: Right Wild Swing	Axe: Wild Swing	yes
+we08	EF96F481CFE63C9E	signature	20	#45	Trance Slash III	Trance Slash	
+we08	F04738AE5BBF83F6	signature	15	#58	Trance Slash I	Trance Slash	
+we08	F1B867AEF11BA1C2	signature	25	#48 | #52	Trance Slash I | Trance Slash III	Trance Slash	yes
+we08	F32963FEF6E1048D	plain	32	#3	Axe: Upward Slash	Axe: Upward Slash	
+we08	F9AC62B8058A0F32	signature	80	#31	Discharge Finisher	Discharge Finisher	
+we08	FB81BA468B13E8A1	plain	19	#4	Axe: Forward Slash	Axe: Forward Slash	
+we08	FCB322C706E5E64F	signature	40	#110	Trance Slash III	Trance Slash	
+we08	FF4D7BB0F804AD21	signature	80	#100	Trance Slash I	Trance Slash	
+we09	0FBFC4F5088E3130	plain	21	#1	Forward Thrust v.1	Forward Thrust v.1	
+we09	2405483509DA080F	plain	24	#2	Forward Thrust v.3	Forward Thrust v.3	
+we09	2BA5772B19F2F2AE	plain	27	#6	Stationary Upward Thrust	Stationary Upward Thrust	
+we09	360B84F3451D5682	plain	40	#13	Jumping Smash	Jumping Smash	
+we09	3F675C8F52F37E6F	plain	28	#5	Lunging Upward Thrust	Lunging Upward Thrust	
+we09	47CA585831729A55	plain	40	#14	Adept Reload Upswing	Adept Reload Upswing	
+we09	48C7AEE69F63C3ED	plain	28	#7	Draw Upswing	Draw Upswing	
+we09	511746E9FE3A8344	plain	25	#4	Rising Slash	Rising Slash	
+we09	63AF4D2B245D2497	plain	22	#12	Jumping Thrust	Jumping Thrust	
+we09	919488A53209555C	signature	50	#16 | #17	Blast Dash III Aerial Slam | Blast Dash Slam	Blast Dash	yes
+we09	9213BB43628724A7	plain	16	#3	Guard Thrust	Guard Thrust	
+we09	A71009DD5CAEE939	plain	38	#11	Smash	Smash	
+we09	E1CAD4A47F5DAEFA	plain	50	#15	Adept Slam	Adept Slam	
+we09	EB90E14E7BCFAC89	plain	36	#18	Valor Reload Upswing	Valor Reload Upswing	
+we10	A2FFF9CDD86C93AB	plain	10	#0	Melee Attack 1	Melee Attack	
+we10	BDB3A3B9CAEE3CD7	plain	24	#1	Melee Attack 2	Melee Attack	
+we10	E8AA9C6D47D5D39E	plain	30	#3	Tactical Retreat Melee	Tactical Retreat Melee	
+we10	F7FD5D37E4534DD8	plain	24	#2	Jump Shot	Jump Shot	
+we11	01F4C59D2A449771	plain	9	#29	Left Dual Side Slashes	Left Dual Side Slashes	
+we11	0C3FD2A18E7EB358	signature	150	#98	Aerial Slam III	Aerial Slam	
+we11	181F9E30347C9FD0	signature	8	#32	Hexaslash	Demon Six-Way Slash	
+we11	1BC457F675A48C3F	signature	18	#13 | #14	Demon Dance	Demon Dance	
+we11	1CD0C117AFFF92E9	signature	4	#137	Spiral Slash I/II/III	Spiral Slice	
+we11	21F9EB8F52C65F89	plain	7	#114 | #115	Valor Sheath Lunging Slashes	Valor Sheath Lunging Slashes	
+we11	22F1E592A3F26C67	signature	12	#63 | #66	Aerial Spinning Slash	Aerial Spinning Slash	
+we11	23986191EAB23B54	signature	8	#124 | #125	Hurricane Dance	Hurricane Dance	
+we11	2561D855CBE2FA4E	signature	20	#129 | #130	Hurricane Dance	Hurricane Dance	
+we11	269C850F5BC7C58F	signature	15	#87 | #88 | #91 | #92	Aerial Slam I/II/III	Aerial Slam	
+we11	2819A6F7FFD089AA	plain	8	#1 | #17 | #20	Double Slash I | Left Demon Spinning Slashes | Right Demon Spinning Slashes	Double Slash I	yes
+we11	2A0A2EB105D13971	plain	7	#80 | #81 | #84 | #85	Adept Dodge Slashes | Aerial Rising Slashes	Adept Dodge Slashes	yes
+we11	2D7BAC48F101864A	plain	6	#48 | #51 | #54 | #57	Left Arch Double Roundslash | Left Arch Spinning Slashes | Right Arch Double Roundslash | Right Arch Spinning Slashes	Left Arch Spinning Slashes	yes
+we11	30689BAA341B58D4	signature	4	#31	Hexaslash	Demon Six-Way Slash	
+we11	33722495AE85827D	signature	7	#135 | #136	Valor Counter	Valor Counter	
+we11	35A8835A3A8ACAEE	plain	10	#56 | #58	Left Arch Double Roundslash | Right Arch Double Roundslash	Arch Double Roundslash	yes
+we11	37162A1CEB7EEA04	signature	10	#122 | #123	Demon Flurry Rush	Demon Flurry Rush	
+we11	37FD632C573DDE46	signature	80	#96	Aerial Slam I	Aerial Slam	
+we11	382C916B3FE1F2BE	signature	8	#44 | #59 | #60	Hurricane Dance	Hurricane Dance	
+we11	39DEC8C04E07BD1C	signature	6	#128	Hurricane Dance	Hurricane Dance	
+we11	4276793EE6223CFA	signature	10	#110 | #111	Demon Flurry Rush	Demon Flurry Rush	
+we11	4BBE475252248652	signature	20	#45 | #46	Hurricane Dance	Hurricane Dance	
+we11	4D07FAB3D4FFD680	plain	6	#16	Right Demon Spinning Slashes	Right Demon Spinning Slashes	
+we11	5247759F5B2AC0AB	plain	13	#62	Jumping Double Slash	Jumping Double Slash	
+we11	5335AD9F8E7C3A36	plain	12	#30	Left Dual Side Slashes	Left Dual Side Slashes	
+we11	55F91FF3774CD28D	signature	4	#33	Hexaslash	Demon Six-Way Slash	
+we11	5AE729B168FA28B3	plain	7	#11 | #12 | #25 | #26 | #27	Draw Attack | Right Dual Side Slashes	Draw Attack	yes
+we11	61866A9AAD2EF485	plain	20	#78	Aerial Rising Slashes	Aerial Rising Slashes	
+we11	61D2C174E82592A9	signature	18	#94 | #95	Aerial Slam I/II/III	Aerial Slam	
+we11	634A3FD6DCF40254	plain	6	#38 | #41	Left Demon Double Roundslash | Right Demon Double Roundslash	Demon Double Roundslash	yes
+we11	6C3B04B58ED1BE04	plain	18	#53 | #55	Left Arch Double Roundslash | Right Arch Double Roundslash	Arch Double Roundslash	yes
+we11	6FB667568B350561	signature	110	#97	Aerial Slam II	Aerial Slam	
+we11	72117C6493A68E76	plain	6	#19	Left Demon Spinning Slashes	Left Demon Spinning Slashes	
+we11	73D234ABDD57D160	plain	16	#18	Left Demon Spinning Slashes	Left Demon Spinning Slashes	
+we11	7C2E12853E78E017	signature	5	#118 | #119 | #120 | #121	Demon Flurry Rush	Demon Flurry Rush	
+we11	88CDB5A69BF8A537	signature	29	#21	Demon Dance	Demon Dance	
+we11	88E8344688E657FD	signature	8	#127	Hurricane Dance	Hurricane Dance	
+we11	89CC90F35C725829	signature	10	#138 | #139	Spiral Slash II/III	Spiral Slice	
+we11	89ECC3B3F8EB01D3	signature	35	#142 | #143	Spiral Slash II	Spiral Slice	
+we11	91BB37B81C7F4889	signature	8	#34	Hexaslash	Demon Six-Way Slash	
+we11	99C1BB8C3BC7D7E5	signature	4	#22 | #23	Demon Dance	Demon Dance	
+we11	9AD38D7B1B994000	plain	14	#79	Aerial Rising Slashes	Aerial Rising Slashes	
+we11	9CC1C342F37E2954	plain	12	#9	Double Slash I	Double Slash	
+we11	9CD224DC0C284F1A	signature	30	#74 | #75	Blood Wind I/II/III	Blood Wind	
+we11	A010FACFA2F311A1	signature	8	#43	Hurricane Dance	Hurricane Dance	
+we11	A31C72DBE60FB8DA	signature	15	#64 | #65	Aerial Spinning Slash	Aerial Spinning Slash	
+we11	A6D43E39B6DF5AFA	plain	18	#37 | #40	Left Demon Double Roundslash | Right Demon Double Roundslash	Demon Double Roundslash	yes
+we11	AD0FBBEEC95DDD4E	signature	5	#146 | #147 | #148 | #149	Demon Flurry Rush	Demon Flurry Rush	
+we11	B6045E420783894C	plain	10	#61 | #99 | #100	Jumping Double Slash | Jumping Finishing Slashes	Jumping Finishing Slashes	yes
+we11	B645361836A6C2EC	signature	12	#86 | #89 | #90 | #93	Aerial Slam I/II/III	Aerial Slam	
+we11	B7EEEDFBAEC32ED9	plain	7	#2 | #7 | #10 | #105 | #106 | #107 | #108	Demon Flurry Rush | Double Slash II | Draw Attack	Demon Flurry Rush	yes
+we11	BAAFE2FD6A25B70F	signature	13	#70 | #71 | #72 | #73	Blood Wind I/II/III	Blood Wind	
+we11	BB8BA324AD487661	plain	16	#82	Adept Dodge Slashes	Adept Dodge Slashes	
+we11	BCD14BADC675EB78	signature	10	#133 | #134	Valor Counter	Valor Counter	
+we11	BD4F7860DD0D8430	plain	10	#39 | #42	Left Demon Double Roundslash | Right Demon Double Roundslash	Demon Double Roundslash	yes
+we11	C646BCB77DEB8918	plain	8	#49 | #52	Left Arch Spinning Slashes | Right Arch Spinning Slashes	Arch Spinning Slashes	yes
+we11	C84D14B8D97C3E9F	signature	17	#131 | #132	Valor Demon Dance	Valor Demon Dance	
+we11	C900D88613DCE283	plain	7	#101 | #102	Jumping Finishing Slashes	Jumping Finishing Slashes	
+we11	D3D61919B8A6A3DC	plain	10	#4 | #28	Circle Slash | Right Dual Side Slashes	Circle Slash	yes
+we11	D5A49EEC5F3BF872	plain	16	#47 | #50	Left Arch Spinning Slashes | Right Arch Spinning Slashes	Arch Spinning Slashes	yes
+we11	DB8246A45004ABF3	plain	7	#116 | #117	Valor Sheath Lunging Slashes	Valor Sheath Lunging Slashes	
+we11	DC23B7CBA74BE1BA	plain	18	#8	Up Slash	Up Slash	
+we11	DFA7199896D9FEA6	plain	10	#83	Adept Dodge Slashes	Adept Dodge Slashes	
+we11	E19BCA3EE9DAD28A	signature	40	#144 | #145	Spiral Slash III	Spiral Slice	
+we11	E3E1A56F4043AC24	plain	16	#15	Right Demon Spinning Slashes	Right Demon Spinning Slashes	
+we11	EC858AE2517B3762	signature	8	#126	Hurricane Dance	Hurricane Dance	
+we11	ECCA965E03BCCF19	signature	30	#140 | #141	Spiral Slash I	Spiral Slice	
+we11	EE9B04BEA8EE2AE4	plain	16	#103 | #104	Jumping Finishing Slashes	Jumping Finishing Slashes	
+we11	EF23EB3BF43A8E90	plain	10	#3	Double Slash II	Double Slash	
+we11	F867E8037512D65C	signature	10	#150 | #151	Demon Flurry Rush	Demon Flurry Rush	
+we11	F89D0308E069B38C	signature	12	#35 | #36	Hexaslash	Demon Six-Way Slash	
+we11	FFB000A717E86A3B	plain	13	#5 | #6	Circle Slash	Circle Slash	
+we12	02F90DA351599C05	signature	15	#35	Adept Triple Swings	Triple Swings	
+we12	0C5C83F3D9C690AD	plain	33	#42	Valor Sheath Forward Slam	Valor Sheath Forward Slam	
+we12	1884E05FB936A98A	plain	22	#46	Valor Sheath Flourish	Valor Sheath Flourish	
+we12	33245FC73374D106	plain	40	#11	Encore Backswing	Encore Backswing	
+we12	3B432E41B3466238	plain	38	#59 | #60 | #61	Valor Sheath Invigoration Recital	Valor Sheath Invigoration Recital	
+we12	41B16BC1723C03D1	plain	35	#15	Recital Right Side Swing	Recital Right Side Swing	
+we12	43D18D5C2A8B479B	plain	27	#9 | #22	Post-Bounce Left Swing | Post-Bounce Right Swing	Post-Bounce Swing	yes
+we12	47D98E60F3B4FBCC	plain	12	#25	Jumping Flourish	Jumping Flourish	
+we12	49E4079A897A50D1	plain	45	#6	Backwards Strike	Backwards Strike	
+we12	4C822F6164215909	plain	22	#21	Flourish Second Hit	Flourish Second Hit	
+we12	4CEEA041DECF248D	plain	25	#18	Recital Upswing	Recital Upswing	
+we12	5382C04C6CE4A42D	signature	45	#52	Valor Encore	Valor Encore	
+we12	5B532D5D58C77EA6	plain	36	#19	Jumping Smash	Jumping Smash	
+we12	6737316F426D709A	plain	45	#43	Valor Sheath Backwards Slam	Valor Sheath Backwards Slam	
+we12	6C64FF31D63237AF	signature	10	#51	Valor Recital	Valor Recital	
+we12	8BFCF474838FF184	plain	22	#26	Jumping Flourish	Jumping Flourish	
+we12	8DD2FFD077748099	signature	5	#27 | #28 | #29 | #30 | #31 | #32 | #33 | #34	Sonic Smash	Sonic Smash	
+we12	94E3279640540AD0	plain	45	#24	Overhead Smash	Overhead Smash	
+we12	B6825FBF8ACE7F50	signature	30	#50	Valor Recital	Valor Recital	
+we12	BCE6206C83439416	plain	12	#45	Valor Sheath Flourish	Valor Sheath Flourish	
+we12	C39CB389F261ECD2	signature	15	#53	Valor Encore	Valor Encore	
+we12	C99925455851F625	plain	33	#1 | #8	Forward Smash | Triple Encore	Forward Smash	yes
+we12	D735EAF8F9B5405A	plain	10	#3	Hilt Stab	Hilt Stab	
+we12	E722D9395EE62FF1	plain	35	#44	Valor Sheath Recital Right Side Swing	Valor Sheath Recital Right Side Swing	
+we12	E7FE9CD838697253	plain	35	#12 | #13	Left Encore Swing | Right Encore Swing	Encore Swing	yes
+we12	E8A0CE143362FD16	signature	38	#47 | #48 | #49	Invigoration Recital	Invigoration Recital	
+we12	F5747585445002C7	plain	15	#5	Overhead Smash	Overhead Smash	
+we12	F679780EF5E3156C	plain	30	#2 | #4 | #7 | #16 | #37	Adept Triple Swings | Draw Slam | Left Swing | Recital Backswing | Right Swing	Draw Slam	yes
+we12	F6B5753D1128F070	plain	45	#10	Overhead Smash	Overhead Smash	
+we12	F773AE1610E2DFB1	plain	12	#20	Flourish	Flourish	
+we12	F9C55FBE8F254652	plain	20	#14 | #36	Adept Triple Swings | Recital Kick Up	Recital Kick Up	yes
+we13	043AD1968CB78B81	plain	17	#16 | #20	Strong Jumping Slash	Strong Jumping Slash	
+we13	08FE8AD458014146	plain	7	#32	Strong Jumping Slash	Strong Jumping Slash	
+we13	124936CFD692C775	signature	35	#27	Tornado Slash	Tornado Slash	
+we13	16A4F24EBCA75B93	plain	30	#34	Adept Slam	Adept Slam	
+we13	1D3B1300D55B723A	plain	15	#30	Strong Rising Slashes	Strong Rising Slashes	
+we13	203B684A506C823A	plain	23	#13	Wide Slash	Wide Slash	
+we13	241726437DDB1D9C	plain	17	#9	Rising Slash	Rising Slash	
+we13	2434F9651BC3118B	plain	27	#18	Strong Wide Sweep	Strong Wide Sweep	
+we13	288B319AB577D461	plain	15	#46	Valor Sheath Double Slash	Valor Sheath Double Slash	
+we13	2E9123EDDE680191	signature	120	#40	Bug Blow III	Bug Blow	
+we13	353A9908B042DC84	plain	25	#28	Strong Rising Slashes	Strong Rising Slashes	
+we13	37FE39E372DC2F96	plain	15	#17	Strong Wide Sweep	Strong Wide Sweep	
+we13	3E4B97D910498028	signature	21	#26	Tornado Slash	Tornado Slash	
+we13	3EDE8BDED61FA8A4	plain	11	#24	Strong Double Slash	Strong Double Slash	
+we13	41325A270035305E	signature	105	#39	Bug Blow II	Bug Blow	
+we13	44877E488E1F722D	signature	80	#38	Bug Blow I	Bug Blow	
+we13	457FC13F6A410C9E	plain	13	#48	Valor Sheath Strong Double Slash	Valor Sheath Strong Double Slash	
+we13	45FEA81554B1CF49	plain	25	#2	Draw Attack	Draw Attack	
+we13	4A022F0EB6F28A1A	plain	10	#5	Marker Slash	Marker Slash	
+we13	50409097C4094C84	plain	13	#10	Strong Reaping Slash	Strong Reaping Slash	
+we13	52C437F070002DAA	plain	21	#6	Jumping Slash	Jumping Slash	
+we13	56216EACCB09EB70	plain	17	#7	Backflip	Backflip	
+we13	5F8472E51A424138	plain	13	#29	Strong Rising Slashes	Strong Rising Slashes	
+we13	610D56EF3FDB2A9B	plain	21	#47	Valor Sheath Double Slash	Valor Sheath Double Slash	
+we13	6661AB208BE450CE	plain	12	#4	Forward Thrust	Forward Thrust	
+we13	69CA92960935EA52	plain	13	#23	Strong Double Slash	Strong Double Slash	
+we13	7124B20687E82D7D	plain	7	#31	Strong Jumping Slash	Strong Jumping Slash	
+we13	753E90F7B2AECE9A	plain	23	#11	Strong Reaping Slash	Strong Reaping Slash	
+we13	7F3271F9F12888F7	plain	17	#51	Valor Sheath Backflip	Valor Sheath Backflip	
+we13	8444E691C7E59304	signature	10	#41 | #42 | #43	Bug Blow I | Bug Blow II | Bug Blow III	Bug Blow	yes
+we13	9286CF88FAD81FFF	plain	13	#53	Valor Sheath Strong Backflip	Valor Sheath Strong Backflip	
+we13	92D85D606A191EAC	plain	17	#55	Valor Sheath Strong Jumping Slash	Valor Sheath Strong Jumping Slash	
+we13	995BFB25C34870C8	plain	15	#21	Double Slash	Double Slash	
+we13	9E22A295C38BF305	plain	13	#35 | #36	Strong Backflip	Strong Backflip	
+we13	A15B3EC2298A0502	plain	9	#15	Strong Thrust	Strong Thrust	
+we13	A27B8D5D1AB2261B	plain	21	#8	Jumping Slash	Jumping Slash	
+we13	A581549882CE105D	plain	21	#1	Reaping Slash	Reaping Slash	
+we13	A5997491382B21D6	plain	35	#44	Adept Roundhouse	Adept Roundhouse	
+we13	A79F60916CA74A13	plain	15	#14	Strong Thrusts	Strong Thrusts	
+we13	A8D506C843378986	plain	25	#25	Strong Double Slash	Strong Double Slash	
+we13	AE69F32833BA8732	plain	21	#54	Valor Sheath Jumping Slash	Valor Sheath Jumping Slash	
+we13	B080C94775D4DCC2	plain	21	#22	Double Slash	Double Slash	
+we13	CA49C733BAFEA04C	plain	7	#56	Valor Sheath Strong Jumping Slash	Valor Sheath Strong Jumping Slash	
+we13	CD7E09B41DD44DA7	plain	13	#52	Valor Sheath Strong Backflip	Valor Sheath Strong Backflip	
+we13	DAB14CD7DAEADE4A	plain	25	#50	Valor Sheath Strong Double Slash	Valor Sheath Strong Double Slash	
+we13	DE60DE679CCFF31E	plain	27	#12	Overhead Slam	Overhead Slam	
+we13	E33E8CA2C2EBC681	signature	17	#37	Aerial Spinning Slash	Aerial Spinning Slash	
+we13	F7A0B27EA8278008	plain	11	#49	Valor Sheath Strong Double Slash	Valor Sheath Strong Double Slash	
+we13	FB2C0010AB583002	plain	27	#45	Strong Leaping Slash	Strong Leaping Slash	
+we13	FB6FF0F40D3ECF86	plain	23	#3	Rising Slash	Rising Slash	
+we14	0B8CDCA6357DFF7A	signature	200	#51	Energy Blade I	Energy Blade	
+we14	0DD4294DBB72C12B	plain	40	#9	Axe: Downswing	Axe: Downswing	
+we14	1032979DD860592A	signature	70	#74	Axe: Alchemy Amped Elemental Discharge	Amped Element Discharge	
+we14	1498CEBBB400D7F5	plain	18	#3 | #14	Sword: Draw Slash | Sword: Forward Slash	Sword: Draw Slash	yes
+we14	19D6561E3777AFC0	signature	15	#57	Element Discharge III	Element Discharge III	
+we14	19F52C11B465A444	plain	35	#32	Sword: Aerial Charge Slash	Sword: Aerial Charge Slash	
+we14	1E74F5CB78E4EEA5	signature	30	#60	Charged Double Slash	Charged Double Slash	
+we14	228EC4BA13DBC443	signature	75	#31	Axe: Amped Element Discharge	Amped Element Discharge	
+we14	26115EE18E1A8984	signature	55	#79	Super Amped Element Discharge No Phials	Super Amped Element Discharge	
+we14	31E7EB0A01AD3634	signature	20	#78	Super Amped Element Discharge No Phials	Super Amped Element Discharge	
+we14	34362FD1F8613650	signature	45	#20	Element Discharge II	Element Discharge II	
+we14	39F42B2272CAAB78	plain	33	#5	Axe: Upswing	Axe: Upswing	
+we14	3CA681C7770825DE	signature	20	#17 | #18	Axe: ED I after loading | Axe: Element Discharge	Element Discharge I	yes
+we14	3F2BF506E9F31628	signature	30	#6	Charged Double Slash	Charged Double Slash	
+we14	4362B4D760DB819B	plain	22	#29	Sword: Jumping Slash	Sword: Jumping Slash	
+we14	45A44DF4624BA3D5	signature	80	#77	Super Amped Element Discharge	Super Amped Element Discharge	
+we14	49F9292C065C36B3	signature	100	#35	Aerial Super Amped Discharge	Aerial Amped Discharge	
+we14	5A2260E7A7CDA7A7	signature	25	#76	Super Amped Element Discharge	Super Amped Element Discharge	
+we14	5BB8BBCB0D06664A	signature	90	#24	Super Amped Element Discharge	Super Amped Element Discharge	
+we14	5D0E69C9AE175EF1	signature	20	#55	Ripper Shield II	Ripper Shield	
+we14	5DBA5B9E64CDAA0D	signature	200	#50	Energy Blade III	Energy Blade	
+we14	6522F01A8AF691A8	signature	20	#40	Energy Blade II	Energy Blade	
+we14	656C438AEC69888A	signature	70	#68	Axe: Amped Element Discharge	Amped Element Discharge	
+we14	6606A7DF4962C488	signature	15	#66	Element Discharge II	Element Discharge II	
+we14	67CA2EC424683E5D	plain	8	#27	Shield Thrust	Shield Thrust	
+we14	6994E9F23F5AC77C	signature	60	#38	Aerial Super Amped Discharge No Phials	Aerial Amped Discharge	
+we14	69B1B4F89C03F733	signature	20	#72	Super Amped Element Discharge No Phials	Super Amped Element Discharge	
+we14	6A3C42F7D325839C	signature	25	#23	Super Amped Element Discharge	Super Amped Element Discharge	
+we14	6A3CE412A94EA05F	signature	75	#21	Axe: Amped Element Discharge	Amped Element Discharge	
+we14	70BC031C7AFDD5E0	signature	20	#61	Charged Double Slash	Charged Double Slash	
+we14	755C381361995F64	plain	30	#59	Sword: Valor Sheath Roundslash	Sword: Valor Sheath Roundslash	
+we14	813E788BF3FF7014	signature	42	#69	Axe: Amped Element Discharge No Phials	Amped Element Discharge	
+we14	82494BE74F8E3832	signature	10	#39	Energy Blade I	Energy Blade	
+we14	84D82249D6683C07	signature	55	#73	Super Amped Element Discharge No Phials	Super Amped Element Discharge	
+we14	84F2A692CAD83651	signature	130	#44	Energy Blade III	Energy Blade	
+we14	87B7AB66A3566E29	signature	90	#33	Aerial Amped Discharge	Aerial Amped Discharge	
+we14	8A4936E565266CF2	signature	130	#45	Energy Blade I	Energy Blade	
+we14	8ADDA6CDD519FB74	plain	18	#16	Axe: Side Slash	Axe: Side Slash	
+we14	8D8EA5EA6BCF8400	signature	180	#47	Energy Blade III	Energy Blade	
+we14	91DE90802DE2961B	signature	60	#37	Aerial Super Amped Discharge No Phials	Aerial Amped Discharge	
+we14	94D39296A6296BC6	signature	25	#70	Super Amped Element Discharge	Super Amped Element Discharge	
+we14	9A34D603748532F1	plain	14	#2	Sword: Weak Slash	Sword: Weak Slash	
+we14	9C667AB77A093D9F	signature	60	#26	Super Amped Element Discharge No Phials	Super Amped Element Discharge	
+we14	A1BD2B67D318CCA3	plain	16	#8	Sword: Charge	Sword: Charge	
+we14	AA4185A059F3195F	signature	80	#42	Energy Blade I	Energy Blade	
+we14	AA4DC1AC571291A3	plain	33	#64	Axe: Valor Sheath Upswing	Axe: Valor Sheath Upswing	
+we14	ADFAB1C16C7CA9EF	signature	20	#19	Element Discharge II	Element Discharge II	
+we14	ADFAB234CECAFEB8	plain	30	#62	Axe: Valor Sheath Morph Slash	Axe: Valor Sheath Morph Slash	
+we14	AE228007CE2E7C9C	signature	42	#34	Aerial Amped Discharge No Phials	Aerial Amped Discharge	
+we14	AF9F73816D89A578	signature	80	#71	Super Amped Element Discharge	Super Amped Element Discharge	
+we14	B4C5D5455044B1EC	signature	250	#53	Energy Blade III	Energy Blade	
+we14	B6869AB8E2AA81E0	signature	20	#25	Super Amped Element Discharge No Phials	Super Amped Element Discharge	
+we14	BE7CE54539562FA6	signature	220	#52	Energy Blade II	Energy Blade	
+we14	C08389FAB341B6FE	signature	150	#46	Energy Blade II	Energy Blade	
+we14	C351EEE1E65FD8A1	signature	180	#49	Energy Blade II	Energy Blade	
+we14	C7347C8E4997CFF9	signature	70	#58	Element Discharge III	Element Discharge III	
+we14	C7DF6A201EFCD5B5	signature	160	#48	Energy Blade I	Energy Blade	
+we14	CD0008AC9BA42A2D	plain	30	#10	Roundslash	Roundslash	
+we14	DA2C88D7DB72C335	signature	42	#22 | #75	Axe: Alchemy Amped Elemental Discharge No Phials | Axe: Amped Element Discharge No Phials	Amped Element Discharge	yes
+we14	DB16E3F55311ADF3	signature	20	#56	Ripper Shield III	Ripper Shield	
+we14	DBA17B3FECE278DE	signature	30	#41	Energy Blade III	Energy Blade	
+we14	DCC1363838E520F3	signature	100	#43	Energy Blade II	Energy Blade	
+we14	E5F6C6E240A1C047	signature	20	#54	Ripper Shield I	Ripper Shield	
+we14	E64C58D83D405702	signature	35	#67	Element Discharge II	Element Discharge II	
+we14	E7A0793DCB95575D	plain	42	#4 | #13 | #15	Axe: Draw Slash | Axe: Forward Slam | Sword: Morph Slash	Axe: Draw Slash	yes
+we14	EB90042CD60A9578	plain	12	#28	Shield Thrust	Shield Thrust	
+we14	EB94762B0FFA799A	plain	15	#1	Sword: Return Stroke	Sword: Return Stroke	
+we14	EC32170652CFF199	signature	20	#7	Charged Double Slash	Charged Double Slash	
+we14	F3C28352D15630F8	plain	42	#12 | #30	Axe: Jumping Slash	Axe: Jumping Slash	
+we14	F6B17F6F68FA5B64	signature	100	#36	Aerial Super Amped Discharge	Aerial Amped Discharge	
+we14	FE6F49E675CE2E45	plain	22	#11	Sword: Jumping Slash	Sword: Jumping Slash	
+we14	FEE956FB1BEB97A0	plain	42	#63	Sword: Valor Sheath Morph Slash	Sword: Valor Sheath Morph Slash	
+we15_slash	0A24700CC6A64ADC	plain	10	#41 | #42	Claw-some Finisher	Claw-some Finisher	
+we15_slash	1868B722EAA9E437	plain	40	#17	Claw Dance	Claw Dance	
+we15_slash	2173A700F64409EB	plain	8	#32 | #33 | #34 | #35 | #38 | #39	Assault and Cattery | Triple Suffering	Triple Suffering	yes
+we15_slash	27AF097CF3C60A64	plain	4	#22 | #23 | #36 | #37 | #56 | #57	Assault and Cattery | Big Boomerang 3 | Big Boomerush | Boomerang 3 | Boomerush	Assault and Cattery	yes
+we15_slash	34F0E35788F45197	plain	9	#62 | #63	Charged Assault and Cattery	Charged Assault and Cattery	
+we15_slash	3F711ADFBA9F2EEA	plain	20	#11	Jumping Slash	Jumping Slash	
+we15_slash	41DDA1FFD9CBD383	plain	30	#18	Pilfer	Pilfer	
+we15_slash	45ACC40846B98EC7	plain	7	#7	Furr-ious Flurry	Furr-ious Flurry	
+we15_slash	49358BB87EF9AC20	plain	5	#29	Furris Wheel	Furris Wheel	
+we15_slash	5301EBE12EFEFD82	plain	12	#45 | #46	Pouncing Claw	Pouncing Claw	
+we15_slash	59245AD540C3F853	plain	18	#3	Rising Slash	Rising Slash	
+we15_slash	679A2FB96C3FC85B	plain	6	#47 | #48	Beast Furris Wheel	Beast Furris Wheel	
+we15_slash	6954F78DABA829EC	plain	12	#14 | #15 | #16	Claw Dance	Claw Dance	
+we15_slash	6C3265F6EDA22BBD	plain	12	#0	Draw Slash/Right Slash	Draw Slash/Right Slash	
+we15_slash	78ECB6D989AE2759	plain	24	#21	Boomerush	Boomerush	
+we15_slash	8004C8407F389A4B	plain	15	#25	Burrowing Blow	Burrowing Blow	
+we15_slash	85D2D338E36C2C11	plain	18	#28	Rising Slash	Rising Slash	
+we15_slash	91513614603F1649	plain	4	#40	Beast Furris Wheel	Beast Furris Wheel	
+we15_slash	9D10F0DB6DB291E2	plain	5	#4 | #5	Jumping Spinning Slashes	Jumping Spinning Slashes	
+we15_slash	A27C3C31104C7789	plain	8	#19	Furr-ious Finisher	Furr-ious Finisher	
+we15_slash	A341C561E1463F68	plain	10	#30 | #31	Lunging Claw	Lunging Claw	
+we15_slash	AD2F697CE8346A5E	plain	35	#26 | #27	Stunt Cannon	Stunt Cannon	
+we15_slash	BAEA3DF419ED2BB9	plain	24	#12	Fur-ward Thrust	Fur-ward Thrust	
+we15_slash	BEFBCD3133D87BAC	plain	14	#1	Left Slash	Left Slash	
+we15_slash	D223F725FB8E5EE3	plain	30	#20	Furr-ious Finisher	Furr-ious Finisher	
+we15_slash	DA2CF0055ACC65F1	plain	20	#13	Felyne Comet	Felyne Comet	
+we15_slash	EDC8EF5BA28B15B2	plain	11	#43 | #44	Mewnsault Slash	Mewnsault Slash	
+we15_slash	FCB3020EE56DC8C1	plain	6	#60 | #61	Charged Assault and Cattery	Charged Assault and Cattery	
+we15_slash	FE0EF360E118E915	plain	16	#2	Overhead Slash	Overhead Slash	
+we15_strike	1868B722EAA9E437	plain	40	#17	Claw Dance	Claw Dance	
+we15_strike	1A06B9B9EB6C33ED	plain	12	#45 | #46	Pouncing Claw	Pouncing Claw	
+we15_strike	26805070C6CCB7EA	plain	24	#21	Boomerush	Boomerush	
+we15_strike	3685CE5D32ECC49A	plain	4	#40	Beast Furris Wheel	Beast Furris Wheel	
+we15_strike	3FC5EAFC4182C4F0	plain	30	#20	Furr-ious Finisher	Furr-ious Finisher	
+we15_strike	41DDA1FFD9CBD383	plain	30	#18	Pilfer	Pilfer	
+we15_strike	4F871FB7EABFFB4A	plain	24	#12	Fur-ward Thrust	Fur-ward Thrust	
+we15_strike	512202DF8C62ECD2	plain	12	#0	Draw Slash/Right Slash	Draw Slash/Right Slash	
+we15_strike	575383B0CE00B714	plain	9	#62 | #63	Charged Assault and Cattery	Charged Assault and Cattery	
+we15_strike	5E2BA97DF18EF14D	plain	11	#43 | #44	Mewnsault Slash	Mewnsault Slash	
+we15_strike	6954F78DABA829EC	plain	12	#14 | #15 | #16	Claw Dance	Claw Dance	
+we15_strike	6BEEB96CDC2003E0	plain	18	#3	Rising Slash	Rising Slash	
+we15_strike	759651C931666102	plain	20	#13	Felyne Comet	Felyne Comet	
+we15_strike	75CF3F83C84C8B9B	plain	14	#1	Left Slash	Left Slash	
+we15_strike	8004C8407F389A4B	plain	15	#25	Burrowing Blow	Burrowing Blow	
+we15_strike	83571021EA895848	plain	8	#32 | #33 | #34 | #35 | #38 | #39	Assault and Cattery | Triple Suffering	Triple Suffering	yes
+we15_strike	8771820EC55BEBA2	plain	18	#28	Rising Slash	Rising Slash	
+we15_strike	8D66B65A188E320A	plain	16	#2	Overhead Slash	Overhead Slash	
+we15_strike	91DD81487D809E59	plain	20	#11	Jumping Slash	Jumping Slash	
+we15_strike	9F28E051A6544AEA	plain	8	#19	Furr-ious Finisher	Furr-ious Finisher	
+we15_strike	A7902D293AFEDD24	plain	7	#7	Furr-ious Flurry	Furr-ious Flurry	
+we15_strike	AC1AE3379503735D	plain	35	#26 | #27	Stunt Cannon	Stunt Cannon	
+we15_strike	BEFFA05BF9BA6A07	plain	4	#22 | #23 | #36 | #37 | #56 | #57	Assault and Cattery | Big Boomerang 3 | Big Boomerush | Boomerang 3 | Boomerush	Assault and Cattery	yes
+we15_strike	C1F7B4FB1A630E27	plain	10	#30 | #31	Lunging Claw	Lunging Claw	
+we15_strike	DE1D9D99AB3230B1	plain	5	#4 | #5	Jumping Spinning Slashes	Jumping Spinning Slashes	
+we15_strike	ED0FA80C96084478	plain	6	#47 | #48	Beast Furris Wheel	Beast Furris Wheel	
+we15_strike	F08E11752583ED4F	plain	10	#41 | #42	Claw-some Finisher	Claw-some Finisher	
+we15_strike	F3A5E8CF6D9AFD83	plain	5	#29	Furris Wheel	Furris Wheel	
+we15_strike	F91185702C8577CA	plain	6	#60 | #61	Charged Assault and Cattery	Charged Assault and Cattery	

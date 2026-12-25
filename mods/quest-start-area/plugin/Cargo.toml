@@ -1,0 +1,17 @@
+[package]
+name = "quest_start_area"
+version = "0.1.0"
+edition = "2024"
+build = "../../../common/forge/build.rs"
+description = "MHGU 1.4.0 Forge plugin that overrides quest departure area"
+license = "MIT"
+publish = false
+
+[lib]
+crate-type = ["cdylib"]
+test = false
+doctest = false
+bench = false
+
+[dependencies]
+mhgu-forge = { version = "=2.0.0", features = ["imgui", "config"] }

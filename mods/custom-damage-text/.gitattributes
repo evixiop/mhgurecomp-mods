@@ -1,0 +1,20 @@
+* text=auto eol=lf
+
+# Binary assets
+*.nro binary
+*.ttf binary
+*.otf binary
+*.png binary
+*.zip binary
+
+# Vendored third-party source, kept for offline reference only
+reverse/deps/** linguist-vendored
+
+# Disassembly listings
+reverse/*.asm linguist-language=Assembly
+
+# Generated files
+data/action_catalog.tsv linguist-generated
+data/action_collisions.tsv linguist-generated
+data/action_names_zh.tsv linguist-generated
+plugin/src/moves.rs linguist-generated

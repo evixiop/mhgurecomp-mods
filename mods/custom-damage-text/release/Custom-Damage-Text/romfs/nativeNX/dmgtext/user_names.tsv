@@ -1,0 +1,64 @@
+# Custom Damage Text — 个人自定义招式名覆盖文件 / Personal Move Name Overrides
+#
+# 使用步骤 / How to use:
+#   1. 直接用支持 UTF-8 的编辑器（Windows 记事本 / VS Code / Notepad++）打开本文件 `user_names.tsv`，
+#      去掉下面示例行前的 `# `，或按格式添加你自己的改名规则后保存。
+#      Open this `user_names.tsv` file in any UTF-8 editor, uncomment examples (remove leading `# `)
+#      or add your own rename rules, and save as UTF-8.
+#      （默认全部为注释行、生效 0 条；日后覆盖更新整个模组目录前请注意先备份你修改过的本文件。）
+#      (All lines are commented out by default, applying 0 rules; back up this file before overwriting the mod folder on future updates.)
+#   2. 游戏运行中打开 Forge 菜单 -> Custom Damage Text -> 点击「加载自定义名称表」(Load custom names)
+#      即可立刻生效，无需重启游戏；点击「加载默认名称表」(Load default names) 可随时切回默认表。
+#      （按武器分组的完整招式清单见模组根目录 MOVE-NAMES.md）
+#
+# 优先级（高 -> 低）/ Priority (high -> low):
+#   1. 本文件的精确上下文 `ctx:XXXXXXXX` 或 16 位 `key` 覆写（单招式精确修改 / 区分跨武器或同键冲突招式 / 新增未收录招式）
+#   2. 本文件的 `@原名` 批量改名（最推荐！一行同时改掉同一招式的全部关联招式与远程/炮击/瓶爆）
+#   3. move_names.tsv 中被手动改过或新增的行（未改动过的随包默认行不会遮盖内置精确识别）
+#   4. 插件内置精确上下文表（`EXACT_MOVES` + 太刀 `act_no` 特判）→ FNV 键兜底表（`MOVES`）
+#
+# ------------------------------------------------------------------------------
+# 写法 A：按原名批量改名（推荐，自动覆盖多段/多等级/近战与远程招式）
+# Syntax A: Batch rename by original name (recommended; updates all matching moves, melee & ranged)
+#
+#   @原中文名 = 新中文名            （只改中文显示，英文不变）
+#   @原中文名 = 英文缩写            （左侧含中文时，右侧纯英文也会改到中文显示，例如 @斧：超解 = SAED）
+#   @Original EN = 新中文名         （按英文原名匹配，右侧含中文时改中文显示）
+#   @Original EN = New EN           （两侧均为纯英文时，只改英文显示，中文不变）
+#   @原名 = 新英文 | 新中文         （用 `|` 同时修改英文与中文；留空一侧表示保持原样，例如 `= | SAED`）
+#   @原名<TAB>新英文<TAB>新中文     （也支持 Tab 分隔）
+# ------------------------------------------------------------------------------
+
+# --- 示例（去掉行首 `# ` 即可生效）/ Examples (remove leading `# `) ---
+# @斧：大解 = 大解
+# @斧：超解 = 超解
+# @樱花气刃斩 = 樱花斩
+# @镜花构 = 镜花
+# @震怒龙怨斩 = 蓄力反击斩
+# @变形斜斩 = 剑斧连斩
+# @LV1贯通弹 = 贯1
+# @LV1通常弹 = 通1
+# @Super Amped Element Discharge = SAED | 超解
+# @Amped Element Discharge = AED | 大解
+
+# ------------------------------------------------------------------------------
+# 写法 B：按 16 位 key 或 8 位精确上下文 `ctx:XXXXXXXX` 精确覆写
+# Syntax B: Exact 16-hex key or 8-hex exact context (`ctx:XXXXXXXX`) override
+#
+#   ctx:XXXXXXXX = 新中文名            （按唯一判定上下文精确覆写，可彻底区分同 FNV 键或跨武器重名招式）
+#   ctx:XXXXXXXX = 新英文 | 新中文
+#   16位key = 新中文名
+#   16位key = 新英文 | 新中文
+#   16位key<TAB>signature或plain（可留空）<TAB>新英文<TAB>新中文
+#
+# 如何查 key / ctx：
+#   - 已收录招式：在模组根目录 `MOVE-NAMES.md` 按武器查找；
+#   - 空挥 / 空射 / 未收录招式：Forge 菜单勾选「诊断日志」或开启「屏幕调试显示」，空挥武器/空射弹道即可看到
+#     `ctx=XXXXXXXX`、`key=...` 以及可直接复制的 `[dmgtext] user_names.tsv: ...` 行。
+# ------------------------------------------------------------------------------
+
+# --- 示例：只改片手剑「水平斩」或大剑「纵斩」/ Example: exact context or 16-hex key override ---
+# ctx:01010101 = 片手横斩
+# ctx:02020003 = 贯1
+# C808C1838C651C6E = 片手拔刀
+# C808C1838C651C6E	signature	SnS Draw	片手拔刀

@@ -1,0 +1,1388 @@
+ctx_id	ctx_tag	weapon	source	en	zh
+01001001	we00:1:1	we00	plain	Charged Slash Lv0	蓄力斩（0）
+01001002	we00:1:2	we00	signature	Charged Slash I	蓄力斩（1）
+01001003	we00:1:3	we00	signature	Charged Slash II	蓄力斩（2）
+01001004	we00:1:4	we00	signature	Charged Slash III	蓄力斩（3）
+01001005	we00:1:5	we00	plain	Rising Slash	挑斩
+01001006	we00:1:6	we00	plain	Side Slash	横扫
+01001007	we00:1:7	we00	plain	Jumping Slash	空中纵斩
+01001008	we00:1:8	we00	plain	Kick	踢
+01001009	we00:1:9	we00	plain	Side Blow	横拍
+0100100A	we00:1:10	we00	plain	Strong Charged Slash Lv0	强蓄力（0）
+0100100B	we00:1:11	we00	plain	Overhead Slash	纵斩
+0100100C	we00:1:12	we00	signature	Strong Charged Slash I	强蓄力（1）
+0100100D	we00:1:13	we00	signature	Strong Charged Slash II	强蓄力（2）
+0100100E	we00:1:14	we00	signature	Strong Charged Slash III	强蓄力（3）
+0100100F	we00:1:15	we00	signature	Strong Wide Slash	强横扫（0）
+01001010	we00:1:16	we00	signature	Strong Wide Slash Lv1	强横扫（1）
+01001011	we00:1:17	we00	signature	Strong Wide Slash	强横扫（2）
+01001012	we00:1:18	we00	signature	Strong Wide Slash	强横扫（3）
+01001013	we00:1:19	we00	plain	Roll Side Slash	横扫（侧翻滚后）
+01001014	we00:1:20	we00	signature	Adept Upswing Charge	拖刀斩（0）
+01001015	we00:1:21	we00	signature	Ground Slash I	拖刀斩
+01001016	we00:1:22	we00	signature	Ground Slash II	拖刀斩
+01001017	we00:1:23	we00	signature	Ground Slash III	拖刀斩
+01001018	we00:1:24	we00	signature	Lion's Maw	兽魂附身【雄狮】
+01001019	we00:1:25	we00	signature	Lion's Maw	兽魂附身【雄狮】
+0100101A	we00:1:26	we00	signature	Lion's Maw	兽魂附身【雄狮】
+0100101B	we00:1:27	we00	signature	Jumping Charged Slash	跳跃蓄力斩（0）
+0100101C	we00:1:28	we00	signature	Jumping Charged Slash	跳跃蓄力斩（1）
+0100101D	we00:1:29	we00	signature	Jumping Charged Slash	跳跃蓄力斩（2）
+0100101E	we00:1:30	we00	signature	Jumping Charged Slash	跳跃蓄力斩（3）
+0100101F	we00:1:31	we00	plain	Aerial Draw Slash	跳斩
+01001020	we00:1:32	we00	signature	Ground Slash	拖刀斩
+01001021	we00:1:33	we00	signature	Ground Slash	拖刀斩
+01001022	we00:1:34	we00	signature	Ground Slash	拖刀斩
+01001023	we00:1:35	we00	signature	Brimstone Slash	震怒龙怨斩
+01001024	we00:1:36	we00	signature	Brimstone Slash	震怒龙怨斩
+01001025	we00:1:37	we00	signature	Brimstone Slash	震怒龙怨斩
+01001026	we00:1:38	we00	signature	Brimstone Slash	震怒龙怨斩
+01001027	we00:1:39	we00	plain	Alchemy Side Slash	强横扫（0）
+01001028	we00:1:40	we00	signature	Valor Sheathe Charge	蓄力斩（0）
+01001029	we00:1:41	we00	signature	Valor Sheathe Charge	蓄力斩（1）
+0100102A	we00:1:42	we00	signature	Valor Sheathe Charge	蓄力斩（2）
+0100102B	we00:1:43	we00	signature	Valor Sheathe Charge	蓄力斩（3）
+0100102C	we00:1:44	we00	signature	Moonbreaker	碎月斩
+0100102D	we00:1:45	we00	signature	Moonbreaker	碎月斩
+0100102E	we00:1:46	we00	signature	Moonbreaker	碎月斩
+0100102F	we00:1:47	we00	signature	Moonbreaker	碎月斩
+01001030	we00:1:48	we00	signature	Moonbreaker	碎月斩
+01001031	we00:1:49	we00	plain	Valor Sheath Side Swing	横扫
+01001032	we00:1:50	we00	signature	Valor Charge Dash Lv0	强蓄力移动斩（0）
+01001033	we00:1:51	we00	signature	Valor Charge Dash Lv1	强蓄力移动斩（1）
+01001034	we00:1:52	we00	signature	Valor Charge Dash	强蓄力移动斩（2）
+01001035	we00:1:53	we00	signature	Valor Charge Dash	强蓄力移动斩（3）
+01001036	we00:1:54	we00	signature	Adept Upswing Charge	拖刀斩（1）
+01001037	we00:1:55	we00	signature	Adept Upswing Charge	拖刀斩（2）
+01001038	we00:1:56	we00	signature	Adept Upswing Charge	拖刀斩（3）
+01001039	we00:1:57	we00	signature	Valor Draw Charge Lv0	勇气高速强蓄（0）
+0100103A	we00:1:58	we00	signature	Valor Draw Charge Lv1	勇气高速强蓄（1）
+0100103B	we00:1:59	we00	signature	Valor Draw Charge	勇气高速强蓄（2）
+0100103C	we00:1:60	we00	signature	Valor Draw Charge	勇气高速强蓄（3）
+01011001	we01:1:1	we01	plain	Chop	下斩
+01011002	we01:1:2	we01	plain	Lateral Slash	横斩
+01011003	we01:1:3	we01	plain	Sword/Shield Combo	剑盾连击
+01011004	we01:1:4	we01	plain	Sword/Shield Combo	剑盾连击
+01011005	we01:1:5	we01	plain	Draw Slash	突进斩
+01011006	we01:1:6	we01	plain	Strong Side Slash	水平斩
+01011007	we01:1:7	we01	plain	Draw Chop	捞斩
+01011008	we01:1:8	we01	plain	Jumping Slash	跳跃斩
+01011009	we01:1:9	we01	plain	Shield Bash	盾击
+0101100A	we01:1:10	we01	plain	Shield Thrust	反打
+0101100B	we01:1:11	we01	plain	Another Chop	上捞斩
+0101100C	we01:1:12	we01	plain	Strong Up Slash	回斩
+0101100D	we01:1:13	we01	plain	Roundslash	回旋斩
+0101100E	we01:1:14	we01	plain	Jumping Rising Slash	跳跃突进斩（低向高）
+0101100F	we01:1:15	we01	plain	Jumping Double Forward Slash	跳跃突进斩（高向低）
+01011010	we01:1:16	we01	signature	Charged Slash	蓄力斩
+01011011	we01:1:17	we01	signature	Charged Slash	蓄力斩
+01011012	we01:1:18	we01	plain	Aerial Rising Slash	空战捞斩
+01011013	we01:1:19	we01	signature	Jumping Slashes	跳跃突进二连斩
+01011014	we01:1:20	we01	signature	Jumping Slashes	跳跃突进二连斩
+01011015	we01:1:21	we01	plain	Adept Lunging Slashes	跳跃上方二连斩
+01011016	we01:1:22	we01	plain	Adept Lunging Slashes	跳跃上方二连斩
+01011017	we01:1:23	we01	signature	Backstep Counter	身躲斩
+01011018	we01:1:24	we01	signature	Shoryugeki	升龙击
+01011019	we01:1:25	we01	signature	Shoryugeki	升龙击
+0101101A	we01:1:26	we01	signature	Shoryugeki	升龙击
+0101101B	we01:1:27	we01	signature	Shoryugeki	升龙击
+0101101C	we01:1:28	we01	signature	Shoryugeki	升龙击
+0101101D	we01:1:29	we01	signature	Shoryugeki	升龙击
+0101101E	we01:1:30	we01	signature	Shoryugeki	升龙击
+0101101F	we01:1:31	we01	signature	Shoryugeki	升龙击
+01011020	we01:1:32	we01	signature	Shoryugeki	升龙击
+01011021	we01:1:33	we01	signature	Sword Dance	剑舞
+01011022	we01:1:34	we01	signature	Sword Dance	剑舞
+01011023	we01:1:35	we01	signature	Sword Dance	剑舞
+01011024	we01:1:36	we01	signature	Sword Dance	剑舞
+01011025	we01:1:37	we01	signature	Sword Dance	剑舞
+01011026	we01:1:38	we01	signature	Sword Dance	剑舞
+01011027	we01:1:39	we01	signature	Sword Dance	剑舞
+01011028	we01:1:40	we01	signature	Sword Dance	剑舞
+01011029	we01:1:41	we01	signature	Sword Dance	剑舞
+0101102A	we01:1:42	we01	signature	Sword Dance	剑舞
+0101102B	we01:1:43	we01	signature	Sword Dance	剑舞
+0101102C	we01:1:44	we01	signature	Sword Dance	剑舞
+0101102D	we01:1:45	we01	signature	Sword Dance	剑舞
+0101102E	we01:1:46	we01	signature	Sword Dance	剑舞
+0101102F	we01:1:47	we01	signature	Sword Dance	剑舞
+01011030	we01:1:48	we01	signature	Sword Dance	剑舞
+01011031	we01:1:49	we01	signature	Sword Dance	剑舞
+01011032	we01:1:50	we01	signature	Sword Dance	剑舞
+01011033	we01:1:51	we01	signature	Sword Dance	剑舞
+01011034	we01:1:52	we01	signature	Sword Dance	剑舞
+01011035	we01:1:53	we01	signature	Sword Dance	剑舞
+01011036	we01:1:54	we01	signature	Round Force	回旋斩
+01011037	we01:1:55	we01	signature	Round Force	回旋斩
+01011038	we01:1:56	we01	signature	Round Force	回旋斩
+01011039	we01:1:57	we01	signature	Round Force	回旋斩
+0101103A	we01:1:58	we01	signature	Round Force	回旋斩
+0101103B	we01:1:59	we01	signature	Round Force	回旋斩
+0101103C	we01:1:60	we01	signature	Chaos Oil	混沌刃药
+0101103D	we01:1:61	we01	signature	Chaos Oil	混沌刃药
+0101103E	we01:1:62	we01	signature	Chaos Oil	混沌刃药
+0101103F	we01:1:63	we01	plain	Valor Backflip Slash	后跳连击
+01011040	we01:1:64	we01	plain	Valor Backflip Followup	后跳连击
+01011041	we01:1:65	we01	signature	Valor Sheathe Rush	跳跃连击（强）
+01011042	we01:1:66	we01	signature	Valor Sheathe Rush	跳跃连击（强）
+01011043	we01:1:67	we01	signature	Valor Sheathe Rush	跳跃连击（强）
+01011044	we01:1:68	we01	signature	Valor Sheathe Roundslash	回旋斩
+01011045	we01:1:69	we01	plain	Valor Rushing Slashes	跳跃连击（弱）
+01011046	we01:1:70	we01	plain	Valor Rushing Slashes	跳跃连击（弱）
+01011047	we01:1:71	we01	plain	Valor Rushing Slashes	跳跃连击（弱）
+01011048	we01:1:72	we01	signature	Valor Double Roundslash	真回旋斩
+01011049	we01:1:73	we01	signature	Valor Double Roundslash	真回旋斩
+01021001	we02:1:1	we02	plain	Side Smash	横振
+01021002	we02:1:2	we02	plain	Overhead Smash	纵振
+01021003	we02:1:3	we02	signature	Golf Swing	撩击
+01021004	we02:1:4	we02	plain	Weak Pound	纵振连打
+01021005	we02:1:5	we02	plain	Draw Upswing	上振
+01021006	we02:1:6	we02	signature	Charged Side Swing	蓄力攻击1
+01021007	we02:1:7	we02	plain	Charged Followup	蓄力攻击1追加攻击
+01021008	we02:1:8	we02	signature	Charged Overhead Smash	蓄力攻击3
+01021009	we02:1:9	we02	signature	Charged Overhead Smash	蓄力攻击3
+0102100A	we02:1:10	we02	signature	Spinning Bludgeon	回旋攻击1
+0102100B	we02:1:11	we02	signature	Spinning Bludgeon	回旋攻击1
+0102100C	we02:1:12	we02	signature	Spinning Bludgeon	回旋攻击1
+0102100D	we02:1:13	we02	signature	Spinning Bludgeon	回旋攻击2
+0102100E	we02:1:14	we02	signature	Spinning Bludgeon	回旋攻击4
+0102100F	we02:1:15	we02	signature	Charged Upswing	蓄力攻击2
+01021010	we02:1:16	we02	plain	Charged Followup/Draw Attack	蓄力攻击1追加攻击
+01021011	we02:1:17	we02	plain	Jumping Smash	跳跃叩击
+01021012	we02:1:18	we02	signature	Jumping Charge	跳跃蓄力攻击1
+01021013	we02:1:19	we02	signature	Jumping Charge	跳跃蓄力攻击2
+01021014	we02:1:20	we02	signature	Jumping Charge	跳跃蓄力攻击3
+01021015	we02:1:21	we02	plain	Charged Followup/Draw Attack	蓄力攻击1追加攻击
+01021016	we02:1:22	we02	plain	Charged Upswing	蓄力攻击2
+0102101A	we02:1:26	we02	plain	Weak Pound	纵振连打
+0102101B	we02:1:27	we02	signature	Golf Swing	回旋攻击3
+01021023	we02:1:35	we02	plain	Alchemy Charged Overhead Smash	蓄力攻击3
+01021024	we02:1:36	we02	signature	Spinning Meteor	流星回旋
+01021025	we02:1:37	we02	signature	Spinning Meteor	流星回旋
+01021026	we02:1:38	we02	signature	Spinning Meteor	流星回旋
+01021027	we02:1:39	we02	signature	Spinning Meteor	流星回旋
+01021028	we02:1:40	we02	signature	Spinning Meteor	流星回旋
+01021029	we02:1:41	we02	signature	Spinning Meteor	流星回旋
+0102102A	we02:1:42	we02	signature	Spinning Meteor	流星回旋
+0102102B	we02:1:43	we02	signature	Spinning Meteor	流星回旋
+0102102C	we02:1:44	we02	signature	Spinning Meteor	流星回旋
+0102102D	we02:1:45	we02	signature	Spinning Meteor	流星回旋
+0102102E	we02:1:46	we02	signature	Spinning Meteor	流星回旋
+0102102F	we02:1:47	we02	signature	Spinning Meteor	流星回旋
+01021030	we02:1:48	we02	signature	Spinning Meteor	流星回旋
+01021031	we02:1:49	we02	signature	Spinning Meteor	流星回旋
+01021032	we02:1:50	we02	signature	Provoke	强势挑衅
+01021033	we02:1:51	we02	signature	Spinning Meteor	流星回旋
+01021034	we02:1:52	we02	signature	Spinning Meteor	流星回旋
+01021035	we02:1:53	we02	signature	Typhoon Trigger	台风预警
+01021036	we02:1:54	we02	signature	Typhoon Trigger	台风预警
+01021037	we02:1:55	we02	signature	Typhoon Trigger	台风预警
+01021038	we02:1:56	we02	signature	Typhoon Trigger	台风预警
+01021039	we02:1:57	we02	signature	Typhoon Trigger	台风预警
+0102103A	we02:1:58	we02	signature	Typhoon Trigger	台风预警
+0102103B	we02:1:59	we02	signature	Typhoon Trigger	台风预警
+0102103C	we02:1:60	we02	signature	Typhoon Trigger	台风预警
+0102103D	we02:1:61	we02	signature	Typhoon Trigger	台风预警
+0102103E	we02:1:62	we02	signature	Typhoon Trigger	台风预警
+0102103F	we02:1:63	we02	signature	Typhoon Trigger	台风预警
+01021040	we02:1:64	we02	signature	Typhoon Trigger	台风预警
+01021041	we02:1:65	we02	signature	Typhoon Trigger	台风预警
+01021042	we02:1:66	we02	signature	Typhoon Trigger	台风预警
+01021043	we02:1:67	we02	signature	Typhoon Trigger	台风预警
+01021044	we02:1:68	we02	signature	Typhoon Trigger	台风预警
+01021045	we02:1:69	we02	signature	Typhoon Trigger	台风预警
+01021046	we02:1:70	we02	signature	Typhoon Trigger	台风预警
+01021047	we02:1:71	we02	signature	Typhoon Trigger	台风预警
+01021048	we02:1:72	we02	plain	Striker Finishing Pound	纵振连打2
+01021049	we02:1:73	we02	signature	Charged Overhead Smash	蓄力攻击3（强袭）
+0102104A	we02:1:74	we02	plain	Aerial Strong Charged Upswing	蓄力攻击3（空战）
+0102104B	we02:1:75	we02	plain	Adept Strong Charged Side Swing	蓄力攻击2（横振）
+0102104C	we02:1:76	we02	signature	Charged Overhead Smash	蓄力攻击3（强袭）
+0102104D	we02:1:77	we02	signature	Charged Overhead Smash	蓄力攻击3（强袭）
+0102104E	we02:1:78	we02	signature	Aerial Double Down	跳跃连续叩击
+0102104F	we02:1:79	we02	signature	Aerial Double Down	跳跃连续叩击
+01021050	we02:1:80	we02	signature	Strong Charged Upswing	强蓄力攻击1
+01021051	we02:1:81	we02	plain	Adept Strong Charged Brutal Upswing	强蓄力攻击2
+01021053	we02:1:83	we02	plain	Adept Strong Charged Brutal Overhead Smash	强蓄力攻击3
+01021054	we02:1:84	we02	signature	Adept Strong Charged Brutal Overhead Smash	强蓄力攻击3
+01021055	we02:1:85	we02	plain	Adept Charged Brutal Overhead Smash	移动强蓄力攻击3
+01021056	we02:1:86	we02	signature	Adept Charged Brutal Overhead Smash	移动强蓄力攻击3
+01021057	we02:1:87	we02	signature	Jumping Charge	空中强蓄力攻击1
+01021058	we02:1:88	we02	signature	Adept Jump Charge Lv2	空中强蓄力攻击2
+01021059	we02:1:89	we02	signature	Adept Jump Charge Lv3	空中强蓄力攻击3
+0102105A	we02:1:90	we02	signature	Valor Charged Side Swing	蓄力攻击1
+0102105B	we02:1:91	we02	signature	Valor Charge I	蓄力攻击2
+0102105C	we02:1:92	we02	plain	Alchemy Strong Charged Upswing	炼金强蓄力撩击
+0102105D	we02:1:93	we02	signature	Impact Press Shockwave	冲击浪潮余波
+0102105E	we02:1:94	we02	signature	Valor Charge III	真蓄力攻击1
+0102105F	we02:1:95	we02	signature	Valor Charge III	真蓄力攻击2
+01021060	we02:1:96	we02	signature	Valor Charge II	刚蓄力攻击1
+01021061	we02:1:97	we02	signature	Valor Charge II	刚蓄力攻击2
+01021062	we02:1:98	we02	signature	Jumping Charge	空中真蓄力攻击1
+01021063	we02:1:99	we02	signature	Jumping Charge	空中真蓄力攻击2
+01021064	we02:1:100	we02	signature	Valor Charge III	真蓄力攻击1
+01021065	we02:1:101	we02	signature	Valor Charge III	真蓄力攻击2
+01021066	we02:1:102	we02	signature	Golf Swing	挥舞攻击
+01021067	we02:1:103	we02	plain	Valor Sheath Side Smash	横振
+01021068	we02:1:104	we02	plain	Adept Rushing Side Swing	蓄力攻击2（横振）
+01021069	we02:1:105	we02	plain	Aerial Strong Charged Upswing	蓄力攻击3（空战）
+0102106A	we02:1:106	we02	signature	Charged Overhead Smash	蓄力攻击3
+0102106B	we02:1:107	we02	signature	Charged Overhead Smash	蓄力攻击3
+0102106C	we02:1:108	we02	signature	Charged Overhead Smash	蓄力攻击3（强袭）
+0102106D	we02:1:109	we02	signature	Charged Overhead Smash	蓄力攻击3（强袭）
+0102106E	we02:1:110	we02	signature	Impact Press Shockwave	冲击浪潮余波
+0102106F	we02:1:111	we02	signature	Aerial Double Down	跳跃连续叩击
+01031001	we03:1:1	we03	plain	Mid Thrust v.1	中段突刺1，2
+01031002	we03:1:2	we03	plain	Draw Thrust	拔刀突刺
+01031003	we03:1:3	we03	plain	Mid Thrust v.3	中段突刺3
+01031004	we03:1:4	we03	plain	High Thrust v.1	上段突刺1，2
+01031005	we03:1:5	we03	plain	High Thrust v.3	上段突刺3
+01031006	we03:1:6	we03	plain	Guard Thrust	防御突刺
+01031007	we03:1:7	we03	plain	Dash Attack	人车
+01031008	we03:1:8	we03	signature	Finishing Thrust	人车终结刺
+01031009	we03:1:9	we03	plain	Jumping Thrust	跳跃突刺
+0103100A	we03:1:10	we03	plain	Jumping Dash	空中突进
+0103100B	we03:1:11	we03	signature	Finishing Thrust	人车跳跃突刺
+0103100C	we03:1:12	we03	signature	Counter-thrust	防御突刺（满蓄力）
+0103100D	we03:1:13	we03	plain	Cross Sweep	横扫
+0103100E	we03:1:14	we03	plain	Shield Smash	盾攻击
+0103100F	we03:1:15	we03	plain	Dash Attack	人车
+01031010	we03:1:16	we03	signature	Reverse Sweep	人车终结横扫
+01031011	we03:1:17	we03	plain	Strong Mid Thrust	中段强突
+01031012	we03:1:18	we03	plain	Strong High Thrust	上段强突
+01031013	we03:1:19	we03	signature	Finishing Thrust	人车终结刺
+01031014	we03:1:20	we03	signature	Aerial Triple Thrust	跳跃强突刺
+01031015	we03:1:21	we03	signature	Shield Assault	强袭盾冲
+01031016	we03:1:22	we03	signature	Counter Swipes	十字切（武）
+01031017	we03:1:23	we03	signature	Counter Swipes	十字切（武）
+01031018	we03:1:24	we03	signature	Shield Assault	强袭盾冲
+01031019	we03:1:25	we03	signature	Shield Assault	强袭盾冲
+0103101A	we03:1:26	we03	signature	Shield Assault	强袭盾冲
+0103101B	we03:1:27	we03	signature	Corkscrew Jab	螺旋推进
+0103101C	we03:1:28	we03	signature	Corkscrew Jab	螺旋推进
+0103101D	we03:1:29	we03	signature	Corkscrew Jab	螺旋推进
+0103101E	we03:1:30	we03	plain	Valor Shield Bash	挥盾攻击
+0103101F	we03:1:31	we03	plain	Valor Sheath Double Swipe	十字切（勇）
+01031020	we03:1:32	we03	plain	Valor Sheath Double Swipe	十字切（勇）
+01031021	we03:1:33	we03	signature	Finishing Thrust	人车终结刺
+01031022	we03:1:34	we03	signature	Reverse Sweep	人车终结横扫
+01031023	we03:1:35	we03	signature	Finishing Thrust	人车跳跃突刺
+01041001	we04:1:1	we04	plain	Melee Attack	近战攻击
+01041002	we04:1:2	we04	plain	Jumping Melee Attack	跳跃下砸
+01041003	we04:1:3	we04	signature	Void Piercer	射突型裂孔弹
+01041004	we04:1:4	we04	signature	Void Piercer	射突型裂孔弹
+01041005	we04:1:5	we04	signature	Void Piercer	射突型裂孔弹
+01061001	we06:1:1	we04	plain	Melee Attack	近战攻击
+01061002	we06:1:2	we04	plain	Jumping Melee Attack	跳跃下砸
+01071001	we07:1:1	we07	plain	Draw Slash	纵斩
+01071002	we07:1:2	we07	plain	Thrust	突刺
+01071003	we07:1:3	we07	plain	Step Slash	踏步纵斩
+01071004	we07:1:4	we07	plain	Mid-Spirit Thrust	突刺
+01071005	we07:1:5	we07	plain	Rising Slash	挑斩
+01071006	we07:1:6	we07	plain	Spirit Rising Slash	挑斩
+01071007	we07:1:7	we07	plain	Sidestep Slash	侧袈裟斩
+01071008	we07:1:8	we07	signature	Spirit Blade I	气刃斩1
+01071009	we07:1:9	we07	plain	Spiritless Slash I	气刃斩1（无气）
+0107100A	we07:1:10	we07	signature	Spirit Blade II	气刃斩2
+0107100B	we07:1:11	we07	signature	Spirit Blade III	气刃斩3
+0107100C	we07:1:12	we07	signature	Spirit Blade III	气刃斩3
+0107100D	we07:1:13	we07	signature	Spirit Blade III	气刃斩3
+0107100E	we07:1:14	we07	plain	Jumping Slash	跳跃纵斩
+0107100F	we07:1:15	we07	signature	Jumping Spirit Blade	跳跃气刃斩
+01071010	we07:1:16	we07	plain	Jumping Spiritless Slash I	跳跃气刃斩（无气）
+01071011	we07:1:17	we07	signature	Jumping Spirit Blade	跳跃气刃二连斩
+01071012	we07:1:18	we07	signature	Jumping Spirit Blade	跳跃气刃二连斩
+01071013	we07:1:19	we07	plain	Jumping Spiritless Slash II	跳跃气刃二连（无气）
+01071014	we07:1:20	we07	plain	Jumping Spiritless Slash II	跳跃气刃二连（无气）
+01071015	we07:1:21	we07	plain	Spirit Rising Slash	挑斩
+01071016	we07:1:22	we07	signature	Spirit Rushing Slash	逆袈裟斩
+01071017	we07:1:23	we07	plain	Spiritless Rushing Slash	逆袈裟斩（无气）
+01071018	we07:1:24	we07	plain	Fade Slash	后袈裟斩
+0107101A	we07:1:26	we07	plain	Sidestep Slash	侧袈裟斩
+0107101B	we07:1:27	we07	plain	Sidestep Slash	侧袈裟斩
+0107101C	we07:1:28	we07	plain	Fade Slash	后袈裟斩
+0107101D	we07:1:29	we07	signature	Spirit Roundslash	气刃大回旋
+0107101E	we07:1:30	we07	signature	Spirit Roundslash	气刃大回旋
+0107101F	we07:1:31	we07	signature	Sakura Slash	樱花气刃斩
+01071020	we07:1:32	we07	signature	Sakura Slash	樱花气刃斩
+01071021	we07:1:33	we07	signature	Sakura Slash	樱花气刃斩
+01071022	we07:1:34	we07	signature	Sakura Slash II	樱花气刃斩
+01071023	we07:1:35	we07	signature	Sakura Slash III	樱花气刃斩
+01071024	we07:1:36	we07	signature	Sakura Slash	樱花气刃斩
+01071025	we07:1:37	we07	signature	Sakura Slash I	樱花气刃斩
+01071026	we07:1:38	we07	signature	Sakura Slash II	樱花气刃斩
+01071027	we07:1:39	we07	signature	Sakura Slash III	樱花气刃斩
+01071028	we07:1:40	we07	signature	Unhinged Spirit	练气解放圆月斩
+01071029	we07:1:41	we07	signature	Unhinged Spirit	练气解放圆月斩
+0107102A	we07:1:42	we07	signature	Unhinged Spirit	练气解放圆月斩
+0107102B	we07:1:43	we07	signature	Critical Juncture	镜花构
+0107102C	we07:1:44	we07	signature	Critical Juncture	镜花构
+0107102D	we07:1:45	we07	signature	Critical Juncture	镜花构
+0107102E	we07:1:46	we07	signature	Sakura Slash	樱花气刃斩
+0107102F	we07:1:47	we07	signature	Sakura Slash	樱花气刃斩
+01071030	we07:1:48	we07	signature	Sakura Slash	樱花气刃斩
+01071031	we07:1:49	we07	signature	Sakura Slash	樱花气刃斩
+01071032	we07:1:50	we07	signature	Sakura Slash	樱花气刃斩
+01071033	we07:1:51	we07	signature	Sakura Slash	樱花气刃斩
+01071034	we07:1:52	we07	plain	Aerial Slashes	跳跃二连斩
+01071035	we07:1:53	we07	plain	Aerial Slashes	跳跃二连斩
+01071036	we07:1:54	we07	signature	Aerial Spirit Blade	跳跃气刃三连斩
+01071037	we07:1:55	we07	signature	Aerial Spirit Blade	跳跃气刃三连斩
+01071038	we07:1:56	we07	signature	Aerial Spirit Blade	跳跃气刃三连斩
+01071039	we07:1:57	we07	signature	Aerial Spirit Blade	跳跃气刃三连斩
+0107103A	we07:1:58	we07	plain	Aerial Spiritless Slash III	跳跃气刃三连（无气）
+0107103B	we07:1:59	we07	plain	Aerial Spiritless Slash III	跳跃气刃三连（无气）
+0107103C	we07:1:60	we07	plain	Aerial Spiritless Slash III	跳跃气刃三连（无气）
+0107103D	we07:1:61	we07	plain	Aerial Spiritless Slash III	跳跃气刃三连（无气）
+0107103E	we07:1:62	we07	signature	Adept Slash	一文字（武）
+0107103F	we07:1:63	we07	signature	Spirit Reckoning	气刃无双斩
+01071040	we07:1:64	we07	signature	Spirit Reckoning	气刃无双斩
+01071041	we07:1:65	we07	plain	Rising Slash	挑斩
+01071042	we07:1:66	we07	signature	Valor Sheathe Slash	一文字（勇）
+01071043	we07:1:67	we07	signature	Valor Sheathe Slash	一文字（勇）
+01071044	we07:1:68	we07	signature	Spirit Reckoning	刚气刃斩3
+01071045	we07:1:69	we07	signature	Spirit Reckoning	刚气刃斩3
+01071046	we07:1:70	we07	plain	Step Slash	踏步纵斩
+01071047	we07:1:71	we07	signature	Valor Sheathe Slash	后袈裟斩
+01071048	we07:1:72	we07	signature	Valor Sheathe Slash	后袈裟斩
+01071049	we07:1:73	we07	signature	Valor Sheathe Slash	后袈裟斩
+0107104A	we07:1:74	we07	signature	Spirit Blade II	气刃斩2
+0107104B	we07:1:75	we07	signature	Spirit Blade III	气刃斩3
+0107104C	we07:1:76	we07	signature	Spirit Blade III	气刃斩3
+0107104D	we07:1:77	we07	signature	Spirit Blade III	气刃斩3
+0107104E	we07:1:78	we07	signature	Spirit Roundslash	气刃大回旋
+01071050	we07:1:80	we07	signature	Valor Counter	刚气刃斩1
+01071051	we07:1:81	we07	signature	Valor Spirit Blade I	刚气刃斩1
+01071052	we07:1:82	we07	signature	Valor Spirit Blade II	刚气刃斩2
+01071053	we07:1:83	we07	signature	Spirit Rushing Slash	逆袈裟斩
+01071054	we07:1:84	we07	signature	Valor Sheathe Slash	逆袈裟斩（无气）
+01081001	we08:1:1	we08	plain	Axe: Overhead Slash	斧：纵斩
+01081002	we08:1:2	we08	plain	Axe: Side Slash	斧：横斩
+01081003	we08:1:3	we08	plain	Axe: Upward Slash	斧：上捞斩
+01081004	we08:1:4	we08	plain	Axe: Forward Slash	斧：突进斩
+01081005	we08:1:5	we08	plain	Axe: Left Wild Swing	斧：挥舞
+01081006	we08:1:6	we08	plain	Axe: Right Wild Swing	斧：挥舞
+01081007	we08:1:7	we08	plain	Axe: Left Wild Swing	斧：挥舞
+01081008	we08:1:8	we08	plain	Axe: Right Wild Swing	斧：挥舞
+01081009	we08:1:9	we08	plain	Sword: Overhead Slash	剑：纵斩
+0108100A	we08:1:10	we08	plain	Sword: Upward Slash	剑：上捞斩
+0108100B	we08:1:11	we08	plain	Sword: Element Discharge	属性解放突刺
+0108100C	we08:1:12	we08	plain	Sword: Adept Double Upswing	剑：二连上捞斩
+0108100D	we08:1:13	we08	plain	Sword: Adept Double Upswing	剑：二连上捞斩
+0108100E	we08:1:14	we08	signature	Element Discharge	属性解放突刺（连打）
+0108100F	we08:1:15	we08	plain	Sword: Side Slash	剑：横斩
+01081010	we08:1:16	we08	plain	Sword: Double Slash	剑：二连斩
+01081011	we08:1:17	we08	plain	Sword: Double Slash	剑：二连斩
+01081012	we08:1:18	we08	plain	Axe: Jumping Slash	斧：跳跃斩
+01081013	we08:1:19	we08	plain	Sword: Jumping Downward Slash	剑：跳跃斩
+01081014	we08:1:20	we08	signature	Wild Sweep	斧：横扫斩终结
+01081015	we08:1:21	we08	signature	Wild Sweep	斧：横扫斩终结
+01081016	we08:1:22	we08	signature	Wild Sweep	斧：横扫斩终结
+01081017	we08:1:23	we08	signature	Jumping Element Discharge	跳跃属性解放突刺
+01081018	we08:1:24	we08	signature	Trance Slash	变形斜斩
+01081019	we08:1:25	we08	signature	Trance Slash	变形斜斩
+0108101A	we08:1:26	we08	signature	Trance Slash	变形斜斩
+0108101B	we08:1:27	we08	signature	Trance Slash	变形斜斩
+0108101C	we08:1:28	we08	signature	Trance Slash	变形斜斩
+0108101D	we08:1:29	we08	signature	Trance Slash	变形斜斩
+0108101E	we08:1:30	we08	plain	Axe: Side Slash	斧：横斩
+0108101F	we08:1:31	we08	signature	Discharge Finisher	属性解放终结
+01081020	we08:1:32	we08	signature	Discharge Finisher	简易属性解放终结
+01081021	we08:1:33	we08	plain	Sword: Aerial Upslash	剑：踩踏斩
+01081022	we08:1:34	we08	signature	Energy Charge I	能量累积
+01081023	we08:1:35	we08	signature	Energy Charge II	能量累积
+01081024	we08:1:36	we08	signature	Energy Charge III	能量累积
+01081025	we08:1:37	we08	plain	Axe: Heavy Slam	暴风狂斧重击
+01081026	we08:1:38	we08	plain	Axe: Heavy Slam	暴风狂斧重击
+01081027	we08:1:39	we08	plain	Sword: Jumping Downward Slash	剑：跳跃斩
+01081028	we08:1:40	we08	signature	Trance Slash	变形斜斩
+01081029	we08:1:41	we08	signature	Trance Slash	变形斜斩
+0108102A	we08:1:42	we08	signature	Trance Slash	变形斜斩
+0108102B	we08:1:43	we08	signature	Trance Slash	变形斜斩
+0108102C	we08:1:44	we08	signature	Trance Slash	变形斜斩
+0108102D	we08:1:45	we08	signature	Trance Slash	变形斜斩
+0108102E	we08:1:46	we08	signature	Trance Slash	变形斜斩
+0108102F	we08:1:47	we08	signature	Trance Slash	变形斜斩
+01081030	we08:1:48	we08	signature	Trance Slash III	变形斜斩
+01081031	we08:1:49	we08	signature	Trance Slash	变形斜斩
+01081032	we08:1:50	we08	signature	Trance Slash	变形斜斩
+01081033	we08:1:51	we08	signature	Trance Slash	变形斜斩
+01081034	we08:1:52	we08	signature	Trance Slash I	变形斜斩
+01081035	we08:1:53	we08	signature	Trance Slash	变形斜斩
+01081036	we08:1:54	we08	signature	Trance Slash	变形斜斩
+01081037	we08:1:55	we08	signature	Trance Slash I	变形斜斩
+01081038	we08:1:56	we08	signature	Trance Slash	变形斜斩
+01081039	we08:1:57	we08	signature	Trance Slash	变形斜斩
+0108103A	we08:1:58	we08	signature	Trance Slash	变形斜斩
+0108103B	we08:1:59	we08	signature	Trance Slash	变形斜斩
+0108103C	we08:1:60	we08	signature	Trance Slash III	变形斜斩
+0108103D	we08:1:61	we08	signature	Trance Slash	变形斜斩
+0108103E	we08:1:62	we08	signature	Trance Slash	变形斜斩
+0108103F	we08:1:63	we08	signature	Trance Slash	变形斜斩
+01081040	we08:1:64	we08	plain	Axe: Valor Morph Wild Swing	剑：强变形斩
+01081041	we08:1:65	we08	plain	Axe: Valor Morph Wild Swing	剑：强变形斩
+01081042	we08:1:66	we08	signature	Valor Morph Swing	剑：强变形斩
+01081043	we08:1:67	we08	signature	Valor Morph Swing	剑：强变形斩
+01081044	we08:1:68	we08	plain	Sword: Alchemy Reload	斧：装填横扫
+01081045	we08:1:69	we08	signature	Wild Sweep	斧：横扫斩终结
+01081046	we08:1:70	we08	signature	Wild Sweep	斧：横扫斩终结
+01081047	we08:1:71	we08	signature	Wild Sweep	斧：横扫斩终结
+01081048	we08:1:72	we08	plain	Sword: Valor Sheath Morph Slash	剑：变形斩
+01081049	we08:1:73	we08	plain	Sword: Valor Sheath Upward Slash	剑：上捞斩
+0108104A	we08:1:74	we08	plain	Sword: Valor Sheath Double Slash	剑：二连斩
+0108104B	we08:1:75	we08	plain	Sword: Valor Sheath Double Slash	剑：二连斩
+0108104C	we08:1:76	we08	plain	Axe: Valor Sheath Morph Slash	斧：变形斩
+0108104D	we08:1:77	we08	plain	Axe: Valor Strong Morph Slash	斧：强变形斩
+0108104E	we08:1:78	we08	plain	Axe: Valor Strong Morph Slash	斧：强变形斩
+01081051	we08:1:81	we08	signature	Trance Slash	变形斜斩
+01081052	we08:1:82	we08	signature	Trance Slash	变形斜斩
+01081053	we08:1:83	we08	signature	Trance Slash	变形斜斩
+01081054	we08:1:84	we08	signature	Trance Slash	变形斜斩
+01081055	we08:1:85	we08	signature	Trance Slash	变形斜斩
+01081056	we08:1:86	we08	signature	Valor Double Discharge	剑：属性解放二连终结
+01081057	we08:1:87	we08	signature	Valor Double Discharge	剑：属性解放二连终结
+01081058	we08:1:88	we08	signature	Tempest Axe	暴风狂斧
+01081059	we08:1:89	we08	signature	Tempest Axe	暴风狂斧
+0108105A	we08:1:90	we08	plain	Axe: Valor State Overhead Slash	斧：纵斩
+0108105B	we08:1:91	we08	plain	Axe: Valor State Upswing	斧：上捞斩
+0108105C	we08:1:92	we08	signature	Discharge Finisher	属性解放终结
+0108105D	we08:1:93	we08	signature	Discharge Finisher	属性解放终结
+0108105E	we08:1:94	we08	signature	Discharge Finisher	简易属性解放终结
+0108105F	we08:1:95	we08	signature	Discharge Finisher	简易属性解放终结
+01081060	we08:1:96	we08	signature	Valor Double Discharge	剑：属性解放二连终结
+01081061	we08:1:97	we08	signature	Valor Double Discharge	剑：属性解放二连终结
+01081062	we08:1:98	we08	signature	Valor Double Discharge	剑：属性解放二连终结
+01081063	we08:1:99	we08	signature	Valor Double Discharge	剑：属性解放二连终结
+01081064	we08:1:100	we08	signature	Trance Slash	变形斜斩
+01081065	we08:1:101	we08	signature	Trance Slash	变形斜斩
+01081066	we08:1:102	we08	signature	Trance Slash	变形斜斩
+01081067	we08:1:103	we08	signature	Trance Slash	变形斜斩
+01081068	we08:1:104	we08	signature	Trance Slash	变形斜斩
+01081069	we08:1:105	we08	signature	Trance Slash	变形斜斩
+0108106A	we08:1:106	we08	signature	Trance Slash	变形斜斩
+0108106B	we08:1:107	we08	signature	Trance Slash	变形斜斩
+0108106C	we08:1:108	we08	signature	Trance Slash	变形斜斩
+0108106D	we08:1:109	we08	signature	Trance Slash	变形斜斩
+0108106E	we08:1:110	we08	signature	Trance Slash	变形斜斩
+0108106F	we08:1:111	we08	signature	Trance Slash	变形斜斩
+01081070	we08:1:112	we08	plain	Sword: Valor State Dodge Double Slash	剑：二连斩
+01081071	we08:1:113	we08	plain	Sword: Valor State Dodge Double Slash	剑：二连斩
+01081072	we08:1:114	we08	plain	Axe: Upswing	斧：上捞斩
+01091001	we09:1:1	we09	plain	Forward Thrust v.1	前突刺1，2
+01091002	we09:1:2	we09	plain	Forward Thrust v.3	前突刺3
+01091003	we09:1:3	we09	plain	Guard Thrust	上方突刺1，2，3
+01091004	we09:1:4	we09	plain	Rising Slash	上捞
+01091005	we09:1:5	we09	plain	Lunging Upward Thrust	踏步上突刺
+01091006	we09:1:6	we09	plain	Stationary Upward Thrust	原地上突刺
+01091007	we09:1:7	we09	plain	Draw Upswing	踏步上突刺
+0109100B	we09:1:11	we09	plain	Smash	叩击
+0109100C	we09:1:12	we09	plain	Jumping Thrust	跳跃突刺
+0109100D	we09:1:13	we09	plain	Jumping Smash	跳跃叩击（持刀）
+0109100E	we09:1:14	we09	plain	Adept Reload Upswing	上突刺装填（武）
+0109100F	we09:1:15	we09	plain	Adept Slam	强叩击
+01091010	we09:1:16	we09	signature	Blast Dash Slam	爆风突进敲打
+01091011	we09:1:17	we09	signature	Blast Dash III Aerial Slam	爆风突进
+01091012	we09:1:18	we09	plain	Valor Reload Upswing	上突刺装填（勇）
+010A1000	we10:1:0	we10	plain	Melee Attack 1	近战攻击1
+010A1001	we10:1:1	we10	plain	Melee Attack 2	近战攻击2
+010A1002	we10:1:2	we10	plain	Jump Shot	跳跃发射
+010A1003	we10:1:3	we10	signature	Tactical Retreat Melee	躲避射法近身斩
+010B1001	we11:1:1	we11	plain	Double Slash I	二段斩
+010B1002	we11:1:2	we11	plain	Double Slash II	二段回斩
+010B1003	we11:1:3	we11	plain	Double Slash II	二段回斩
+010B1004	we11:1:4	we11	plain	Circle Slash	右二连斩
+010B1005	we11:1:5	we11	plain	Circle Slash	右二连斩
+010B1006	we11:1:6	we11	plain	Circle Slash	右二连斩
+010B1007	we11:1:7	we11	plain	Draw Attack	突进斩
+010B1008	we11:1:8	we11	plain	Up Slash	上捞斩
+010B1009	we11:1:9	we11	plain	Double Slash I	二段斩
+010B100A	we11:1:10	we11	plain	Draw Attack	突进斩
+010B100B	we11:1:11	we11	plain	Draw Attack	突进斩
+010B100C	we11:1:12	we11	plain	Draw Attack	突进斩
+010B100D	we11:1:13	we11	signature	Demon Dance	乱舞
+010B100E	we11:1:14	we11	signature	Demon Dance	乱舞
+010B100F	we11:1:15	we11	plain	Right Demon Spinning Slashes	右回旋斩
+010B1010	we11:1:16	we11	plain	Right Demon Spinning Slashes	右回旋斩
+010B1011	we11:1:17	we11	plain	Right Demon Spinning Slashes	右回旋斩
+010B1012	we11:1:18	we11	plain	Left Demon Spinning Slashes	左回旋斩
+010B1013	we11:1:19	we11	plain	Left Demon Spinning Slashes	左回旋斩
+010B1014	we11:1:20	we11	plain	Left Demon Spinning Slashes	左回旋斩
+010B1015	we11:1:21	we11	signature	Demon Dance	乱舞
+010B1016	we11:1:22	we11	signature	Demon Dance	乱舞
+010B1017	we11:1:23	we11	signature	Demon Dance	乱舞
+010B1019	we11:1:25	we11	plain	Draw Attack	突进斩
+010B101A	we11:1:26	we11	plain	Draw Attack	突进斩
+010B101B	we11:1:27	we11	plain	Right Dual Side Slashes	右二连斩
+010B101C	we11:1:28	we11	plain	Right Dual Side Slashes	右二连斩
+010B101D	we11:1:29	we11	plain	Left Dual Side Slashes	左二连斩
+010B101E	we11:1:30	we11	plain	Left Dual Side Slashes	左二连斩
+010B101F	we11:1:31	we11	signature	Demon Six-Way Slash	六段斩
+010B1020	we11:1:32	we11	signature	Demon Six-Way Slash	六段斩
+010B1021	we11:1:33	we11	signature	Demon Six-Way Slash	六段斩
+010B1022	we11:1:34	we11	signature	Demon Six-Way Slash	六段斩
+010B1023	we11:1:35	we11	signature	Demon Six-Way Slash	六段斩
+010B1024	we11:1:36	we11	signature	Demon Six-Way Slash	六段斩
+010B1025	we11:1:37	we11	plain	Right Demon Double Roundslash	右二回旋斩
+010B1026	we11:1:38	we11	plain	Right Demon Double Roundslash	右二回旋斩
+010B1027	we11:1:39	we11	plain	Right Demon Double Roundslash	右二回旋斩
+010B1028	we11:1:40	we11	plain	Left Demon Double Roundslash	左二回旋斩
+010B1029	we11:1:41	we11	plain	Left Demon Double Roundslash	左二回旋斩
+010B102A	we11:1:42	we11	plain	Left Demon Double Roundslash	左二回旋斩
+010B102B	we11:1:43	we11	signature	Hurricane Dance	鬼人连斩
+010B102C	we11:1:44	we11	signature	Hurricane Dance	鬼人连斩
+010B102D	we11:1:45	we11	signature	Hurricane Dance	鬼人连斩
+010B102E	we11:1:46	we11	signature	Hurricane Dance	鬼人连斩
+010B102F	we11:1:47	we11	plain	Right Arch Spinning Slashes	右回旋斩
+010B1030	we11:1:48	we11	plain	Right Arch Spinning Slashes	右回旋斩
+010B1031	we11:1:49	we11	plain	Right Arch Spinning Slashes	右回旋斩
+010B1032	we11:1:50	we11	plain	Left Arch Spinning Slashes	左回旋斩
+010B1033	we11:1:51	we11	plain	Left Arch Spinning Slashes	左回旋斩
+010B1034	we11:1:52	we11	plain	Left Arch Spinning Slashes	左回旋斩
+010B1035	we11:1:53	we11	plain	Right Arch Double Roundslash	右二回旋斩
+010B1036	we11:1:54	we11	plain	Right Arch Double Roundslash	右二回旋斩
+010B1037	we11:1:55	we11	plain	Left Arch Double Roundslash	左二回旋斩
+010B1038	we11:1:56	we11	plain	Right Arch Double Roundslash	右二回旋斩
+010B1039	we11:1:57	we11	plain	Left Arch Double Roundslash	左二回旋斩
+010B103A	we11:1:58	we11	plain	Left Arch Double Roundslash	左二回旋斩
+010B103B	we11:1:59	we11	signature	Hurricane Dance	鬼人连斩
+010B103C	we11:1:60	we11	signature	Hurricane Dance	鬼人连斩
+010B103D	we11:1:61	we11	plain	Jumping Double Slash	跳跃二段斩
+010B103E	we11:1:62	we11	plain	Jumping Double Slash	跳跃二段斩
+010B103F	we11:1:63	we11	signature	Aerial Spinning Slash	空中回旋乱舞
+010B1040	we11:1:64	we11	signature	Aerial Spinning Slash	空中回旋乱舞
+010B1041	we11:1:65	we11	signature	Aerial Spinning Slash	空中回旋乱舞
+010B1042	we11:1:66	we11	signature	Aerial Spinning Slash	空中回旋乱舞
+010B1046	we11:1:70	we11	signature	Blood Wind	血风陀螺
+010B1047	we11:1:71	we11	signature	Blood Wind	血风陀螺
+010B1048	we11:1:72	we11	signature	Blood Wind	血风陀螺
+010B1049	we11:1:73	we11	signature	Blood Wind	血风陀螺
+010B104A	we11:1:74	we11	signature	Blood Wind	血风陀螺
+010B104B	we11:1:75	we11	signature	Blood Wind	血风陀螺
+010B104E	we11:1:78	we11	plain	Aerial Rising Slashes	鬼人回天连斩
+010B104F	we11:1:79	we11	plain	Aerial Rising Slashes	鬼人回天连斩
+010B1050	we11:1:80	we11	plain	Aerial Rising Slashes	鬼人回天连斩
+010B1051	we11:1:81	we11	plain	Aerial Rising Slashes	鬼人回天连斩
+010B1052	we11:1:82	we11	plain	Adept Dodge Slashes	鬼人回避
+010B1053	we11:1:83	we11	plain	Adept Dodge Slashes	鬼人回避
+010B1054	we11:1:84	we11	plain	Adept Dodge Slashes	鬼人回避
+010B1055	we11:1:85	we11	plain	Adept Dodge Slashes	鬼人回避
+010B1056	we11:1:86	we11	signature	Aerial Slam	翔天破空断
+010B1057	we11:1:87	we11	signature	Aerial Slam	翔天破空断
+010B1058	we11:1:88	we11	signature	Aerial Slam	翔天破空断
+010B1059	we11:1:89	we11	signature	Aerial Slam	翔天破空断
+010B105A	we11:1:90	we11	signature	Aerial Slam	翔天破空断
+010B105B	we11:1:91	we11	signature	Aerial Slam	翔天破空断
+010B105C	we11:1:92	we11	signature	Aerial Slam	翔天破空断
+010B105D	we11:1:93	we11	signature	Aerial Slam	翔天破空断
+010B105E	we11:1:94	we11	signature	Aerial Slam	翔天破空断
+010B105F	we11:1:95	we11	signature	Aerial Slam	翔天破空断
+010B1060	we11:1:96	we11	signature	Aerial Slam	翔天破空断
+010B1061	we11:1:97	we11	signature	Aerial Slam	翔天破空断
+010B1062	we11:1:98	we11	signature	Aerial Slam	翔天破空断
+010B1063	we11:1:99	we11	plain	Jumping Finishing Slashes	跳跃终结连斩
+010B1064	we11:1:100	we11	plain	Jumping Finishing Slashes	跳跃终结连斩
+010B1065	we11:1:101	we11	plain	Jumping Finishing Slashes	跳跃终结连斩
+010B1066	we11:1:102	we11	plain	Jumping Finishing Slashes	跳跃终结连斩
+010B1067	we11:1:103	we11	plain	Jumping Finishing Slashes	跳跃终结连斩
+010B1068	we11:1:104	we11	plain	Jumping Finishing Slashes	跳跃终结连斩
+010B1069	we11:1:105	we11	plain	Demon Flurry Rush	鬼人突进连斩
+010B106A	we11:1:106	we11	plain	Demon Flurry Rush	鬼人突进连斩
+010B106B	we11:1:107	we11	plain	Demon Flurry Rush	鬼人突进连斩
+010B106C	we11:1:108	we11	plain	Demon Flurry Rush	鬼人突进连斩
+010B106E	we11:1:110	we11	signature	Demon Flurry Rush	鬼人突进连斩
+010B106F	we11:1:111	we11	signature	Demon Flurry Rush	鬼人突进连斩
+010B1072	we11:1:114	we11	plain	Valor Sheath Lunging Slashes	突进斩
+010B1073	we11:1:115	we11	plain	Valor Sheath Lunging Slashes	突进斩
+010B1074	we11:1:116	we11	plain	Valor Sheath Lunging Slashes	突进斩
+010B1075	we11:1:117	we11	plain	Valor Sheath Lunging Slashes	突进斩
+010B1076	we11:1:118	we11	signature	Demon Flurry Rush	鬼人突进连斩
+010B1077	we11:1:119	we11	signature	Demon Flurry Rush	鬼人突进连斩
+010B1078	we11:1:120	we11	signature	Demon Flurry Rush	鬼人突进连斩
+010B1079	we11:1:121	we11	signature	Demon Flurry Rush	鬼人突进连斩
+010B107A	we11:1:122	we11	signature	Demon Flurry Rush	鬼人突进连斩
+010B107B	we11:1:123	we11	signature	Demon Flurry Rush	鬼人突进连斩
+010B107C	we11:1:124	we11	signature	Hurricane Dance	鬼人连斩
+010B107D	we11:1:125	we11	signature	Hurricane Dance	鬼人连斩
+010B107E	we11:1:126	we11	signature	Hurricane Dance	鬼人连斩
+010B107F	we11:1:127	we11	signature	Hurricane Dance	鬼人连斩
+010B1080	we11:1:128	we11	signature	Hurricane Dance	鬼人连斩
+010B1081	we11:1:129	we11	signature	Hurricane Dance	鬼人连斩
+010B1082	we11:1:130	we11	signature	Hurricane Dance	鬼人连斩
+010B1083	we11:1:131	we11	signature	Valor Demon Dance	真鬼人乱舞
+010B1084	we11:1:132	we11	signature	Valor Demon Dance	真鬼人乱舞
+010B1085	we11:1:133	we11	signature	Valor Counter	磨刀斩
+010B1086	we11:1:134	we11	signature	Valor Counter	磨刀斩
+010B1087	we11:1:135	we11	signature	Valor Counter	磨刀斩
+010B1088	we11:1:136	we11	signature	Valor Counter	磨刀斩
+010B1089	we11:1:137	we11	signature	Spiral Slice	螺旋斩
+010B108A	we11:1:138	we11	signature	Spiral Slice	螺旋斩
+010B108B	we11:1:139	we11	signature	Spiral Slice	螺旋斩
+010B108C	we11:1:140	we11	signature	Spiral Slice	螺旋斩
+010B108D	we11:1:141	we11	signature	Spiral Slice	螺旋斩
+010B108E	we11:1:142	we11	signature	Spiral Slice	螺旋斩
+010B108F	we11:1:143	we11	signature	Spiral Slice	螺旋斩
+010B1090	we11:1:144	we11	signature	Spiral Slice	螺旋斩
+010B1091	we11:1:145	we11	signature	Spiral Slice	螺旋斩
+010B1092	we11:1:146	we11	signature	Demon Flurry Rush	鬼人突进连斩
+010B1093	we11:1:147	we11	signature	Demon Flurry Rush	鬼人突进连斩
+010B1094	we11:1:148	we11	signature	Demon Flurry Rush	鬼人突进连斩
+010B1095	we11:1:149	we11	signature	Demon Flurry Rush	鬼人突进连斩
+010B1096	we11:1:150	we11	signature	Demon Flurry Rush	鬼人突进连斩
+010B1097	we11:1:151	we11	signature	Demon Flurry Rush	鬼人突进连斩
+010C1001	we12:1:1	we12	plain	Forward Smash	前叩
+010C1002	we12:1:2	we12	plain	Left Swing	左挥
+010C1003	we12:1:3	we12	plain	Hilt Stab	柄攻击
+010C1004	we12:1:4	we12	plain	Right Swing	右挥
+010C1005	we12:1:5	we12	plain	Overhead Smash	敲打
+010C1006	we12:1:6	we12	plain	Backwards Strike	后叩
+010C1007	we12:1:7	we12	plain	Draw Slam	左挥
+010C1008	we12:1:8	we12	plain	Triple Encore	重音色横演奏（3音）
+010C1009	we12:1:9	we12	plain	Post-Bounce Left Swing	左挥（弹刀后派生）
+010C100A	we12:1:10	we12	plain	Overhead Smash	敲打
+010C100B	we12:1:11	we12	plain	Encore Backswing	重音色后演奏（2音）
+010C100C	we12:1:12	we12	plain	Left Encore Swing	重音色横演奏（2音）
+010C100D	we12:1:13	we12	plain	Right Encore Swing	重音色横演奏（2音）
+010C100E	we12:1:14	we12	plain	Recital Kick Up	前方演奏
+010C100F	we12:1:15	we12	plain	Recital Right Side Swing	横演奏
+010C1010	we12:1:16	we12	plain	Recital Backswing	后方演奏
+010C1012	we12:1:18	we12	plain	Recital Upswing	后方演奏（柄）
+010C1013	we12:1:19	we12	plain	Jumping Smash	跳跃叩击
+010C1014	we12:1:20	we12	plain	Flourish	连音攻击
+010C1015	we12:1:21	we12	plain	Flourish Second Hit	连音攻击
+010C1016	we12:1:22	we12	plain	Post-Bounce Right Swing	右挥（弹刀后派生）
+010C1018	we12:1:24	we12	plain	Overhead Smash	敲打
+010C1019	we12:1:25	we12	plain	Jumping Flourish	跳跃连音攻击
+010C101A	we12:1:26	we12	plain	Jumping Flourish	跳跃连音攻击
+010C101B	we12:1:27	we12	signature	Sonic Smash	音波震荡
+010C101C	we12:1:28	we12	signature	Sonic Smash	音波震荡
+010C101D	we12:1:29	we12	signature	Sonic Smash	音波震荡
+010C101E	we12:1:30	we12	signature	Sonic Smash	音波震荡
+010C101F	we12:1:31	we12	signature	Sonic Smash	音波震荡
+010C1020	we12:1:32	we12	signature	Sonic Smash	音波震荡
+010C1021	we12:1:33	we12	signature	Sonic Smash	音波震荡
+010C1022	we12:1:34	we12	signature	Sonic Smash	音波震荡
+010C1023	we12:1:35	we12	signature	Triple Swings	三连音攻击
+010C1024	we12:1:36	we12	plain	Adept Triple Swings	三连音攻击
+010C1025	we12:1:37	we12	plain	Adept Triple Swings	三连音攻击
+010C1026	we12:1:38	we12	signature	Valor Recital	强演奏攻击
+010C1027	we12:1:39	we12	signature	Valor Recital	强演奏攻击
+010C102A	we12:1:42	we12	plain	Valor Sheath Forward Slam	前叩
+010C102B	we12:1:43	we12	plain	Valor Sheath Backwards Slam	后叩
+010C102C	we12:1:44	we12	plain	Valor Sheath Recital Right Side Swing	横演奏
+010C102D	we12:1:45	we12	plain	Valor Sheath Flourish	连音攻击
+010C102E	we12:1:46	we12	plain	Valor Sheath Flourish	连音攻击
+010C102F	we12:1:47	we12	signature	Invigoration Recital	演奏（狩技）
+010C1030	we12:1:48	we12	signature	Invigoration Recital	演奏（狩技）
+010C1031	we12:1:49	we12	signature	Invigoration Recital	演奏（狩技）
+010C1032	we12:1:50	we12	signature	Valor Recital	强演奏攻击
+010C1033	we12:1:51	we12	signature	Valor Recital	强演奏攻击
+010C1034	we12:1:52	we12	signature	Valor Encore	强重音色演奏攻击
+010C1035	we12:1:53	we12	signature	Valor Encore	强重音色演奏攻击
+010C103B	we12:1:59	we12	plain	Valor Sheath Invigoration Recital	演奏（狩技）
+010C103C	we12:1:60	we12	plain	Valor Sheath Invigoration Recital	演奏（狩技）
+010C103D	we12:1:61	we12	plain	Valor Sheath Invigoration Recital	演奏（狩技）
+010D1001	we13:1:1	we13	plain	Reaping Slash	袈裟斩
+010D1002	we13:1:2	we13	plain	Draw Attack	飞踏斩
+010D1003	we13:1:3	we13	plain	Rising Slash	连续上捞斩
+010D1004	we13:1:4	we13	plain	Forward Thrust	突刺
+010D1005	we13:1:5	we13	plain	Marker Slash	印弹斩
+010D1006	we13:1:6	we13	plain	Jumping Slash	跳跃斩
+010D1007	we13:1:7	we13	plain	Backflip	回避斩
+010D1008	we13:1:8	we13	plain	Jumping Slash	跳跃斩
+010D1009	we13:1:9	we13	plain	Rising Slash	连续上捞斩
+010D100A	we13:1:10	we13	plain	Strong Reaping Slash	强化袈裟斩
+010D100B	we13:1:11	we13	plain	Strong Reaping Slash	强化袈裟斩
+010D100C	we13:1:12	we13	plain	Overhead Slam	叩击
+010D100D	we13:1:13	we13	plain	Wide Slash	横扫斩
+010D100E	we13:1:14	we13	plain	Strong Thrusts	强化突刺
+010D100F	we13:1:15	we13	plain	Strong Thrust	强化突刺
+010D1010	we13:1:16	we13	plain	Strong Jumping Slash	强化跳跃斩
+010D1011	we13:1:17	we13	plain	Strong Wide Sweep	强化横扫斩
+010D1012	we13:1:18	we13	plain	Strong Wide Sweep	强化横扫斩
+010D1014	we13:1:20	we13	plain	Strong Jumping Slash	强化跳跃斩
+010D1015	we13:1:21	we13	plain	Double Slash	二段斩
+010D1016	we13:1:22	we13	plain	Double Slash	二段斩
+010D1017	we13:1:23	we13	plain	Strong Double Slash	强化二段斩
+010D1018	we13:1:24	we13	plain	Strong Double Slash	强化二段斩
+010D1019	we13:1:25	we13	plain	Strong Double Slash	强化二段斩
+010D101A	we13:1:26	we13	signature	Tornado Slash	飞圆斩
+010D101B	we13:1:27	we13	signature	Tornado Slash	飞圆斩
+010D101C	we13:1:28	we13	plain	Strong Rising Slashes	强化连续上捞斩
+010D101D	we13:1:29	we13	plain	Strong Rising Slashes	强化连续上捞斩
+010D101E	we13:1:30	we13	plain	Strong Rising Slashes	强化连续上捞斩
+010D101F	we13:1:31	we13	plain	Strong Jumping Slash	强化跳跃斩
+010D1020	we13:1:32	we13	plain	Strong Jumping Slash	强化跳跃斩
+010D1021	we13:1:33	we13	plain	Linking Slash	衔接斩
+010D1022	we13:1:34	we13	plain	Adept Slam	操虫斩
+010D1023	we13:1:35	we13	plain	Strong Backflip	强化回避斩
+010D1024	we13:1:36	we13	plain	Strong Backflip	强化回避斩
+010D1025	we13:1:37	we13	signature	Aerial Spinning Slash	强化跳跃回旋斩
+010D1026	we13:1:38	we13	signature	Bug Blow	飞翔虫斩破
+010D1027	we13:1:39	we13	signature	Bug Blow	飞翔虫斩破
+010D1028	we13:1:40	we13	signature	Bug Blow	飞翔虫斩破
+010D1029	we13:1:41	we13	signature	Bug Blow I	飞翔虫斩破
+010D102A	we13:1:42	we13	signature	Bug Blow II	飞翔虫斩破
+010D102B	we13:1:43	we13	signature	Bug Blow III	飞翔虫斩破
+010D102C	we13:1:44	we13	plain	Adept Roundhouse	武士道回旋斩
+010D102D	we13:1:45	we13	plain	Strong Leaping Slash	强化飞踏斩
+010D102E	we13:1:46	we13	plain	Valor Sheath Double Slash	二段斩
+010D102F	we13:1:47	we13	plain	Valor Sheath Double Slash	二段斩
+010D1030	we13:1:48	we13	plain	Valor Sheath Strong Double Slash	强化二段斩
+010D1031	we13:1:49	we13	plain	Valor Sheath Strong Double Slash	强化二段斩
+010D1032	we13:1:50	we13	plain	Valor Sheath Strong Double Slash	强化二段斩
+010D1033	we13:1:51	we13	plain	Valor Sheath Backflip	回避斩
+010D1034	we13:1:52	we13	plain	Valor Sheath Strong Backflip	强化回避斩
+010D1035	we13:1:53	we13	plain	Valor Sheath Strong Backflip	强化回避斩
+010D1036	we13:1:54	we13	plain	Valor Sheath Jumping Slash	跳跃斩
+010D1037	we13:1:55	we13	plain	Valor Sheath Strong Jumping Slash	强化跳跃斩
+010D1038	we13:1:56	we13	plain	Valor Sheath Strong Jumping Slash	强化跳跃斩
+010E1001	we14:1:1	we14	plain	Sword: Return Stroke	剑：回斩
+010E1002	we14:1:2	we14	plain	Sword: Weak Slash	剑：牵制斩
+010E1003	we14:1:3	we14	plain	Sword: Forward Slash	剑：突进斩
+010E1004	we14:1:4	we14	plain	Sword: Morph Slash	剑：变形斩
+010E1005	we14:1:5	we14	plain	Axe: Upswing	斧：上捞斩
+010E1006	we14:1:6	we14	signature	Charged Double Slash	剑：蓄力二连斩
+010E1007	we14:1:7	we14	signature	Charged Double Slash	剑：蓄力二连斩
+010E1008	we14:1:8	we14	plain	Sword: Charge	剑：蓄力上斩
+010E1009	we14:1:9	we14	plain	Axe: Downswing	斧：纵斩
+010E100A	we14:1:10	we14	plain	Roundslash	剑：回旋斩
+010E100B	we14:1:11	we14	plain	Sword: Jumping Slash	剑：跳跃斩
+010E100C	we14:1:12	we14	plain	Axe: Jumping Slash	斧：跳跃斩
+010E100D	we14:1:13	we14	plain	Axe: Draw Slash	斧：叩击
+010E100E	we14:1:14	we14	plain	Sword: Draw Slash	剑：突进斩
+010E100F	we14:1:15	we14	plain	Axe: Forward Slam	斧：叩击
+010E1010	we14:1:16	we14	plain	Axe: Side Slash	斧：横斩
+010E1011	we14:1:17	we14	signature	Axe: ED I after loading	斧：属性解放斩1
+010E1012	we14:1:18	we14	signature	Axe: Element Discharge	斧：属性解放斩1
+010E1013	we14:1:19	we14	signature	Element Discharge II	斧：属性解放斩2
+010E1014	we14:1:20	we14	signature	Element Discharge II	斧：属性解放斩2
+010E1015	we14:1:21	we14	signature	Amped Element Discharge	斧：大解
+010E1016	we14:1:22	we14	signature	Axe: Amped Element Discharge No Phials	斧：大解（无瓶）
+010E1017	we14:1:23	we14	signature	Super Amped Element Discharge	斧：超解
+010E1018	we14:1:24	we14	signature	Super Amped Element Discharge	斧：超解
+010E1019	we14:1:25	we14	signature	Super Amped Element Discharge	斧：超解（无瓶）
+010E101A	we14:1:26	we14	signature	Super Amped Element Discharge	斧：超解（无瓶）
+010E101B	we14:1:27	we14	plain	Shield Thrust	盾突
+010E101C	we14:1:28	we14	plain	Shield Thrust	盾突
+010E101D	we14:1:29	we14	plain	Sword: Jumping Slash	剑：跳跃斩
+010E101E	we14:1:30	we14	plain	Axe: Jumping Slash	斧：跳跃斩
+010E101F	we14:1:31	we14	signature	Amped Element Discharge	斧：大解
+010E1020	we14:1:32	we14	plain	Sword: Aerial Charge Slash	剑：跳跃扫斩
+010E1021	we14:1:33	we14	signature	Aerial Amped Discharge	斧：跳跃大解
+010E1022	we14:1:34	we14	signature	Aerial Amped Discharge	斧：跳跃大解（无瓶）
+010E1023	we14:1:35	we14	signature	Aerial Amped Discharge	斧：跳跃超解
+010E1024	we14:1:36	we14	signature	Aerial Amped Discharge	斧：跳跃超解
+010E1025	we14:1:37	we14	signature	Aerial Amped Discharge	斧：跳跃超解（无瓶）
+010E1026	we14:1:38	we14	signature	Aerial Amped Discharge	斧：跳跃超解（无瓶）
+010E1027	we14:1:39	we14	signature	Energy Blade	聚能光刃
+010E1028	we14:1:40	we14	signature	Energy Blade	聚能光刃
+010E1029	we14:1:41	we14	signature	Energy Blade	聚能光刃
+010E102A	we14:1:42	we14	signature	Energy Blade	聚能光刃
+010E102B	we14:1:43	we14	signature	Energy Blade	聚能光刃
+010E102C	we14:1:44	we14	signature	Energy Blade	聚能光刃
+010E102D	we14:1:45	we14	signature	Energy Blade	聚能光刃
+010E102E	we14:1:46	we14	signature	Energy Blade	聚能光刃
+010E102F	we14:1:47	we14	signature	Energy Blade	聚能光刃
+010E1030	we14:1:48	we14	signature	Energy Blade	聚能光刃
+010E1031	we14:1:49	we14	signature	Energy Blade	聚能光刃
+010E1032	we14:1:50	we14	signature	Energy Blade	聚能光刃
+010E1033	we14:1:51	we14	signature	Energy Blade	聚能光刃
+010E1034	we14:1:52	we14	signature	Energy Blade	聚能光刃
+010E1035	we14:1:53	we14	signature	Energy Blade	聚能光刃
+010E1036	we14:1:54	we14	signature	Ripper Shield	盾锯
+010E1037	we14:1:55	we14	signature	Ripper Shield	盾锯
+010E1038	we14:1:56	we14	signature	Ripper Shield	盾锯
+010E1039	we14:1:57	we14	signature	Element Discharge III	斧：属性解放斩3
+010E103A	we14:1:58	we14	signature	Element Discharge III	斧：属性解放斩3
+010E103B	we14:1:59	we14	plain	Sword: Valor Sheath Roundslash	剑：回旋斩
+010E103C	we14:1:60	we14	signature	Charged Double Slash	剑：蓄力二连斩
+010E103D	we14:1:61	we14	signature	Charged Double Slash	剑：蓄力二连斩
+010E103E	we14:1:62	we14	plain	Axe: Valor Sheath Morph Slash	斧：变形斩
+010E103F	we14:1:63	we14	plain	Sword: Valor Sheath Morph Slash	剑：变形斩
+010E1040	we14:1:64	we14	plain	Axe: Valor Sheath Upswing	斧：上捞斩
+010E1042	we14:1:66	we14	signature	Element Discharge II	斧：属性解放斩2
+010E1043	we14:1:67	we14	signature	Element Discharge II	斧：属性解放斩2
+010E1044	we14:1:68	we14	signature	Amped Element Discharge	斧：大解
+010E1045	we14:1:69	we14	signature	Amped Element Discharge	斧：大解（无瓶）
+010E1046	we14:1:70	we14	signature	Super Amped Element Discharge	斧：超解
+010E1047	we14:1:71	we14	signature	Super Amped Element Discharge	斧：超解
+010E1048	we14:1:72	we14	signature	Super Amped Element Discharge	斧：超解（无瓶）
+010E1049	we14:1:73	we14	signature	Super Amped Element Discharge	斧：超解（无瓶）
+010E104A	we14:1:74	we14	signature	Amped Element Discharge	斧：大解
+010E104B	we14:1:75	we14	signature	Axe: Alchemy Amped Elemental Discharge No Phials	斧：大解（无瓶）
+010E104C	we14:1:76	we14	signature	Super Amped Element Discharge	斧：超解
+010E104D	we14:1:77	we14	signature	Super Amped Element Discharge	斧：超解
+010E104E	we14:1:78	we14	signature	Super Amped Element Discharge	斧：超解（无瓶）
+010E104F	we14:1:79	we14	signature	Super Amped Element Discharge	斧：超解（无瓶）
+010F1000	we15:1:0	we15	plain	Draw Slash/Right Slash	拔刀斩/右挥
+010F1001	we15:1:1	we15	plain	Left Slash	左挥
+010F1002	we15:1:2	we15	plain	Overhead Slash	直斩
+010F1003	we15:1:3	we15	plain	Rising Slash	捞斩
+010F1004	we15:1:4	we15	plain	Jumping Spinning Slashes	跳跃回旋连斩
+010F1005	we15:1:5	we15	plain	Jumping Spinning Slashes	跳跃回旋连斩
+010F1007	we15:1:7	we15	plain	Furr-ious Flurry	愤怒狂舞
+010F100B	we15:1:11	we15	plain	Jumping Slash	跳跃斩
+010F100C	we15:1:12	we15	plain	Fur-ward Thrust	飞踏突刺
+010F100D	we15:1:13	we15	plain	Felyne Comet	猫突击
+010F100E	we15:1:14	we15	plain	Claw Dance	猫爪乱舞
+010F100F	we15:1:15	we15	plain	Claw Dance	猫爪乱舞
+010F1010	we15:1:16	we15	plain	Claw Dance	猫爪乱舞
+010F1011	we15:1:17	we15	plain	Claw Dance	猫爪乱舞
+010F1012	we15:1:18	we15	signature	Pilfer	抢夺
+010F1013	we15:1:19	we15	plain	Furr-ious Finisher	愤怒狂舞终结
+010F1014	we15:1:20	we15	plain	Furr-ious Finisher	愤怒狂舞终结
+010F1015	we15:1:21	we15	plain	Boomerush	回力标连击
+010F1016	we15:1:22	we15	plain	Boomerush	回力标连击
+010F1017	we15:1:23	we15	plain	Big Boomerush	巨大回力标连击
+010F1019	we15:1:25	we15	plain	Burrowing Blow	钻地突进
+010F101A	we15:1:26	we15	plain	Stunt Cannon	设置炮台
+010F101B	we15:1:27	we15	plain	Stunt Cannon	设置炮台
+010F101C	we15:1:28	we15	plain	Rising Slash	捞斩
+010F101D	we15:1:29	we15	plain	Furris Wheel	猫咪大风车
+010F101E	we15:1:30	we15	plain	Lunging Claw	踏步爪
+010F101F	we15:1:31	we15	plain	Lunging Claw	踏步爪
+010F1020	we15:1:32	we15	plain	Triple Suffering	三连爪攻击
+010F1021	we15:1:33	we15	plain	Triple Suffering	三连爪攻击
+010F1022	we15:1:34	we15	plain	Triple Suffering	三连爪攻击
+010F1023	we15:1:35	we15	plain	Triple Suffering	三连爪攻击
+010F1024	we15:1:36	we15	plain	Assault and Cattery	回旋爪突击
+010F1025	we15:1:37	we15	plain	Assault and Cattery	回旋爪突击
+010F1026	we15:1:38	we15	plain	Assault and Cattery	回旋爪突击
+010F1027	we15:1:39	we15	plain	Assault and Cattery	回旋爪突击
+010F1028	we15:1:40	we15	plain	Beast Furris Wheel	野兽大风车
+010F1029	we15:1:41	we15	plain	Claw-some Finisher	利爪终结
+010F102A	we15:1:42	we15	plain	Claw-some Finisher	利爪终结
+010F102B	we15:1:43	we15	plain	Mewnsault Slash	空翻爪攻击
+010F102C	we15:1:44	we15	plain	Mewnsault Slash	空翻爪攻击
+010F102D	we15:1:45	we15	plain	Pouncing Claw	飞扑爪
+010F102E	we15:1:46	we15	plain	Pouncing Claw	飞扑爪
+010F102F	we15:1:47	we15	plain	Beast Furris Wheel	野兽大风车
+010F1030	we15:1:48	we15	plain	Beast Furris Wheel	野兽大风车
+010F1038	we15:1:56	we15	plain	Boomerang 3	回力标三段
+010F1039	we15:1:57	we15	plain	Big Boomerang 3	巨大回力标三段
+010F103C	we15:1:60	we15	plain	Charged Assault and Cattery	蓄力回旋爪突击
+010F103D	we15:1:61	we15	plain	Charged Assault and Cattery	蓄力回旋爪突击
+010F103E	we15:1:62	we15	plain	Charged Assault and Cattery	蓄力回旋爪突击
+010F103F	we15:1:63	we15	plain	Charged Assault and Cattery	蓄力回旋爪突击
+01FE0001	com:0:1	com	plain	Kick	踢腿
+01FE0002	com:0:2	com	plain	Carving Knife	小刀斩击
+01FE0004	com:0:4	com	plain	Mount Finisher	骑乘攻击
+01FE0005	com:0:5	com	plain	Jumping Knife	空中飞刀斩
+01FE000A	com:0:10	com	plain	Climbing Knife	攀爬小刀攻击
+01FE000B	com:0:11	com	plain	Climbing Knife Slash	攀爬小刀强击
+01FE000C	com:0:12	com	plain	Shadowbox	拳击动作
+01FE000D	com:0:13	com	plain	Shadowbox	拳击动作
+01FE0010	com:0:16	com	plain	Mount Topple	骑乘倒地
+01FF0001	airou_com:0:1	airou_com	plain	Prowler Shadowbox	猎猫拳击
+01FF0002	airou_com:0:2	airou_com	plain	Prowler Shadowbox	猎猫拳击
+01FF0003	airou_com:0:3	airou_com	plain	Prowler Kick	猎猫踢击
+01FF0004	airou_com:0:4	airou_com	plain	Prowler Kick	猎猫踢击
+01FF0005	airou_com:0:5	airou_com	plain	Mount Finisher	骑乘攻击
+01FF0006	airou_com:0:6	airou_com	plain	Mount Topple	骑乘倒地
+01FF0007	airou_com:0:7	airou_com	plain	Climbing Knife	攀爬小刀攻击
+01FF0008	airou_com:0:8	airou_com	plain	Climbing Knife	攀爬小刀攻击
+01FF0009	airou_com:0:9	airou_com	plain	Prowler Dash Attack	猎猫突进
+01FF000A	airou_com:0:10	airou_com	plain	Prowler Dash Attack	猎猫突进
+01FF000C	airou_com:0:12	airou_com	plain	Prowler Evade Hit	猎猫冲撞
+01FF000D	airou_com:0:13	airou_com	plain	Prowler Evade Hit	猎猫冲撞
+02000000	sh:pl_com_000:0	com	plain	Stone	小石头
+02000001	sh:pl_com_000:1	com	plain	Paintball	染色球
+02000002	sh:pl_com_000:2	com	plain	Throwing Knife	飞刀
+02000003	sh:pl_com_000:3	com	plain	Poison Knife	毒飞刀
+02000004	sh:pl_com_000:4	com	plain	Sleep Knife	睡眠飞刀
+02000005	sh:pl_com_000:5	com	plain	Paralysis Knife	麻痹飞刀
+02000006	sh:pl_com_000:6	com	plain	Tranq Knife	捕获用麻醉飞刀
+02000007	sh:pl_com_000:7	com	plain	Tranq Bomb	捕获用麻醉球
+02000009	sh:pl_com_000:9	com	plain	Dung Bomb	异臭球
+0200000A	sh:pl_com_000:10	com	plain	Dung Bomb	异臭球
+0200000B	sh:pl_com_000:11	com	plain	Poison Smoke Bomb	毒烟雾球
+0200000D	sh:pl_com_000:13	com	plain	Tranq Bomb	捕获用麻醉球
+02010000	sh:pl_com_001:0	com	plain	Powderstone	火药岩
+02020000	sh:pl_com_004:0	com	plain	Barrel Bomb S	小桶爆弹
+02020002	sh:pl_com_004:2	com	plain	Bounce Bomb+	打上桶爆弹G
+02020004	sh:pl_com_004:4	com	plain	Anti-dragon Bomb	对巨龙爆弹
+02030000	sh:pl_com_005:0	com	plain	Barrel Bomb L	大桶爆弹
+02030002	sh:pl_com_005:2	com	plain	Barrel Bomb L+	大桶爆弹G
+02040000	sh:pl_com_007:0	com	plain	Blastblight	爆破异常爆炸
+02050000	sh:pl_com_008:0	com	plain	Ballista Ammo	弩炮弹
+02050001	sh:pl_com_008:1	com	plain	Timeworn Ballista Shot	陈旧的弩炮弹
+02060000	sh:pl_com_010:0	com	plain	Boomerang	回力标
+02070000	sh:pl_com_011:0	com	signature	Demolisher	巨龙炮
+02070001	sh:pl_com_011:1	com	plain	Cannon Ammo	大炮炮弹
+02070002	sh:pl_com_011:2	com	signature	Dragonator	击龙枪
+02080002	sh:pl_com_013:2	com	plain	Alchemy Fireball	炼金火球
+02090000	sh:pl_w03_100:0	we03	signature	Corkscrew Jab	螺旋推进
+02090001	sh:pl_w03_100:1	we03	signature	Corkscrew Jab	螺旋推进
+02090002	sh:pl_w03_100:2	we03	signature	Corkscrew Jab	螺旋推进
+020A0000	sh:pl_w03_101:0	we03	signature	Shield Assault	强袭盾冲
+020A0001	sh:pl_w03_101:1	we03	signature	Shield Assault	强袭盾冲
+020A0002	sh:pl_w03_101:2	we03	signature	Shield Assault	强袭盾冲
+020B0000	sh:pl_w04_000:0	we04	plain	Normal S Lv1	LV1通常弹
+020B0001	sh:pl_w04_000:1	we04	plain	Normal S Lv2	LV2通常弹
+020B0002	sh:pl_w04_000:2	we04	plain	Normal S Lv3	LV3通常弹
+020B0003	sh:pl_w04_000:3	we04	plain	Pierce S Lv1	LV1贯穿弹
+020B0004	sh:pl_w04_000:4	we04	plain	Pierce S Lv2	LV2贯穿弹
+020B0005	sh:pl_w04_000:5	we04	plain	Pierce S Lv3	LV3贯穿弹
+020B0006	sh:pl_w04_000:6	we04	plain	Pellet S Lv1	LV1散弹
+020B0007	sh:pl_w04_000:7	we04	plain	Pellet S Lv2	LV2散弹
+020B0008	sh:pl_w04_000:8	we04	plain	Pellet S Lv3	LV3散弹
+020B0009	sh:pl_w04_000:9	we04	plain	Crag S Lv1	LV1穿甲榴弹
+020B000A	sh:pl_w04_000:10	we04	plain	Crag S Lv2	LV2穿甲榴弹
+020B000B	sh:pl_w04_000:11	we04	plain	Crag S Lv3	LV3穿甲榴弹
+020B000C	sh:pl_w04_000:12	we04	plain	Clust S Lv1	LV1扩散弹
+020B000D	sh:pl_w04_000:13	we04	plain	Clust S Lv2	LV2扩散弹
+020B000E	sh:pl_w04_000:14	we04	plain	Clust S Lv3	LV3扩散弹
+020B000F	sh:pl_w04_000:15	we04	plain	Flaming S Lv1	LV1火炎弹
+020B0010	sh:pl_w04_000:16	we04	plain	Water S Lv1	LV1水冷弹
+020B0011	sh:pl_w04_000:17	we04	plain	Thunder S Lv1	LV1电击弹
+020B0012	sh:pl_w04_000:18	we04	plain	Freeze S Lv1	LV1冰结弹
+020B0013	sh:pl_w04_000:19	we04	plain	Dragon S Lv1	LV1灭龙弹
+020B0014	sh:pl_w04_000:20	we04	plain	Recover S Lv1	LV1回复弹
+020B0015	sh:pl_w04_000:21	we04	plain	Recover S Lv2	LV2回复弹
+020B0016	sh:pl_w04_000:22	we04	plain	Poison S Lv1	LV1毒弹
+020B0017	sh:pl_w04_000:23	we04	plain	Poison S Lv2	LV2毒弹
+020B0018	sh:pl_w04_000:24	we04	plain	Para S Lv1	LV1麻痹弹
+020B0019	sh:pl_w04_000:25	we04	plain	Para S Lv2	LV2麻痹弹
+020B001A	sh:pl_w04_000:26	we04	plain	Sleep S Lv1	LV1睡眠弹
+020B001B	sh:pl_w04_000:27	we04	plain	Sleep S Lv2	LV2睡眠弹
+020B001C	sh:pl_w04_000:28	we04	plain	Tranq S	捕获用麻醉弹
+020B001D	sh:pl_w04_000:29	we04	plain	Paint S	染色弹
+020B001E	sh:pl_w04_000:30	we04	plain	Wyvern S	龙击弹
+020B001F	sh:pl_w04_000:31	we04	plain	Wyvern S	龙击弹
+020B0020	sh:pl_w04_000:32	we04	plain	Wyvern S	龙击弹
+020B0021	sh:pl_w04_000:33	we04	plain	Slicing S Lv1	LV1斩裂弹
+020B0022	sh:pl_w04_000:34	we04	plain	Demon S	鬼人弹
+020B0023	sh:pl_w04_000:35	we04	plain	Demon Aff S	鬼人会心弹
+020B0024	sh:pl_w04_000:36	we04	plain	Armor S	硬化弹
+020B0025	sh:pl_w04_000:37	we04	plain	Super Armor S	硬化强韧弹
+020B0026	sh:pl_w04_000:38	we04	plain	Exhaust S Lv1	LV1减气弹
+020B0027	sh:pl_w04_000:39	we04	plain	Exhaust S Lv2	LV2减气弹
+020B0028	sh:pl_w04_000:40	we04	plain	Blast S Lv1	LV1爆破弹
+020B0029	sh:pl_w04_000:41	we04	plain	Clust S	扩散弹
+020B002A	sh:pl_w04_000:42	we04	plain	Clust S	扩散弹
+020B002B	sh:pl_w04_000:43	we04	plain	Slicing S Lv1	LV1斩裂弹
+020B002C	sh:pl_w04_000:44	we04	plain	Stone S	碎石弹
+020B002D	sh:pl_w04_000:45	we04	plain	Clust S	扩散弹
+020B002E	sh:pl_w04_000:46	we04	plain	Crag S Lv1	LV1穿甲榴弹
+020B002F	sh:pl_w04_000:47	we04	plain	Crag S Lv2	LV2穿甲榴弹
+020B0030	sh:pl_w04_000:48	we04	plain	Crag S Lv3	LV3穿甲榴弹
+020B0032	sh:pl_w04_000:50	we04	plain	Blast S Lv2	LV2爆破弹
+020B0033	sh:pl_w04_000:51	we04	plain	Force S Lv1	LV1强装弹
+020B0034	sh:pl_w04_000:52	we04	plain	Force S Lv2	LV2强装弹
+020B0035	sh:pl_w04_000:53	we04	plain	Heavy S Lv1	LV1重击弹
+020B0036	sh:pl_w04_000:54	we04	plain	Heavy S Lv2	LV2重击弹
+020B0037	sh:pl_w04_000:55	we04	plain	Sting S	痛击弹
+020B0038	sh:pl_w04_000:56	we04	plain	Flaming S Lv2	LV2火炎弹
+020B0039	sh:pl_w04_000:57	we04	plain	Water S Lv2	LV2水冷弹
+020B003A	sh:pl_w04_000:58	we04	plain	Thunder S Lv2	LV2电击弹
+020B003B	sh:pl_w04_000:59	we04	plain	Freeze S Lv2	LV2冰结弹
+020B003C	sh:pl_w04_000:60	we04	plain	Dragon S Lv2	LV2灭龙弹
+020B003D	sh:pl_w04_000:61	we04	plain	P.Flaming S Lv1	LV1贯穿火炎弹
+020B003E	sh:pl_w04_000:62	we04	plain	P.Flaming S Lv2	LV2贯穿火炎弹
+020B003F	sh:pl_w04_000:63	we04	plain	P.Water S Lv1	LV1贯穿水冷弹
+020B0040	sh:pl_w04_000:64	we04	plain	P.Water S Lv2	LV2贯穿水冷弹
+020B0041	sh:pl_w04_000:65	we04	plain	P.Thunder S Lv1	LV1贯穿电击弹
+020B0042	sh:pl_w04_000:66	we04	plain	P.Thunder S Lv2	LV2贯穿电击弹
+020B0043	sh:pl_w04_000:67	we04	plain	P.Freeze S Lv1	LV1贯穿冰结弹
+020B0044	sh:pl_w04_000:68	we04	plain	P.Freeze S Lv2	LV2贯穿冰结弹
+020B0045	sh:pl_w04_000:69	we04	plain	Cannon S Lv1	LV1大炮弹
+020B0046	sh:pl_w04_000:70	we04	plain	Cannon S Lv2	LV2大炮弹
+020B0047	sh:pl_w04_000:71	we04	plain	Long S Lv1	LV1远击弹
+020B0048	sh:pl_w04_000:72	we04	plain	Long S Lv2	LV2远击弹
+020B0049	sh:pl_w04_000:73	we04	plain	Stone S	碎石弹
+020B004A	sh:pl_w04_000:74	we04	plain	Triblast S	连爆榴弹
+020B004B	sh:pl_w04_000:75	we04	plain	Shrapnel S	榴散弹
+020B004C	sh:pl_w04_000:76	we04	plain	Dazzling S	烈光弹
+020B004D	sh:pl_w04_000:77	we04	plain	Poison Smoke S	毒烟弹
+020B004E	sh:pl_w04_000:78	we04	plain	Flash S	闪光弹
+020B004F	sh:pl_w04_000:79	we04	plain	Dung S	异臭弹
+020B0050	sh:pl_w04_000:80	we04	plain	Remedy S	治愈活力弹
+020B0051	sh:pl_w04_000:81	we04	plain	Group Recover S	广域回复弹
+020B0052	sh:pl_w04_000:82	we04	plain	Demon Armor S	鬼人硬化弹
+020B0053	sh:pl_w04_000:83	we04	plain	Slicing S Lv2	LV2斩裂弹
+020B0054	sh:pl_w04_000:84	we04	plain	Slicing S Lv2	LV2斩裂弹
+020B0055	sh:pl_w04_000:85	we04	plain	Slicing S Lv2	LV2斩裂弹
+020B0056	sh:pl_w04_000:86	we04	plain	Slicing S Lv2	LV2斩裂弹
+020B0057	sh:pl_w04_000:87	we04	plain	Cannon S Lv1	LV1大炮弹
+020B0058	sh:pl_w04_000:88	we04	plain	Cannon S Lv2	LV2大炮弹
+020B0059	sh:pl_w04_000:89	we04	plain	Triblast S	连爆榴弹
+020B005A	sh:pl_w04_000:90	we04	plain	Shrapnel S	榴散弹
+020B005B	sh:pl_w04_000:91	we04	plain	Poison Smoke S	毒烟弹
+020B005C	sh:pl_w04_000:92	we04	signature	Super Nova	超新星
+020B005D	sh:pl_w04_000:93	we04	signature	Super Nova	超新星
+020B005E	sh:pl_w04_000:94	we04	signature	Super Nova	超新星
+020B005F	sh:pl_w04_000:95	we04	signature	Super Nova	超新星
+020B0060	sh:pl_w04_000:96	we04	signature	Super Nova	超新星
+020B0061	sh:pl_w04_000:97	we04	signature	Super Nova	超新星
+020B0062	sh:pl_w04_000:98	we04	signature	Super Nova	超新星
+020B0063	sh:pl_w04_000:99	we04	signature	Super Nova	超新星
+020B0064	sh:pl_w04_000:100	we04	signature	Super Nova	超新星
+020B0065	sh:pl_w04_000:101	we04	signature	Super Nova	超新星
+020B0066	sh:pl_w04_000:102	we04	signature	Rapid Fire Rain	速射天堂
+020B0067	sh:pl_w04_000:103	we04	plain	Valor Step Shot	勇气垫步射击
+020B0068	sh:pl_w04_000:104	we04	plain	Valor Step Shot	勇气垫步射击
+020B0069	sh:pl_w04_000:105	we04	signature	Charge Shot	蓄力射击
+020B006A	sh:pl_w04_000:106	we04	signature	Charge Shot	蓄力射击
+020B006B	sh:pl_w04_000:107	we04	signature	Charge Shot	蓄力射击
+020B006C	sh:pl_w04_000:108	we04	plain	Alchemy S	炼金狩技弹
+020C0000	sh:pl_w04_100:0	we04	signature	Bullet Geyser	间歇爆炸
+020C0001	sh:pl_w04_100:1	we04	signature	Bullet Geyser	间歇爆炸
+020C0002	sh:pl_w04_100:2	we04	signature	Bullet Geyser	间歇爆炸
+020D0000	sh:pl_w09_000:0	we09	plain	Fire Shell	炮击
+020D0001	sh:pl_w09_000:1	we09	plain	Fire Shell	炮击
+020D0002	sh:pl_w09_000:2	we09	plain	Fire Shell	炮击
+020D0003	sh:pl_w09_000:3	we09	plain	Fire Shell	炮击
+020D0004	sh:pl_w09_000:4	we09	plain	Fire Shell	炮击
+020D0005	sh:pl_w09_000:5	we09	plain	Fire Shell	炮击
+020D0006	sh:pl_w09_000:6	we09	plain	Fire Shell	炮击
+020D0007	sh:pl_w09_000:7	we09	plain	Fire Shell	炮击
+020D0008	sh:pl_w09_000:8	we09	plain	Fire Shell	炮击
+020D0009	sh:pl_w09_000:9	we09	plain	Fire Shell	炮击
+020D000A	sh:pl_w09_000:10	we09	plain	Fire Shell	炮击
+020D000B	sh:pl_w09_000:11	we09	plain	Fire Shell	炮击
+020D000C	sh:pl_w09_000:12	we09	plain	Fire Shell	炮击
+020D000D	sh:pl_w09_000:13	we09	plain	Fire Shell	炮击
+020D000E	sh:pl_w09_000:14	we09	plain	Fire Shell	炮击
+020D000F	sh:pl_w09_000:15	we09	plain	Wyvern's Fire	龙击炮
+020D0010	sh:pl_w09_000:16	we09	plain	Wyvern's Fire	龙击炮
+020D0011	sh:pl_w09_000:17	we09	plain	Wyvern's Fire	龙击炮
+020D0012	sh:pl_w09_000:18	we09	plain	Wyvern's Fire	龙击炮
+020D0013	sh:pl_w09_000:19	we09	plain	Wyvern's Fire	龙击炮
+020D0014	sh:pl_w09_000:20	we09	plain	Valor Wyvern's Fire	勇气龙击炮
+020D0015	sh:pl_w09_000:21	we09	plain	Valor Wyvern's Fire	勇气龙击炮
+020D0016	sh:pl_w09_000:22	we09	plain	Valor Wyvern's Fire	勇气龙击炮
+020D0017	sh:pl_w09_000:23	we09	plain	Valor Wyvern's Fire	勇气龙击炮
+020D0018	sh:pl_w09_000:24	we09	plain	Valor Wyvern's Fire	勇气龙击炮
+020D0019	sh:pl_w09_000:25	we09	plain	Valor Sheath Wyvern's Fire	纳刀龙击炮
+020D001A	sh:pl_w09_000:26	we09	plain	Valor Sheath Wyvern's Fire	纳刀龙击炮
+020D001B	sh:pl_w09_000:27	we09	plain	Valor Sheath Wyvern's Fire	纳刀龙击炮
+020D001C	sh:pl_w09_000:28	we09	plain	Valor Sheath Wyvern's Fire	纳刀龙击炮
+020D001D	sh:pl_w09_000:29	we09	plain	Valor Sheath Wyvern's Fire	纳刀龙击炮
+020D001E	sh:pl_w09_000:30	we09	plain	Valor Rapid Shelling	勇气连发炮击
+020D001F	sh:pl_w09_000:31	we09	plain	Valor Rapid Shelling	勇气连发炮击
+020D0020	sh:pl_w09_000:32	we09	plain	Valor Rapid Shelling	勇气连发炮击
+020D0021	sh:pl_w09_000:33	we09	plain	Valor Rapid Shelling	勇气连发炮击
+020D0022	sh:pl_w09_000:34	we09	plain	Valor Rapid Shelling	勇气连发炮击
+020D0023	sh:pl_w09_000:35	we09	plain	Valor Rapid Shelling	勇气连发炮击
+020D0024	sh:pl_w09_000:36	we09	plain	Valor Rapid Shelling	勇气连发炮击
+020D0025	sh:pl_w09_000:37	we09	plain	Valor Rapid Shelling	勇气连发炮击
+020D0026	sh:pl_w09_000:38	we09	plain	Valor Rapid Shelling	勇气连发炮击
+020D0027	sh:pl_w09_000:39	we09	plain	Valor Rapid Shelling	勇气连发炮击
+020D0028	sh:pl_w09_000:40	we09	plain	Valor Rapid Shelling	勇气连发炮击
+020D0029	sh:pl_w09_000:41	we09	plain	Valor Rapid Shelling	勇气连发炮击
+020D002A	sh:pl_w09_000:42	we09	plain	Valor Rapid Shelling	勇气连发炮击
+020D002B	sh:pl_w09_000:43	we09	plain	Valor Rapid Shelling	勇气连发炮击
+020D002C	sh:pl_w09_000:44	we09	plain	Valor Rapid Shelling	勇气连发炮击
+020D002D	sh:pl_w09_000:45	we09	plain	Valor Sheath Shelling	纳刀炮击
+020D002E	sh:pl_w09_000:46	we09	plain	Valor Sheath Shelling	纳刀炮击
+020D002F	sh:pl_w09_000:47	we09	plain	Valor Sheath Shelling	纳刀炮击
+020D0030	sh:pl_w09_000:48	we09	plain	Valor Sheath Shelling	纳刀炮击
+020D0031	sh:pl_w09_000:49	we09	plain	Valor Sheath Shelling	纳刀炮击
+020D0032	sh:pl_w09_000:50	we09	plain	Valor Sheath Shelling	纳刀炮击
+020D0033	sh:pl_w09_000:51	we09	plain	Valor Sheath Shelling	纳刀炮击
+020D0034	sh:pl_w09_000:52	we09	plain	Valor Sheath Shelling	纳刀炮击
+020D0035	sh:pl_w09_000:53	we09	plain	Valor Sheath Shelling	纳刀炮击
+020D0036	sh:pl_w09_000:54	we09	plain	Valor Sheath Shelling	纳刀炮击
+020D0037	sh:pl_w09_000:55	we09	plain	Valor Sheath Shelling	纳刀炮击
+020D0038	sh:pl_w09_000:56	we09	plain	Valor Sheath Shelling	纳刀炮击
+020D0039	sh:pl_w09_000:57	we09	plain	Valor Sheath Shelling	纳刀炮击
+020D003A	sh:pl_w09_000:58	we09	plain	Valor Sheath Shelling	纳刀炮击
+020D003B	sh:pl_w09_000:59	we09	plain	Valor Sheath Shelling	纳刀炮击
+020D003C	sh:pl_w09_000:60	we09	plain	Valor Charged Shelling	勇气蓄力炮击
+020D003D	sh:pl_w09_000:61	we09	plain	Valor Charged Shelling	勇气蓄力炮击
+020D003E	sh:pl_w09_000:62	we09	plain	Valor Charged Shelling	勇气蓄力炮击
+020D003F	sh:pl_w09_000:63	we09	plain	Valor Charged Shelling	勇气蓄力炮击
+020D0040	sh:pl_w09_000:64	we09	plain	Valor Charged Shelling	勇气蓄力炮击
+020D0041	sh:pl_w09_000:65	we09	plain	Valor Charged Shelling	勇气蓄力炮击
+020D0042	sh:pl_w09_000:66	we09	plain	Valor Charged Shelling	勇气蓄力炮击
+020D0043	sh:pl_w09_000:67	we09	plain	Valor Charged Shelling	勇气蓄力炮击
+020D0044	sh:pl_w09_000:68	we09	plain	Valor Charged Shelling	勇气蓄力炮击
+020D0045	sh:pl_w09_000:69	we09	plain	Valor Charged Shelling	勇气蓄力炮击
+020D0046	sh:pl_w09_000:70	we09	plain	Valor Charged Shelling	勇气蓄力炮击
+020D0047	sh:pl_w09_000:71	we09	plain	Valor Charged Shelling	勇气蓄力炮击
+020D0048	sh:pl_w09_000:72	we09	plain	Valor Charged Shelling	勇气蓄力炮击
+020D0049	sh:pl_w09_000:73	we09	plain	Valor Charged Shelling	勇气蓄力炮击
+020D004A	sh:pl_w09_000:74	we09	plain	Valor Charged Shelling	勇气蓄力炮击
+020D004B	sh:pl_w09_000:75	we09	signature	AA Flare	对空炮火
+020D004C	sh:pl_w09_000:76	we09	signature	AA Flare	对空炮火
+020D004D	sh:pl_w09_000:77	we09	signature	AA Flare	对空炮火
+020D004E	sh:pl_w09_000:78	we09	signature	AA Flare	对空炮火
+020D004F	sh:pl_w09_000:79	we09	signature	AA Flare	对空炮火
+020D0050	sh:pl_w09_000:80	we09	signature	AA Flare	对空炮火
+020D0051	sh:pl_w09_000:81	we09	signature	AA Flare	对空炮火
+020D0052	sh:pl_w09_000:82	we09	signature	AA Flare	对空炮火
+020D0053	sh:pl_w09_000:83	we09	signature	AA Flare	对空炮火
+020D0054	sh:pl_w09_000:84	we09	signature	AA Flare	对空炮火
+020D0055	sh:pl_w09_000:85	we09	signature	AA Flare	对空炮火
+020D0056	sh:pl_w09_000:86	we09	signature	AA Flare	对空炮火
+020D0057	sh:pl_w09_000:87	we09	signature	AA Flare	对空炮火
+020D0058	sh:pl_w09_000:88	we09	signature	AA Flare	对空炮火
+020D0059	sh:pl_w09_000:89	we09	signature	AA Flare	对空炮火
+020D005A	sh:pl_w09_000:90	we09	signature	AA Flare	对空炮火
+020D005B	sh:pl_w09_000:91	we09	signature	AA Flare	对空炮火
+020D005C	sh:pl_w09_000:92	we09	signature	AA Flare	对空炮火
+020D005D	sh:pl_w09_000:93	we09	signature	AA Flare	对空炮火
+020D005E	sh:pl_w09_000:94	we09	signature	AA Flare	对空炮火
+020D005F	sh:pl_w09_000:95	we09	plain	Charged Shelling	蓄力炮击
+020D0060	sh:pl_w09_000:96	we09	plain	Charged Shelling	蓄力炮击
+020D0061	sh:pl_w09_000:97	we09	plain	Charged Shelling	蓄力炮击
+020D0062	sh:pl_w09_000:98	we09	plain	Charged Shelling	蓄力炮击
+020D0063	sh:pl_w09_000:99	we09	plain	Charged Shelling	蓄力炮击
+020D0064	sh:pl_w09_000:100	we09	plain	Charged Shelling	蓄力炮击
+020D0065	sh:pl_w09_000:101	we09	plain	Charged Shelling	蓄力炮击
+020D0066	sh:pl_w09_000:102	we09	plain	Charged Shelling	蓄力炮击
+020D0067	sh:pl_w09_000:103	we09	plain	Charged Shelling	蓄力炮击
+020D0068	sh:pl_w09_000:104	we09	plain	Charged Shelling	蓄力炮击
+020D0069	sh:pl_w09_000:105	we09	plain	Charged Shelling	蓄力炮击
+020D006A	sh:pl_w09_000:106	we09	plain	Charged Shelling	蓄力炮击
+020D006B	sh:pl_w09_000:107	we09	plain	Charged Shelling	蓄力炮击
+020D006C	sh:pl_w09_000:108	we09	plain	Charged Shelling	蓄力炮击
+020D006D	sh:pl_w09_000:109	we09	plain	Charged Shelling	蓄力炮击
+020D006E	sh:pl_w09_000:110	we09	plain	Valor Full Burst	勇气全弹发射
+020D006F	sh:pl_w09_000:111	we09	plain	Valor Full Burst	勇气全弹发射
+020D0070	sh:pl_w09_000:112	we09	plain	Valor Full Burst	勇气全弹发射
+020D0071	sh:pl_w09_000:113	we09	plain	Valor Full Burst	勇气全弹发射
+020D0072	sh:pl_w09_000:114	we09	plain	Valor Full Burst	勇气全弹发射
+020D0073	sh:pl_w09_000:115	we09	plain	Valor Full Burst	勇气全弹发射
+020D0074	sh:pl_w09_000:116	we09	plain	Valor Full Burst	勇气全弹发射
+020D0075	sh:pl_w09_000:117	we09	plain	Valor Full Burst	勇气全弹发射
+020D0076	sh:pl_w09_000:118	we09	plain	Valor Full Burst	勇气全弹发射
+020D0077	sh:pl_w09_000:119	we09	plain	Valor Full Burst	勇气全弹发射
+020D0078	sh:pl_w09_000:120	we09	plain	Valor Full Burst	勇气全弹发射
+020D0079	sh:pl_w09_000:121	we09	plain	Valor Full Burst	勇气全弹发射
+020D007A	sh:pl_w09_000:122	we09	plain	Valor Full Burst	勇气全弹发射
+020D007B	sh:pl_w09_000:123	we09	plain	Valor Full Burst	勇气全弹发射
+020D007C	sh:pl_w09_000:124	we09	plain	Valor Full Burst	勇气全弹发射
+020E0000	sh:pl_w09_001:0	we09	signature	Dragon Breath	龙之气息
+020F0000	sh:pl_w09_100:0	we09	signature	Blast Dash	爆风突进
+02100000	sh:pl_w09_101:0	we09	signature	Dragon Blast	霸山龙击炮
+02100001	sh:pl_w09_101:1	we09	signature	Dragon Blast	霸山龙击炮
+02100002	sh:pl_w09_101:2	we09	signature	Dragon Blast	霸山龙击炮
+02100003	sh:pl_w09_101:3	we09	signature	Dragon Blast	霸山龙击炮
+02100004	sh:pl_w09_101:4	we09	signature	Dragon Blast	霸山龙击炮
+02100005	sh:pl_w09_101:5	we09	signature	Dragon Blast	霸山龙击炮
+02110000	sh:pl_w10_000:0	we10	plain	Rapid Shot	连射矢
+02110001	sh:pl_w10_000:1	we10	plain	Rapid Shot	连射矢
+02110002	sh:pl_w10_000:2	we10	plain	Rapid Shot	连射矢
+02110003	sh:pl_w10_000:3	we10	plain	Rapid Shot	连射矢
+02110004	sh:pl_w10_000:4	we10	plain	Pierce Shot	贯通矢
+02110005	sh:pl_w10_000:5	we10	plain	Pierce Shot	贯通矢
+02110006	sh:pl_w10_000:6	we10	plain	Spread Shot	扩散矢
+02110007	sh:pl_w10_000:7	we10	plain	Spread Shot	扩散矢
+02110008	sh:pl_w10_000:8	we10	plain	Spread Shot	扩散矢
+02110009	sh:pl_w10_000:9	we10	plain	Spread Shot	扩散矢
+0211000A	sh:pl_w10_000:10	we10	plain	Pierce Shot	贯通矢
+0211000B	sh:pl_w10_000:11	we10	plain	Pierce Shot	贯通矢
+0211000C	sh:pl_w10_000:12	we10	plain	Pierce Shot	贯通矢
+0211000D	sh:pl_w10_000:13	we10	plain	Pierce Shot	贯通矢
+0211000E	sh:pl_w10_000:14	we10	plain	Pierce Shot	贯通矢
+0211000F	sh:pl_w10_000:15	we10	plain	Arc Shot Arrow	曲射箭矢
+02110010	sh:pl_w10_000:16	we10	plain	Valor Arrow	勇气射击
+02110011	sh:pl_w10_000:17	we10	plain	Heavy Shot	重射矢
+02110012	sh:pl_w10_000:18	we10	plain	Heavy Shot	重射矢
+02110013	sh:pl_w10_000:19	we10	plain	Heavy Shot	重射矢
+02110014	sh:pl_w10_000:20	we10	plain	Heavy Shot	重射矢
+02110015	sh:pl_w10_000:21	we10	plain	Heavy Shot	重射矢
+02110016	sh:pl_w10_000:22	we10	signature	Triple Volley	渡鸦三飞
+02110017	sh:pl_w10_000:23	we10	signature	Triple Volley	渡鸦三飞
+02110018	sh:pl_w10_000:24	we10	signature	Triple Volley	渡鸦三飞
+02110019	sh:pl_w10_000:25	we10	signature	Triple Volley	渡鸦三飞
+0211001A	sh:pl_w10_000:26	we10	signature	Triple Volley	渡鸦三飞
+0211001B	sh:pl_w10_000:27	we10	signature	Triple Volley	渡鸦三飞
+0211001C	sh:pl_w10_000:28	we10	signature	Triple Volley	渡鸦三飞
+0211001D	sh:pl_w10_000:29	we10	signature	Triple Volley	渡鸦三飞
+0211001E	sh:pl_w10_000:30	we10	signature	Triple Volley	渡鸦三飞
+0211001F	sh:pl_w10_000:31	we10	signature	Blade Wire	钢缆箭刃
+02110020	sh:pl_w10_000:32	we10	signature	Blade Wire	钢缆箭刃
+02110021	sh:pl_w10_000:33	we10	signature	Blade Wire	钢缆箭刃
+02110022	sh:pl_w10_000:34	we10	signature	Blade Wire	钢缆箭刃
+02110023	sh:pl_w10_000:35	we10	plain	Valor Power Shot	勇气刚射
+02110024	sh:pl_w10_000:36	we10	plain	Valor Power Shot	勇气刚射
+02110025	sh:pl_w10_000:37	we10	plain	Valor Power Shot	勇气刚射
+02110026	sh:pl_w10_000:38	we10	plain	Valor Power Shot	勇气刚射
+02110027	sh:pl_w10_000:39	we10	plain	Valor Power Shot	勇气刚射
+02120000	sh:pl_w10_001:0	we10	plain	Blast Arc Shot	爆裂型曲射
+02120001	sh:pl_w10_001:1	we10	plain	Arc Shot	曲射
+02120002	sh:pl_w10_001:2	we10	plain	Arc Shot	曲射
+02120003	sh:pl_w10_001:3	we10	plain	Arc Shot	曲射
+02120004	sh:pl_w10_001:4	we10	plain	Arc Shot	曲射
+02120005	sh:pl_w10_001:5	we10	plain	Arc Shot	曲射
+02120006	sh:pl_w10_001:6	we10	plain	Arc Shot	曲射
+02120007	sh:pl_w10_001:7	we10	plain	Valor Arc Shot	勇气曲射
+02120008	sh:pl_w10_001:8	we10	plain	Valor Arc Shot	勇气曲射
+02120009	sh:pl_w10_001:9	we10	plain	Valor Arc Shot	勇气曲射
+0212000A	sh:pl_w10_001:10	we10	plain	Valor Arc Shot	勇气曲射
+0212000B	sh:pl_w10_001:11	we10	plain	Valor Arc Shot	勇气曲射
+0212000C	sh:pl_w10_001:12	we10	plain	Valor Arc Shot	勇气曲射
+0212000D	sh:pl_w10_001:13	we10	plain	Valor Arc Shot	勇气曲射
+02130000	sh:pl_w12_001:0	we12	plain	Sonic Wave	高频音波
+02130001	sh:pl_w12_001:1	we12	plain	Sonic Wave	高频音波
+02140000	sh:pl_w12_002:0	we12	signature	Sonic Smash	音波震荡
+02140001	sh:pl_w12_002:1	we12	signature	Sonic Smash	音波震荡
+02140002	sh:pl_w12_002:2	we12	signature	Sonic Smash	音波震荡
+02150000	sh:pl_w13_000:0	we13	plain	Kinsect Attack	操虫
+02150001	sh:pl_w13_000:1	we13	plain	Kinsect Attack	操虫
+02150002	sh:pl_w13_000:2	we13	plain	Kinsect Attack	操虫
+02150003	sh:pl_w13_000:3	we13	plain	Kinsect Charged Attack	虫回旋攻击
+02150004	sh:pl_w13_000:4	we13	plain	Kinsect Assist Attack	虫连携攻击
+02150005	sh:pl_w13_000:5	we13	plain	Kinsect Assist Attack	虫连携攻击
+02150006	sh:pl_w13_000:6	we13	signature	Extract Hunter	精华猎人
+02150007	sh:pl_w13_000:7	we13	signature	Extract Hunter	精华猎人
+02150008	sh:pl_w13_000:8	we13	signature	Extract Hunter	精华猎人
+02150009	sh:pl_w13_000:9	we13	plain	Kinsect Valor Attack	虫连携攻击
+0215000A	sh:pl_w13_000:10	we13	plain	Kinsect Valor Attack	虫连携攻击
+0215000B	sh:pl_w13_000:11	we13	plain	Kinsect Valor Attack	虫连携攻击
+0215000C	sh:pl_w13_000:12	we13	plain	Kinsect Charged Attack	虫回旋攻击
+0215000D	sh:pl_w13_000:13	we13	plain	Kinsect Charged Attack	虫回旋攻击
+0215000E	sh:pl_w13_000:14	we13	plain	Kinsect Assist Attack	虫连携攻击
+0215000F	sh:pl_w13_000:15	we13	plain	Kinsect Assist Attack	虫连携攻击
+02160000	sh:pl_w13_001:0	we13	plain	Mark Target	印弹
+02170000	sh:pl_w13_003:0	we13	signature	Swarm	斗虫缠身
+02170001	sh:pl_w13_003:1	we13	signature	Swarm	斗虫缠身
+02180000	sh:pl_w13_100:0	we13	signature	Bug Blow	飞翔虫斩破
+02180001	sh:pl_w13_100:1	we13	signature	Bug Blow	飞翔虫斩破
+02180002	sh:pl_w13_100:2	we13	signature	Bug Blow	飞翔虫斩破
+02180003	sh:pl_w13_100:3	we13	signature	Bug Blow	飞翔虫斩破
+02180004	sh:pl_w13_100:4	we13	signature	Bug Blow	飞翔虫斩破
+02180005	sh:pl_w13_100:5	we13	signature	Bug Blow	飞翔虫斩破
+02190000	sh:pl_w14_001:0	we14	plain	Shield Phial Burst	剑盾瓶爆
+02190001	sh:pl_w14_001:1	we14	plain	Element Shield Phial	剑盾属性瓶爆
+02190002	sh:pl_w14_001:2	we14	plain	Element Shield Phial	剑盾属性瓶爆
+02190003	sh:pl_w14_001:3	we14	plain	Element Shield Phial	剑盾属性瓶爆
+02190004	sh:pl_w14_001:4	we14	plain	Element Shield Phial	剑盾属性瓶爆
+02190005	sh:pl_w14_001:5	we14	plain	Element Shield Phial	剑盾属性瓶爆
+021A0000	sh:pl_w14_002:0	we14	plain	Element Phial Burst	强属性瓶爆炸
+021A0001	sh:pl_w14_002:1	we14	plain	Impact Phial Burst	榴弹瓶爆炸
+021A0002	sh:pl_w14_002:2	we14	plain	Amped Element Phial	高出力强属性瓶爆
+021A0003	sh:pl_w14_002:3	we14	plain	Amped Impact Phial	高出力榴弹瓶爆
+021A0004	sh:pl_w14_002:4	we14	plain	Element Phial Burst	强属性瓶爆炸
+021A0005	sh:pl_w14_002:5	we14	plain	Impact Phial Burst	榴弹瓶爆炸
+021A0006	sh:pl_w14_002:6	we14	plain	Amped Element Phial	高出力强属性瓶爆
+021A0007	sh:pl_w14_002:7	we14	plain	Amped Impact Phial	高出力榴弹瓶爆
+021A0008	sh:pl_w14_002:8	we14	plain	Amped Element Phial	高出力强属性瓶爆
+021A0009	sh:pl_w14_002:9	we14	plain	Amped Impact Phial	高出力榴弹瓶爆
+021B0000	sh:pl_w14_003:0	we14	plain	Ultra Impact Phial	超高出力榴弹瓶爆
+021B0001	sh:pl_w14_003:1	we14	plain	Ultra Impact Phial	超高出力榴弹瓶爆
+021B0002	sh:pl_w14_003:2	we14	plain	Ultra Impact Phial	超高出力榴弹瓶爆
+021B0003	sh:pl_w14_003:3	we14	plain	Ultra Impact Phial	超高出力榴弹瓶爆
+021B0004	sh:pl_w14_003:4	we14	plain	Ultra Element Phial	超高出力强属性瓶爆
+021B0005	sh:pl_w14_003:5	we14	plain	Ultra Element Phial	超高出力强属性瓶爆
+021B0006	sh:pl_w14_003:6	we14	plain	Ultra Element Phial	超高出力强属性瓶爆
+021B0007	sh:pl_w14_003:7	we14	plain	Ultra Element Phial	超高出力强属性瓶爆
+021B0008	sh:pl_w14_003:8	we14	plain	Ultra Element Phial	超高出力强属性瓶爆
+021B0009	sh:pl_w14_003:9	we14	plain	Ultra Element Phial	超高出力强属性瓶爆
+021B000A	sh:pl_w14_003:10	we14	plain	Ultra Element Phial	超高出力强属性瓶爆
+021B000B	sh:pl_w14_003:11	we14	plain	Ultra Element Phial	超高出力强属性瓶爆
+021B000C	sh:pl_w14_003:12	we14	plain	Ultra Element Phial	超高出力强属性瓶爆
+021B000D	sh:pl_w14_003:13	we14	plain	Ultra Element Phial	超高出力强属性瓶爆
+021B000E	sh:pl_w14_003:14	we14	plain	Ultra Element Phial	超高出力强属性瓶爆
+021B000F	sh:pl_w14_003:15	we14	plain	Ultra Element Phial	超高出力强属性瓶爆
+021B0010	sh:pl_w14_003:16	we14	plain	Ultra Element Phial	超高出力强属性瓶爆
+021B0011	sh:pl_w14_003:17	we14	plain	Ultra Element Phial	超高出力强属性瓶爆
+021B0012	sh:pl_w14_003:18	we14	plain	Ultra Element Phial	超高出力强属性瓶爆
+021B0013	sh:pl_w14_003:19	we14	plain	Ultra Element Phial	超高出力强属性瓶爆
+021B0014	sh:pl_w14_003:20	we14	plain	Ultra Element Phial	超高出力强属性瓶爆
+021B0015	sh:pl_w14_003:21	we14	plain	Ultra Element Phial	超高出力强属性瓶爆
+021B0016	sh:pl_w14_003:22	we14	plain	Ultra Element Phial	超高出力强属性瓶爆
+021B0017	sh:pl_w14_003:23	we14	plain	Ultra Element Phial	超高出力强属性瓶爆
+021B0018	sh:pl_w14_003:24	we14	plain	Ultra Element Phial	超高出力强属性瓶爆
+021B0019	sh:pl_w14_003:25	we14	plain	Ultra Element Phial	超高出力强属性瓶爆
+021B001A	sh:pl_w14_003:26	we14	plain	Ultra Element Phial	超高出力强属性瓶爆
+021B001B	sh:pl_w14_003:27	we14	plain	Ultra Element Phial	超高出力强属性瓶爆
+021B001C	sh:pl_w14_003:28	we14	plain	Ultra Impact Phial	超高出力榴弹瓶爆
+021B001D	sh:pl_w14_003:29	we14	plain	Ultra Element Phial	超高出力强属性瓶爆
+021C0000	sh:pl_w14_100:0	we14	signature	Ripper Shield	盾锯
+021C0001	sh:pl_w14_100:1	we14	signature	Ripper Shield	盾锯
+021D0000	sh:ot000:0	we15	plain	Boomerang	回力标
+021D0001	sh:ot000:1	we15	plain	Boomerang	回力标
+021D0002	sh:ot000:2	we15	plain	Boomerang	回力标
+021D0003	sh:ot000:3	we15	plain	Boomerang	回力标
+021D0004	sh:ot000:4	we15	plain	Boomerang	回力标
+021D0005	sh:ot000:5	we15	plain	Boomerang	回力标
+021D0006	sh:ot000:6	we15	plain	Big Boomerang	巨大回力标
+021D0007	sh:ot000:7	we15	plain	Big Boomerang	巨大回力标
+021D0008	sh:ot000:8	we15	plain	Big Boomerang	巨大回力标
+021D0009	sh:ot000:9	we15	plain	Big Boomerang	巨大回力标
+021D000A	sh:ot000:10	we15	plain	Big Boomerang	巨大回力标
+021D000B	sh:ot000:11	we15	plain	Big Boomerang	巨大回力标
+021D000C	sh:ot000:12	we15	plain	Piercing Boomerang	贯穿回力标
+021D000D	sh:ot000:13	we15	plain	Piercing Boomerang	贯穿回力标
+021D000E	sh:ot000:14	we15	plain	Piercing Boomerang	贯穿回力标
+021D000F	sh:ot000:15	we15	plain	Piercing Boomerang	贯穿回力标
+021D0010	sh:ot000:16	we15	plain	Piercing Boomerang	贯穿回力标
+021D0011	sh:ot000:17	we15	plain	Piercing Boomerang	贯穿回力标
+021D0012	sh:ot000:18	we15	plain	Big Piercing Boomerang	巨大贯穿回力标
+021D0013	sh:ot000:19	we15	plain	Big Piercing Boomerang	巨大贯穿回力标
+021D0014	sh:ot000:20	we15	plain	Big Piercing Boomerang	巨大贯穿回力标
+021D0015	sh:ot000:21	we15	plain	Big Piercing Boomerang	巨大贯穿回力标
+021D0016	sh:ot000:22	we15	plain	Big Piercing Boomerang	巨大贯穿回力标
+021D0017	sh:ot000:23	we15	plain	Big Piercing Boomerang	巨大贯穿回力标
+021D0018	sh:ot000:24	we15	plain	Piercing Boomerang	贯穿回力标
+021D0019	sh:ot000:25	we15	plain	Piercing Boomerang	贯穿回力标
+021D001A	sh:ot000:26	we15	plain	Piercing Boomerang	贯穿回力标
+021D001B	sh:ot000:27	we15	plain	Piercing Boomerang	贯穿回力标
+021D001C	sh:ot000:28	we15	plain	Piercing Boomerang	贯穿回力标
+021D001D	sh:ot000:29	we15	plain	Piercing Boomerang	贯穿回力标
+021D001E	sh:ot000:30	we15	plain	Big Piercing Boomerang	巨大贯穿回力标
+021D001F	sh:ot000:31	we15	plain	Big Piercing Boomerang	巨大贯穿回力标
+021D0020	sh:ot000:32	we15	plain	Big Piercing Boomerang	巨大贯穿回力标
+021D0021	sh:ot000:33	we15	plain	Big Piercing Boomerang	巨大贯穿回力标
+021D0022	sh:ot000:34	we15	plain	Big Piercing Boomerang	巨大贯穿回力标
+021D0023	sh:ot000:35	we15	plain	Big Piercing Boomerang	巨大贯穿回力标
+021D0024	sh:ot000:36	we15	signature	Plunderang	远程抢夺
+021E000A	sh:ot001:10	we15	signature	Mini Barrel Bombay	迷你桶爆弹
+021E000B	sh:ot001:11	we15	signature	Barrel Bombay	小桶爆弹
+021E000C	sh:ot001:12	we15	signature	Big Barrel Bombay	大桶爆弹
+021E000D	sh:ot001:13	we15	signature	Mega Barrel Bombay	大桶爆弹G
+021E000E	sh:ot001:14	we15	signature	Giga Barrel Bombay	特大桶爆弹
+021E000F	sh:ot001:15	we15	signature	Bounce Bombay	木桶飞弹
+021E0010	sh:ot001:16	we15	signature	Flash Bombay	闪光爆弹
+021E0012	sh:ot001:18	we15	signature	Mini Barrel Bombay	迷你桶爆弹
+021E0013	sh:ot001:19	we15	signature	Barrel Bombay	小桶爆弹
+021E0014	sh:ot001:20	we15	signature	Big Barrel Bombay	大桶爆弹
+021E0015	sh:ot001:21	we15	signature	Mega Barrel Bombay	大桶爆弹G
+021E0016	sh:ot001:22	we15	signature	Giga Barrel Bombay	特大桶爆弹
+021E0017	sh:ot001:23	we15	signature	Bounce Bombay	木桶飞弹
+021E0018	sh:ot001:24	we15	signature	Flash Bombay	闪光爆弹
+021E0019	sh:ot001:25	we15	signature	Explosive Roll	爆·翻滚
+021E001A	sh:ot001:26	we15	signature	Explosive Roll	爆·翻滚
+021E0021	sh:ot001:33	we15	signature	Explosive Transpurrter	爆·喵球滚滚
+021E0022	sh:ot001:34	we15	signature	Explosive Transpurrter	爆·喵球滚滚
+021E0025	sh:ot001:37	we15	plain	Bombay Evade	爆弹回避
+021F0004	sh:ot002:4	we15	signature	Anti-Monster Mine	设置型爆弹
+021F0005	sh:ot002:5	we15	signature	Anti-Monster Mine+	设置型爆弹G
+02200000	sh:ot005:0	we15	signature	Sumo Stomp	踏地冲击
+02210000	sh:ot006:0	we15	signature	Chestnut Cannon	毛栗大炮
+02210001	sh:ot006:1	we15	signature	Shock Tripper	发射回旋电虫
+02210002	sh:ot006:2	we15	signature	Shock Tripper	发射回旋电虫
+02220000	sh:ot007:0	we15	signature	Mega Boomerang	巨型回力标
+02220001	sh:ot007:1	we15	signature	Mega Boomerang	巨型回力标
+02230000	sh:ot008:0	we15	signature	Rath-of-Meow	猫式火龙车
+02230001	sh:ot008:1	we15	signature	Rath-of-Meow	猫式火龙车
+02230002	sh:ot008:2	we15	signature	Rath-of-Meow	猫式火龙车
+02230003	sh:ot008:3	we15	signature	Rath-of-Meow	猫式火龙车
+02230004	sh:ot008:4	we15	signature	Rath-of-Meow	猫式火龙车
+02230005	sh:ot008:5	we15	signature	Rath-of-Meow	猫式火龙车
+02230006	sh:ot008:6	we15	signature	Rath-of-Meow	猫式火龙车
+02230007	sh:ot008:7	we15	signature	Rath-of-Meow	猫式火龙车
+02230008	sh:ot008:8	we15	signature	Rath-of-Meow	猫式火龙车
+02230009	sh:ot008:9	we15	signature	Rath-of-Meow	猫式火龙车
+0223000A	sh:ot008:10	we15	signature	Rath-of-Meow	猫式火龙车
+0223000B	sh:ot008:11	we15	signature	Rath-of-Meow	猫式火龙车
+0223000C	sh:ot008:12	we15	signature	Rath-of-Meow	猫式火龙车
+0223000D	sh:ot008:13	we15	signature	Rath-of-Meow	猫式火龙车
+0223000E	sh:ot008:14	we15	signature	Rath-of-Meow	猫式火龙车
+02240001	sh:ot010:1	we15	signature	Rath-of-Meow	猫式火龙车
+02240004	sh:ot010:4	we15	signature	Rath-of-Meow	猫式火龙车
+02240006	sh:ot010:6	we15	signature	Rath-of-Meow Acorn	猫式火龙车炮击
+02240007	sh:ot010:7	we15	signature	Rath-of-Meow Flame	猫式火龙车火焰
+02250000	sh:ot011:0	we15	signature	Iron Transpurrter	铁·喵球滚滚
+02250001	sh:ot011:1	we15	signature	Iron Transpurrter	铁·喵球滚滚
+02250002	sh:ot011:2	we15	signature	Explosive Transpurrter	爆·喵球滚滚
+02260000	sh:st002:0	com	plain	Stage Hazard	环境伤害
+02270000	sh:st003:0	com	plain	Volcanic Rock	火山落石
+02270001	sh:st003:1	com	plain	Volcanic Rock	火山落石
+02270002	sh:st003:2	com	plain	Volcanic Rock	火山落石
+02270003	sh:st003:3	com	plain	Volcanic Rock	火山落石
+02280000	sh:pl_com_009:0	com	plain	One-shot Binder	单发型拘束弹
+02280001	sh:pl_com_009:1	com	plain	Ballista Binder	拘束用弩炮弹

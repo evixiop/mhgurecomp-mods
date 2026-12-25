@@ -1,0 +1,1027 @@
+weapon	weapon_en	weapon_zh	category	style	hunter_art	index	mv	damage_type	key	label	display	display_zh
+we00	Great Sword	大剑	normal		0	0	0	0	33CE6BA1E2A9F6FB	Dummy	Dummy	
+we00	Great Sword	大剑	normal		0	1	48	2	AAD8D5F0A86887E3	Charge Lv0	Charged Slash Lv0	蓄力斩（0）
+we00	Great Sword	大剑	normal		0	2	65	2	3A13ED6A5AC5C3B2	Charge Lv1	Charged Slash I	蓄力斩（1）
+we00	Great Sword	大剑	normal		0	3	80	2	4EF9B8EEE63EA573	Charge Lv2	Charged Slash II	蓄力斩（2）
+we00	Great Sword	大剑	normal		0	4	100	2	94634626CBFE2EC7	Charge Lv3	Charged Slash III	蓄力斩（3）
+we00	Great Sword	大剑	normal		0	5	44	2	82B9F5451D9C69A7	Upswing	Rising Slash	挑斩
+we00	Great Sword	大剑	normal		0	6	32	2	6103402EB96A3F33	Side Slash	Side Slash	横扫
+we00	Great Sword	大剑	normal		0	7	48	2	AD5A31940654CD30	Jumping Slash	Jumping Slash	空中纵斩
+we00	Great Sword	大剑	normal		0	8	2	1	E9A849BCB3E57037	Guard Kick?	Kick	踢
+we00	Great Sword	大剑	normal		0	9	18	1	D3B52CE17F975FA8	Side Slap	Side Blow	横拍
+we00	Great Sword	大剑	normal		0	10	52	2	DEE936ACE32C1DBF	(Valor) Strong Charge Lv0?	Strong Charged Slash Lv0	强蓄力（0）
+we00	Great Sword	大剑	normal		0	11	48	2	AAD8D5F0A86887E3	Overhead Slash	Overhead Slash	纵斩
+we00	Great Sword	大剑	normal		0	12	72	2	AC0BC8F98640510B	(Valor) Strong Charge Lv1	Strong Charged Slash I	强蓄力（1）
+we00	Great Sword	大剑	normal		0	13	90	2	3447A5E5A76838E4	(Valor) Strong Charge Lv2	Strong Charged Slash II	强蓄力（2）
+we00	Great Sword	大剑	normal		0	14	120	2	77C06B06EC370F52	(Valor) Strong Charge Lv3	Strong Charged Slash III	强蓄力（3）
+we00	Great Sword	大剑	normal		0	15	48	2	F3701D752E414A83	Strong SIde Slash LV0	Strong Wide Slash	强横扫（0）
+we00	Great Sword	大剑	normal		0	16	52	2	B07C1722F0B48127	Strong SIde Slash LV1	Charged Slash	强横扫（1）
+we00	Great Sword	大剑	normal		0	17	60	2	EAB6BF85056A4252	Strong SIde Slash LV2	Strong Wide Slash	强横扫（2）
+we00	Great Sword	大剑	normal		0	18	80	2	701180B10F40CABA	Strong SIde Slash LV3	Strong Wide Slash	强横扫（3）
+we00	Great Sword	大剑	normal		0	19	18	2	CA329A5B45F27382	Roll Side Slash	Roll Side Slash	横扫（侧翻滚后）
+we00	Great Sword	大剑	style	aerial	0	27	48	2	7D2A4A0961EF0210	Aerial Charge LV0	Jumping Charged Slash	跳跃蓄力斩（0）
+we00	Great Sword	大剑	style	aerial	0	28	57	2	89D8C54D8FF12E41	Aerial Charge LV1	Jumping Charged Slash	跳跃蓄力斩（1）
+we00	Great Sword	大剑	style	aerial	0	29	66	2	D67A6EC39475C701	Aerial Charge LV2	Jumping Charged Slash	跳跃蓄力斩（2）
+we00	Great Sword	大剑	style	aerial	0	30	75	2	6ADD63E641B7358E	Aerial Charge LV3	Jumping Charged Slash	跳跃蓄力斩（3）
+we00	Great Sword	大剑	style	aerial	0	31	48	2	93C9A567A3D2D903	Aerial Draw Slash	Aerial Draw Slash	跳斩
+we00	Great Sword	大剑	style	adept	0	20	26	2	9B23041AA2115CAA	Adept Upswing Charge Lv0	Adept Upswing Charge	拖刀斩（0）
+we00	Great Sword	大剑	style	adept	0	54	39	2	A21AD3D69BA9DBBF	Adept Upswing Charge Lv1	Adept Upswing Charge	拖刀斩（1）
+we00	Great Sword	大剑	style	adept	0	55	52	2	8CC0DE91700F4734	Adept Upswing Charge Lv2	Adept Upswing Charge	拖刀斩（2）
+we00	Great Sword	大剑	style	adept	0	56	78	2	307FA74D948F48DD	Adept Upswing Charge Lv3	Adept Upswing Charge	拖刀斩（3）
+we00	Great Sword	大剑	style	valor	0	40	48	2	B4D9D3868E235E04	Valor Sheath Charge Lv0	Valor Sheathe Charge	蓄力斩（0）
+we00	Great Sword	大剑	style	valor	0	41	65	2	0AD69E0E88778A64	Valor Sheath Charge Lv1	Valor Sheathe Charge	蓄力斩（1）
+we00	Great Sword	大剑	style	valor	0	42	80	2	0745DFBEAC14067B	Valor Sheath Charge Lv2	Valor Sheathe Charge	蓄力斩（2）
+we00	Great Sword	大剑	style	valor	0	43	100	2	1C724A0F8719873B	Valor Sheath Charge Lv3	Valor Sheathe Charge	蓄力斩（3）
+we00	Great Sword	大剑	style	valor	0	49	32	2	E5F8DDD428A5F894	Valor Sheath Side Swing	Valor Sheath Side Swing	横扫
+we00	Great Sword	大剑	style	valor	0	50	52	2	B07C1722F0B48127	Valor Charge Dash Lv0	Charged Slash	强蓄力移动斩（0）
+we00	Great Sword	大剑	style	valor	0	51	65	2	23E9C51779F51E8A	Valor Charge Dash Lv1	Charged Slash	强蓄力移动斩（1）
+we00	Great Sword	大剑	style	valor	0	52	81	2	042CB89A122C1C79	Valor Charge Dash Lv2	Valor Charge Dash	强蓄力移动斩（2）
+we00	Great Sword	大剑	style	valor	0	53	115	2	138B9DC86CB563E5	Valor Charge Dash Lv3	Valor Charge Dash	强蓄力移动斩（3）
+we00	Great Sword	大剑	style	valor	0	57	52	2	B07C1722F0B48127	Valor Draw Slash Lv0	Charged Slash	勇气高速强蓄（0）
+we00	Great Sword	大剑	style	valor	0	58	65	2	23E9C51779F51E8A	Valor Draw Slash Lv1	Charged Slash	勇气高速强蓄（1）
+we00	Great Sword	大剑	style	valor	0	59	81	2	2CE015E0A75A17C7	Valor Draw Slash Lv2	Valor Draw Charge	勇气高速强蓄（2）
+we00	Great Sword	大剑	style	valor	0	60	112	2	98864731F3A7FA1A	Valor Draw Slash Lv3	Valor Draw Charge	勇气高速强蓄（3）
+we00	Great Sword	大剑	style	alchemy	0	39	48	2	6BA0AEF001CE7623	Alchemy Side Slash	Alchemy Side Slash	强横扫（0）
+we00	Great Sword	大剑	art		1	21	50	2	6D2D78D8DD717B56	Ground Slash I (1st Hit)	Ground Slash	拖刀斩
+we00	Great Sword	大剑	art		1	22	50	2	6D2D78D8DD717B56	Ground Slash II (1st Hit)	Ground Slash	拖刀斩
+we00	Great Sword	大剑	art		1	23	50	2	6D2D78D8DD717B56	Ground Slash III (1st Hit)	Ground Slash	拖刀斩
+we00	Great Sword	大剑	art		1	24	48	2	B59F73622D2102F4	Lions Maw I	Lion's Maw	兽魂附身【雄狮】
+we00	Great Sword	大剑	art		1	25	52	2	40E24CBA6EDDF46E	Lions Maw II	Lion's Maw	兽魂附身【雄狮】
+we00	Great Sword	大剑	art		1	26	66	2	179BC522B7FD8FB2	Lions Maw III	Lion's Maw	兽魂附身【雄狮】
+we00	Great Sword	大剑	art		1	32	20	2	C88ED0652AB10EC9	Ground Slash I (MultiHit)	Ground Slash	拖刀斩
+we00	Great Sword	大剑	art		1	33	21	2	D042FE4CFA43A221	Ground Slash II (Multi Hit)	Ground Slash	拖刀斩
+we00	Great Sword	大剑	art		1	34	22	2	35FFADF8D1973219	Ground Slash III (Multi Hit)	Ground Slash	拖刀斩
+we00	Great Sword	大剑	art		1	35	130	2	887D2E024F5199FE	Brimstone Slash Lv0	Brimstone Slash	震怒龙怨斩
+we00	Great Sword	大剑	art		1	36	150	2	904F2F8BDF032566	Brimstone Slash Lv1	Brimstone Slash	震怒龙怨斩
+we00	Great Sword	大剑	art		1	37	175	2	BF447781D91A7076	Brimstone Slash Lv2	Brimstone Slash	震怒龙怨斩
+we00	Great Sword	大剑	art		1	38	190	2	0A0AB821F3643D67	Brimstone Slash Lv3	Brimstone Slash	震怒龙怨斩
+we00	Great Sword	大剑	art		1	44	10	2	06220BDF2EA86B16	Moonbreaker  III (1st Hit)	Moonbreaker	碎月斩
+we00	Great Sword	大剑	art		1	45	12	2	340B9AE37D23B468	Moonbreaker  II/III (1st/2nd Hit)	Moonbreaker	碎月斩
+we00	Great Sword	大剑	art		1	46	60	2	5196E9E8AC85BCBF	Moonbreaker I	Moonbreaker	碎月斩
+we00	Great Sword	大剑	art		1	47	70	2	5ED6C2385AE850C7	Moonbreaker II (2nd Hit)	Moonbreaker	碎月斩
+we00	Great Sword	大剑	art		1	48	80	2	AB8845A05B09223F	Moonbreaker III (3rd Hit)	Moonbreaker	碎月斩
+we01	Sword & Shield	片手剑	normal		0	0	0	0	33CE6BA1E2A9F6FB	Dummy	Dummy	
+we01	Sword & Shield	片手剑	normal		0	1	14	2	3D37F3BB0B6CAB9B	Chop	Chop	下斩
+we01	Sword & Shield	片手剑	normal		0	2	13	2	F2BEBFABE91B2C14	Side Slash	Lateral Slash	横斩
+we01	Sword & Shield	片手剑	normal		0	3	10	1	1FCC400F25459ECB	SnS Combo (1st Hit)	Sword/Shield Combo	剑盾连击
+we01	Sword & Shield	片手剑	normal		0	4	20	2	7AC2EB0012DC8F8C	SnS Combo (2nd Hit)	Sword/Shield Combo	剑盾连击
+we01	Sword & Shield	片手剑	normal		0	5	18	2	C808C1838C651C6E	Draw Slash	Draw Slash	突进斩
+we01	Sword & Shield	片手剑	normal		0	6	21	2	428E765D4D7A5078	Strong Side Slash	Strong Side Slash	水平斩
+we01	Sword & Shield	片手剑	normal		0	7	14	2	F64DC661A0F75D39	Draw Chop?	Draw Chop	捞斩
+we01	Sword & Shield	片手剑	normal		0	8	20	2	0D95BBE2BC66DF13	Jumping Slash	Jumping Slash	跳跃斩
+we01	Sword & Shield	片手剑	normal		0	9	8	1	E941E5B533D603B7	Shield Bash	Shield Bash	盾击
+we01	Sword & Shield	片手剑	normal		0	10	16	1	26047F8C9074515E	Shield Thrust	Shield Thrust	反打
+we01	Sword & Shield	片手剑	normal		0	11	14	2	3D37F3BB0B6CAB9B	Another Chop?	Another Chop	上捞斩
+we01	Sword & Shield	片手剑	normal		0	12	19	2	70E0CB9CD72F9A95	Strong Up Slash	Strong Up Slash	回斩
+we01	Sword & Shield	片手剑	normal		0	13	24	2	67B64AC6E43ECBFE	Roundslash	Roundslash	回旋斩
+we01	Sword & Shield	片手剑	normal		0	14	20	2	0D95BBE2BC66DF13	Jumping Rising Slash	Jumping Rising Slash	跳跃突进斩（低向高）
+we01	Sword & Shield	片手剑	normal		0	15	18	2	A2277B3552DEDD0B	Jumping Advancing Slash	Jumping Double Forward Slash	跳跃突进斩（高向低）
+we01	Sword & Shield	片手剑	normal		0	16	20	1	DE556B7EFDBDD102	Charged Slash (1st Hit)	Charged Slash	蓄力斩
+we01	Sword & Shield	片手剑	normal		0	17	34	2	FA24559801FB4C45	Charged Slash (2nd Hit)	Charged Slash	蓄力斩
+we01	Sword & Shield	片手剑	style	aerial	0	18	25	2	C339E00AFDB9A16C	Aerial Rising Slash	Aerial Rising Slash	空战捞斩
+we01	Sword & Shield	片手剑	style	adept	0	19	18	2	B5C15FFAC62EB08C	Adept Jumping Slashes (1st Hit)	Jumping Slashes	跳跃突进二连斩
+we01	Sword & Shield	片手剑	style	adept	0	20	20	2	EB62995A879FB956	Adept Jumping Slashes (2nd Hit)	Jumping Slashes	跳跃突进二连斩
+we01	Sword & Shield	片手剑	style	adept	0	21	21	2	1D4ECF316BB6553A	Adept Lunging Slashes (1st Hit)	Adept Lunging Slashes	跳跃上方二连斩
+we01	Sword & Shield	片手剑	style	adept	0	22	19	2	2258E39021630D17	Adept Lunging Slashes (2nd Hit)	Adept Lunging Slashes	跳跃上方二连斩
+we01	Sword & Shield	片手剑	style	adept	0	23	42	2	C702CB252FA71151	Adept Backstep Counter	Backstep Counter	身躲斩
+we01	Sword & Shield	片手剑	style	valor	0	63	14	2	9B5A8F42F9C7F521	Valor Backflip Slash	Valor Backflip Slash	后跳连击
+we01	Sword & Shield	片手剑	style	valor	0	64	16	2	0B418B2042B2837E	Valor Backflip Followup	Valor Backflip Followup	后跳连击
+we01	Sword & Shield	片手剑	style	valor	0	65	20	1	C8008A0BCF36293A	Valor Sheath Rushing Slashes (1st Hit)	Valor Sheathe Rush	跳跃连击（强）
+we01	Sword & Shield	片手剑	style	valor	0	66	20	2	D2BBAC38B58EDD42	Valor Sheath Rushing Slashes (2nd Hit)	Valor Sheathe Rush	跳跃连击（强）
+we01	Sword & Shield	片手剑	style	valor	0	67	14	2	5AF269009F7F71B8	Valor Sheath Rushing Slashes (3rd Hit)	Valor Sheathe Rush	跳跃连击（强）
+we01	Sword & Shield	片手剑	style	valor	0	68	24	2	87806D1FC0E6AE60	Valor Sheath Roundslash	Valor Sheathe Roundslash	回旋斩
+we01	Sword & Shield	片手剑	style	valor	0	69	10	1	BE59D6DE19F9A324	Valor Rushing Slashes (1st Hit)	Valor Rushing Slashes	跳跃连击（弱）
+we01	Sword & Shield	片手剑	style	valor	0	70	9	2	AEBCECA4DE8B34BA	Valor Rushing Slashes (2nd Hit)	Valor Rushing Slashes	跳跃连击（弱）
+we01	Sword & Shield	片手剑	style	valor	0	71	9	2	C2B58DD883C6923C	Valor Rushing Slashes (3rd Hit)	Valor Rushing Slashes	跳跃连击（弱）
+we01	Sword & Shield	片手剑	style	valor	0	72	14	2	D79E51F1A4775A84	Valor Double Roundslash (1st Hit)	Valor Double Roundslash	真回旋斩
+we01	Sword & Shield	片手剑	style	valor	0	73	18	2	C17C951D990F163F	Valor Double Roundslash (2nd Hit)	Valor Double Roundslash	真回旋斩
+we01	Sword & Shield	片手剑	art		1	24	10	2	6BB11D605CBF8AD0	Shoryugeki I (1st Hit)	Shoryugeki	升龙击
+we01	Sword & Shield	片手剑	art		1	25	10	2	6BB11D605CBF8AD0	Shoryugeki II (1st Hit)	Shoryugeki	升龙击
+we01	Sword & Shield	片手剑	art		1	26	10	2	6BB11D605CBF8AD0	Shoryugeki III (1st Hit)	Shoryugeki	升龙击
+we01	Sword & Shield	片手剑	art		1	27	60	1	E3B2512735AF25D9	Shoryugeki I (2nd Hit)	Shoryugeki	升龙击
+we01	Sword & Shield	片手剑	art		1	28	35	1	C33E04D08A9F863A	Shoryugeki II (2nd Hit)	Shoryugeki	升龙击
+we01	Sword & Shield	片手剑	art		1	29	35	1	C33E04D08A9F863A	Shoryugeki III (2nd Hit)	Shoryugeki	升龙击
+we01	Sword & Shield	片手剑	art		1	30	60	1	E3B2512735AF25D9	Shoryugeki II (3rd Hit)	Shoryugeki	升龙击
+we01	Sword & Shield	片手剑	art		1	31	60	1	E3B2512735AF25D9	Shoryugeki III (3rd Hit)	Shoryugeki	升龙击
+we01	Sword & Shield	片手剑	art		1	32	30	1	8BB13D57E55ABD57	Shoryugeki III (4th Hit)	Shoryugeki	升龙击
+we01	Sword & Shield	片手剑	art		1	33	25	2	F0BB46B7566EC762	Swords Dance I (1st Hit)	Sword Dance	剑舞
+we01	Sword & Shield	片手剑	art		1	34	14	2	CB541BE47CF5ADA5	Swords Dance I (2nd Hit)	Sword Dance	剑舞
+we01	Sword & Shield	片手剑	art		1	35	15	2	22ADAB5D428E1674	Swords Dance I (2nd Hit)	Sword Dance	剑舞
+we01	Sword & Shield	片手剑	art		1	36	15	2	4070B3EF7A6F3FC5	Swords Dance I (3rd Hit)	Sword Dance	剑舞
+we01	Sword & Shield	片手剑	art		1	37	40	2	FC1590CBE12EE93D	Swords Dance I (4th Hit)	Sword Dance	剑舞
+we01	Sword & Shield	片手剑	art		1	38	25	2	F0BB46B7566EC762	Swords Dance II (1st Hit)	Sword Dance	剑舞
+we01	Sword & Shield	片手剑	art		1	39	14	2	CB541BE47CF5ADA5	Swords Dance II (2nd Hit)	Sword Dance	剑舞
+we01	Sword & Shield	片手剑	art		1	40	15	2	22ADAB5D428E1674	Swords Dance II (2nd Hit)	Sword Dance	剑舞
+we01	Sword & Shield	片手剑	art		1	41	15	2	22ADAB5D428E1674	Swords Dance II (3rd Hit)	Sword Dance	剑舞
+we01	Sword & Shield	片手剑	art		1	42	14	2	CB541BE47CF5ADA5	Swords Dance II (4th Hit)	Sword Dance	剑舞
+we01	Sword & Shield	片手剑	art		1	43	15	2	4070B3EF7A6F3FC5	Swords Dance II (5th Hit)	Sword Dance	剑舞
+we01	Sword & Shield	片手剑	art		1	44	40	2	FC1590CBE12EE93D	Swords Dance II (6th Hit)	Sword Dance	剑舞
+we01	Sword & Shield	片手剑	art		1	45	25	2	F0BB46B7566EC762	Swords Dance III (1st Hit)	Sword Dance	剑舞
+we01	Sword & Shield	片手剑	art		1	46	14	2	CB541BE47CF5ADA5	Swords Dance III (2nd Hit)	Sword Dance	剑舞
+we01	Sword & Shield	片手剑	art		1	47	15	2	22ADAB5D428E1674	Swords Dance III (2nd Hit)	Sword Dance	剑舞
+we01	Sword & Shield	片手剑	art		1	48	15	2	22ADAB5D428E1674	Swords Dance III (3rd Hit)	Sword Dance	剑舞
+we01	Sword & Shield	片手剑	art		1	49	14	2	CB541BE47CF5ADA5	Swords Dance III (4th Hit)	Sword Dance	剑舞
+we01	Sword & Shield	片手剑	art		1	50	15	2	4070B3EF7A6F3FC5	Swords Dance III (5th Hit)	Sword Dance	剑舞
+we01	Sword & Shield	片手剑	art		1	51	20	2	3A84A201D6CB6FBE	Swords Dance III (6th Hit)	Sword Dance	剑舞
+we01	Sword & Shield	片手剑	art		1	52	7	2	5CF12C67FF0C0BF9	Swords Dance III (7th Hit)	Sword Dance	剑舞
+we01	Sword & Shield	片手剑	art		1	53	45	2	80ADA64D8EB50EBC	Swords Dance III (8th Hit)	Sword Dance	剑舞
+we01	Sword & Shield	片手剑	art		1	54	30	2	AD9E804BEB00ECEF	Round Force I	Round Force	回旋斩
+we01	Sword & Shield	片手剑	art		1	55	20	2	6141DEC266CC2A36	Round Force II (1st Hit)	Round Force	回旋斩
+we01	Sword & Shield	片手剑	art		1	56	30	2	D072A16685134A06	Round Force II (2nd Hit)	Round Force	回旋斩
+we01	Sword & Shield	片手剑	art		1	57	20	2	73DC43F6A3AB0FDC	Round Force III (1st Hit)	Round Force	回旋斩
+we01	Sword & Shield	片手剑	art		1	58	20	2	73DC43F6A3AB0FDC	Round Force III (2nd Hit)	Round Force	回旋斩
+we01	Sword & Shield	片手剑	art		1	59	30	2	028434C64C9F6E69	Round Force III (3rd Hit)	Round Force	回旋斩
+we01	Sword & Shield	片手剑	art		1	60	30	2	ED59A43EADEF5135	Chaos Oil I	Chaos Oil	混沌刃药
+we01	Sword & Shield	片手剑	art		1	61	30	2	CEFB81B82A5B569B	Chaos Oil II	Chaos Oil	混沌刃药
+we01	Sword & Shield	片手剑	art		1	62	30	2	23F6CD6FD8D330E1	Chaos Oil III	Chaos Oil	混沌刃药
+we02	Hammer	大锤	normal		0	0	0	0	12802BA83A0C8AE5	Dummy	Dummy	
+we02	Hammer	大锤	normal		0	1	15	1	E497271CD4A9700E	Side Smash	Side Smash	横振
+we02	Hammer	大锤	normal		0	2	42	1	0EADAF1F9F58A333	Strong Pound	Overhead Smash	纵振
+we02	Hammer	大锤	normal		0	3	90	1	E7CE9D557CA6FB43	Golfswing	Golf Swing	撩击
+we02	Hammer	大锤	normal		0	4	20	1	15DAA20E6A307C87	Weak Pound	Weak Pound	纵振连打
+we02	Hammer	大锤	normal		0	5	20	1	15DAA20E6A307C87	Draw Upswing	Draw Upswing	上振
+we02	Hammer	大锤	normal		0	6	25	1	BA990B861A647898	Charged Side Swing	Charged Side Swing	蓄力攻击1
+we02	Hammer	大锤	normal		0	7	20	1	13CC1ADB0FF56921	Charged Followup	Charged Followup	蓄力攻击1追加攻击
+we02	Hammer	大锤	normal		0	8	15	1	239343728628AA72	Charged Overhead Smash (1st Hit)	Charged Overhead Smash	蓄力攻击3
+we02	Hammer	大锤	normal		0	9	76	1	2B4518A5A7668A3F	Charged Overhead Smash (2nd Hit)	Charged Overhead Smash	蓄力攻击3
+we02	Hammer	大锤	normal		0	10	20	1	756901F51FCB068C	Spinning Bludgeon (1st Hit)	Spinning Bludgeon	回旋攻击1
+we02	Hammer	大锤	normal		0	11	10	1	DCEB204C67B42A92	Spinning Bludgeon (2nd Hit)	Spinning Bludgeon	回旋攻击1
+we02	Hammer	大锤	normal		0	12	10	1	DCEB204C67B42A92	Spinning Bludgeon (3rd-5th Hit)	Spinning Bludgeon	回旋攻击1
+we02	Hammer	大锤	normal		0	13	60	1	3DFD0FF176998AC7	Spinning Bludgeon Hook	Spinning Bludgeon	回旋攻击2
+we02	Hammer	大锤	normal		0	14	40	1	A42BDBBA9D6587E0	Spinning Bludgeon Weak Finisher	Spinning Bludgeon	回旋攻击4
+we02	Hammer	大锤	normal		0	15	40	1	9DCBA60558B27EDB	Charged Upswing	Charged Upswing	蓄力攻击2
+we02	Hammer	大锤	normal		0	16	20	1	15DAA20E6A307C87	Charged Followup/Draw attack variant	Charged Followup/Draw Attack	蓄力攻击1追加攻击
+we02	Hammer	大锤	normal		0	17	42	1	663CB2FAAB82D806	Jump Attack	Jumping Smash	跳跃叩击
+we02	Hammer	大锤	normal		0	18	65	1	DC44D06127B15AF5	Jump Charge Lv1/Valor Jump Charge Lv1	Jumping Charge	跳跃蓄力攻击1
+we02	Hammer	大锤	normal		0	19	70	1	98F2B347F457E884	Jump Charge Lv2/Valor Strong Jump Charge Lv1	Jumping Charge	跳跃蓄力攻击2
+we02	Hammer	大锤	normal		0	20	80	1	144DF0DF3258136E	Jump Charge Lv3	Jumping Charge	跳跃蓄力攻击3
+we02	Hammer	大锤	normal		0	21	20	1	15DAA20E6A307C87	Charged Followup/Draw attack variant	Charged Followup/Draw Attack	蓄力攻击1追加攻击
+we02	Hammer	大锤	normal		0	22	40	1	6D8DDBA1E930453D	Charged Upswing variant	Charged Upswing	蓄力攻击2
+we02	Hammer	大锤	normal		0	23	36	1	E3F308CB1437F4D1			
+we02	Hammer	大锤	normal		0	24	20	1	13CC1ADB0FF56921			
+we02	Hammer	大锤	normal		0	25	15	1	8B7783A7D3FE08D2			
+we02	Hammer	大锤	normal		0	26	20	1	15DAA20E6A307C87	Weak Pound variant	Weak Pound	纵振连打
+we02	Hammer	大锤	normal		0	27	90	1	637B302679F8EA9E	Spinning Bludgeon Golfswing	Golf Swing	回旋攻击3
+we02	Hammer	大锤	normal		0	28	60	1	5B2A12A8E9BDA389			
+we02	Hammer	大锤	normal		0	29	15	1	8B7783A7D3FE08D2			
+we02	Hammer	大锤	normal		0	30	90	1	2A5788CF0D418B9F			
+we02	Hammer	大锤	normal		0	31	10	1	553413D8591591AC			
+we02	Hammer	大锤	normal		0	32	10	1	553413D8591591AC			
+we02	Hammer	大锤	normal		0	33	40	1	57670AE8E24C0ADE			
+we02	Hammer	大锤	normal		0	34	20	1	285FD58D910C95B2			
+we02	Hammer	大锤	normal		0	82	15	1	B92E16C1FE4B1AD5			
+we02	Hammer	大锤	normal		0	106	15	1	A0CAD5B5FB56B64C	Charged Overhead Smash (1st Hit) variant	Charged Overhead Smash	蓄力攻击3
+we02	Hammer	大锤	normal		0	107	76	1	2B12100A59F192C7	Charged Overhead Smash (2nd Hit) variant	Charged Overhead Smash	蓄力攻击3
+we02	Hammer	大锤	style	striker	0	72	60	1	13334F4BFE649CB1	Striker Finishing Pound	Striker Finishing Pound	纵振连打2
+we02	Hammer	大锤	style	striker	0	73	86	1	89AA48F98B22B235	Striker Charged Overhead Smash (2nd Hit)	Charged Overhead Smash	蓄力攻击3（强袭）
+we02	Hammer	大锤	style	striker	0	76	19	1	E97B87C0E88B801E	Striker Charged Overhead Smash (1st Hit)	Charged Overhead Smash	蓄力攻击3（强袭）
+we02	Hammer	大锤	style	striker	0	77	19	1	E97B87C0E88B801E	Striker Charged Overhead Smash (1st Hit) variant	Charged Overhead Smash	蓄力攻击3（强袭）
+we02	Hammer	大锤	style	striker	0	108	19	1	E97B87C0E88B801E	Striker Charged Overhead Smash (1st Hit) variant	Charged Overhead Smash	蓄力攻击3（强袭）
+we02	Hammer	大锤	style	striker	0	109	86	1	89AA48F98B22B235	Striker Charged Overhead Smash (2nd Hit) variant	Charged Overhead Smash	蓄力攻击3（强袭）
+we02	Hammer	大锤	style	aerial	0	74	60	1	5B2A12A8E9BDA389	Aerial Strong Charged Upswing	Aerial Strong Charged Upswing	蓄力攻击3（空战）
+we02	Hammer	大锤	style	aerial	0	78	35	1	CE749E9CE54ED46B	Aerial Double Down (1st Hit)	Aerial Double Down	跳跃连续叩击
+we02	Hammer	大锤	style	aerial	0	79	50	1	D45DC9CD88D036E2	Aerial Double Down (2nd Hit)	Aerial Double Down	跳跃连续叩击
+we02	Hammer	大锤	style	aerial	0	105	60	1	5B2A12A8E9BDA389	Aerial Strong Charged Upswing variant	Aerial Strong Charged Upswing	蓄力攻击3（空战）
+we02	Hammer	大锤	style	aerial	0	111	35	1	CE749E9CE54ED46B	Aerial Double Down (1st Hit) variant	Aerial Double Down	跳跃连续叩击
+we02	Hammer	大锤	style	adept	0	75	38	1	0E56CE995AF61E23	Adept Strong Charged Side Swing	Adept Strong Charged Side Swing	蓄力攻击2（横振）
+we02	Hammer	大锤	style	adept	0	80	50	1	75F7C3EF225C6137	Adept Charged Brutal Upswing	Strong Charged Upswing	强蓄力攻击1
+we02	Hammer	大锤	style	adept	0	81	60	1	5B2A12A8E9BDA389	Adept Strong Charged Brutal Upswing	Adept Strong Charged Brutal Upswing	强蓄力攻击2
+we02	Hammer	大锤	style	adept	0	83	20	1	13CC1ADB0FF56921	Adept Strong Charged Brutal Overhead Smash (1st Hit)	Adept Strong Charged Brutal Overhead Smash	强蓄力攻击3
+we02	Hammer	大锤	style	adept	0	84	90	1	23208D2A79EF8FBA	Adept Strong Charged Brutal Overhead Smash (2nd Hit)	Strong Charge	强蓄力攻击3
+we02	Hammer	大锤	style	adept	0	85	20	1	13CC1ADB0FF56921	Adept Charged Brutal Overhead Smash (1st Hit)	Adept Charged Brutal Overhead Smash	移动强蓄力攻击3
+we02	Hammer	大锤	style	adept	0	86	80	1	6BF505AAF4431FB0	Adept Charged Brutal Overhead Smash (2nd Hit)	Strong Charge	移动强蓄力攻击3
+we02	Hammer	大锤	style	adept	0	87	75	1	1D3761F9D66E2D43	Adept Brutal Jump Charge Lv1/Valor Jump Charge Lv2	Jumping Charge	空中强蓄力攻击1
+we02	Hammer	大锤	style	adept	0	88	80	1	6BF505AAF4431FB0	Adept Brutal Jump Charge Lv2/Valor Strong Jump Charge Lv2	Strong Charge	空中强蓄力攻击2
+we02	Hammer	大锤	style	adept	0	89	90	1	23208D2A79EF8FBA	Adept Brutal Jump Charge Lv3	Strong Charge	空中强蓄力攻击3
+we02	Hammer	大锤	style	adept	0	104	38	1	0E56CE995AF61E23	Adept Rushing Side Swing	Adept Rushing Side Swing	蓄力攻击2（横振）
+we02	Hammer	大锤	style	valor	0	90	25	1	BA990B861A647898	Valor Charged Side Swing	Charged Side Swing	蓄力攻击1
+we02	Hammer	大锤	style	valor	0	91	40	1	9F0FE92705F706C3	Valor Strong Charged Side Swing	Valor Charge I	蓄力攻击2
+we02	Hammer	大锤	style	valor	0	94	15	1	F52FF277AFD81D05	Valor Charged Overhead Smash (1st Hit)	Valor Charge III	真蓄力攻击1
+we02	Hammer	大锤	style	valor	0	95	20	1	7C1879F53BED8536	Valor Strong Charged Overhead Smash (1st Hit)	Valor Charge III	真蓄力攻击2
+we02	Hammer	大锤	style	valor	0	96	45	1	DD34B464ED8EEAF7	Valor Charged Upswing	Valor Charge II	刚蓄力攻击1
+we02	Hammer	大锤	style	valor	0	97	65	1	28F9B2203A461697	Valor Strong Charged Upswing	Valor Charge II	刚蓄力攻击2
+we02	Hammer	大锤	style	valor	0	98	90	1	1E0CFC837E78CF84	Valor Jump Charge Lv3	Jumping Charge	空中真蓄力攻击1
+we02	Hammer	大锤	style	valor	0	99	100	1	579218CA07E302BA	Valor Strong Jump Charge Lv3	Jumping Charge	空中真蓄力攻击2
+we02	Hammer	大锤	style	valor	0	100	85	1	E0E381CF422B2409	Valor Charged Overhead Smash (2nd Hit)	Valor Charge III	真蓄力攻击1
+we02	Hammer	大锤	style	valor	0	101	105	1	E5F0E1E5778D0F34	Valor Strong Charged Overhead Smash (2md Hit)	Valor Charge III	真蓄力攻击2
+we02	Hammer	大锤	style	valor	0	102	70	1	25B538E033666802	Valor Sheath Golfswing	Golf Swing	挥舞攻击
+we02	Hammer	大锤	style	valor	0	103	15	1	7B91A293EAEDF33E	Valor Sheath Side Smash	Valor Sheath Side Smash	横振
+we02	Hammer	大锤	style	alchemy	0	35	76	1	282C79D6B4BAD53A	Alchemy Charged Overhead Smash (2nd Hit)?	Alchemy Charged Overhead Smash	蓄力攻击3
+we02	Hammer	大锤	style	alchemy	0	92	65	1	34DE48469EC9624B	Alchemy Strong Charged Upswing?	Alchemy Strong Charged Upswing	炼金强蓄力撩击
+we02	Hammer	大锤	art		1	36	20	1	D2128950C2E94B36	Spinning Meteor I (1st Hit)	Spinning Meteor	流星回旋
+we02	Hammer	大锤	art		1	37	20	1	D2128950C2E94B36	Spinning Meteor I (2nd Hit)	Spinning Meteor	流星回旋
+we02	Hammer	大锤	art		1	38	15	1	F3B0EAAEC8844EFB	Spinning Meteor I (3rd Hit)	Spinning Meteor	流星回旋
+we02	Hammer	大锤	art		1	39	20	1	9F4737BB85256CCD	Spinning Meteor II (1st Hit)	Spinning Meteor	流星回旋
+we02	Hammer	大锤	art		1	40	20	1	9F4737BB85256CCD	Spinning Meteor II (2nd Hit)	Spinning Meteor	流星回旋
+we02	Hammer	大锤	art		1	41	20	1	9F4737BB85256CCD	Spinning Meteor II (3rd Hit)	Spinning Meteor	流星回旋
+we02	Hammer	大锤	art		1	42	20	1	9F4737BB85256CCD	Spinning Meteor II (3rd Hit)?	Spinning Meteor	流星回旋
+we02	Hammer	大锤	art		1	43	15	1	58D3712B1D530DF5	Spinning Meteor II (4th Hit)	Spinning Meteor	流星回旋
+we02	Hammer	大锤	art		1	44	20	1	E1CD2798F91DDDE8	Spinning Meteor III (1st Hit)	Spinning Meteor	流星回旋
+we02	Hammer	大锤	art		1	45	20	1	E1CD2798F91DDDE8	Spinning Meteor III (2nd Hit)	Spinning Meteor	流星回旋
+we02	Hammer	大锤	art		1	46	20	1	E1CD2798F91DDDE8	Spinning Meteor III (3rd Hit)	Spinning Meteor	流星回旋
+we02	Hammer	大锤	art		1	47	20	1	E1CD2798F91DDDE8	Spinning Meteor III (4th Hit)	Spinning Meteor	流星回旋
+we02	Hammer	大锤	art		1	48	15	1	99FD942A785CF3AC	Spinning Meteor III (5th Hit)	Spinning Meteor	流星回旋
+we02	Hammer	大锤	art		1	49	165	1	7689E1F193403647	Spinning Meteor III Finisher	Spinning Meteor	流星回旋
+we02	Hammer	大锤	art		0	50	45	1	6291A943DC473385	Provoke I/II/III	Provoke	强势挑衅
+we02	Hammer	大锤	art		1	51	125	1	BD87BBC43BF69A57	Spinning Meteor II Finisher	Spinning Meteor	流星回旋
+we02	Hammer	大锤	art		1	52	110	1	F40C4432095E9A62	Spinning Meteor I Finisher	Spinning Meteor	流星回旋
+we02	Hammer	大锤	art		1	53	5	1	A7A2FECB88507C12	Typhoon Trigger I (1st-3rd Hits)	Typhoon Trigger	台风预警
+we02	Hammer	大锤	art		1	54	5	1	A7A2FECB88507C12	Typhoon Trigger II (1st-3rd Hits)	Typhoon Trigger	台风预警
+we02	Hammer	大锤	art		1	55	5	1	A7A2FECB88507C12	Typhoon Trigger III (1st-3rd Hits)	Typhoon Trigger	台风预警
+we02	Hammer	大锤	art		1	56	5	1	EE03014BF12968A7	Typhoon Trigger I (4th Hit)	Typhoon Trigger	台风预警
+we02	Hammer	大锤	art		1	57	5	1	EE03014BF12968A7	Typhoon Trigger I (5th Hit)	Typhoon Trigger	台风预警
+we02	Hammer	大锤	art		1	58	5	1	EE03014BF12968A7	Typhoon Trigger I (6th Hit)	Typhoon Trigger	台风预警
+we02	Hammer	大锤	art		1	59	5	1	EE03014BF12968A7	Typhoon Trigger II (4th Hit)	Typhoon Trigger	台风预警
+we02	Hammer	大锤	art		1	60	5	1	EE03014BF12968A7	Typhoon Trigger II (5th Hit)	Typhoon Trigger	台风预警
+we02	Hammer	大锤	art		1	61	5	1	EE03014BF12968A7	Typhoon Trigger II (6th Hit)	Typhoon Trigger	台风预警
+we02	Hammer	大锤	art		1	62	5	1	E7726161CC3729A5	Typhoon Trigger III (4th Hit)	Typhoon Trigger	台风预警
+we02	Hammer	大锤	art		1	63	5	1	E7726161CC3729A5	Typhoon Trigger III (5th Hit)	Typhoon Trigger	台风预警
+we02	Hammer	大锤	art		1	64	5	1	E7726161CC3729A5	Typhoon Trigger III (6th Hit)	Typhoon Trigger	台风预警
+we02	Hammer	大锤	art		1	65	50	1	C34C554537E8F8C8	Typhoon Trigger Lv1 Finisher	Typhoon Trigger	台风预警
+we02	Hammer	大锤	art		1	66	60	1	7F93B135554513E0	Typhoon Trigger Lv2 Finisher	Typhoon Trigger	台风预警
+we02	Hammer	大锤	art		1	67	50	1	44559946A1AB31A9	Typhoon Trigger Overcharge?	Typhoon Trigger	台风预警
+we02	Hammer	大锤	art		1	68	80	1	85BD0CCA72D8F36D	Typhoon Trigger Lv3 Finisher	Typhoon Trigger	台风预警
+we02	Hammer	大锤	art		1	69	20	1	CA9F595C7AF47BEF	Typhoon Trigger I (7th Hit)	Typhoon Trigger	台风预警
+we02	Hammer	大锤	art		1	70	20	1	CA9F595C7AF47BEF	Typhoon Trigger II (7th Hit)	Typhoon Trigger	台风预警
+we02	Hammer	大锤	art		1	71	20	1	CA9F595C7AF47BEF	Typhoon Trigger III (7th Hit)	Typhoon Trigger	台风预警
+we02	Hammer	大锤	art		0	93	6	1	33BB5CD8194638BF	Impact Press Shockwave	Impact Press Shockwave	冲击浪潮余波
+we02	Hammer	大锤	art		0	110	6	1	33BB5CD8194638BF	Impact Press Shockwave variant	Impact Press Shockwave	冲击浪潮余波
+we03	Lance	长枪	normal		0	0	0	0	33CE6BA1E2A9F6FB	Dummy	Dummy	
+we03	Lance	长枪	normal		0	1	20	2	3FBBBDF03D9007DF	Mid Thrust I/II	Mid Thrust v.1	中段突刺1，2
+we03	Lance	长枪	normal		0	2	27	2	B72730CEC28CBBC6	Draw Thrust?	Draw Thrust	拔刀突刺
+we03	Lance	长枪	normal		0	3	25	2	A206BE5E311C11C2	Mid Thrust III	Mid Thrust v.3	中段突刺3
+we03	Lance	长枪	normal		0	4	22	2	9B29D6DFA0202929	High Thrust I/II	High Thrust v.1	上段突刺1，2
+we03	Lance	长枪	normal		0	5	27	2	FAC7045DCD07FA14	High Thrust III	High Thrust v.3	上段突刺3
+we03	Lance	长枪	normal		0	6	20	2	3FBBBDF03D9007DF	Guard Thrust	Guard Thrust	防御突刺
+we03	Lance	长枪	normal		0	7	16	2	8EFD7A3CCAAE8826	Dash Attack	Dash Attack	人车
+we03	Lance	长枪	normal		0	8	50	2	0C07F443470EB8F2	Finishing Thrust	Finishing Thrust	人车终结刺
+we03	Lance	长枪	normal		0	9	30	2	1B815CD07FDC5305	Jumping Thrust	Jumping Thrust	跳跃突刺
+we03	Lance	长枪	normal		0	10	25	2	C2B779F886E276DF	Jumping Dash Attack?	Jumping Dash	空中突进
+we03	Lance	长枪	normal		0	11	50	2	AA65B1431732C8C1	Jumpin Finishing Thrust	Finishing Thrust	人车跳跃突刺
+we03	Lance	长枪	normal		0	12	50	2	35AB688AB1F95E94	Charged Counter Thrust	Counter-thrust	防御突刺（满蓄力）
+we03	Lance	长枪	normal		0	13	20	2	7C598479D930F9CC	Wide Sweep	Cross Sweep	横扫
+we03	Lance	长枪	normal		0	14	14	1	4B03A933A6BCE451	Shield Bash	Shield Smash	盾攻击
+we03	Lance	长枪	normal		0	15	16	2	8EFD7A3CCAAE8826	Dash Attack variant?	Dash Attack	人车
+we03	Lance	长枪	normal		0	16	50	2	022550B146FE2986	Reverse Finishing Sweep	Reverse Sweep	人车终结横扫
+we03	Lance	长枪	normal		0	17	16	2	C32F6205CD0C1D38	Triple Mid Thrust	Strong Mid Thrust	中段强突
+we03	Lance	长枪	normal		0	18	16	2	C32F6205CD0C1D38	Triple High Thrust	Strong High Thrust	上段强突
+we03	Lance	长枪	style	striker	0	19	67	2	D0EE5C7CF69E45CF	Striker Finishing Thrust	Finishing Thrust	人车终结刺
+we03	Lance	长枪	style	aerial	0	20	15	2	F118D0D23D7A0DEC	Aerial Triple Thrust	Aerial Triple Thrust	跳跃强突刺
+we03	Lance	长枪	style	adept	0	22	41	2	C5E1440CE774C7AA	Adept Counter Swipes (1st Hit)	Counter Swipes	十字切（武）
+we03	Lance	长枪	style	adept	0	23	36	2	2AAE9F2671A8BD2D	Adept Counter Swipes (2nd Hit)	Counter Swipes	十字切（武）
+we03	Lance	长枪	style	valor	0	30	20	1	8ECA753C4AF39D1F	Valor Shield Bash	Valor Shield Bash	挥盾攻击
+we03	Lance	长枪	style	valor	0	31	30	2	F1ED82082F005ECD	Valor Sheath Double Swipe (1st Hit)	Valor Sheath Double Swipe	十字切（勇）
+we03	Lance	长枪	style	valor	0	32	20	2	981A6081E85F5936	Valor Sheath Double Swipe (2nd Hit)	Valor Sheath Double Swipe	十字切（勇）
+we03	Lance	长枪	style	valor	0	33	50	2	24A0A45B7336F8DE	Valor Sheath Finishing Thrust	Finishing Thrust	人车终结刺
+we03	Lance	长枪	style	valor	0	34	50	2	23CAB0BB0018252A	Valor Sheath Reverse Sweep	Reverse Sweep	人车终结横扫
+we03	Lance	长枪	style	valor	0	35	50	2	D38FF7F06141C45D	Valor Sheath Jumping Finishing Thrust	Finishing Thrust	人车跳跃突刺
+we03	Lance	长枪	art		1	21	10	1	8F634CF843547E39	Shield Assault (1st Shield Hit)	Shield Assault	强袭盾冲
+we03	Lance	长枪	art		0	24	50	2	784B01CA2191A8AA	Shield Assault (Lance Finisher Hit)	Shield Assault	强袭盾冲
+we03	Lance	长枪	art		0	25	30	1	5887EB20150D6B4B	Shield Assault (Shield Finisher Hit)	Shield Assault	强袭盾冲
+we03	Lance	长枪	art		0	26	10	1	8F634CF843547E39	Shield Assault (Shield Multi Hit)	Shield Assault	强袭盾冲
+we03	Lance	长枪	art		1	27	45	2	8F33D8AE8843BD19	Corkscrew Jab I	Corkscrew Jab	螺旋推进
+we03	Lance	长枪	art		1	28	32	2	A96172618F7EE820	Corkscrew Jab II	Corkscrew Jab	螺旋推进
+we03	Lance	长枪	art		1	29	27	2	D4B8522AEC1E81CB	Corkscrew Jab III	Corkscrew Jab	螺旋推进
+we04	Heavy Bowgun	重弩	normal		0	0	0	0	33CE6BA1E2A9F6FB	Dummy	Dummy	
+we04	Heavy Bowgun	重弩	normal		0	1	2	1	02AC1C14970CF5B4	Melee Attack	Melee Attack	近战攻击
+we04	Heavy Bowgun	重弩	normal		0	2	5	1	7107476A41029D60	Jumping Melee Attack	Jumping Melee Attack	跳跃下砸
+we04	Heavy Bowgun	重弩	art		1	3	90	2	13B6A7DEA603F7ED	Void Piercer I	Void Piercer	射突型裂孔弹
+we04	Heavy Bowgun	重弩	art		1	4	120	2	303F3D98FE404532	Void Piercer II	Void Piercer	射突型裂孔弹
+we04	Heavy Bowgun	重弩	art		1	5	170	2	05559789B5B6C2F9	Void Piercer III	Void Piercer	射突型裂孔弹
+we07	Long Sword	太刀	normal		0	0	0	0	33CE6BA1E2A9F6FB	Dummy	Dummy	
+we07	Long Sword	太刀	normal		0	1	26	2	E6EA48F3CBF83652	Draw Slash	Draw Slash	纵斩
+we07	Long Sword	太刀	normal		0	2	14	2	03415AEF87CF942B	Thrust	Thrust	突刺
+we07	Long Sword	太刀	normal		0	3	26	2	E3DD8B5576AFF732	Step Slash	Step Slash	踏步纵斩
+we07	Long Sword	太刀	normal		0	4	14	2	03415AEF87CF942B	Mid-Spirit Thrust	Mid-Spirit Thrust	突刺
+we07	Long Sword	太刀	normal		0	5	18	2	56023B2F39C3EA5B	Rising Slash	Rising Slash	挑斩
+we07	Long Sword	太刀	normal		0	6	18	2	2FA433651AD82902	Spirit Rising Slash	Spirit Rising Slash	挑斩
+we07	Long Sword	太刀	normal		0	7	24	2	28D4658476585637	Sidestep Slash	Sidestep Slash	侧袈裟斩
+we07	Long Sword	太刀	normal		0	8	28	2	8644B564104BEFC8	Spirit Slash I	Spirit Blade I	气刃斩1
+we07	Long Sword	太刀	normal		0	9	16	2	55C42EA849B853AF	Spirtless Slash I	Spiritless Slash I	气刃斩1（无气）
+we07	Long Sword	太刀	normal		0	10	30	2	DFBC8D0D4017EE0A	Spirit Slash II	Spirit Blade II	气刃斩2
+we07	Long Sword	太刀	normal		0	11	12	2	E3F352C2C3F7710D	Spirit Slash III (1st Hit)	Spirit Blade III	气刃斩3
+we07	Long Sword	太刀	normal		0	12	14	2	C9DE44AB5412D645	Spirit Slash III (2nd Hit)	Spirit Blade III	气刃斩3
+we07	Long Sword	太刀	normal		0	13	34	2	E8B159FFF4364C31	Spirit Slash III (3rd Hit)	Spirit Blade III	气刃斩3
+we07	Long Sword	太刀	normal		0	14	26	2	F8E0797C1948221D	Jumping Slash	Jumping Slash	跳跃纵斩
+we07	Long Sword	太刀	normal		0	15	30	2	89A34525C65D15D7	Jumping Spirit Slash I	Jumping Spirit Blade	跳跃气刃斩
+we07	Long Sword	太刀	normal		0	16	16	2	70ED6F78EA9533AB	Jumping Spiritless Slash I	Jumping Spiritless Slash I	跳跃气刃斩（无气）
+we07	Long Sword	太刀	normal		0	17	12	2	EF71A1A3D1BA36E9	Jumping Spirit Slash II (1st Hit)	Jumping Spirit Blade	跳跃气刃二连斩
+we07	Long Sword	太刀	normal		0	18	36	2	965C8CEEB1791187	Jumping Spirit Slash II (2nd Hit)	Jumping Spirit Blade	跳跃气刃二连斩
+we07	Long Sword	太刀	normal		0	19	8	2	DDEFC2DFE8D8A6D7	Jumping Spiritless Slash II (1st Hit)	Jumping Spiritless Slash II	跳跃气刃二连（无气）
+we07	Long Sword	太刀	normal		0	20	20	2	069C0BD3E22625C3	Jumping Spiritless Slash II (2nd Hit)	Jumping Spiritless Slash II	跳跃气刃二连（无气）
+we07	Long Sword	太刀	normal		0	21	18	2	D9CEF88351D3D79F	Spirit Rising Slash (after Jumping Spirit II)?	Spirit Rising Slash	挑斩
+we07	Long Sword	太刀	normal		0	22	30	2	1A4736E40514631E	Spirit Rushing Slash	Spirit Rushing Slash	逆袈裟斩
+we07	Long Sword	太刀	normal		0	23	18	2	8EC7F44CE376F9F9	Spiritless Rushing Slash	Spiritless Rushing Slash	逆袈裟斩（无气）
+we07	Long Sword	太刀	normal		0	24	24	2	C24418C88F404763	Fade Slash variant?	Fade Slash	后袈裟斩
+we07	Long Sword	太刀	normal		0	25	10	2	2A03A8A561673BC1			
+we07	Long Sword	太刀	normal		0	26	24	2	28D4658476585637	Sidestep Slash	Sidestep Slash	侧袈裟斩
+we07	Long Sword	太刀	normal		0	27	24	2	28D4658476585637	Sidestep Slash	Sidestep Slash	侧袈裟斩
+we07	Long Sword	太刀	normal		0	28	24	2	743CCA5D1346161D	Fade Slash variant?	Fade Slash	后袈裟斩
+we07	Long Sword	太刀	normal		0	29	42	2	BCF0E61B96A35925	Red Spirit Roundslash	Spirit Roundslash	气刃大回旋
+we07	Long Sword	太刀	normal		0	30	42	2	EC9FF557F1CD4D89	Spirit Roundslash	Spirit Roundslash	气刃大回旋
+we07	Long Sword	太刀	normal		0	65	18	2	F44ECD7750DB9A4D	Rising Slash varitant?	Rising Slash	挑斩
+we07	Long Sword	太刀	normal		0	70	26	2	33B32B02759A5226	Step Slash variant?	Step Slash	踏步纵斩
+we07	Long Sword	太刀	normal		0	79	15	2	2135AA7BE5CBA34F			
+we07	Long Sword	太刀	style	aerial	0	52	10	2	CF7322118E549079	Aerial Slashes (1st Hit)	Aerial Slashes	跳跃二连斩
+we07	Long Sword	太刀	style	aerial	0	53	25	2	2027332D1F6C45ED	Aerial Slashes (2nd Hit)	Aerial Slashes	跳跃二连斩
+we07	Long Sword	太刀	style	aerial	0	54	12	2	FDF0DAACD6C531BF	Aerial Spirit Slash III (1st Hit)	Aerial Spirit Blade	跳跃气刃三连斩
+we07	Long Sword	太刀	style	aerial	0	55	14	2	C624B132C4A0698D	Aerial Spirit Slash III (2nd Hit)	Aerial Spirit Blade	跳跃气刃三连斩
+we07	Long Sword	太刀	style	aerial	0	56	34	2	B8D745D90A0A1CFC	Aerial Spirit Slash III (3rd Hit)	Aerial Spirit Blade	跳跃气刃三连斩
+we07	Long Sword	太刀	style	aerial	0	57	34	2	B8D745D90A0A1CFC	Aerial Spirit Slash III (3rd Hit)	Aerial Spirit Blade	跳跃气刃三连斩
+we07	Long Sword	太刀	style	aerial	0	58	6	2	1B8639DE8608F5D9	Aerial Spiritless Slash III (1st Hit)	Aerial Spiritless Slash III	跳跃气刃三连（无气）
+we07	Long Sword	太刀	style	aerial	0	59	6	2	D4E7524AA414124B	Aerial Spiritless Slash III (2nd Hit)	Aerial Spiritless Slash III	跳跃气刃三连（无气）
+we07	Long Sword	太刀	style	aerial	0	60	15	2	466F86D5EAC57AFA	Aerial Spiritless Slash III (3rd Hit)	Aerial Spiritless Slash III	跳跃气刃三连（无气）
+we07	Long Sword	太刀	style	aerial	0	61	15	2	466F86D5EAC57AFA	Aerial Spiritless Slash III (3rd Hit)	Aerial Spiritless Slash III	跳跃气刃三连（无气）
+we07	Long Sword	太刀	style	adept	0	62	25	2	9DC9551252F75439	Adept Slash	Adept Slash	一文字（武）
+we07	Long Sword	太刀	style	adept	0	63	30	2	EB5710608F7DAE44	Adept Spirit Reckoning (1st Hit)	Spirit Reckoning	气刃无双斩
+we07	Long Sword	太刀	style	adept	0	64	80	2	761CB9E42C99169F	Adept Spirit Reckoning (2nd Hit)	Spirit Reckoning	气刃无双斩
+we07	Long Sword	太刀	style	valor	0	66	20	2	7FE0002390D51F4E	Valor Sheath Upslash	Valor Sheathe Slash	一文字（勇）
+we07	Long Sword	太刀	style	valor	0	67	20	2	7FE0002390D51F4E	Valor Sheath Upslash	Valor Sheathe Slash	一文字（勇）
+we07	Long Sword	太刀	style	valor	0	68	35	2	38D64178E63520C7	Valor Spirit Reckoning (1st Hit)	Spirit Reckoning	刚气刃斩3
+we07	Long Sword	太刀	style	valor	0	69	60	2	9998AB4EA62FDC96	Valor Spirit Reckoning (2nd Hit)	Spirit Reckoning	刚气刃斩3
+we07	Long Sword	太刀	style	valor	0	71	24	2	6CDBD21F161DF7E1	Valor Sheath Fade Slash	Valor Sheathe Slash	后袈裟斩
+we07	Long Sword	太刀	style	valor	0	72	24	2	6CDBD21F161DF7E1	Valor Sheath Fade Slash	Valor Sheathe Slash	后袈裟斩
+we07	Long Sword	太刀	style	valor	0	73	24	2	6CDBD21F161DF7E1	Valor Sheath Fade Slash	Valor Sheathe Slash	后袈裟斩
+we07	Long Sword	太刀	style	valor	0	80	51	2	B9C1A6167D84F3DD	Valor Counter	Valor Counter	刚气刃斩1
+we07	Long Sword	太刀	style	valor	0	81	28	2	7749E9CFAAA3BC90	Valor Spirit Slash I	Valor Spirit Blade I	刚气刃斩1
+we07	Long Sword	太刀	style	valor	0	82	30	2	6B3AA1085A79CCC2	Valor Spirit Slash II	Valor Spirit Blade II	刚气刃斩2
+we07	Long Sword	太刀	style	valor	0	83	30	2	C4C479D577FC090E	Valor Sheath Spirit Rushing Slash	Spirit Rushing Slash	逆袈裟斩
+we07	Long Sword	太刀	style	valor	0	84	18	2	687E4F232728005F	Valor Sheath Spiritless Rushing Slash	Valor Sheathe Slash	逆袈裟斩（无气）
+we07	Long Sword	太刀	style	alchemy	0	74	30	2	590CFC656F557D8C	Alchemy Spirit Slash II?	Spirit Blade II	气刃斩2
+we07	Long Sword	太刀	style	alchemy	0	75	12	2	4330F15A2FD35875	Alchemy Spirit Slash III (1st Hit)?	Spirit Blade III	气刃斩3
+we07	Long Sword	太刀	style	alchemy	0	76	14	2	55741BBDCD20DF87	Alchemy Spirit Slash III (2nd Hit)?	Spirit Blade III	气刃斩3
+we07	Long Sword	太刀	style	alchemy	0	77	34	2	96901E689A8AE2DD	Alchemy Spirit Slash III (3rd Hit)?	Spirit Blade III	气刃斩3
+we07	Long Sword	太刀	style	alchemy	0	78	42	2	33E1DE2C3A1E366F	Alchemy Spirit Roundslash?	Spirit Roundslash	气刃大回旋
+we07	Long Sword	太刀	art		1	31	10	2	E5A74DF15A64A44E	Sakura Slash I (1st Blade Hit)	Sakura Slash	樱花气刃斩
+we07	Long Sword	太刀	art		1	32	10	2	E5A74DF15A64A44E	Sakura Slash I (2nd Blade Hit)	Sakura Slash	樱花气刃斩
+we07	Long Sword	太刀	art		1	33	10	2	7F04B0873073091D	Sakura Slash II (1st Blade Hit)	Sakura Slash	樱花气刃斩
+we07	Long Sword	太刀	art		1	34	10	2	ED7030C2E6B96ABC	Sakura Slash II (2nd Blade Hit)	Sakura Slash	樱花气刃斩
+we07	Long Sword	太刀	art		1	35	10	2	ED7030C2E6B96ABC	Sakura Slash III (1st Blade Hit)	Sakura Slash	樱花气刃斩
+we07	Long Sword	太刀	art		1	36	10	2	0D9F80A395E3A22F	Sakura Slash III (2nd Blade Hit)	Sakura Slash	樱花气刃斩
+we07	Long Sword	太刀	art		1	37	40	2	4D09E25573CAE92B	Sakura Slash I (Delayed Slash)	Sakura Slash	樱花气刃斩
+we07	Long Sword	太刀	art		1	38	40	2	4D09E25573CAE92B	Sakura Slash II (Delayed Slash 1st Hit)	Sakura Slash	樱花气刃斩
+we07	Long Sword	太刀	art		1	39	40	2	4D09E25573CAE92B	Sakura Slash III (Delayed Slash 1st Hit)	Sakura Slash	樱花气刃斩
+we07	Long Sword	太刀	art		0	40	42	2	BB71BB3BDC6CF688	Unhinged Spirit I	Unhinged Spirit	练气解放圆月斩
+we07	Long Sword	太刀	art		0	41	42	2	17DE3497C36DFCA2	Unhinged Spirit II	Unhinged Spirit	练气解放圆月斩
+we07	Long Sword	太刀	art		0	42	42	2	20AC1F4ADD9A38BC	Unhinged Spirit III	Unhinged Spirit	练气解放圆月斩
+we07	Long Sword	太刀	art		1	43	100	2	B5BE1AEE08686FBD	Critical Juncture I	Critical Juncture	镜花构
+we07	Long Sword	太刀	art		1	44	140	2	9F8ED28257652A0F	Critical Juncture II	Critical Juncture	镜花构
+we07	Long Sword	太刀	art		1	45	180	2	AEA9702651BEE354	Critical Juncture III	Critical Juncture	镜花构
+we07	Long Sword	太刀	art		1	46	20	2	27238E5835281BE9	Sakura Slash II (Delayed Slash 2nd Hit)	Sakura Slash	樱花气刃斩
+we07	Long Sword	太刀	art		1	47	20	2	27238E5835281BE9	Sakura Slash II (2nd Delayed Slash 2nd Hit)	Sakura Slash	樱花气刃斩
+we07	Long Sword	太刀	art		1	48	15	2	A667D24447FF5E4C	Sakura Slash III (Delayed Slash 2nd Hit)	Sakura Slash	樱花气刃斩
+we07	Long Sword	太刀	art		1	49	15	2	A667D24447FF5E4C	Sakura Slash III (Delayed Slash 3rd Hit)	Sakura Slash	樱花气刃斩
+we07	Long Sword	太刀	art		1	50	15	2	A667D24447FF5E4C	Sakura Slash III (2nd Delayed Slash 2nd Hit)	Sakura Slash	樱花气刃斩
+we07	Long Sword	太刀	art		1	51	15	2	A667D24447FF5E4C	Sakura Slash III (2nd Delayed Slash 3rd Hit)	Sakura Slash	樱花气刃斩
+we08	Switch Axe	斩击斧	normal		0	0	0	0	33CE6BA1E2A9F6FB	Dummy	Dummy	
+we08	Switch Axe	斩击斧	normal		0	1	50	2	8BEF5A2979F1498C	Axe: Overhead Slash	Axe: Overhead Slash	斧：纵斩
+we08	Switch Axe	斩击斧	normal		0	2	23	2	759BC850A30B3FED	Axe: Side Slash	Axe: Side Slash	斧：横斩
+we08	Switch Axe	斩击斧	normal		0	3	32	2	F32963FEF6E1048D	Axe: Upward Slash	Axe: Upward Slash	斧：上捞斩
+we08	Switch Axe	斩击斧	normal		0	4	19	2	FB81BA468B13E8A1	Axe: Forward Thrust	Axe: Forward Slash	斧：突进斩
+we08	Switch Axe	斩击斧	normal		0	5	22	2	EF32BF2955D4E31D	Axe: Left Wild Swing (1st Hit)	Axe: Left Wild Swing	斧：挥舞
+we08	Switch Axe	斩击斧	normal		0	6	22	2	EF32BF2955D4E31D	Axe: Right Wild Swing (1st Hit)	Axe: Right Wild Swing	斧：挥舞
+we08	Switch Axe	斩击斧	normal		0	7	22	2	EF32BF2955D4E31D	Axe: Left Wild Swing (Repeated Hits)	Axe: Left Wild Swing	斧：挥舞
+we08	Switch Axe	斩击斧	normal		0	8	22	2	EF32BF2955D4E31D	Axe: Right Wild Swing (Repeated Hits)	Axe: Right Wild Swing	斧：挥舞
+we08	Switch Axe	斩击斧	normal		0	9	32	2	5823733E3DE7F1D7	Sword: Overhead Slash/Axe: Morph Slash	Sword: Overhead Slash	剑：纵斩
+we08	Switch Axe	斩击斧	normal		0	10	25	2	ABC803A4C64268E4	Sword: Upward Slash	Sword: Upward Slash	剑：上捞斩
+we08	Switch Axe	斩击斧	normal		0	11	28	2	2A1B807E6070D003	Sword: Elemental Discharge Thrust	Sword: Element Discharge	属性解放突刺
+we08	Switch Axe	斩击斧	normal		0	12	25	2	BBDDBE4B98BACD97	Sword: Adept Double Upswing (1st Hit)	Sword: Adept Double Upswing	剑：二连上捞斩
+we08	Switch Axe	斩击斧	normal		0	13	25	2	0D9BB3C7C8A630B1	Sword: Adept Double Upswing (2nd Hit)	Sword: Adept Double Upswing	剑：二连上捞斩
+we08	Switch Axe	斩击斧	normal		0	14	13	2	0DD9258F4D132858	Sword: Elemental Discharge Ticks	Element Discharge	属性解放突刺（连打）
+we08	Switch Axe	斩击斧	normal		0	15	28	2	2A1B807E6070D003	Sword: Side Slash	Sword: Side Slash	剑：横斩
+we08	Switch Axe	斩击斧	normal		0	16	28	2	893818BCB8DD6D8B	Sword: Double Slash (1st Hit)	Sword: Double Slash	剑：二连斩
+we08	Switch Axe	斩击斧	normal		0	17	36	2	01F9129B5407C1C3	Sword: Double Slash (2nd Hit)	Sword: Double Slash	剑：二连斩
+we08	Switch Axe	斩击斧	normal		0	18	40	2	ABB2D44A7475D7B1	Axe: Jumping Slash	Axe: Jumping Slash	斧：跳跃斩
+we08	Switch Axe	斩击斧	normal		0	19	30	2	BBFF26E6A0325733	Sword: Jumping Downward Slash	Sword: Jumping Downward Slash	剑：跳跃斩
+we08	Switch Axe	斩击斧	normal		0	20	25	2	A1F81ED5F7EA5B64	Axe: Wild Sweep (1st Hit)	Wild Sweep	斧：横扫斩终结
+we08	Switch Axe	斩击斧	normal		0	21	30	2	A52CD7593C63EE63	Axe: Wild Sweep (2nd Hit)	Wild Sweep	斧：横扫斩终结
+we08	Switch Axe	斩击斧	normal		0	22	40	2	EBFB2E721F312319	Axe: Wild Sweep (3rd Hit)	Wild Sweep	斧：横扫斩终结
+we08	Switch Axe	斩击斧	normal		0	23	40	2	25886E86FB6DC3BB	Sword: Aerial Elemental Discharge Thrust	Jumping Element Discharge	跳跃属性解放突刺
+we08	Switch Axe	斩击斧	normal		0	30	23	2	759BC850A30B3FED	Axe: Side Slash Variant	Axe: Side Slash	斧：横斩
+we08	Switch Axe	斩击斧	normal		0	31	80	1	F9AC62B8058A0F32	Sword: Elemental Discharge Finisher (Power)	Discharge Finisher	属性解放终结
+we08	Switch Axe	斩击斧	normal		0	32	50	1	BC8D3DD67DEEA482	Sword: Finishing Discharge (Power)	Discharge Finisher	简易属性解放终结
+we08	Switch Axe	斩击斧	normal		0	33	35	2	A9ECD3E4015C50BC	Sword: Aerial Upslash	Sword: Aerial Upslash	剑：踩踏斩
+we08	Switch Axe	斩击斧	normal		0	37	15	2	18B2CE6CBE5F18CD	Axe: Heavy Slam (1st Hit)	Axe: Heavy Slam	暴风狂斧重击
+we08	Switch Axe	斩击斧	normal		0	38	55	2	88DCD6EB31B1C8C1	Axe: Heavy Slam (2nd Hit)	Axe: Heavy Slam	暴风狂斧重击
+we08	Switch Axe	斩击斧	normal		0	39	30	2	44530A3C622AD371	Sword: Jumping Downward Slash Variant	Sword: Jumping Downward Slash	剑：跳跃斩
+we08	Switch Axe	斩击斧	normal		0	64	32	2	3720EA2EB9447AE0	Axe: Valor Morph Wild Swing (1st Hit)	Axe: Valor Morph Wild Swing	剑：强变形斩
+we08	Switch Axe	斩击斧	normal		0	65	22	2	3720EA2EB9447AE0	Axe: Valor Morph Wild Swing (2nd Hit)	Axe: Valor Morph Wild Swing	剑：强变形斩
+we08	Switch Axe	斩击斧	normal		0	66	22	2	AB4D9E19D0D3CFD1	Axe: Valor Morph Wild Swing (3rd Hit)	Valor Morph Swing	剑：强变形斩
+we08	Switch Axe	斩击斧	normal		0	67	32	2	8D07FF0B771895C5	Axe. Valor Sheath Morph Wild Swing (1st Hit)	Valor Morph Swing	剑：强变形斩
+we08	Switch Axe	斩击斧	normal		0	68	25	2	BB0B5488833A71EC	Sword: Alchemy Reload?	Sword: Alchemy Reload	斧：装填横扫
+we08	Switch Axe	斩击斧	normal		0	69	20	2	139BEDB9345F1E3F	Axe: Valor Sheath Wild Sweep (1st Hit)	Wild Sweep	斧：横扫斩终结
+we08	Switch Axe	斩击斧	normal		0	70	25	2	B882B324BB2699BC	Axe: Valor Sheath Wild Sweep (2nd Hit)	Wild Sweep	斧：横扫斩终结
+we08	Switch Axe	斩击斧	normal		0	71	40	2	C38B5DB736BDE5E2	Axe: Valor Sheath Wild Sweep (3rd Hit)	Wild Sweep	斧：横扫斩终结
+we08	Switch Axe	斩击斧	normal		0	72	23	2	E44E9144C69134F1	Sword: Valor Sheath Morph Slash (to Axe)	Sword: Valor Sheath Morph Slash	剑：变形斩
+we08	Switch Axe	斩击斧	normal		0	73	25	2	CD6C25E68B8FD128	Sword: Valor Sheath Upward Slash	Sword: Valor Sheath Upward Slash	剑：上捞斩
+we08	Switch Axe	斩击斧	normal		0	74	28	2	1A170CB2B8BA1F03	Sword:Valor Sheath Double Slash (1st Hit)	Sword: Valor Sheath Double Slash	剑：二连斩
+we08	Switch Axe	斩击斧	normal		0	75	36	2	6726CB4F8E56C46B	Sword: Valor Sheath Double Slash (2nd Hit)	Sword: Valor Sheath Double Slash	剑：二连斩
+we08	Switch Axe	斩击斧	normal		0	76	32	2	48F04F9066CF858D	Axe: Valor Sheath Morph Slash (to Sword)	Axe: Valor Sheath Morph Slash	斧：变形斩
+we08	Switch Axe	斩击斧	normal		0	77	28	2	BB83A4F69EF67D7B	Axe: Valor Strong Morph Slash (1st Hit)	Axe: Valor Strong Morph Slash	斧：强变形斩
+we08	Switch Axe	斩击斧	normal		0	78	36	2	6E481DCD00645AF3	Axe: Valor Strong Morph Slash (2nd Hit)	Axe: Valor Strong Morph Slash	斧：强变形斩
+we08	Switch Axe	斩击斧	normal		0	79	24	2	7E93AB7BC0F56635			
+we08	Switch Axe	斩击斧	normal		0	80	32	2	D0226CDF337C749D			
+we08	Switch Axe	斩击斧	normal		0	86	40	1	4F32490E0000574A	Sword: Valor Double Discharge (1st Hit, Power)	Valor Double Discharge	剑：属性解放二连终结
+we08	Switch Axe	斩击斧	normal		0	87	60	1	9E6E1092B3242383	Sword: Valor Double Discharge (2nd Hit, Power)	Valor Double Discharge	剑：属性解放二连终结
+we08	Switch Axe	斩击斧	normal		0	90	50	2	47A1EB5E2182E272	Axe: Valor State Overhead Slash	Axe: Valor State Overhead Slash	斧：纵斩
+we08	Switch Axe	斩击斧	normal		0	91	32	2	E6F953CC5F1932F1	Axe: Valor State Upswing	Axe: Valor State Upswing	斧：上捞斩
+we08	Switch Axe	斩击斧	normal		0	92	80	1	3D98BC5E765306D7	Sword: Elemental Discharge Finisher (Ailment)	Discharge Finisher	属性解放终结
+we08	Switch Axe	斩击斧	normal		0	93	80	1	4EF840468C3907E6	Sword: Elemental Discharge Finisher (Exhaust)	Discharge Finisher	属性解放终结
+we08	Switch Axe	斩击斧	normal		0	94	50	1	5A27F58E072BBAFE	Sword: Finishing Discharge (Ailment)	Discharge Finisher	简易属性解放终结
+we08	Switch Axe	斩击斧	normal		0	95	50	1	E24545B52EDED0E1	Sword: Finishing Discharge (Exhaust)	Discharge Finisher	简易属性解放终结
+we08	Switch Axe	斩击斧	normal		0	96	40	1	4F5B9A46C0E1C597	Sword: Valor Double Discharge (1st Hit, Ailment)	Valor Double Discharge	剑：属性解放二连终结
+we08	Switch Axe	斩击斧	normal		0	97	40	1	EDD53C7D3B815042	Sword: Valor Double Discharge (1st Hit, Exhaust)	Valor Double Discharge	剑：属性解放二连终结
+we08	Switch Axe	斩击斧	normal		0	98	60	1	1ECBADDB54231176	Sword: Valor Double Discharge (2nd Hit, Ailment)	Valor Double Discharge	剑：属性解放二连终结
+we08	Switch Axe	斩击斧	normal		0	99	60	1	3CADDB429E330CFF	Sword: Valor Double Discharge (2nd Hit, Exhaust)	Valor Double Discharge	剑：属性解放二连终结
+we08	Switch Axe	斩击斧	normal		0	112	22	2	790211DFEABABFE1	Sword: Valor State Dodge Double Slash (1st Hit)	Sword: Valor State Dodge Double Slash	剑：二连斩
+we08	Switch Axe	斩击斧	normal		0	113	30	2	8ED4332952B6F139	Sword: Valor State Dodge Double Slash (2nd Hit)	Sword: Valor State Dodge Double Slash	剑：二连斩
+we08	Switch Axe	斩击斧	normal		0	114	32	2	3720EA2EB9447AE0	Axe: Upswing Variant	Axe: Upswing	斧：上捞斩
+we08	Switch Axe	斩击斧	art		0	24	80	1	CCF83179A3082047	Trance Slash I (Finisher, Power)	Trance Slash	变形斜斩
+we08	Switch Axe	斩击斧	art		0	25	90	1	9343E890F921FB3D	Trance Slash II (Finisher, Power)	Trance Slash	变形斜斩
+we08	Switch Axe	斩击斧	art		0	26	100	1	64E8E7C7CCDB3C13	Trance Slash III (Finisher, Power)	Trance Slash	变形斜斩
+we08	Switch Axe	斩击斧	art		0	27	20	1	B0098AF93229CE83	Trance Slash I (Demon Riot Finisher 2nd Hit, Power)	Trance Slash	变形斜斩
+we08	Switch Axe	斩击斧	art		0	28	30	1	B1E1DFBFCF7187F9	Trance Slash II (Demon Riot Finisher 2nd Hit, Power)	Trance Slash	变形斜斩
+we08	Switch Axe	斩击斧	art		0	29	40	1	224C2F828357748F	Trance Slash III (Demon Riot Finisher 2nd Hit, Power)	Trance Slash	变形斜斩
+we08	Switch Axe	斩击斧	art		0	34	25	2	9DF6157961220756	Enegy Charge I	Energy Charge	能量累积
+we08	Switch Axe	斩击斧	art		0	35	25	2	9DF6157961220756	Enegy Charge II	Energy Charge	能量累积
+we08	Switch Axe	斩击斧	art		0	36	25	2	9DF6157961220756	Enegy Charge III	Energy Charge	能量累积
+we08	Switch Axe	斩击斧	art		0	40	13	2	57ED475543462F96	Trance Slash I (1st Hit)	Trance Slash	变形斜斩
+we08	Switch Axe	斩击斧	art		0	41	15	2	2B5B3AE6ADFD6EB4	Trance Slash II (1st Hit)	Trance Slash	变形斜斩
+we08	Switch Axe	斩击斧	art		0	42	18	2	ECC21B1896151B19	Trance Slash III (1st Hit)	Trance Slash	变形斜斩
+we08	Switch Axe	斩击斧	art		0	43	15	2	EAA127EB74E08F75	Trance Slash I (2nd Hit)	Trance Slash	变形斜斩
+we08	Switch Axe	斩击斧	art		0	44	17	2	9D876A807550EF8B	Trance Slash II (2nd Hit)	Trance Slash	变形斜斩
+we08	Switch Axe	斩击斧	art		0	45	20	2	EF96F481CFE63C9E	Trance Slash III (2nd Hit)	Trance Slash	变形斜斩
+we08	Switch Axe	斩击斧	art		0	46	20	2	8964184A8E4A903F	Trance Slash I (3rd Hit)	Trance Slash	变形斜斩
+we08	Switch Axe	斩击斧	art		0	47	22	2	5CD20BDBF901CF5D	Trance Slash II (3rd Hit)	Trance Slash	变形斜斩
+we08	Switch Axe	斩击斧	art		0	48	25	2	F1B867AEF11BA1C2	Trance Slash III (3rd Hit)	Trance Slash	变形斜斩
+we08	Switch Axe	斩击斧	art		0	49	20	2	8964184A8E4A903F	Trance Slash I (4th Hit)	Trance Slash	变形斜斩
+we08	Switch Axe	斩击斧	art		0	50	24	2	D6A3401D742B1013	Trance Slash II (4th Hit)	Trance Slash	变形斜斩
+we08	Switch Axe	斩击斧	art		0	51	28	2	4D7EB0E0DCDD3CD7	Trance Slash III (4th Hit)	Trance Slash	变形斜斩
+we08	Switch Axe	斩击斧	art		0	52	25	2	F1B867AEF11BA1C2	Trance Slash I (5th Hit)	Trance Slash	变形斜斩
+we08	Switch Axe	斩击斧	art		0	53	29	2	6893D87259CDCE86	Trance Slash II (5th Hit)	Trance Slash	变形斜斩
+we08	Switch Axe	斩击斧	art		0	54	33	2	D6DE7BBA5F9340FA	Trance Slash III (5th Hit)	Trance Slash	变形斜斩
+we08	Switch Axe	斩击斧	art		0	55	30	2	4F746F4C03905837	Trance Slash I (6th Hit)	Trance Slash	变形斜斩
+we08	Switch Axe	斩击斧	art		0	56	35	2	AFB2FB0EB2C6851A	Trance Slash II (6th Hit)	Trance Slash	变形斜斩
+we08	Switch Axe	斩击斧	art		0	57	40	2	3F3F081C96A0DE81	Trance Slash III (6th Hit)	Trance Slash	变形斜斩
+we08	Switch Axe	斩击斧	art		0	58	15	2	F04738AE5BBF83F6	Trance Slash I (ED Ticks)	Trance Slash	变形斜斩
+we08	Switch Axe	斩击斧	art		0	59	25	2	7675846CE09569C0	Trance Slash II (ED Ticks)	Trance Slash	变形斜斩
+we08	Switch Axe	斩击斧	art		0	60	30	2	4F746F4C03905837	Trance Slash III (ED Ticks)	Trance Slash	变形斜斩
+we08	Switch Axe	斩击斧	art		0	61	70	2	511FFC1408B7CF9E	Trance Slash I (Demon Riot Finisher 1st Hit)	Trance Slash	变形斜斩
+we08	Switch Axe	斩击斧	art		0	62	80	2	9EE5B1D685C8AC54	Trance Slash II (Demon Riot Finisher 1st Hit)	Trance Slash	变形斜斩
+we08	Switch Axe	斩击斧	art		0	63	90	2	E4EAAB6CF5EC3680	Trance Slash III (Demon Riot Finisher 1st Hit)	Trance Slash	变形斜斩
+we08	Switch Axe	斩击斧	art		0	81	16	2	9AAC444517F62DF9	Trance Slash I/II/II (Tempest Axe 1st Hit)	Trance Slash	变形斜斩
+we08	Switch Axe	斩击斧	art		0	82	10	2	73E6D82CDF848403	Trance Slash I/II/II (Tempest Axe 2nd Hit)	Trance Slash	变形斜斩
+we08	Switch Axe	斩击斧	art		0	83	10	2	73E6D82CDF848403	Trance Slash I/II/II (Tempest Axe 3rd Hit)	Trance Slash	变形斜斩
+we08	Switch Axe	斩击斧	art		0	84	10	2	73E6D82CDF848403	Trance Slash I/II/II (Tempest Axe 4th Hit)	Trance Slash	变形斜斩
+we08	Switch Axe	斩击斧	art		0	85	34	2	A0A690BD258B5BDB	Trance Slash I/II/II (Tempest Axe 5th Hit)	Trance Slash	变形斜斩
+we08	Switch Axe	斩击斧	art		0	88	22	2	92175164F6505AD2	Tempest Axe I/II/III (1st Hit)	Tempest Axe	暴风狂斧
+we08	Switch Axe	斩击斧	art		0	89	22	2	92175164F6505AD2	Tempest Axe I/II/III (2nd Hit)	Tempest Axe	暴风狂斧
+we08	Switch Axe	斩击斧	art		0	100	80	1	FF4D7BB0F804AD21	Trance Slash I (Finisher, Ailment)	Trance Slash	变形斜斩
+we08	Switch Axe	斩击斧	art		0	101	80	1	40C86AB3E5F1BA01	Trance Slash I (Finisher, Exhaust)	Trance Slash	变形斜斩
+we08	Switch Axe	斩击斧	art		0	102	90	1	37123E9FFC1C075B	Trance Slash II (Finisher, Ailment)	Trance Slash	变形斜斩
+we08	Switch Axe	斩击斧	art		0	103	90	1	A18BBA5E695CF1FB	Trance Slash II (Finisher, Exhaust)	Trance Slash	变形斜斩
+we08	Switch Axe	斩击斧	art		0	104	100	1	6F72890481CC75F5	Trance Slash III (Finisher, Ailment)	Trance Slash	变形斜斩
+we08	Switch Axe	斩击斧	art		0	105	100	1	0BC48D461A5103D5	Trance Slash III (Finisher, Exhaust)	Trance Slash	变形斜斩
+we08	Switch Axe	斩击斧	art		0	106	20	1	8A707E3DB5B84043	Trance Slash I (Demon Riot Finisher 2nd Hit, Ailment)	Trance Slash	变形斜斩
+we08	Switch Axe	斩击斧	art		0	107	20	1	CBEAED40A3A473A3	Trance Slash I (Demon Riot Finisher 2nd Hit, Exhaust)	Trance Slash	变形斜斩
+we08	Switch Axe	斩击斧	art		0	108	30	1	D414EC7B48FFED39	Trance Slash II (Demon Riot Finisher 2nd Hit, Ailment)	Trance Slash	变形斜斩
+we08	Switch Axe	斩击斧	art		0	109	30	1	9299FD785B12E059	Trance Slash II (Demon Riot Finisher 2nd Hit, Exhaust)	Trance Slash	变形斜斩
+we08	Switch Axe	斩击斧	art		0	110	40	1	FCB322C706E5E64F	Trance Slash III (Demon Riot Finisher 2nd Hit, Ailment)	Trance Slash	变形斜斩
+we08	Switch Axe	斩击斧	art		0	111	40	1	63C69E857143A7EF	Trance Slash III (Demon Riot Finisher 2nd Hit, Exhaust)	Trance Slash	变形斜斩
+we09	Gunlance	铳枪	normal		0	0	0	0	33CE6BA1E2A9F6FB	Dummy	Dummy	
+we09	Gunlance	铳枪	normal		0	1	21	2	0FBFC4F5088E3130	Thrust I/II	Forward Thrust v.1	前突刺1，2
+we09	Gunlance	铳枪	normal		0	2	24	2	2405483509DA080F	Thurst III	Forward Thrust v.3	前突刺3
+we09	Gunlance	铳枪	normal		0	3	16	2	9213BB43628724A7	Guard Thrust	Guard Thrust	上方突刺1，2，3
+we09	Gunlance	铳枪	normal		0	4	25	2	511746E9FE3A8344	Upswing	Rising Slash	上捞
+we09	Gunlance	铳枪	normal		0	5	28	2	3F675C8F52F37E6F	Running Upswing	Lunging Upward Thrust	踏步上突刺
+we09	Gunlance	铳枪	normal		0	6	27	2	2BA5772B19F2F2AE	Stationary Upward Thrust	Stationary Upward Thrust	原地上突刺
+we09	Gunlance	铳枪	normal		0	7	28	2	48C7AEE69F63C3ED	Draw Upswing	Draw Upswing	踏步上突刺
+we09	Gunlance	铳枪	normal		0	8	200	1	41A4249D782C6843			
+we09	Gunlance	铳枪	normal		0	9	64	1	0A6B288F0A59D036			
+we09	Gunlance	铳枪	normal		0	10	80	1	962A4AC12F550144			
+we09	Gunlance	铳枪	normal		0	11	38	2	A71009DD5CAEE939	Slam	Smash	叩击
+we09	Gunlance	铳枪	normal		0	12	22	2	63AF4D2B245D2497	Jumping Thrust	Jumping Thrust	跳跃突刺
+we09	Gunlance	铳枪	normal		0	13	40	2	360B84F3451D5682	Jumping Slam	Jumping Smash	跳跃叩击（持刀）
+we09	Gunlance	铳枪	style	adept	0	14	40	2	47CA585831729A55	Adept Reload Upswing	Adept Reload Upswing	上突刺装填（武）
+we09	Gunlance	铳枪	style	adept	0	15	50	2	E1CAD4A47F5DAEFA	Adept Slam	Adept Slam	强叩击
+we09	Gunlance	铳枪	style	valor	0	18	36	2	EB90E14E7BCFAC89	Valor Reload Upswing	Valor Reload Upswing	上突刺装填（勇）
+we09	Gunlance	铳枪	art		0	16	50	2	919488A53209555C	Blast Dash I/II/III Slam	Blast Dash	爆风突进
+we09	Gunlance	铳枪	art		0	17	50	2	919488A53209555C	Blast Dash III Aerial Slam	Blast Dash	爆风突进
+we10	Bow	弓	normal		0	0	10	2	A2FFF9CDD86C93AB	Melee Attack 1	Melee Attack 1	近战攻击1
+we10	Bow	弓	normal		0	1	24	2	BDB3A3B9CAEE3CD7	Melee Attack 2	Melee Attack 2	近战攻击2
+we10	Bow	弓	normal		0	2	24	2	F7FD5D37E4534DD8	Jumping Arrow Attack	Jump Shot	跳跃发射
+we10	Bow	弓	art		0	3	30	2	E8AA9C6D47D5D39E	Tactical Retreat I/II/III Melee Attack	Tactical Retreat Melee	躲避射法近身斩
+we11	Dual Blades	双剑	normal		0	0	0	0	33CE6BA1E2A9F6FB	Dummy	Dummy	
+we11	Dual Blades	双剑	normal		0	1	8	2	2819A6F7FFD089AA	Double Slash  I (1st Hit)	Double Slash I	二段斩
+we11	Dual Blades	双剑	normal		0	2	7	2	B7EEEDFBAEC32ED9	Double Slash II (1st Hit)	Double Slash II	二段回斩
+we11	Dual Blades	双剑	normal		0	3	10	2	EF23EB3BF43A8E90	Double Slash II (2nd Hit)	Double Slash II	二段回斩
+we11	Dual Blades	双剑	normal		0	4	10	2	D3D61919B8A6A3DC	Circle Slash (1st Hit)	Circle Slash	右二连斩
+we11	Dual Blades	双剑	normal		0	5	13	2	FFB000A717E86A3B	Circle Slash (2nd Hit)	Circle Slash	右二连斩
+we11	Dual Blades	双剑	normal		0	6	13	2	FFB000A717E86A3B	Circle Slash (3rd Hit)	Circle Slash	右二连斩
+we11	Dual Blades	双剑	normal		0	7	7	2	B7EEEDFBAEC32ED9	Draw Attack (Unsheathed, 1st Hit)	Draw Attack	突进斩
+we11	Dual Blades	双剑	normal		0	8	18	2	DC23B7CBA74BE1BA	Up Slash	Up Slash	上捞斩
+we11	Dual Blades	双剑	normal		0	9	12	2	9CC1C342F37E2954	Double Slash I (2nd Hit)	Double Slash I	二段斩
+we11	Dual Blades	双剑	normal		0	10	7	2	B7EEEDFBAEC32ED9	Draw Attack (Unsheathed, 2nd Hit)	Draw Attack	突进斩
+we11	Dual Blades	双剑	normal		0	11	7	2	5AE729B168FA28B3	Draw Attack (3rd Hit)	Draw Attack	突进斩
+we11	Dual Blades	双剑	normal		0	12	7	2	5AE729B168FA28B3	Draw Attack (4th Hit)	Draw Attack	突进斩
+we11	Dual Blades	双剑	normal		0	13	18	2	1BC457F675A48C3F	Demon Dance (Finisher 1st Hit)	Demon Dance	乱舞
+we11	Dual Blades	双剑	normal		0	14	18	2	1BC457F675A48C3F	Demon Dance (Finisher 2nd Hit)	Demon Dance	乱舞
+we11	Dual Blades	双剑	normal		0	15	16	2	E3E1A56F4043AC24	Right Demon Spinning Slashes (1st Hit)	Right Demon Spinning Slashes	右回旋斩
+we11	Dual Blades	双剑	normal		0	16	6	2	4D07FAB3D4FFD680	Right Demon Spinning Slashes (2nd Hit)	Right Demon Spinning Slashes	右回旋斩
+we11	Dual Blades	双剑	normal		0	17	8	2	2819A6F7FFD089AA	Right Demon Spinning Slashes (3rd Hit)	Right Demon Spinning Slashes	右回旋斩
+we11	Dual Blades	双剑	normal		0	18	16	2	73D234ABDD57D160	Left Demon Spinning Slashes (1st Hit)	Left Demon Spinning Slashes	左回旋斩
+we11	Dual Blades	双剑	normal		0	19	6	2	72117C6493A68E76	Left Demon Spinning Slashes (2nd Hit)	Left Demon Spinning Slashes	左回旋斩
+we11	Dual Blades	双剑	normal		0	20	8	2	2819A6F7FFD089AA	Left Demon Spinning Slashes (3rd Hit)	Left Demon Spinning Slashes	左回旋斩
+we11	Dual Blades	双剑	normal		0	21	29	2	88CDB5A69BF8A537	Demon Dance (1st Hit)	Demon Dance	乱舞
+we11	Dual Blades	双剑	normal		0	22	4	2	99C1BB8C3BC7D7E5	Demon Dance (Multi Hit)	Demon Dance	乱舞
+we11	Dual Blades	双剑	normal		0	23	4	2	99C1BB8C3BC7D7E5	Demon Dance (Multi Hit)	Demon Dance	乱舞
+we11	Dual Blades	双剑	normal		0	24	30	2	36DF1DB1A5A123F2			
+we11	Dual Blades	双剑	normal		0	25	7	2	5AE729B168FA28B3	Draw Attack (Sheathed, 1st Hit)	Draw Attack	突进斩
+we11	Dual Blades	双剑	normal		0	26	7	2	5AE729B168FA28B3	Draw Attack (Sheathed, 2nd Hit)	Draw Attack	突进斩
+we11	Dual Blades	双剑	normal		0	27	7	2	5AE729B168FA28B3	Right Dual Side Slashes (1st Hit)	Right Dual Side Slashes	右二连斩
+we11	Dual Blades	双剑	normal		0	28	10	2	D3D61919B8A6A3DC	Right Dual Side Slashes (2nd Hit)	Right Dual Side Slashes	右二连斩
+we11	Dual Blades	双剑	normal		0	29	9	2	01F4C59D2A449771	Left Dual Side Slashes (1st Hit)	Left Dual Side Slashes	左二连斩
+we11	Dual Blades	双剑	normal		0	30	12	2	5335AD9F8E7C3A36	Left Dual Side Slashes (2nd Hit)	Left Dual Side Slashes	左二连斩
+we11	Dual Blades	双剑	normal		0	31	4	2	30689BAA341B58D4	Demon Six-Way Slash (1st Hit)	Demon Six-Way Slash	六段斩
+we11	Dual Blades	双剑	normal		0	32	8	2	181F9E30347C9FD0	Demon Six-Way Slash (2nd Hit)	Demon Six-Way Slash	六段斩
+we11	Dual Blades	双剑	normal		0	33	4	2	55F91FF3774CD28D	Demon Six-Way Slash (3rd Hit)	Demon Six-Way Slash	六段斩
+we11	Dual Blades	双剑	normal		0	34	8	2	91BB37B81C7F4889	Demon Six-Way Slash (4th Hit)	Demon Six-Way Slash	六段斩
+we11	Dual Blades	双剑	normal		0	35	12	2	F89D0308E069B38C	Demon Six-Way Slash (5th Hit)	Demon Six-Way Slash	六段斩
+we11	Dual Blades	双剑	normal		0	36	12	2	F89D0308E069B38C	Demon Six-Way Slash (6th Hit)	Demon Six-Way Slash	六段斩
+we11	Dual Blades	双剑	normal		0	37	18	2	A6D43E39B6DF5AFA	Right Demon Double Roundslash	Right Demon Double Roundslash	右二回旋斩
+we11	Dual Blades	双剑	normal		0	38	6	2	634A3FD6DCF40254	Right Demon Double Roundslash	Right Demon Double Roundslash	右二回旋斩
+we11	Dual Blades	双剑	normal		0	39	10	2	BD4F7860DD0D8430	Right Demon Double Roundslash	Right Demon Double Roundslash	右二回旋斩
+we11	Dual Blades	双剑	normal		0	40	18	2	A6D43E39B6DF5AFA	Left Demon Double Roundslash	Left Demon Double Roundslash	左二回旋斩
+we11	Dual Blades	双剑	normal		0	41	6	2	634A3FD6DCF40254	Left Demon Double Roundslash	Left Demon Double Roundslash	左二回旋斩
+we11	Dual Blades	双剑	normal		0	42	10	2	BD4F7860DD0D8430	Left Demon Double Roundslash	Left Demon Double Roundslash	左二回旋斩
+we11	Dual Blades	双剑	normal		0	43	8	2	A010FACFA2F311A1	Arch Hurricane Dance (3rd Hit)	Hurricane Dance	鬼人连斩
+we11	Dual Blades	双剑	normal		0	44	8	2	382C916B3FE1F2BE	Arch Hurricane Dance (4th Hit)	Hurricane Dance	鬼人连斩
+we11	Dual Blades	双剑	normal		0	45	20	2	4BBE475252248652	Arch Hurricane Dance (Finisher)	Hurricane Dance	鬼人连斩
+we11	Dual Blades	双剑	normal		0	46	20	2	4BBE475252248652	Arch Hurricane Dance (Finisher)	Hurricane Dance	鬼人连斩
+we11	Dual Blades	双剑	normal		0	47	16	2	D5A49EEC5F3BF872	Right Arch Spinning Slashes (1st Hit)	Right Arch Spinning Slashes	右回旋斩
+we11	Dual Blades	双剑	normal		0	48	6	2	2D7BAC48F101864A	Right Arch Spinning Slashes (2nd Hit)	Right Arch Spinning Slashes	右回旋斩
+we11	Dual Blades	双剑	normal		0	49	8	2	C646BCB77DEB8918	Right Arch Spinning Slashes (3rd Hit)	Right Arch Spinning Slashes	右回旋斩
+we11	Dual Blades	双剑	normal		0	50	16	2	D5A49EEC5F3BF872	Left Arch Spinning Slashes (1st Hit)	Left Arch Spinning Slashes	左回旋斩
+we11	Dual Blades	双剑	normal		0	51	6	2	2D7BAC48F101864A	Left Arch Spinning Slashes (2nd Hit)	Left Arch Spinning Slashes	左回旋斩
+we11	Dual Blades	双剑	normal		0	52	8	2	C646BCB77DEB8918	Left Arch Spinning Slashes (3rd Hit)	Left Arch Spinning Slashes	左回旋斩
+we11	Dual Blades	双剑	normal		0	53	18	2	6C3B04B58ED1BE04	Right Arch Double Roundslash (1st Hit)	Right Arch Double Roundslash	右二回旋斩
+we11	Dual Blades	双剑	normal		0	54	6	2	2D7BAC48F101864A	Right Arch Double Roundslash (2nd Hit)	Right Arch Double Roundslash	右二回旋斩
+we11	Dual Blades	双剑	normal		0	55	18	2	6C3B04B58ED1BE04	Left Arch Double Roundslash (1st Hit)	Left Arch Double Roundslash	左二回旋斩
+we11	Dual Blades	双剑	normal		0	56	10	2	35A8835A3A8ACAEE	Right Arch Double Roundslash (3rd Hit)	Right Arch Double Roundslash	右二回旋斩
+we11	Dual Blades	双剑	normal		0	57	6	2	2D7BAC48F101864A	Left Arch Double Roundslash (2nd Hit)	Left Arch Double Roundslash	左二回旋斩
+we11	Dual Blades	双剑	normal		0	58	10	2	35A8835A3A8ACAEE	Left Arch Double Roundslash (3rd Hit)	Left Arch Double Roundslash	左二回旋斩
+we11	Dual Blades	双剑	normal		0	59	8	2	382C916B3FE1F2BE	Arch Hurricane Dance (1st Hit)	Hurricane Dance	鬼人连斩
+we11	Dual Blades	双剑	normal		0	60	8	2	382C916B3FE1F2BE	Arch Hurricane Dance (2nd Hit)	Hurricane Dance	鬼人连斩
+we11	Dual Blades	双剑	normal		0	61	10	2	B6045E420783894C	Jumping Double Slash (1st Hit)	Jumping Double Slash	跳跃二段斩
+we11	Dual Blades	双剑	normal		0	62	13	2	5247759F5B2AC0AB	Jumping Double Slash (2nd Hit)	Jumping Double Slash	跳跃二段斩
+we11	Dual Blades	双剑	normal		0	63	12	2	22F1E592A3F26C67	Jumping Spinning Slashes (1st Hit)	Aerial Spinning Slash	空中回旋乱舞
+we11	Dual Blades	双剑	normal		0	64	15	2	A31C72DBE60FB8DA	Jumping Spinning Slashes (2nd Hit)	Aerial Spinning Slash	空中回旋乱舞
+we11	Dual Blades	双剑	normal		0	65	15	2	A31C72DBE60FB8DA	Jumping Spinning Slashes (3rd Hit)	Aerial Spinning Slash	空中回旋乱舞
+we11	Dual Blades	双剑	normal		0	66	12	2	22F1E592A3F26C67	Jumping Spinning Slashes (4th Hit)	Aerial Spinning Slash	空中回旋乱舞
+we11	Dual Blades	双剑	normal		0	67	23	2	82DDB710529F0F15			
+we11	Dual Blades	双剑	normal		0	68	23	2	82DDB710529F0F15			
+we11	Dual Blades	双剑	normal		0	69	7	2	8E07D58345CF9A1E			
+we11	Dual Blades	双剑	normal		128	76	7	0	4C7BCE5E86DDCE0A			
+we11	Dual Blades	双剑	normal		128	77	18	2	26AD1CBED8CEAEA5			
+we11	Dual Blades	双剑	normal		0	99	10	2	B6045E420783894C	Jumping Finishing Slashes (3rd Hit)	Jumping Finishing Slashes	跳跃终结连斩
+we11	Dual Blades	双剑	normal		0	100	10	2	B6045E420783894C	Jumping Finishing Slashes (4th Hit)	Jumping Finishing Slashes	跳跃终结连斩
+we11	Dual Blades	双剑	normal		0	101	7	2	C900D88613DCE283	Jumping Finishing Slashes (5th Hit)	Jumping Finishing Slashes	跳跃终结连斩
+we11	Dual Blades	双剑	normal		0	102	7	2	C900D88613DCE283	Jumping Finishing Slashes (6th Hit)	Jumping Finishing Slashes	跳跃终结连斩
+we11	Dual Blades	双剑	normal		0	103	16	2	EE9B04BEA8EE2AE4	Jumping Finishing Slashes (1st Hit)	Jumping Finishing Slashes	跳跃终结连斩
+we11	Dual Blades	双剑	normal		0	104	16	2	EE9B04BEA8EE2AE4	Jumping Finishing Slashes (2nd Hit)	Jumping Finishing Slashes	跳跃终结连斩
+we11	Dual Blades	双剑	normal		0	105	7	2	B7EEEDFBAEC32ED9	Arch/Demon Flurry Rush (1st Hit)	Demon Flurry Rush	鬼人突进连斩
+we11	Dual Blades	双剑	normal		0	106	7	2	B7EEEDFBAEC32ED9	Arch/Demon Flurry Rush (2nd Hit)	Demon Flurry Rush	鬼人突进连斩
+we11	Dual Blades	双剑	normal		0	107	7	2	B7EEEDFBAEC32ED9	Arch/Demon Flurry Rush (3rd Hit)	Demon Flurry Rush	鬼人突进连斩
+we11	Dual Blades	双剑	normal		0	108	7	2	B7EEEDFBAEC32ED9	Arch/Demon Flurry Rush (4th Hit)	Demon Flurry Rush	鬼人突进连斩
+we11	Dual Blades	双剑	normal		0	109	20	2	7C16A88D4E03C330			
+we11	Dual Blades	双剑	normal		0	110	10	2	4276793EE6223CFA	Arch/Demon Flurry Rush (5th Hit)	Demon Flurry Rush	鬼人突进连斩
+we11	Dual Blades	双剑	normal		0	111	10	2	4276793EE6223CFA	Arch/Demon Flurry Rush (6th Hit)	Demon Flurry Rush	鬼人突进连斩
+we11	Dual Blades	双剑	normal		0	112	6	2	8F1AA9F907338AB8			
+we11	Dual Blades	双剑	normal		0	113	6	2	A4E4920AEAC33D3B			
+we11	Dual Blades	双剑	style	aerial	0	78	20	2	61866A9AAD2EF485	Aerial Rising Slashes (1st Hit)	Aerial Rising Slashes	鬼人回天连斩
+we11	Dual Blades	双剑	style	aerial	0	79	14	2	9AD38D7B1B994000	Aerial Rising Slashes (2nd Hit)	Aerial Rising Slashes	鬼人回天连斩
+we11	Dual Blades	双剑	style	aerial	0	80	7	2	2A0A2EB105D13971	Aerial Rising Slashes (3rd Hit)	Aerial Rising Slashes	鬼人回天连斩
+we11	Dual Blades	双剑	style	aerial	0	81	7	2	2A0A2EB105D13971	Aerial Rising Slashes (4th Hit)	Aerial Rising Slashes	鬼人回天连斩
+we11	Dual Blades	双剑	style	adept	0	82	16	2	BB8BA324AD487661	Adept Dodge Slashes (2nd Hit)	Adept Dodge Slashes	鬼人回避
+we11	Dual Blades	双剑	style	adept	0	83	10	2	DFA7199896D9FEA6	Adept Dodge Slashes (1st Hit)	Adept Dodge Slashes	鬼人回避
+we11	Dual Blades	双剑	style	adept	0	84	7	2	2A0A2EB105D13971	Adept Dodge Slashes (3rd Hit)	Adept Dodge Slashes	鬼人回避
+we11	Dual Blades	双剑	style	adept	0	85	7	2	2A0A2EB105D13971	Adept Dodge Slashes (4th Hit)	Adept Dodge Slashes	鬼人回避
+we11	Dual Blades	双剑	style	adept	0	118	5	2	7C2E12853E78E017	Adept/Valor Sheath Flurry Rush (1st Hit)	Demon Flurry Rush	鬼人突进连斩
+we11	Dual Blades	双剑	style	adept	0	119	5	2	7C2E12853E78E017	Adept/Valor Sheath Flurry Rush (2nd Hit)	Demon Flurry Rush	鬼人突进连斩
+we11	Dual Blades	双剑	style	adept	0	120	5	2	7C2E12853E78E017	Adept/Valor Sheath Flurry Rush (3rd Hit)	Demon Flurry Rush	鬼人突进连斩
+we11	Dual Blades	双剑	style	adept	0	121	5	2	7C2E12853E78E017	Adept/Valor Sheath Flurry Rush (4th Hit)	Demon Flurry Rush	鬼人突进连斩
+we11	Dual Blades	双剑	style	adept	0	122	10	2	37162A1CEB7EEA04	Adept/Valor Sheath Flurry Rush (5th Hit)	Demon Flurry Rush	鬼人突进连斩
+we11	Dual Blades	双剑	style	adept	0	123	10	2	37162A1CEB7EEA04	Adept/Valor Sheath Flurry Rush (6th Hit)	Demon Flurry Rush	鬼人突进连斩
+we11	Dual Blades	双剑	style	valor	0	114	7	2	21F9EB8F52C65F89	Valor Sheath Lunging Slashes (1st Hit)	Valor Sheath Lunging Slashes	突进斩
+we11	Dual Blades	双剑	style	valor	0	115	7	2	21F9EB8F52C65F89	Valor Sheath Lunging Slashes (2nd Hit)	Valor Sheath Lunging Slashes	突进斩
+we11	Dual Blades	双剑	style	valor	0	116	7	2	DB8246A45004ABF3	Valor Sheath Lunging Slashes (3rd Hit)	Valor Sheath Lunging Slashes	突进斩
+we11	Dual Blades	双剑	style	valor	0	117	7	2	DB8246A45004ABF3	Valor Sheath Lunging Slashes (4th Hit)	Valor Sheath Lunging Slashes	突进斩
+we11	Dual Blades	双剑	style	valor	0	124	8	2	23986191EAB23B54	Valor Sheath Hurricane Dance (1st Hit)	Hurricane Dance	鬼人连斩
+we11	Dual Blades	双剑	style	valor	0	125	8	2	23986191EAB23B54	Valor Sheath Hurricane Dance (2nd Hit)	Hurricane Dance	鬼人连斩
+we11	Dual Blades	双剑	style	valor	0	126	8	2	EC858AE2517B3762	Valor Sheath Hurricane Dance (3rd Hit)	Hurricane Dance	鬼人连斩
+we11	Dual Blades	双剑	style	valor	0	127	8	2	88E8344688E657FD	Valor Sheath Hurricane Dance (4th Hit)	Hurricane Dance	鬼人连斩
+we11	Dual Blades	双剑	style	valor	0	128	6	2	39DEC8C04E07BD1C	Valor Sheath Hurricane Dance (5th Hit)	Hurricane Dance	鬼人连斩
+we11	Dual Blades	双剑	style	valor	0	129	20	2	2561D855CBE2FA4E	Valor Sheath Hurricane Dance (Finisher)	Hurricane Dance	鬼人连斩
+we11	Dual Blades	双剑	style	valor	0	130	20	2	2561D855CBE2FA4E	Valor Sheath Hurricane Dance (Finisher)	Hurricane Dance	鬼人连斩
+we11	Dual Blades	双剑	style	valor	0	131	17	2	C84D14B8D97C3E9F	Valor Demon Dance (1st Hit)	Valor Demon Dance	真鬼人乱舞
+we11	Dual Blades	双剑	style	valor	0	132	17	2	C84D14B8D97C3E9F	Valor Demon Dance (2nd Hit)	Valor Demon Dance	真鬼人乱舞
+we11	Dual Blades	双剑	style	valor	0	133	10	2	BCD14BADC675EB78	Valor Counter (1st Hit)	Valor Counter	磨刀斩
+we11	Dual Blades	双剑	style	valor	0	134	10	2	BCD14BADC675EB78	Valor Counter (2nd Hit)	Valor Counter	磨刀斩
+we11	Dual Blades	双剑	style	valor	0	135	7	2	33722495AE85827D	Valor Counter (3rd Hit)	Valor Counter	磨刀斩
+we11	Dual Blades	双剑	style	valor	0	136	7	2	33722495AE85827D	Valor Counter (4th Hit)	Valor Counter	磨刀斩
+we11	Dual Blades	双剑	style	valor	0	146	5	2	AD0FBBEEC95DDD4E	Valor Flurry Rush (1st Hit)	Demon Flurry Rush	鬼人突进连斩
+we11	Dual Blades	双剑	style	valor	0	147	5	2	AD0FBBEEC95DDD4E	Valor Flurry Rush (2nd Hit)	Demon Flurry Rush	鬼人突进连斩
+we11	Dual Blades	双剑	style	valor	0	148	5	2	AD0FBBEEC95DDD4E	Valor Flurry Rush (3rd Hit)	Demon Flurry Rush	鬼人突进连斩
+we11	Dual Blades	双剑	style	valor	0	149	5	2	AD0FBBEEC95DDD4E	Valor Flurry Rush (4th Hit)	Demon Flurry Rush	鬼人突进连斩
+we11	Dual Blades	双剑	style	valor	0	150	10	2	F867E8037512D65C	Valor Flurry Rush (5th Hit)	Demon Flurry Rush	鬼人突进连斩
+we11	Dual Blades	双剑	style	valor	0	151	10	2	F867E8037512D65C	Valor Flurry Rush (6th Hit)	Demon Flurry Rush	鬼人突进连斩
+we11	Dual Blades	双剑	art	aerial	1	86	12	2	B645361836A6C2EC	Aerial Slam I/II/III (Aerial Hit)	Aerial Slam	翔天破空断
+we11	Dual Blades	双剑	art	aerial	1	87	15	2	269C850F5BC7C58F	Aerial Slam I/II/III (Aerial Hit)	Aerial Slam	翔天破空断
+we11	Dual Blades	双剑	art	aerial	1	88	15	2	269C850F5BC7C58F	Aerial Slam I/II/III (Aerial Hit)	Aerial Slam	翔天破空断
+we11	Dual Blades	双剑	art	aerial	1	89	12	2	B645361836A6C2EC	Aerial Slam I/II/III (Aerial Hit)	Aerial Slam	翔天破空断
+we11	Dual Blades	双剑	art	aerial	1	90	12	2	B645361836A6C2EC	Aerial Slam I/II/III (Aerial Hit)	Aerial Slam	翔天破空断
+we11	Dual Blades	双剑	art	aerial	1	91	15	2	269C850F5BC7C58F	Aerial Slam I/II/III (Aerial Hit)	Aerial Slam	翔天破空断
+we11	Dual Blades	双剑	art	aerial	1	92	15	2	269C850F5BC7C58F	Aerial Slam I/II/III (Aerial Hit)	Aerial Slam	翔天破空断
+we11	Dual Blades	双剑	art	aerial	1	93	12	2	B645361836A6C2EC	Aerial Slam I/II/III (Aerial Hit)	Aerial Slam	翔天破空断
+we11	Dual Blades	双剑	art	aerial	1	94	18	2	61D2C174E82592A9	Aerial Slam I/II/III (Aerial Hit)	Aerial Slam	翔天破空断
+we11	Dual Blades	双剑	art	aerial	1	95	18	2	61D2C174E82592A9	Aerial Slam I/II/III (Aerial Hit)	Aerial Slam	翔天破空断
+we11	Dual Blades	双剑	art	aerial	1	96	80	2	37FD632C573DDE46	Aerial Slam I (Finisher)	Aerial Slam	翔天破空断
+we11	Dual Blades	双剑	art	aerial	1	97	110	2	6FB667568B350561	Aerial Slam II (Finisher)	Aerial Slam	翔天破空断
+we11	Dual Blades	双剑	art	aerial	1	98	150	2	0C3FD2A18E7EB358	Aerial Slam III (Finisher)	Aerial Slam	翔天破空断
+we11	Dual Blades	双剑	art		1	70	13	2	BAAFE2FD6A25B70F	Blood Wind I/II/II (Spin 1st Hit)	Blood Wind	血风陀螺
+we11	Dual Blades	双剑	art		1	71	13	2	BAAFE2FD6A25B70F	Blood Wind I/II/II (Spin 2nd Hit)	Blood Wind	血风陀螺
+we11	Dual Blades	双剑	art		1	72	13	2	BAAFE2FD6A25B70F	Blood Wind I/II/II (Spin 3rd Hit)	Blood Wind	血风陀螺
+we11	Dual Blades	双剑	art		1	73	13	2	BAAFE2FD6A25B70F	Blood Wind I/II/II (Spin 4th Hit)	Blood Wind	血风陀螺
+we11	Dual Blades	双剑	art		1	74	30	2	9CD224DC0C284F1A	Blood Wind I/II/II (Finisher)	Blood Wind	血风陀螺
+we11	Dual Blades	双剑	art		1	75	30	2	9CD224DC0C284F1A	Blood Wind I/II/II (Finisher)	Blood Wind	血风陀螺
+we11	Dual Blades	双剑	art		0	137	4	2	1CD0C117AFFF92E9	Spiral Slash I/II/III (1st Hit)	Spiral Slice	螺旋斩
+we11	Dual Blades	双剑	art		1	138	10	2	89CC90F35C725829	Spiral Slash II/III (Multi Hit 1st Hit)	Spiral Slice	螺旋斩
+we11	Dual Blades	双剑	art		1	139	10	2	89CC90F35C725829	Spiral Slash II/III (Multi Hit 2nd Hit)	Spiral Slice	螺旋斩
+we11	Dual Blades	双剑	art		1	140	30	2	ECCA965E03BCCF19	Spiral Slash I (Finisher)	Spiral Slice	螺旋斩
+we11	Dual Blades	双剑	art		1	141	30	2	ECCA965E03BCCF19	Spiral Slash I (Finisher)	Spiral Slice	螺旋斩
+we11	Dual Blades	双剑	art		1	142	35	2	89ECC3B3F8EB01D3	Spiral Slash II (Finisher)	Spiral Slice	螺旋斩
+we11	Dual Blades	双剑	art		1	143	35	2	89ECC3B3F8EB01D3	Spiral Slash II (Finisher)	Spiral Slice	螺旋斩
+we11	Dual Blades	双剑	art		1	144	40	2	E19BCA3EE9DAD28A	Spiral Slash III (Finisher)	Spiral Slice	螺旋斩
+we11	Dual Blades	双剑	art		1	145	40	2	E19BCA3EE9DAD28A	Spiral Slash III (Finisher)	Spiral Slice	螺旋斩
+we12	Hunting Horn	狩猎笛	normal		0	0	0	0	12802BA83A0C8AE5	Dummy	Dummy	
+we12	Hunting Horn	狩猎笛	normal		0	1	33	1	C99925455851F625	Forward Slam	Forward Smash	前叩
+we12	Hunting Horn	狩猎笛	normal		0	2	30	1	F679780EF5E3156C	Left Swing	Left Swing	左挥
+we12	Hunting Horn	狩猎笛	normal		0	3	10	2	D735EAF8F9B5405A	Hilt Stab	Hilt Stab	柄攻击
+we12	Hunting Horn	狩猎笛	normal		0	4	30	1	F679780EF5E3156C	Right Swing	Right Swing	右挥
+we12	Hunting Horn	狩猎笛	normal		0	5	15	1	F5747585445002C7	Overhead Smash (1st Hit)	Overhead Smash	敲打
+we12	Hunting Horn	狩猎笛	normal		0	6	45	1	49E4079A897A50D1	Backwards Slam	Backwards Strike	后叩
+we12	Hunting Horn	狩猎笛	normal		0	7	30	1	F679780EF5E3156C	Draw Slam?	Draw Slam	左挥
+we12	Hunting Horn	狩猎笛	normal		0	8	33	1	C99925455851F625	Triple Encore Backswing (1st Hit)/Left/Right Double Encore Sideswing (1st Hit)	Triple Encore	重音色横演奏（3音）
+we12	Hunting Horn	狩猎笛	normal		0	9	27	1	43D18D5C2A8B479B	Post-Bounce Left Swing	Post-Bounce Left Swing	左挥（弹刀后派生）
+we12	Hunting Horn	狩猎笛	normal		0	10	45	1	F6B5753D1128F070	Overhead Smash (2nd Hit)	Overhead Smash	敲打
+we12	Hunting Horn	狩猎笛	normal		0	11	40	1	33245FC73374D106	Encore Backswing (1st Hit)/Triple Encore Backswing (2nd Hit)	Encore Backswing	重音色后演奏（2音）
+we12	Hunting Horn	狩猎笛	normal		0	12	35	1	E7FE9CD838697253	Left Encore Swing/Left Double Encore Side Swing (2nd Hit)	Left Encore Swing	重音色横演奏（2音）
+we12	Hunting Horn	狩猎笛	normal		0	13	35	1	E7FE9CD838697253	Right Encore Swing/Right Double Encore Side Swing (2nd Hit)	Right Encore Swing	重音色横演奏（2音）
+we12	Hunting Horn	狩猎笛	normal		0	14	20	1	F9C55FBE8F254652	Recital Kick Up	Recital Kick Up	前方演奏
+we12	Hunting Horn	狩猎笛	normal		0	15	35	1	41B16BC1723C03D1	Recital Right Side Swing	Recital Right Side Swing	横演奏
+we12	Hunting Horn	狩猎笛	normal		0	16	30	1	F679780EF5E3156C	Recital Backswing/Triple Encore Backswings (3rd Hit)	Recital Backswing	后方演奏
+we12	Hunting Horn	狩猎笛	normal		0	17	20	1	F9C55FBE8F254652			
+we12	Hunting Horn	狩猎笛	normal		0	18	25	1	4CEEA041DECF248D	Recital Upswing	Recital Upswing	后方演奏（柄）
+we12	Hunting Horn	狩猎笛	normal		0	19	36	1	5B532D5D58C77EA6	Jumping Smash	Jumping Smash	跳跃叩击
+we12	Hunting Horn	狩猎笛	normal		0	20	12	1	F773AE1610E2DFB1	Flourish (1st Hit)	Flourish	连音攻击
+we12	Hunting Horn	狩猎笛	normal		0	21	22	1	4C822F6164215909	Flourish (2nd Hit	Flourish Second Hit	连音攻击
+we12	Hunting Horn	狩猎笛	normal		0	22	27	1	43D18D5C2A8B479B	Post-Bounce Right Swing	Post-Bounce Right Swing	右挥（弹刀后派生）
+we12	Hunting Horn	狩猎笛	normal		0	23	27	1	43D18D5C2A8B479B			
+we12	Hunting Horn	狩猎笛	normal		0	24	45	1	94E3279640540AD0	Overhead Smash (2nd Hit) variant?	Overhead Smash	敲打
+we12	Hunting Horn	狩猎笛	normal		0	40	45	1	F1FCA4BC02FBF557			
+we12	Hunting Horn	狩猎笛	normal		0	41	15	1	DF5D054DFE804CCB			
+we12	Hunting Horn	狩猎笛	normal		0	54	33	1	A0166EE9C534A4D9			
+we12	Hunting Horn	狩猎笛	normal		0	55	40	1	5A2B71421DAA072C			
+we12	Hunting Horn	狩猎笛	normal		0	56	35	1	BD3F1B9C293BB6EB			
+we12	Hunting Horn	狩猎笛	normal		0	57	35	1	BD3F1B9C293BB6EB			
+we12	Hunting Horn	狩猎笛	normal		0	58	30	1	A9BA12CF5AD4AA42			
+we12	Hunting Horn	狩猎笛	style	aerial	0	25	12	1	47D98E60F3B4FBCC	Aerial Flourish (1st Hit)	Jumping Flourish	跳跃连音攻击
+we12	Hunting Horn	狩猎笛	style	aerial	0	26	22	1	8BFCF474838FF184	Aerial Flourish (2nd Hit)	Jumping Flourish	跳跃连音攻击
+we12	Hunting Horn	狩猎笛	style	adept	0	35	15	1	02F90DA351599C05	Adept Triple Swings (1st Hit)	Triple Swings	三连音攻击
+we12	Hunting Horn	狩猎笛	style	adept	0	36	20	1	F9C55FBE8F254652	Adept Triple Swings (2nd Hit)	Adept Triple Swings	三连音攻击
+we12	Hunting Horn	狩猎笛	style	adept	0	37	30	1	F679780EF5E3156C	Adept Triple Swings (3rd Hit)	Adept Triple Swings	三连音攻击
+we12	Hunting Horn	狩猎笛	style	valor	0	38	30	1	BFD6E602EB1DE120	Valor Recital	Valor Recital	强演奏攻击
+we12	Hunting Horn	狩猎笛	style	valor	0	39	10	1	644A7145987728F4	Valor Recital	Valor Recital	强演奏攻击
+we12	Hunting Horn	狩猎笛	style	valor	0	42	33	1	0C5C83F3D9C690AD	Valor Sheath Forward Slam	Valor Sheath Forward Slam	前叩
+we12	Hunting Horn	狩猎笛	style	valor	0	43	45	1	6737316F426D709A	Valor Sheath Backwards Slam	Valor Sheath Backwards Slam	后叩
+we12	Hunting Horn	狩猎笛	style	valor	0	44	35	1	E722D9395EE62FF1	Valor Sheath Recital Right Side Swing	Valor Sheath Recital Right Side Swing	横演奏
+we12	Hunting Horn	狩猎笛	style	valor	0	45	12	1	BCE6206C83439416	Valor Sheath Flourish (1st Hit)	Valor Sheath Flourish	连音攻击
+we12	Hunting Horn	狩猎笛	style	valor	0	46	22	1	1884E05FB936A98A	Valor Sheath Flourish (2nd Hit)	Valor Sheath Flourish	连音攻击
+we12	Hunting Horn	狩猎笛	style	valor	0	50	30	1	B6825FBF8ACE7F50	Valor Recital (1st Hit)	Valor Recital	强演奏攻击
+we12	Hunting Horn	狩猎笛	style	valor	0	51	10	1	6C64FF31D63237AF	Valor Recital (2nd Hit)	Valor Recital	强演奏攻击
+we12	Hunting Horn	狩猎笛	style	valor	0	52	45	1	5382C04C6CE4A42D	Valor Encore (1st Hit)	Valor Encore	强重音色演奏攻击
+we12	Hunting Horn	狩猎笛	style	valor	0	53	15	1	C39CB389F261ECD2	Valor Encore (2nd Hit)	Valor Encore	强重音色演奏攻击
+we12	Hunting Horn	狩猎笛	style	valor	0	59	38	1	3B432E41B3466238	Valor Sheath Invigoration Recital?	Valor Sheath Invigoration Recital	演奏（狩技）
+we12	Hunting Horn	狩猎笛	style	valor	0	60	38	1	3B432E41B3466238	Valor Sheath Invigoration Recital?	Valor Sheath Invigoration Recital	演奏（狩技）
+we12	Hunting Horn	狩猎笛	style	valor	0	61	38	1	3B432E41B3466238	Valor Sheath Invigoration Recital?	Valor Sheath Invigoration Recital	演奏（狩技）
+we12	Hunting Horn	狩猎笛	art	adept	0	47	38	1	E8A0CE143362FD16	Adept/Invigoration Recital	Invigoration Recital	演奏（狩技）
+we12	Hunting Horn	狩猎笛	art	adept	0	48	38	1	E8A0CE143362FD16	Adept/Invigoration Recital	Invigoration Recital	演奏（狩技）
+we12	Hunting Horn	狩猎笛	art	adept	0	49	38	1	E8A0CE143362FD16	Adept/Invigoration Recital	Invigoration Recital	演奏（狩技）
+we12	Hunting Horn	狩猎笛	art		1	27	5	1	8DD2FFD077748099	Sonic Smash I (1st Hit)	Sonic Smash	音波震荡
+we12	Hunting Horn	狩猎笛	art		1	28	5	1	8DD2FFD077748099	Sonic Smash I (2nd Hit)	Sonic Smash	音波震荡
+we12	Hunting Horn	狩猎笛	art		1	29	5	1	8DD2FFD077748099	Sonic Smash II (1st Hit)	Sonic Smash	音波震荡
+we12	Hunting Horn	狩猎笛	art		1	30	5	1	8DD2FFD077748099	Sonic Smash II (2nd Hit)	Sonic Smash	音波震荡
+we12	Hunting Horn	狩猎笛	art		1	31	5	1	8DD2FFD077748099	Sonic Smash III (1st Hit)	Sonic Smash	音波震荡
+we12	Hunting Horn	狩猎笛	art		1	32	5	1	8DD2FFD077748099	Sonic Smash III (2nd Hit)	Sonic Smash	音波震荡
+we12	Hunting Horn	狩猎笛	art		1	33	5	1	8DD2FFD077748099	Sonic Smash III (3rd Hit)	Sonic Smash	音波震荡
+we12	Hunting Horn	狩猎笛	art		1	34	5	1	8DD2FFD077748099	Sonic Smash III (4th Hit)	Sonic Smash	音波震荡
+we13	Insect Glaive	操虫棍	normal		0	0	0	0	33CE6BA1E2A9F6FB	Dummy	Dummy	
+we13	Insect Glaive	操虫棍	normal		0	1	21	2	A581549882CE105D	Reaping Slash	Reaping Slash	袈裟斩
+we13	Insect Glaive	操虫棍	normal		0	2	25	2	45FEA81554B1CF49	Draw Attack	Draw Attack	飞踏斩
+we13	Insect Glaive	操虫棍	normal		0	3	23	2	FB6FF0F40D3ECF86	Rising Slash (1st Hit)	Rising Slash	连续上捞斩
+we13	Insect Glaive	操虫棍	normal		0	4	12	2	6661AB208BE450CE	Forward Thrust	Forward Thrust	突刺
+we13	Insect Glaive	操虫棍	normal		32	5	10	2	4A022F0EB6F28A1A	Marker Slash	Marker Slash	印弹斩
+we13	Insect Glaive	操虫棍	normal		0	6	21	2	52C437F070002DAA	Jumping Slash	Jumping Slash	跳跃斩
+we13	Insect Glaive	操虫棍	normal		0	7	17	2	56216EACCB09EB70	Backflip	Backflip	回避斩
+we13	Insect Glaive	操虫棍	normal		0	8	21	2	A27B8D5D1AB2261B	Jumping Slash variant	Jumping Slash	跳跃斩
+we13	Insect Glaive	操虫棍	normal		0	9	17	2	241726437DDB1D9C	Rising Slash (2nd Hit)	Rising Slash	连续上捞斩
+we13	Insect Glaive	操虫棍	normal		0	10	13	2	50409097C4094C84	Strong Reaping Slash (1st Hit)	Strong Reaping Slash	强化袈裟斩
+we13	Insect Glaive	操虫棍	normal		0	11	23	2	753E90F7B2AECE9A	Strong Reaping Slash (2nd Hit)	Strong Reaping Slash	强化袈裟斩
+we13	Insect Glaive	操虫棍	normal		0	12	27	2	DE60DE679CCFF31E	Overhead Slam	Overhead Slam	叩击
+we13	Insect Glaive	操虫棍	normal		0	13	23	2	203B684A506C823A	Wide Sweep	Wide Slash	横扫斩
+we13	Insect Glaive	操虫棍	normal		0	14	15	2	A79F60916CA74A13	Strong Thrusts(1st Hit)	Strong Thrusts	强化突刺
+we13	Insect Glaive	操虫棍	normal		0	15	9	2	A15B3EC2298A0502	Strong Thrust (2nd Hit)	Strong Thrust	强化突刺
+we13	Insect Glaive	操虫棍	normal		0	16	17	2	043AD1968CB78B81	Strong Jumping Slash (1st Hit)	Strong Jumping Slash	强化跳跃斩
+we13	Insect Glaive	操虫棍	normal		0	17	15	2	37FE39E372DC2F96	Strong Wide Sweep (1st Hit)	Strong Wide Sweep	强化横扫斩
+we13	Insect Glaive	操虫棍	normal		0	18	27	2	2434F9651BC3118B	Strong Wide Sweep (2nd Hit)	Strong Wide Sweep	强化横扫斩
+we13	Insect Glaive	操虫棍	normal		0	19	10	2	95CBDB85F9DA9E75			
+we13	Insect Glaive	操虫棍	normal		0	20	17	2	043AD1968CB78B81	Strong Jumping Slash (1st Hit) variant	Strong Jumping Slash	强化跳跃斩
+we13	Insect Glaive	操虫棍	normal		0	21	15	2	995BFB25C34870C8	Double Slash (1st Hit)	Double Slash	二段斩
+we13	Insect Glaive	操虫棍	normal		0	22	21	2	B080C94775D4DCC2	Double Slash (2nd Hit)	Double Slash	二段斩
+we13	Insect Glaive	操虫棍	normal		0	23	13	2	69CA92960935EA52	Strong Double Slash (1st Hit)	Strong Double Slash	强化二段斩
+we13	Insect Glaive	操虫棍	normal		0	24	11	2	3EDE8BDED61FA8A4	Strong Double Slash (2nd Hit)	Strong Double Slash	强化二段斩
+we13	Insect Glaive	操虫棍	normal		0	25	25	2	A8D506C843378986	Strong Double Slash (3rd Hit)	Strong Double Slash	强化二段斩
+we13	Insect Glaive	操虫棍	normal		0	26	21	2	3E4B97D910498028	Tornado Slash (1st Hit)	Tornado Slash	飞圆斩
+we13	Insect Glaive	操虫棍	normal		0	27	35	2	124936CFD692C775	Tornado Slash (2nd Hit)	Tornado Slash	飞圆斩
+we13	Insect Glaive	操虫棍	normal		0	28	25	2	353A9908B042DC84	Strong Rising Slashes (1st Hit)	Strong Rising Slashes	强化连续上捞斩
+we13	Insect Glaive	操虫棍	normal		0	29	13	2	5F8472E51A424138	Strong Rising Slashes (2nd Hit)	Strong Rising Slashes	强化连续上捞斩
+we13	Insect Glaive	操虫棍	normal		0	30	15	2	1D3B1300D55B723A	Strong Rising Slashes (3rd Hit)	Strong Rising Slashes	强化连续上捞斩
+we13	Insect Glaive	操虫棍	normal		0	31	7	2	7124B20687E82D7D	Strong Jumping Slash (2nd Hit)	Strong Jumping Slash	强化跳跃斩
+we13	Insect Glaive	操虫棍	normal		0	32	7	2	08FE8AD458014146	Strong Jumping Slash (2nd Hit) variant	Strong Jumping Slash	强化跳跃斩
+we13	Insect Glaive	操虫棍	normal		0	33	25	2	D3194B726BEC6A4A	Linking Slash	Linking Slash	衔接斩
+we13	Insect Glaive	操虫棍	normal		0	35	13	2	9E22A295C38BF305	Strong Backfllip (1st Hit)	Strong Backflip	强化回避斩
+we13	Insect Glaive	操虫棍	normal		0	36	13	2	9E22A295C38BF305	Strong Backfllip (2nd Hit)	Strong Backflip	强化回避斩
+we13	Insect Glaive	操虫棍	normal		0	45	27	2	FB2C0010AB583002	Strong Leaping Slash	Strong Leaping Slash	强化飞踏斩
+we13	Insect Glaive	操虫棍	normal		0	57	15	2	8FF238BBC7CD241A			
+we13	Insect Glaive	操虫棍	style	aerial	0	37	17	2	E33E8CA2C2EBC681	Aerial Spinning Slashes	Aerial Spinning Slash	强化跳跃回旋斩
+we13	Insect Glaive	操虫棍	style	adept	0	34	30	2	16A4F24EBCA75B93	Adept Slam	Adept Slam	操虫斩
+we13	Insect Glaive	操虫棍	style	adept	0	44	35	2	A5997491382B21D6	Adept Roundhouse	Adept Roundhouse	武士道回旋斩
+we13	Insect Glaive	操虫棍	style	valor	0	46	15	2	288B319AB577D461	Valor Sheath Double Slash (1st Hit)	Valor Sheath Double Slash	二段斩
+we13	Insect Glaive	操虫棍	style	valor	0	47	21	2	610D56EF3FDB2A9B	Valor Sheath Double Slash (2nd Hit)	Valor Sheath Double Slash	二段斩
+we13	Insect Glaive	操虫棍	style	valor	0	48	13	2	457FC13F6A410C9E	Valor Sheath Strong Double Slash (1st Hit)	Valor Sheath Strong Double Slash	强化二段斩
+we13	Insect Glaive	操虫棍	style	valor	0	49	11	2	F7A0B27EA8278008	Valor Sheath Strong Double Slash (2nd Hit)	Valor Sheath Strong Double Slash	强化二段斩
+we13	Insect Glaive	操虫棍	style	valor	0	50	25	2	DAB14CD7DAEADE4A	Valor Sheath Strong Double Slash (3rd Hit)	Valor Sheath Strong Double Slash	强化二段斩
+we13	Insect Glaive	操虫棍	style	valor	0	51	17	2	7F3271F9F12888F7	Valor Sheath Backflip	Valor Sheath Backflip	回避斩
+we13	Insect Glaive	操虫棍	style	valor	0	52	13	2	CD7E09B41DD44DA7	Valor Sheath Strong Backfllip (1st Hit)	Valor Sheath Strong Backflip	强化回避斩
+we13	Insect Glaive	操虫棍	style	valor	0	53	13	2	9286CF88FAD81FFF	Valor Sheath Strong Backfllip (2nd Hit)	Valor Sheath Strong Backflip	强化回避斩
+we13	Insect Glaive	操虫棍	style	valor	0	54	21	2	AE69F32833BA8732	Valor Sheath Jumping Slash	Valor Sheath Jumping Slash	跳跃斩
+we13	Insect Glaive	操虫棍	style	valor	0	55	17	2	92D85D606A191EAC	Valor Sheath Strong Jumping Slash (1st Hit)	Valor Sheath Strong Jumping Slash	强化跳跃斩
+we13	Insect Glaive	操虫棍	style	valor	0	56	7	2	CA49C733BAFEA04C	Valor Sheath Strong Jumping Slash (2nd Hit)	Valor Sheath Strong Jumping Slash	强化跳跃斩
+we13	Insect Glaive	操虫棍	art		1	38	80	2	44877E488E1F722D	Bug Blow I (3rd Hit)	Bug Blow	飞翔虫斩破
+we13	Insect Glaive	操虫棍	art		1	39	105	2	41325A270035305E	Bug Blow II (3rd Hit)	Bug Blow	飞翔虫斩破
+we13	Insect Glaive	操虫棍	art		1	40	120	2	2E9123EDDE680191	Bug Blow III (3rd Hit)	Bug Blow	飞翔虫斩破
+we13	Insect Glaive	操虫棍	art		0	41	10	2	8444E691C7E59304	Bug Blow I (1st/2nd Hit)	Bug Blow	飞翔虫斩破
+we13	Insect Glaive	操虫棍	art		0	42	10	2	8444E691C7E59304	Bug Blow II (1st/2nd Hit)	Bug Blow	飞翔虫斩破
+we13	Insect Glaive	操虫棍	art		0	43	10	2	8444E691C7E59304	Bug Blow III (1st/2nd Hit)	Bug Blow	飞翔虫斩破
+we14	Charge Blade	盾斧	normal		0	0	0	0	33CE6BA1E2A9F6FB	Dummy	Dummy	
+we14	Charge Blade	盾斧	normal		0	1	15	2	EB94762B0FFA799A	Sword: Return Stroke	Sword: Return Stroke	剑：回斩
+we14	Charge Blade	盾斧	normal		0	2	14	2	9A34D603748532F1	Sword: Weak Slash	Sword: Weak Slash	剑：牵制斩
+we14	Charge Blade	盾斧	normal		0	3	18	2	1498CEBBB400D7F5	Sword: Forward Slash	Sword: Forward Slash	剑：突进斩
+we14	Charge Blade	盾斧	normal		0	4	42	2	E7A0793DCB95575D	Sword: Morph Slash	Sword: Morph Slash	剑：变形斩
+we14	Charge Blade	盾斧	normal		0	5	33	2	39F42B2272CAAB78	Axe: Upswing	Axe: Upswing	斧：上捞斩
+we14	Charge Blade	盾斧	normal		0	6	30	2	3F2BF506E9F31628	Sword: Charged Slash (1st Hit)	Charged Double Slash	剑：蓄力二连斩
+we14	Charge Blade	盾斧	normal		0	7	20	2	EC32170652CFF199	Sword: Charged Slash (2nd Hit)	Charged Double Slash	剑：蓄力二连斩
+we14	Charge Blade	盾斧	normal		0	8	16	2	A1BD2B67D318CCA3	Sword: Uncharged Slash	Sword: Charge	剑：蓄力上斩
+we14	Charge Blade	盾斧	normal		0	9	40	2	0DD4294DBB72C12B	Axe: Downsing	Axe: Downswing	斧：纵斩
+we14	Charge Blade	盾斧	normal		0	10	30	2	CD0008AC9BA42A2D	Sword: Roundslash	Roundslash	剑：回旋斩
+we14	Charge Blade	盾斧	normal		0	11	22	2	FE6F49E675CE2E45	Sword: Jumping Slash	Sword: Jumping Slash	剑：跳跃斩
+we14	Charge Blade	盾斧	normal		0	12	42	2	F3C28352D15630F8	Axe: Jumping Slash	Axe: Jumping Slash	斧：跳跃斩
+we14	Charge Blade	盾斧	normal		0	13	42	2	E7A0793DCB95575D	Axe: Draw Slash	Axe: Draw Slash	斧：叩击
+we14	Charge Blade	盾斧	normal		0	14	18	2	1498CEBBB400D7F5	Sword: Draw Slash	Sword: Draw Slash	剑：突进斩
+we14	Charge Blade	盾斧	normal		0	15	42	2	E7A0793DCB95575D	Axe: Forward Slam	Axe: Forward Slam	斧：叩击
+we14	Charge Blade	盾斧	normal		0	16	18	2	8ADDA6CDD519FB74	Axe: Side Slash	Axe: Side Slash	斧：横斩
+we14	Charge Blade	盾斧	normal		0	17	20	2	3CA681C7770825DE	Axe: ED I after loading	Element Discharge I	斧：属性解放斩1
+we14	Charge Blade	盾斧	normal		0	18	20	2	3CA681C7770825DE	Axe: Elemental Discharge I	Element Discharge I	斧：属性解放斩1
+we14	Charge Blade	盾斧	normal		0	19	20	2	ADFAB1C16C7CA9EF	Axe: Elemental Discharge II (1st Hit)	Element Discharge II	斧：属性解放斩2
+we14	Charge Blade	盾斧	normal		0	20	45	2	34362FD1F8613650	Axe: Elemental Discharge II (2nd Hit)	Element Discharge II	斧：属性解放斩2
+we14	Charge Blade	盾斧	normal		0	21	75	2	6A3CE412A94EA05F	Axe: Amped Elemental Discharge	Amped Element Discharge	斧：大解
+we14	Charge Blade	盾斧	normal		0	22	42	2	DA2C88D7DB72C335	Axe: Amped Elemental Discharge No Phials	Amped Element Discharge	斧：大解（无瓶）
+we14	Charge Blade	盾斧	normal		0	23	25	2	6A3C42F7D325839C	Axe: Super Amped Elemental Discharge (1st Hit)	Super Amped Element Discharge	斧：超解
+we14	Charge Blade	盾斧	normal		0	24	90	2	5BB8BBCB0D06664A	Axe: Super Amped Elemental Discharge (2nd Hit)	Super Amped Element Discharge	斧：超解
+we14	Charge Blade	盾斧	normal		0	25	20	2	B6869AB8E2AA81E0	Axe: Super Amped Elemental Discharge No Phials (1st Hit)	Super Amped Element Discharge	斧：超解（无瓶）
+we14	Charge Blade	盾斧	normal		0	26	60	2	9C667AB77A093D9F	Axe: Super Amped Elemental Discharge No Phials (2nd Hit)	Super Amped Element Discharge	斧：超解（无瓶）
+we14	Charge Blade	盾斧	normal		0	27	8	2	67CA2EC424683E5D	Sword: Shield Thrust (1st Hit)	Shield Thrust	盾突
+we14	Charge Blade	盾斧	normal		0	28	12	2	EB90042CD60A9578	Sword: Shield Thrust (2nd Hit)	Shield Thrust	盾突
+we14	Charge Blade	盾斧	normal		0	29	22	2	4362B4D760DB819B	Sword: Jumping Slash	Sword: Jumping Slash	剑：跳跃斩
+we14	Charge Blade	盾斧	normal		0	30	42	2	F3C28352D15630F8	Axe: Jumping Slash	Axe: Jumping Slash	斧：跳跃斩
+we14	Charge Blade	盾斧	normal		0	31	75	1	228EC4BA13DBC443	Axe: Amped Elemental Discharge	Amped Element Discharge	斧：大解
+we14	Charge Blade	盾斧	normal		0	32	35	2	19F52C11B465A444	Sword: Aerial Charge Slash	Sword: Aerial Charge Slash	剑：跳跃扫斩
+we14	Charge Blade	盾斧	normal		0	33	90	2	87B7AB66A3566E29	Axe: Aerial Amped Elemental Discharge	Aerial Amped Discharge	斧：跳跃大解
+we14	Charge Blade	盾斧	normal		0	34	42	2	AE228007CE2E7C9C	Axe: Aerial Amped Elemental Discharge No Phials	Aerial Amped Discharge	斧：跳跃大解（无瓶）
+we14	Charge Blade	盾斧	normal		0	35	100	2	49F9292C065C36B3	Axe: Aerial Super Amped Elemental Discharge	Aerial Amped Discharge	斧：跳跃超解
+we14	Charge Blade	盾斧	normal		0	36	100	2	F6B17F6F68FA5B64	Axe: Aerial Super Amped Elemental Discharge (Landing)	Aerial Amped Discharge	斧：跳跃超解
+we14	Charge Blade	盾斧	normal		0	37	60	2	91DE90802DE2961B	Axe: Aerial Super Amped Elemental Discharge No Phials	Aerial Amped Discharge	斧：跳跃超解（无瓶）
+we14	Charge Blade	盾斧	normal		0	38	60	2	6994E9F23F5AC77C	Axe: Aerial Super Amped Elemental Discharge No Phials (Landing)	Aerial Amped Discharge	斧：跳跃超解（无瓶）
+we14	Charge Blade	盾斧	normal		0	57	15	2	19D6561E3777AFC0	Axe: Valor Elemental Discharge III (1st Hit)	Element Discharge III	斧：属性解放斩3
+we14	Charge Blade	盾斧	normal		0	58	70	2	C7347C8E4997CFF9	Axe: Valor Elemental Discharge III (2nd Hit)	Element Discharge III	斧：属性解放斩3
+we14	Charge Blade	盾斧	normal		0	59	30	2	755C381361995F64	Sword: Valor Sheath Roundslash	Sword: Valor Sheath Roundslash	剑：回旋斩
+we14	Charge Blade	盾斧	normal		0	60	30	2	1E74F5CB78E4EEA5	Sword: Valor Sheath Charged Slash (1st Hit)	Charged Double Slash	剑：蓄力二连斩
+we14	Charge Blade	盾斧	normal		0	61	20	2	70BC031C7AFDD5E0	Sword: Valor Sheath Charged Slash (2nd Hit)	Charged Double Slash	剑：蓄力二连斩
+we14	Charge Blade	盾斧	normal		0	62	30	2	ADFAB234CECAFEB8	Axe: Valor Sheath Morph Slash	Axe: Valor Sheath Morph Slash	斧：变形斩
+we14	Charge Blade	盾斧	normal		0	63	42	2	FEE956FB1BEB97A0	Sword: Valor Sheath Morph Slash	Sword: Valor Sheath Morph Slash	剑：变形斩
+we14	Charge Blade	盾斧	normal		0	64	33	2	AA4DC1AC571291A3	Axe: Valor Sheath Upswing	Axe: Valor Sheath Upswing	斧：上捞斩
+we14	Charge Blade	盾斧	normal		0	65	20	2	766CBB3BFF375B83			
+we14	Charge Blade	盾斧	normal		0	66	15	2	6606A7DF4962C488	Axe: Valor Sheath Elemental Discharge II (1st Hit)	Element Discharge II	斧：属性解放斩2
+we14	Charge Blade	盾斧	normal		0	67	35	2	E64C58D83D405702	Axe: Valor Sheath Elemental Discharge II (2nd Hit)	Element Discharge II	斧：属性解放斩2
+we14	Charge Blade	盾斧	normal		0	68	70	2	656C438AEC69888A	Axe: Valor Sheath Amped Elemental Discharge	Amped Element Discharge	斧：大解
+we14	Charge Blade	盾斧	normal		0	69	42	2	813E788BF3FF7014	Axe: Valor Sheath Amped Elemental Discharge No Phials	Amped Element Discharge	斧：大解（无瓶）
+we14	Charge Blade	盾斧	normal		0	70	25	2	94D39296A6296BC6	Axe: Valor Sheath Super Amped Elemental Discharge (1st Hit)	Super Amped Element Discharge	斧：超解
+we14	Charge Blade	盾斧	normal		0	71	80	2	AF9F73816D89A578	Axe: Valor Sheath Super Amped Elemental Discharge (2nd Hit)	Super Amped Element Discharge	斧：超解
+we14	Charge Blade	盾斧	normal		0	72	20	2	69B1B4F89C03F733	Axe: Valor Sheath Super Amped Elemental Discharge No Phials (1st Hit)	Super Amped Element Discharge	斧：超解（无瓶）
+we14	Charge Blade	盾斧	normal		0	73	55	2	84D82249D6683C07	Axe: Valor Sheath Super Amped Elemental Discharge No Phials (2nd Hit)	Super Amped Element Discharge	斧：超解（无瓶）
+we14	Charge Blade	盾斧	normal		0	74	70	2	1032979DD860592A	Axe: Alchemy Amped Elemental Discharge?	Amped Element Discharge	斧：大解
+we14	Charge Blade	盾斧	normal		0	75	42	2	DA2C88D7DB72C335	Axe: Alchemy Amped Elemental Discharge No Phials	Amped Element Discharge	斧：大解（无瓶）
+we14	Charge Blade	盾斧	normal		0	76	25	2	5A2260E7A7CDA7A7	Axe: Super Amped Elemental Discharge (1st Hit)	Super Amped Element Discharge	斧：超解
+we14	Charge Blade	盾斧	normal		0	77	80	2	45A44DF4624BA3D5	Axe: Super Amped Elemental Discharge (2nd Hit)	Super Amped Element Discharge	斧：超解
+we14	Charge Blade	盾斧	normal		0	78	20	2	31E7EB0A01AD3634	Axe: Super Amped Elemental Discharge No Phials (1st Hit)	Super Amped Element Discharge	斧：超解（无瓶）
+we14	Charge Blade	盾斧	normal		0	79	55	2	26115EE18E1A8984	Axe: Super Amped Elemental Discharge No Phials (2nd Hit)	Super Amped Element Discharge	斧：超解（无瓶）
+we14	Charge Blade	盾斧	art		1	39	10	2	82494BE74F8E3832	Energy Blade I (0 Phials)	Energy Blade	聚能光刃
+we14	Charge Blade	盾斧	art		1	40	20	2	6522F01A8AF691A8	Energy Blade II (0 Phials)	Energy Blade	聚能光刃
+we14	Charge Blade	盾斧	art		1	41	30	2	DBA17B3FECE278DE	Energy Blade III (0 Phials)	Energy Blade	聚能光刃
+we14	Charge Blade	盾斧	art		1	42	80	2	AA4185A059F3195F	Energy Blade I (1-3 Phials)	Energy Blade	聚能光刃
+we14	Charge Blade	盾斧	art		1	43	100	2	DCC1363838E520F3	Energy Blade II (1-3 Phials)	Energy Blade	聚能光刃
+we14	Charge Blade	盾斧	art		1	44	130	2	84F2A692CAD83651	Energy Blade III (1-3 Phials)	Energy Blade	聚能光刃
+we14	Charge Blade	盾斧	art		1	45	130	2	8A4936E565266CF2	Energy Blade I (4-6 Phials)	Energy Blade	聚能光刃
+we14	Charge Blade	盾斧	art		1	46	150	2	C08389FAB341B6FE	Energy Blade II (4-6 Phials)	Energy Blade	聚能光刃
+we14	Charge Blade	盾斧	art		1	47	180	2	8D8EA5EA6BCF8400	Energy Blade III (4-6 Phials)	Energy Blade	聚能光刃
+we14	Charge Blade	盾斧	art		1	48	160	2	C7DF6A201EFCD5B5	Energy Blade I (7-9 Phials)	Energy Blade	聚能光刃
+we14	Charge Blade	盾斧	art		1	49	180	2	C351EEE1E65FD8A1	Energy Blade II (7-9 Phials)	Energy Blade	聚能光刃
+we14	Charge Blade	盾斧	art		1	50	200	2	5DBA5B9E64CDAA0D	Energy Blade III (7-9 Phials)	Energy Blade	聚能光刃
+we14	Charge Blade	盾斧	art		1	51	200	2	0B8CDCA6357DFF7A	Energy Blade I (10 Phials)	Energy Blade	聚能光刃
+we14	Charge Blade	盾斧	art		1	52	220	2	BE7CE54539562FA6	Energy Blade II (10 Phials)	Energy Blade	聚能光刃
+we14	Charge Blade	盾斧	art		1	53	250	2	B4C5D5455044B1EC	Energy Blade III (10 Phials)	Energy Blade	聚能光刃
+we14	Charge Blade	盾斧	art		1	54	20	2	E5F6C6E240A1C047	Ripper Shield I	Ripper Shield	盾锯
+we14	Charge Blade	盾斧	art		1	55	20	2	5D0E69C9AE175EF1	Ripper Shield II	Ripper Shield	盾锯
+we14	Charge Blade	盾斧	art		1	56	20	2	DB16E3F55311ADF3	Ripper Shield III	Ripper Shield	盾锯
+we15_slash	Prowler	猎猫·斩	normal		0	0	12	2	6C3265F6EDA22BBD	Draw Slash/Right Slash	Draw Slash/Right Slash	拔刀斩/右挥
+we15_slash	Prowler	猎猫·斩	normal		0	1	14	2	BEFBCD3133D87BAC	Left Slash	Left Slash	左挥
+we15_slash	Prowler	猎猫·斩	normal		0	2	16	2	FE0EF360E118E915	Overhead Slash	Overhead Slash	直斩
+we15_slash	Prowler	猎猫·斩	normal		0	3	18	2	59245AD540C3F853	Rising Slash	Rising Slash	捞斩
+we15_slash	Prowler	猎猫·斩	normal		0	4	5	2	9D10F0DB6DB291E2	Jumping Spinning Slashes (1st Hit)	Jumping Spinning Slashes	跳跃回旋连斩
+we15_slash	Prowler	猎猫·斩	normal		0	5	5	2	9D10F0DB6DB291E2	Jumping Spinning Slashes (Multi Hit)	Jumping Spinning Slashes	跳跃回旋连斩
+we15_slash	Prowler	猎猫·斩	normal		0	6	12	2	590EDA7E22C24926			
+we15_slash	Prowler	猎猫·斩	normal		0	7	7	2	45ACC40846B98EC7	Furr-ious Flurry (Multi Hit)	Furr-ious Flurry	愤怒狂舞
+we15_slash	Prowler	猎猫·斩	normal		0	8	15	2	EFE861393B57DE67			
+we15_slash	Prowler	猎猫·斩	normal		0	9	0	0	33CE6BA1E2A9F6FB			
+we15_slash	Prowler	猎猫·斩	normal		0	10	0	0	33CE6BA1E2A9F6FB			
+we15_slash	Prowler	猎猫·斩	normal		0	11	20	2	3F711ADFBA9F2EEA	Jumping Slash	Jumping Slash	跳跃斩
+we15_slash	Prowler	猎猫·斩	normal		0	12	24	2	BAEA3DF419ED2BB9	Fur-ward Thrust	Fur-ward Thrust	飞踏突刺
+we15_slash	Prowler	猎猫·斩	normal		0	13	20	2	DA2CF0055ACC65F1	Felyne Comet	Felyne Comet	猫突击
+we15_slash	Prowler	猎猫·斩	normal		0	14	12	2	6954F78DABA829EC	Claw Dance (1st-5th Hits)	Claw Dance	猫爪乱舞
+we15_slash	Prowler	猎猫·斩	normal		0	15	12	2	6954F78DABA829EC	Claw Dance (1st-5th Hits)	Claw Dance	猫爪乱舞
+we15_slash	Prowler	猎猫·斩	normal		0	16	6	2	6954F78DABA829EC	Claw Dance (6th-13th Hits)	Claw Dance	猫爪乱舞
+we15_slash	Prowler	猎猫·斩	normal		0	17	40	2	1868B722EAA9E437	Claw Dance (Finisher)	Claw Dance	猫爪乱舞
+we15_slash	Prowler	猎猫·斩	normal		0	19	8	2	A27C3C31104C7789	Furr-ious Finisher (1st-3rd Hits)	Furr-ious Finisher	愤怒狂舞终结
+we15_slash	Prowler	猎猫·斩	normal		0	20	30	2	D223F725FB8E5EE3	Furr-ious Finisher (4th Hit)	Furr-ious Finisher	愤怒狂舞终结
+we15_slash	Prowler	猎猫·斩	normal		0	21	24	2	78ECB6D989AE2759	Boomerush (1st Hit)	Boomerush	回力标连击
+we15_slash	Prowler	猎猫·斩	normal		0	22	4	2	27AF097CF3C60A64	Boomerush (2nd Hit)/Piercing Boomerush (Multi Hit)	Boomerush	回力标连击
+we15_slash	Prowler	猎猫·斩	normal		0	23	6	2	27AF097CF3C60A64	Big Boomerush (2nd Hit)/Big Piercing Boomerush (Multi Hit)	Big Boomerush	巨大回力标连击
+we15_slash	Prowler	猎猫·斩	normal		0	24	8	2	8D25C591147856EE			
+we15_slash	Prowler	猎猫·斩	normal		0	25	15	1	8004C8407F389A4B	Burrowing Blow	Burrowing Blow	钻地突进
+we15_slash	Prowler	猎猫·斩	normal		0	26	35	2	AD2F697CE8346A5E	Stunt Cannon	Stunt Cannon	设置炮台
+we15_slash	Prowler	猎猫·斩	normal		0	27	35	2	AD2F697CE8346A5E	Stunt Cannon variant	Stunt Cannon	设置炮台
+we15_slash	Prowler	猎猫·斩	normal		0	28	18	2	85D2D338E36C2C11	Rising Slash variant?	Rising Slash	捞斩
+we15_slash	Prowler	猎猫·斩	normal		0	29	5	2	49358BB87EF9AC20	Furris Wheel	Furris Wheel	猫咪大风车
+we15_slash	Prowler	猎猫·斩	normal		0	30	10	2	A341C561E1463F68	Lunging Claw (1st Hit)	Lunging Claw	踏步爪
+we15_slash	Prowler	猎猫·斩	normal		0	31	10	2	A341C561E1463F68	Lunging Claw (2nd Hit)	Lunging Claw	踏步爪
+we15_slash	Prowler	猎猫·斩	normal		0	32	8	2	2173A700F64409EB	Triple Suffuring	Triple Suffering	三连爪攻击
+we15_slash	Prowler	猎猫·斩	normal		0	33	8	2	2173A700F64409EB	Triple Suffuring	Triple Suffering	三连爪攻击
+we15_slash	Prowler	猎猫·斩	normal		0	34	8	2	2173A700F64409EB	Triple Suffuring	Triple Suffering	三连爪攻击
+we15_slash	Prowler	猎猫·斩	normal		0	35	8	2	2173A700F64409EB	Triple Suffuring	Triple Suffering	三连爪攻击
+we15_slash	Prowler	猎猫·斩	normal		0	36	5	2	27AF097CF3C60A64	Assault and Cattery (1st Hit)	Assault and Cattery	回旋爪突击
+we15_slash	Prowler	猎猫·斩	normal		0	37	5	2	27AF097CF3C60A64	Assault and Cattery (2nd Hit)	Assault and Cattery	回旋爪突击
+we15_slash	Prowler	猎猫·斩	normal		0	38	7	2	2173A700F64409EB	Assault and Cattery (3rd Hit)	Assault and Cattery	回旋爪突击
+we15_slash	Prowler	猎猫·斩	normal		0	39	7	2	2173A700F64409EB	Assault and Cattery (4th Hit)	Assault and Cattery	回旋爪突击
+we15_slash	Prowler	猎猫·斩	normal		0	40	4	2	91513614603F1649	Beast Furris Wheel	Beast Furris Wheel	野兽大风车
+we15_slash	Prowler	猎猫·斩	normal		0	41	10	2	0A24700CC6A64ADC	Claw-some Finisher (1st-2nd Hits)	Claw-some Finisher	利爪终结
+we15_slash	Prowler	猎猫·斩	normal		0	42	10	2	0A24700CC6A64ADC	Claw-some Finisher (3rd-4th Hits)	Claw-some Finisher	利爪终结
+we15_slash	Prowler	猎猫·斩	normal		0	43	11	2	EDC8EF5BA28B15B2	Mewnsault Slash (1st Hit)	Mewnsault Slash	空翻爪攻击
+we15_slash	Prowler	猎猫·斩	normal		0	44	11	2	EDC8EF5BA28B15B2	Mewnsault Slash (2nd Hit)	Mewnsault Slash	空翻爪攻击
+we15_slash	Prowler	猎猫·斩	normal		0	45	12	2	5301EBE12EFEFD82	Pouncing Claw (1st Hit)	Pouncing Claw	飞扑爪
+we15_slash	Prowler	猎猫·斩	normal		0	46	12	2	5301EBE12EFEFD82	Pouncing Claw (2nd Hit)	Pouncing Claw	飞扑爪
+we15_slash	Prowler	猎猫·斩	normal		0	47	6	2	679A2FB96C3FC85B	Beast Furrys Wheel?	Beast Furris Wheel	野兽大风车
+we15_slash	Prowler	猎猫·斩	normal		0	48	6	2	679A2FB96C3FC85B	Beast Furrys Wheel variant?	Beast Furris Wheel	野兽大风车
+we15_slash	Prowler	猎猫·斩	normal		0	49	12	2	8E07D58345CF9A1E			
+we15_slash	Prowler	猎猫·斩	normal		0	50	12	2	8E07D58345CF9A1E			
+we15_slash	Prowler	猎猫·斩	normal		0	51	12	2	6954F78DABA829EC			
+we15_slash	Prowler	猎猫·斩	normal		0	52	12	2	6954F78DABA829EC			
+we15_slash	Prowler	猎猫·斩	normal		0	53	0	0	33CE6BA1E2A9F6FB			
+we15_slash	Prowler	猎猫·斩	normal		0	54	15	2	784CE44F6544FB28			
+we15_slash	Prowler	猎猫·斩	normal		0	55	4	2	F66E0B0B0D613F34			
+we15_slash	Prowler	猎猫·斩	normal		0	56	6	2	27AF097CF3C60A64	Boomerang 3/Piercing Boomerang 3 (Melee Hit)	Boomerang 3	回力标三段
+we15_slash	Prowler	猎猫·斩	normal		0	57	9	2	27AF097CF3C60A64	Big Boomerang 3/Big Piercing Boomerang 3 (Melee Hit)	Big Boomerang 3	巨大回力标三段
+we15_slash	Prowler	猎猫·斩	normal		0	58	4	2	652FE68FBE20AF76			
+we15_slash	Prowler	猎猫·斩	normal		0	59	4	2	652FE68FBE20AF76			
+we15_slash	Prowler	猎猫·斩	normal		0	60	6	2	FCB3020EE56DC8C1	Charged Assault and Cattery (1st Hit)	Charged Assault and Cattery	蓄力回旋爪突击
+we15_slash	Prowler	猎猫·斩	normal		0	61	6	2	FCB3020EE56DC8C1	Charged Assault and Cattery (2nd Hit)	Charged Assault and Cattery	蓄力回旋爪突击
+we15_slash	Prowler	猎猫·斩	normal		0	62	9	2	34F0E35788F45197	Charged Assault and Cattery (3rd Hit)	Charged Assault and Cattery	蓄力回旋爪突击
+we15_slash	Prowler	猎猫·斩	normal		0	63	9	2	34F0E35788F45197	Charged Assault and Cattery (4th Hit)	Charged Assault and Cattery	蓄力回旋爪突击
+we15_slash	Prowler	猎猫·斩	art		64	18	30	1	41DDA1FFD9CBD383	Pilfer	Pilfer	抢夺
+we15_strike	Prowler	猎猫·打	normal		0	0	12	1	512202DF8C62ECD2	Draw Slash/Right Slash	Draw Slash/Right Slash	拔刀斩/右挥
+we15_strike	Prowler	猎猫·打	normal		0	1	14	1	75CF3F83C84C8B9B	Left Slash	Left Slash	左挥
+we15_strike	Prowler	猎猫·打	normal		0	2	16	1	8D66B65A188E320A	Overhead Slash	Overhead Slash	直斩
+we15_strike	Prowler	猎猫·打	normal		0	3	18	1	6BEEB96CDC2003E0	Rising Slash	Rising Slash	捞斩
+we15_strike	Prowler	猎猫·打	normal		0	4	5	1	DE1D9D99AB3230B1	Jumping Spinning Slashes (1st Hit)	Jumping Spinning Slashes	跳跃回旋连斩
+we15_strike	Prowler	猎猫·打	normal		0	5	5	1	DE1D9D99AB3230B1	Jumping Spinning Slashes (Multi Hit)	Jumping Spinning Slashes	跳跃回旋连斩
+we15_strike	Prowler	猎猫·打	normal		0	6	12	1	CD1D1784EE302931			
+we15_strike	Prowler	猎猫·打	normal		0	7	7	1	A7902D293AFEDD24	Furr-ious Flurry (Multi Hit)	Furr-ious Flurry	愤怒狂舞
+we15_strike	Prowler	猎猫·打	normal		0	8	15	1	02B2BFD0D6B3E9F4			
+we15_strike	Prowler	猎猫·打	normal		0	9	0	0	33CE6BA1E2A9F6FB			
+we15_strike	Prowler	猎猫·打	normal		0	10	0	0	33CE6BA1E2A9F6FB			
+we15_strike	Prowler	猎猫·打	normal		0	11	20	1	91DD81487D809E59	Jumping Slash	Jumping Slash	跳跃斩
+we15_strike	Prowler	猎猫·打	normal		0	12	24	1	4F871FB7EABFFB4A	Fur-ward Thrust	Fur-ward Thrust	飞踏突刺
+we15_strike	Prowler	猎猫·打	normal		0	13	20	1	759651C931666102	Felyne Comet	Felyne Comet	猫突击
+we15_strike	Prowler	猎猫·打	normal		0	14	12	2	6954F78DABA829EC	Claw Dance (1st-5th Hits)	Claw Dance	猫爪乱舞
+we15_strike	Prowler	猎猫·打	normal		0	15	12	2	6954F78DABA829EC	Claw Dance (1st-5th Hits)	Claw Dance	猫爪乱舞
+we15_strike	Prowler	猎猫·打	normal		0	16	6	2	6954F78DABA829EC	Claw Dance (6th-13th Hits)	Claw Dance	猫爪乱舞
+we15_strike	Prowler	猎猫·打	normal		0	17	40	2	1868B722EAA9E437	Claw Dance (Finisher)	Claw Dance	猫爪乱舞
+we15_strike	Prowler	猎猫·打	normal		0	19	8	1	9F28E051A6544AEA	Furr-ious Finisher (1st-3rd Hits)	Furr-ious Finisher	愤怒狂舞终结
+we15_strike	Prowler	猎猫·打	normal		0	20	30	1	3FC5EAFC4182C4F0	Furr-ious Finisher (4th Hit)	Furr-ious Finisher	愤怒狂舞终结
+we15_strike	Prowler	猎猫·打	normal		0	21	24	1	26805070C6CCB7EA	Boomerush (1st Hit)	Boomerush	回力标连击
+we15_strike	Prowler	猎猫·打	normal		0	22	4	1	BEFFA05BF9BA6A07	Boomerush (2nd Hit)/Piercing Boomerush (Multi Hit)	Boomerush	回力标连击
+we15_strike	Prowler	猎猫·打	normal		0	23	6	1	BEFFA05BF9BA6A07	Big Boomerush (2nd Hit)/Big Piercing Boomerush (Multi Hit)	Big Boomerush	巨大回力标连击
+we15_strike	Prowler	猎猫·打	normal		0	24	8	1	3C6E0C31D99F548D			
+we15_strike	Prowler	猎猫·打	normal		0	25	15	1	8004C8407F389A4B	Burrowing Blow	Burrowing Blow	钻地突进
+we15_strike	Prowler	猎猫·打	normal		0	26	35	1	AC1AE3379503735D	Stunt Cannon	Stunt Cannon	设置炮台
+we15_strike	Prowler	猎猫·打	normal		0	27	35	1	AC1AE3379503735D	Stunt Cannon variant	Stunt Cannon	设置炮台
+we15_strike	Prowler	猎猫·打	normal		0	28	18	1	8771820EC55BEBA2	Rising Slash variant?	Rising Slash	捞斩
+we15_strike	Prowler	猎猫·打	normal		0	29	5	1	F3A5E8CF6D9AFD83	Furris Wheel	Furris Wheel	猫咪大风车
+we15_strike	Prowler	猎猫·打	normal		0	30	10	1	C1F7B4FB1A630E27	Lunging Claw (1st Hit)	Lunging Claw	踏步爪
+we15_strike	Prowler	猎猫·打	normal		0	31	10	1	C1F7B4FB1A630E27	Lunging Claw (2nd Hit)	Lunging Claw	踏步爪
+we15_strike	Prowler	猎猫·打	normal		0	32	8	1	83571021EA895848	Triple Suffuring	Triple Suffering	三连爪攻击
+we15_strike	Prowler	猎猫·打	normal		0	33	8	1	83571021EA895848	Triple Suffuring	Triple Suffering	三连爪攻击
+we15_strike	Prowler	猎猫·打	normal		0	34	8	1	83571021EA895848	Triple Suffuring	Triple Suffering	三连爪攻击
+we15_strike	Prowler	猎猫·打	normal		0	35	8	1	83571021EA895848	Triple Suffuring	Triple Suffering	三连爪攻击
+we15_strike	Prowler	猎猫·打	normal		0	36	5	1	BEFFA05BF9BA6A07	Assault and Cattery (1st Hit)	Assault and Cattery	回旋爪突击
+we15_strike	Prowler	猎猫·打	normal		0	37	5	1	BEFFA05BF9BA6A07	Assault and Cattery (2nd Hit)	Assault and Cattery	回旋爪突击
+we15_strike	Prowler	猎猫·打	normal		0	38	7	1	83571021EA895848	Assault and Cattery (3rd Hit)	Assault and Cattery	回旋爪突击
+we15_strike	Prowler	猎猫·打	normal		0	39	7	1	83571021EA895848	Assault and Cattery (4th Hit)	Assault and Cattery	回旋爪突击
+we15_strike	Prowler	猎猫·打	normal		0	40	4	1	3685CE5D32ECC49A	Beast Furris Wheel	Beast Furris Wheel	野兽大风车
+we15_strike	Prowler	猎猫·打	normal		0	41	10	1	F08E11752583ED4F	Claw-some Finisher (1st-2nd Hits)	Claw-some Finisher	利爪终结
+we15_strike	Prowler	猎猫·打	normal		0	42	10	1	F08E11752583ED4F	Claw-some Finisher (3rd-4th Hits)	Claw-some Finisher	利爪终结
+we15_strike	Prowler	猎猫·打	normal		0	43	11	1	5E2BA97DF18EF14D	Mewnsault Slash (1st Hit)	Mewnsault Slash	空翻爪攻击
+we15_strike	Prowler	猎猫·打	normal		0	44	11	1	5E2BA97DF18EF14D	Mewnsault Slash (2nd Hit)	Mewnsault Slash	空翻爪攻击
+we15_strike	Prowler	猎猫·打	normal		0	45	12	1	1A06B9B9EB6C33ED	Pouncing Claw (1st Hit)	Pouncing Claw	飞扑爪
+we15_strike	Prowler	猎猫·打	normal		0	46	12	1	1A06B9B9EB6C33ED	Pouncing Claw (2nd Hit)	Pouncing Claw	飞扑爪
+we15_strike	Prowler	猎猫·打	normal		0	47	6	1	ED0FA80C96084478	Beast Furrys Wheel?	Beast Furris Wheel	野兽大风车
+we15_strike	Prowler	猎猫·打	normal		0	48	6	1	ED0FA80C96084478	Beast Furrys Wheel variant?	Beast Furris Wheel	野兽大风车
+we15_strike	Prowler	猎猫·打	normal		0	49	12	1	915B3162AFC7C6BD			
+we15_strike	Prowler	猎猫·打	normal		0	50	12	1	915B3162AFC7C6BD			
+we15_strike	Prowler	猎猫·打	normal		0	51	12	1	9709C15AA362C28F			
+we15_strike	Prowler	猎猫·打	normal		0	52	12	1	9709C15AA362C28F			
+we15_strike	Prowler	猎猫·打	normal		0	53	0	0	33CE6BA1E2A9F6FB			
+we15_strike	Prowler	猎猫·打	normal		0	54	15	1	8004C8407F389A4B			
+we15_strike	Prowler	猎猫·打	normal		0	55	4	1	FF72A90F57CE69F7			
+we15_strike	Prowler	猎猫·打	normal		0	56	6	1	BEFFA05BF9BA6A07	Boomerang 3/Piercing Boomerang 3 (Melee Hit)	Boomerang 3	回力标三段
+we15_strike	Prowler	猎猫·打	normal		0	57	9	1	BEFFA05BF9BA6A07	Big Boomerang 3/Big Piercing Boomerang 3 (Melee Hit)	Big Boomerang 3	巨大回力标三段
+we15_strike	Prowler	猎猫·打	normal		0	58	4	1	1477AD308346D395			
+we15_strike	Prowler	猎猫·打	normal		0	59	4	1	1477AD308346D395			
+we15_strike	Prowler	猎猫·打	normal		0	60	6	1	F91185702C8577CA	Charged Assault and Cattery (1st Hit)	Charged Assault and Cattery	蓄力回旋爪突击
+we15_strike	Prowler	猎猫·打	normal		0	61	6	1	F91185702C8577CA	Charged Assault and Cattery (2nd Hit)	Charged Assault and Cattery	蓄力回旋爪突击
+we15_strike	Prowler	猎猫·打	normal		0	62	9	1	575383B0CE00B714	Charged Assault and Cattery (3rd Hit)	Charged Assault and Cattery	蓄力回旋爪突击
+we15_strike	Prowler	猎猫·打	normal		0	63	9	1	575383B0CE00B714	Charged Assault and Cattery (4th Hit)	Charged Assault and Cattery	蓄力回旋爪突击
+we15_strike	Prowler	猎猫·打	art		64	18	30	1	41DDA1FFD9CBD383	Pilfer	Pilfer	抢夺
+airou_com	airou_com	airou_com	normal		0	0	0	2	A26380CE4CC0DB6D			
+airou_com	airou_com	airou_com	normal		0	1	1	1	5DFB381A024A110E	Prowler Shadowbox	Prowler Shadowbox	猎猫拳击
+airou_com	airou_com	airou_com	normal		0	2	1	1	5DFB381A024A110E	Prowler Shadowbox	Prowler Shadowbox	猎猫拳击
+airou_com	airou_com	airou_com	normal		0	3	2	1	FC9302F132BF778C	Prowler Kick	Prowler Kick	猎猫踢击
+airou_com	airou_com	airou_com	normal		0	4	2	1	D9442FFCE16716D2	Prowler Kick	Prowler Kick	猎猫踢击
+airou_com	airou_com	airou_com	normal		0	5	10	2	FD383E2C3E5C9F1F	Mount Finisher	Mount Finisher	骑乘攻击
+airou_com	airou_com	airou_com	normal		0	6	40	2	A26380CE4CC0DB6D	Mount Topple	Mount Topple	骑乘倒地
+airou_com	airou_com	airou_com	normal		0	7	7	2	7581132D05A86B4C	Climbing Knife	Climbing Knife	攀爬小刀攻击
+airou_com	airou_com	airou_com	normal		0	8	7	2	7581132D05A86B4C	Climbing Knife	Climbing Knife	攀爬小刀攻击
+airou_com	airou_com	airou_com	normal		0	9	15	1	271F253022533B8C	Prowler Dash Attack	Prowler Dash Attack	猎猫突进
+airou_com	airou_com	airou_com	normal		0	10	15	1	271F253022533B8C	Prowler Dash Attack	Prowler Dash Attack	猎猫突进
+airou_com	airou_com	airou_com	normal		0	11	0	0	12802BA83A0C8AE5			
+airou_com	airou_com	airou_com	normal		0	12	10	1	3C6E0C31D99F548D	Prowler Evade Hit	Prowler Evade Hit	猎猫冲撞
+airou_com	airou_com	airou_com	normal		0	13	10	1	3C6E0C31D99F548D	Prowler Evade Hit	Prowler Evade Hit	猎猫冲撞
+airou_com	airou_com	airou_com	normal		128	14	0	0	12802BA83A0C8AE5			
+airou_com	airou_com	airou_com	normal		128	15	0	0	12802BA83A0C8AE5			
+com	com	com	normal		0	0	0	0	33CE6BA1E2A9F6FB			
+com	com	com	normal		0	1	2	1	D9442FFCE16716D2	Kick	Kick	踢腿
+com	com	com	normal		0	2	7	2	7581132D05A86B4C	Carving Knife	Carving Knife	小刀斩击
+com	com	com	normal		0	3	0	2	BBB29D27D8661D20			
+com	com	com	normal		0	4	10	2	FD383E2C3E5C9F1F	Mount Finisher	Mount Finisher	骑乘攻击
+com	com	com	normal		0	5	10	2	B1F3CD9631515927	Jumping Knife	Jumping Knife	空中飞刀斩
+com	com	com	normal		0	6	0	1	1F7539F7B423EF26			
+com	com	com	normal		0	7	0	1	1F7539F7B423EF26			
+com	com	com	normal		0	8	0	1	1F7539F7B423EF26			
+com	com	com	normal		0	9	0	1	1F7539F7B423EF26			
+com	com	com	normal		0	10	5	2	7581132D05A86B4C	Climbing Knife	Climbing Knife	攀爬小刀攻击
+com	com	com	normal		0	11	10	2	B1F3CD9631515927	Climbing Knife Slash	Climbing Knife Slash	攀爬小刀强击
+com	com	com	normal		0	12	1	1	676E904BD3FA0E07	Shadowbox	Shadowbox	拳击动作
+com	com	com	normal		0	13	1	1	676E904BD3FA0E07	Shadowbox	Shadowbox	拳击动作
+com	com	com	normal		128	14	0	0	12802BA83A0C8AE5			
+com	com	com	normal		128	15	0	0	12802BA83A0C8AE5			
+com	com	com	normal		0	16	40	2	A26380CE4CC0DB6D	Mount Topple	Mount Topple	骑乘倒地
+com	com	com	normal		128	17	0	0	12802BA83A0C8AE5			

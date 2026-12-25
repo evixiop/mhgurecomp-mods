@@ -1,0 +1,42 @@
+# Build artifacts & intermediate outputs
+target/
+/dist/
+build.log
+
+# Compiled NROs: keep only shipped release NROs and reference original NROs
+*.nro
+!mods/*/release/**/*.nro
+!mods/custom-damage-text/original/*.nro
+
+# Sync tool metadata
+sync.ffs_db
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+*.egg-info/
+
+# Editor & OS
+.vscode/*
+!.vscode/settings.json
+!.vscode/launch.json
+!.vscode/tasks.json
+!.vscode/extensions.json
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+.DS_Store
+
+# Temporary files
+*.log
+*.tmp
+*.bak
+~$*
+.fonttmp/

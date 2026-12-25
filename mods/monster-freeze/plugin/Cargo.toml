@@ -1,0 +1,18 @@
+[package]
+name = "monster_freeze"
+version = "0.1.0"
+edition = "2024"
+build = "../../../common/forge/build.rs"
+description = "MHGU 1.4.0 monster motion and position latch"
+license = "MIT"
+publish = false
+
+[lib]
+crate-type = ["cdylib"]
+test = false
+doctest = false
+bench = false
+
+[dependencies]
+# 锁定 =2.0.0(见 AGENTS.md §3)。默认特性 mt 提供 MtFile; imgui: 菜单与每帧回调; config: savedata INI。
+mhgu-forge = { version = "=2.0.0", features = ["imgui", "config"] }
