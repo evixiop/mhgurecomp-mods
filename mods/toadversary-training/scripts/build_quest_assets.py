@@ -7,6 +7,7 @@
     release/Toadversary-Training/romfs/nativeNX/
       loc/arc/quest/q0030109.arc                         完整 16 项训练任务包(斗技场 map 9)
       arc/forge/toadversary_vq.arc                       增量 8 项迷你包(questData_0030109 + 7 语 GMD)
+      arc/forge/toadversary_fx.arc                       增量 6 项狞猛黑红雾特效包(cm202_100 + toadversary_hyper PEL)
       loc/quest/questData/questData_0030109.ext          松散兜底
       loc/quest/questLink/questLink_0030109.qdl          松散兜底
       {eng,fre,ger,ita,spa,chT,chS}/quest/questData/
@@ -43,6 +44,34 @@ EXT_PLUS = 0x26BEC21C  # rQuestPlus
 EXT_ZAKO = 0x32CA92F8  # rEmSetList (z_mXXd_YYY)
 EXT_SUPP = 0x54539AEE  # rSupplyList (supp_XXXXXXX)
 EXT_REM = 0x5B3C302D   # rRewardList (rem_XXXXXX)
+EXT_PEL = 0x5A525C16   # rEffectList (PEL v15)
+EXT_EFL = 0x6D5AE854   # rEffectAnim (effect\cm\cm202_100)
+EXT_TEX = 0x241F5DEB   # rTexture
+EXT_MRL = 0x2749C8A8   # rMaterial
+EXT_MOD = 0x58A15856   # rModel
+EXT_XFS = 0x4E397417   # rEffect2D / emitter data
+
+# 狞猛黑红雾 effect\cm\cm202_100 相对 arena_toadversary.arc 缺失的全部 5 个传递依赖(全部提取自原版 em001_00.arc)
+# 按严格拓扑依赖顺序排列(TEX -> XFS -> MRL -> MOD -> EFL, 最后追加 PEL), 确保同步解包时前置依赖已就绪
+HYPER_FX_ASSETS: tuple[tuple[str, int], ...] = (
+    ("effect\\base\\cm110_001_GSM_HQ_NOMIP", EXT_TEX),
+    ("effect\\base\\cm110_001", EXT_XFS),
+    ("effect\\base\\cm200_108", EXT_MRL),
+    ("effect\\base\\cm200_108", EXT_MOD),
+    ("effect\\cm\\cm202_100", EXT_EFL),
+)
+
+# 机关蛙 7 个狞猛黑红雾 PEL 条目(Group 2, eid 1300..1306):
+# (eid, joint_id, (base_x, base_y, base_z), scale) — 与 plugin/src/body.rs 中 HYPER_SLOTS 逐项一致
+HYPER_PEL_SLOTS: tuple[tuple[int, int, tuple[float, float, float], float], ...] = (
+    (1300, 208, (0.5, -5.0, 62.0), 1.15),     # 0: 头部 (part 0, j1=208)
+    (1301, 205, (0.0, 30.0, 86.4), 1.35),     # 1: 腹部 (part 1, j1=205)
+    (1302, 205, (0.0, 95.0, -115.0), 1.30),   # 2: 背壳 (part 2, j1=205)
+    (1303, 217, (75.0, 0.0, 22.0), 0.95),     # 3: 左前肢 (part 3, j1=217)
+    (1304, 218, (-75.0, 0.0, 22.0), 0.95),    # 4: 右前肢 (part 3, j1=218)
+    (1305, 222, (0.0, -6.0, 42.0), 0.95),     # 5: 左后肢 (part 4, j1=222)
+    (1306, 226, (0.0, -6.0, 42.0), 0.95),     # 6: 右后肢 (part 4, j1=226)
+)
 
 # 机关蛙在斗技场(map 9)的初始刷怪坐标与朝向(与原版 arena_toadversary 一致):
 # area=1, yaw=-173.0°(0x84FA), pos=(1127.0, 15.0, 813.0)
@@ -132,12 +161,82 @@ def find_vanilla_romfs(explicit: Path | None = None) -> Path:
         ROOT.parent / "Windows-MHGURecomp/data/romfs/nativeNX",
     ]
     for path in candidates:
-        if path is not None and (path / "loc/arc/quest/q0000404.arc").is_file() and (path / "loc/arc/quest/q0030106.arc").is_file():
+        if (
+            path is not None
+            and (path / "loc/arc/quest/q0000404.arc").is_file()
+            and (path / "loc/arc/quest/q0030106.arc").is_file()
+            and (path / "arc/enemy/em001_00.arc").is_file()
+        ):
             return path
     raise SystemExit(
-        "找不到原版 MHGU 1.4.0 RomFS (需要 loc/arc/quest/q0000404.arc 与 q0030106.arc); "
+        "找不到原版 MHGU 1.4.0 RomFS (需要 q0000404.arc、q0030106.arc 与 arc/enemy/em001_00.arc); "
         "请用 --romfs 指定 nativeNX 目录"
     )
+
+
+def read_arc_typed(path: Path) -> dict[tuple[str, int], bytes]:
+    """按 `(内部路径, ext_hash)` 键读取 ARC v17(保留同名多类型资源, 如 MOD+MRL)。"""
+    raw = path.read_bytes()
+    magic, ver, count = struct.unpack_from("<4sHH", raw, 0)
+    if magic != b"ARC\x00" or ver != 17:
+        raise ValueError(f"{path}: 非预期的 ARC 头 magic={magic!r} ver={ver}")
+    off = 12 if raw[8:12] == b"\x00\x00\x00\x00" else 8
+    entries: dict[tuple[str, int], bytes] = {}
+    for _ in range(count):
+        name = raw[off : off + 64].split(b"\x00", 1)[0].decode("ascii")
+        ext_hash, csize, usize_flags, foff = struct.unpack_from("<IIII", raw, off + 64)
+        data = zlib.decompress(raw[foff : foff + csize])
+        if len(data) != (usize_flags & 0x1FFFFFFF):
+            raise ValueError(f"{path}:{name}: 解压长度不匹配")
+        entries[(name, ext_hash)] = data
+        off += 80
+    return entries
+
+
+def extract_hyper_pel_template(em001_pel: bytes) -> bytes:
+    """从原版 em001_00u PEL v15 提取 Group 2 eid=1301 (effect\\cm\\cm202_100) 的 0xA0 字节模板体。"""
+    magic, ver = struct.unpack_from("<4sI", em001_pel, 0)
+    if magic != b"PEL\x00" or ver != 15:
+        raise ValueError(f"em001_00u 非预期 PEL 头: magic={magic!r} ver={ver}")
+    pos = 8
+    for g in range(3):
+        cnt = struct.unpack_from("<I", em001_pel, pos)[0]
+        pos += 4
+        for _ in range(cnt):
+            l1 = em001_pel[pos]
+            pos += 1
+            s1 = em001_pel[pos : pos + l1].decode("ascii", "replace")
+            pos += l1
+            l2 = em001_pel[pos]
+            pos += 1
+            pos += l2
+            body = em001_pel[pos : pos + 0xA0]
+            pos += 0xA0
+            if g == 2 and s1 == "effect\\cm\\cm202_100":
+                eid = struct.unpack_from("<H", body, 0x30)[0]
+                if eid == 1301:
+                    return body
+    raise ValueError("在 em001_00u 中找不到 Group 2 eid=1301 (effect\\cm\\cm202_100) 模板")
+
+
+def build_hyper_pel(em001_pel: bytes) -> bytes:
+    """生成 `effect\\pel\\em\\toadversary_hyper` (PEL v15, Group 2 含 7 条 cm202_100 狞猛黑红雾)。"""
+    template = extract_hyper_pel_template(em001_pel)
+    s1 = b"effect\\cm\\cm202_100"
+    out = bytearray(struct.pack("<4sIIII", b"PEL\x00", 15, 0, 0, len(HYPER_PEL_SLOTS)))
+    for eid, jid, (ox, oy, oz), scale in HYPER_PEL_SLOTS:
+        body = bytearray(template)
+        # +0x00..0x0C: 局部偏移 vec3; +0x0C..0x18: 局部旋转(归零); +0x20..0x2C: 缩放 vec3
+        struct.pack_into("<fff", body, 0x00, ox, oy, oz)
+        struct.pack_into("<fff", body, 0x0C, 0.0, 0.0, 0.0)
+        struct.pack_into("<fff", body, 0x20, scale, scale, scale)
+        # +0x30: u16 effect_id; +0x32: u16 joint_id
+        struct.pack_into("<HH", body, 0x30, eid, jid)
+        out.append(len(s1))
+        out.extend(s1)
+        out.extend(b"\x01\x00")
+        out.extend(body)
+    return bytes(out)
 
 
 def read_arc(path: Path) -> dict[str, tuple[int, int, bytes]]:
@@ -280,6 +379,7 @@ def build_quest_link() -> bytes:
 def generate(romfs_src: Path) -> dict[Path, bytes]:
     q404 = read_arc(romfs_src / "loc/arc/quest/q0000404.arc")
     q30106 = read_arc(romfs_src / "loc/arc/quest/q0030106.arc")
+    em001 = read_arc_typed(romfs_src / "arc/enemy/em001_00.arc")
 
     quest_data = build_quest_data(q404["loc\\quest\\questData\\questData_0000404"][2])
     quest_link = build_quest_link()
@@ -317,9 +417,17 @@ def generate(romfs_src: Path) -> dict[Path, bytes]:
     for lang in LANGS:
         vq_entries.append((f"{lang}\\quest\\questData\\questData_{QUEST_STR}_{lang}", EXT_GMD, gmds[lang]))
 
+    # 3) 增量狞猛黑红雾包 arc/forge/toadversary_fx.arc (6 项: 5 个缺失 cm202_100 资源 + toadversary_hyper PEL)
+    hyper_pel = build_hyper_pel(em001[("effect\\pel\\em\\em001_00u", EXT_PEL)])
+    fx_entries: list[tuple[str, int, bytes]] = [
+        (name, ext_hash, em001[(name, ext_hash)]) for name, ext_hash in HYPER_FX_ASSETS
+    ]
+    fx_entries.append(("effect\\pel\\em\\toadversary_hyper", EXT_PEL, hyper_pel))
+
     outputs: dict[Path, bytes] = {
         RELEASE_ROMFS / f"loc/arc/quest/q{QUEST_STR}.arc": build_arc(q_entries),
         RELEASE_ROMFS / "arc/forge/toadversary_vq.arc": build_arc(vq_entries),
+        RELEASE_ROMFS / "arc/forge/toadversary_fx.arc": build_arc(fx_entries),
         RELEASE_ROMFS / f"loc/quest/questData/questData_{QUEST_STR}.ext": quest_data,
         RELEASE_ROMFS / f"loc/quest/questLink/questLink_{QUEST_STR}.qdl": quest_link,
     }

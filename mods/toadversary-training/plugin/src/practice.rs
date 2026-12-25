@@ -35,6 +35,8 @@ const STOMP_FIRE_FRAME: f32 = 74.0;
 const STOMP_END_FRAME: f32 = 160.0;
 const WATER_FIRE_FRAME: f32 = 51.0;
 const WATER_END_FRAME: f32 = 129.0;
+/// `MOTION_WATER (0x2F)` 头部最低点帧(200% 实机头部中心 `Y=181.7, Z=572.9`, 下沿 `Y=56.9`, 与实机低头打点一致)。
+pub const HEAD_DOWN_FRAME: f32 = 49.0;
 
 pub const MODE_BOTH: u8 = 0;
 pub const MODE_STOMP: u8 = 1;
@@ -60,6 +62,8 @@ pub static AUTO_ATTACKS: AtomicBool = AtomicBool::new(true);
 pub static ATTACK_MODE: AtomicU8 = AtomicU8::new(MODE_BOTH);
 pub static COOLDOWN_MS: AtomicU32 = AtomicU32::new(DEFAULT_COOLDOWN_MS as u32);
 pub static RAGE_ENRAGED: AtomicBool = AtomicBool::new(false);
+/// 头部姿态: `true` = 维持 `Motion 0x2F` 最低点帧(`49.0`)静止不动便于近战打头; `false` = 默认抬头待机(`0x2C`)。
+pub static HEAD_DOWN_POSE: AtomicBool = AtomicBool::new(true);
 pub static SHOW_HUD: AtomicBool = AtomicBool::new(true);
 pub static HUD_SCALE: AtomicU32 = AtomicU32::new(DEFAULT_HUD_SCALE as u32);
 
@@ -69,11 +73,14 @@ pub static TRACKED_ENEMY: AtomicU32 = AtomicU32::new(0);
 pub static PLAYER_ACTIVE: AtomicBool = AtomicBool::new(false);
 
 pub static LAST_HIT: AtomicU32 = AtomicU32::new(0);
+/// 最近一次命中的部位索引(`0..5`, `0xFF` 表示尚未命中或无部位直伤)。
+pub static LAST_HIT_PART: AtomicU8 = AtomicU8::new(0xFF);
 pub static TOTAL_DAMAGE: AtomicU32 = AtomicU32::new(0);
 pub static HIT_COUNT: AtomicU32 = AtomicU32::new(0);
 
 pub fn reset_stats() {
     LAST_HIT.store(0, Relaxed);
+    LAST_HIT_PART.store(0xFF, Relaxed);
     TOTAL_DAMAGE.store(0, Relaxed);
     HIT_COUNT.store(0, Relaxed);
 }
@@ -97,8 +104,10 @@ struct Machine {
     water_ready: bool,
     stomp_flip: bool,
     hyper_vfx_tried: bool,
+    holding_head_down: bool,
     orig_hz_ptrs: [u32; hitzone::PART_COUNT],
     body_cache: body::BodyCache,
+    hyper_fx: body::HyperFxState,
 }
 
 impl Machine {
@@ -116,12 +125,14 @@ impl Machine {
             water_ready: false,
             stomp_flip: false,
             hyper_vfx_tried: false,
+            holding_head_down: false,
             orig_hz_ptrs: [0; hitzone::PART_COUNT],
             body_cache: body::BodyCache::new(),
+            hyper_fx: body::HyperFxState::new(),
         }
     }
 
-    fn reset(&mut self, clear_stats: bool) {
+    fn reset(&mut self, base: u32, clear_stats: bool) {
         self.enemy = 0;
         self.cooldown = cooldown_frames();
         self.yaw = DEFAULT_YAW;
@@ -134,8 +145,10 @@ impl Machine {
         self.water_ready = false;
         self.stomp_flip = false;
         self.hyper_vfx_tried = false;
+        self.holding_head_down = false;
         self.orig_hz_ptrs = [0; hitzone::PART_COUNT];
         self.body_cache.clear();
+        self.hyper_fx.reset(base);
         TRACKED_ENEMY.store(0, Relaxed);
         PLAYER_ACTIVE.store(false, Relaxed);
         if clear_stats {
@@ -424,7 +437,7 @@ pub fn tick(base: u32, shit_ctx: u32) {
 
     if !is_in_training_quest(base) {
         if m.enemy != 0 || TRACKED_ENEMY.load(Relaxed) != 0 {
-            m.reset(true);
+            m.reset(base, true);
         }
         return;
     }
@@ -434,25 +447,27 @@ pub fn tick(base: u32, shit_ctx: u32) {
 
     let Some((enemy, param, anim)) = find_toadversary(base) else {
         if m.enemy != 0 || TRACKED_ENEMY.load(Relaxed) != 0 {
-            m.reset(true);
+            m.reset(base, true);
         }
         return;
     };
 
     if m.enemy != enemy {
-        m.reset(true);
+        m.reset(base, true);
         m.enemy = enemy;
         TRACKED_ENEMY.store(enemy, Relaxed);
     }
 
-    // 锁定位置、清速度、回血与不死标志, 并同步各部位肉质、怒气状态、狞猛特效与受击框位置
+    // 锁定位置、清速度、回血与不死标志, 并同步各部位肉质、怒气状态、狞猛特效(含黑红雾)与受击框位置
     pin_toadversary(enemy, param);
     hitzone::sync_enemy(param, &mut m.orig_hz_ptrs);
     sync_rage_state(base, enemy, param);
     ensure_hyper_gauge_vfx(base, shit_ctx, player_pos.is_some(), &mut m.hyper_vfx_tried);
-    body::sync_enemy(base, enemy, &mut m.body_cache);
+    body::sync_enemy(base, enemy, param, shit_ctx, &mut m.body_cache);
+    m.hyper_fx.sync(base, enemy);
 
     let dt = frame_delta(base);
+    let head_down = HEAD_DOWN_POSE.load(Relaxed);
     let auto = AUTO_ATTACKS.load(Relaxed);
     let mode = ATTACK_MODE.load(Relaxed).min(MODE_WATER);
     let mode_changed = m.last_mode != mode;
@@ -461,7 +476,22 @@ pub fn tick(base: u32, shit_ctx: u32) {
     let cur_motion = read_u16(enemy + ENEMY_MOTION_ID_OFF).unwrap_or(MOTION_IDLE);
     let cur_frame = read_f32(enemy + ENEMY_MOTION_FRAME_OFF).unwrap_or(0.0);
 
-    // 关闭自动攻击、猎人未就绪或切换攻击模式时, 立即中止当前动作并复位到待机
+    // 1) 「低头固定（不动）」模式: 始终定格在 Motion 0x2F 最低点帧(49.0)与固定朝向,
+    //    模型与原生受击框 1:1 对齐且完全静止不动(不会起身、转向或触发自动攻击)。
+    if head_down {
+        if m.desired_motion != MOTION_IDLE {
+            unsafe { call_en_cancel_action(base, enemy) };
+        }
+        kill_active_shell(base, enemy, &mut m.active_shell);
+        m.desired_motion = MOTION_IDLE;
+        m.attack_fired = false;
+        m.cooldown = cooldown_frames();
+        m.target_yaw = DEFAULT_YAW;
+        apply_yaw_and_motion(base, enemy, param, m, cur_motion, cur_frame, dt, false, true);
+        return;
+    }
+
+    // 2) 「默认抬头（可动）」模式: 关闭自动攻击、猎人未就绪或切换攻击模式时, 立即中止当前动作并复位到待机
     let Some(ppos) = player_pos.filter(|_| auto && !mode_changed) else {
         if m.desired_motion != MOTION_IDLE {
             unsafe { call_en_cancel_action(base, enemy) };
@@ -475,7 +505,7 @@ pub fn tick(base: u32, shit_ctx: u32) {
         } else {
             m.target_yaw = m.yaw;
         }
-        apply_yaw_and_motion(base, enemy, param, m, cur_motion, dt, auto);
+        apply_yaw_and_motion(base, enemy, param, m, cur_motion, cur_frame, dt, auto, false);
         return;
     };
 
@@ -520,7 +550,7 @@ pub fn tick(base: u32, shit_ctx: u32) {
                 m.attack_fired = false;
             }
         }
-    } else if cur_motion == m.desired_motion {
+    } else if !m.holding_head_down && cur_motion == m.desired_motion {
         match m.desired_motion {
             MOTION_STOMP_A | MOTION_STOMP_B => {
                 if !m.attack_fired && cur_frame >= STOMP_FIRE_FRAME {
@@ -559,7 +589,7 @@ pub fn tick(base: u32, shit_ctx: u32) {
         }
     }
 
-    apply_yaw_and_motion(base, enemy, param, m, cur_motion, dt, auto);
+    apply_yaw_and_motion(base, enemy, param, m, cur_motion, cur_frame, dt, auto, false);
 }
 
 fn apply_yaw_and_motion(
@@ -568,10 +598,12 @@ fn apply_yaw_and_motion(
     param: u32,
     m: &mut Machine,
     cur_motion: u16,
+    cur_frame: f32,
     dt: f32,
     auto: bool,
+    head_down: bool,
 ) {
-    // 朝向平滑插值(每帧最大转向 1450 单位)
+    // 朝向平滑插值(每帧最大转向 1450 单位; 低头固定模式下 m.yaw == DEFAULT_YAW 零漂移)
     let max_step = (dt * TURN_RATE_PER_FRAME) as i32;
     if max_step >= 0 {
         let diff = (m.target_yaw.wrapping_sub(m.yaw) as i16) as i32;
@@ -580,7 +612,40 @@ fn apply_yaw_and_motion(
     }
     let _ = write_u32(param + PARAM_YAW_OFF, m.yaw);
 
-    if cur_motion != m.desired_motion {
+    // 头部姿态 = 低头固定（不动）: 直接零混合定格在 Motion 0x2F 第 49.0 帧(同时锁定 prev/cur 帧与 speed=0)
+    if head_down {
+        if !m.holding_head_down || cur_motion != MOTION_WATER {
+            unsafe { call_en_motion_at(base, enemy, MOTION_WATER as u32, HEAD_DOWN_FRAME) };
+            let _ = write_f32(enemy + ENEMY_MOTION_PREV_FRAME_OFF, HEAD_DOWN_FRAME);
+            let _ = write_f32(enemy + ENEMY_MOTION_FRAME_OFF, HEAD_DOWN_FRAME);
+            unsafe { call_en_speed(base, enemy, 0.0) };
+            m.holding_head_down = true;
+            return;
+        }
+        let prev_frame = read_f32(enemy + ENEMY_MOTION_PREV_FRAME_OFF).unwrap_or(HEAD_DOWN_FRAME);
+        let drift_cur = cur_frame - HEAD_DOWN_FRAME;
+        let drift_prev = prev_frame - HEAD_DOWN_FRAME;
+        if !cur_frame.is_finite()
+            || !prev_frame.is_finite()
+            || drift_cur > 0.05
+            || drift_cur < -0.05
+            || drift_prev > 0.05
+            || drift_prev < -0.05
+        {
+            let _ = write_f32(enemy + ENEMY_MOTION_PREV_FRAME_OFF, HEAD_DOWN_FRAME);
+            let _ = write_f32(enemy + ENEMY_MOTION_FRAME_OFF, HEAD_DOWN_FRAME);
+        }
+        let cur_speed = read_f32(enemy + ENEMY_MOTION_SPEED_OFF).unwrap_or(-1.0);
+        if cur_speed != 0.0f32 {
+            unsafe { call_en_speed(base, enemy, 0.0) };
+        }
+        return;
+    }
+
+    // 从低头定格切回「默认抬头（可动）」或切换动作: 从第 0 帧重启目标动作
+    let leaving_head_down = m.holding_head_down;
+    m.holding_head_down = false;
+    if leaving_head_down || cur_motion != m.desired_motion {
         unsafe { call_en_motion(base, enemy, m.desired_motion as u32) };
     }
 
@@ -599,6 +664,7 @@ pub struct DamageSnapshot {
     pub max_hp: i32,
     pub queued_dmg: i32,
     pub queued_hits: u32,
+    pub hit_part: u8,
 }
 
 /// 在原生 `cEnemy::updateDamage` 执行前采样待结算部位伤害与直伤, 并确保不死保底到位。
@@ -621,15 +687,22 @@ pub fn before_update_damage(enemy: u32) -> Option<DamageSnapshot> {
         let _ = write_i32(param + PARAM_HP_OFF, max_hp);
     }
 
-    // 汇总 8 个部位槽([+0x488 + p*2])与直伤槽([+0x5D66])中的待结算伤害
+    // 汇总 8 个部位槽([+0x488 + p*2])与直伤槽([+0x5D66])中的待结算伤害, 并记录主命中部位
     let mut queued_dmg: i32 = 0;
     let mut queued_hits: u32 = 0;
+    let mut best_part: u8 = 0xFF;
+    let mut best_part_dmg: i32 = 0;
     if mem::mapped_integer(param + PARAM_PART_DMG_OFF, (PARAM_PART_COUNT * 2) as u32, false) {
         for p in 0..PARAM_PART_COUNT {
             if let Some(d) = read_i16(param + PARAM_PART_DMG_OFF + (p as u32) * 2) {
                 if d > 0 {
-                    queued_dmg = queued_dmg.saturating_add(d as i32);
+                    let di = d as i32;
+                    queued_dmg = queued_dmg.saturating_add(di);
                     queued_hits = queued_hits.saturating_add(1);
+                    if p < hitzone::PART_COUNT && di > best_part_dmg {
+                        best_part_dmg = di;
+                        best_part = p as u8;
+                    }
                 }
             }
         }
@@ -650,7 +723,7 @@ pub fn before_update_damage(enemy: u32) -> Option<DamageSnapshot> {
     let ratio_bits = if max_hp >= 1000 { MIN_HP_RATIO_LARGE_BITS } else { MIN_HP_RATIO_SMALL_BITS };
     let _ = write_u32(param + PARAM_MIN_HP_RATIO_OFF, ratio_bits);
 
-    Some(DamageSnapshot { param, hp_before, max_hp, queued_dmg, queued_hits })
+    Some(DamageSnapshot { param, hp_before, max_hp, queued_dmg, queued_hits, hit_part: best_part })
 }
 
 /// 在原生 `cEnemy::updateDamage` 返回后统计实际扣血并立即恢复满血。
@@ -672,6 +745,9 @@ pub fn after_update_damage(snap: DamageSnapshot) {
     if dmg > 0 {
         let hits = if snap.queued_hits > 0 { snap.queued_hits } else { 1 };
         LAST_HIT.store(dmg as u32, Relaxed);
+        if snap.hit_part < hitzone::PART_COUNT as u8 {
+            LAST_HIT_PART.store(snap.hit_part, Relaxed);
+        }
         TOTAL_DAMAGE.fetch_add(dmg as u32, Relaxed);
         HIT_COUNT.fetch_add(hits, Relaxed);
     }

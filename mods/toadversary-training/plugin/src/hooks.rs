@@ -33,6 +33,8 @@ const PATH_TOADVERSARY_VQ: &CStr = c"arc\\forge\\toadversary_vq";
 
 /// 防止 `sResource::get` 内部递归伴随加载 `toadversary_vq` 时重入。
 static IN_VQ_PRELOAD: AtomicBool = AtomicBool::new(false);
+/// 捕获引擎实机传入的 `sResource*` 指针(与 `main+0x2126A64` 互为双保险)。
+static CACHED_RESOURCE_MGR: AtomicU32 = AtomicU32::new(0);
 
 #[allow(clashing_extern_declarations)]
 unsafe extern "C" {
@@ -177,6 +179,27 @@ fn orig(idx: usize) -> usize {
     ORIGINALS[idx].load(Relaxed) as usize
 }
 
+#[inline]
+pub fn cached_resource_mgr() -> u32 {
+    CACHED_RESOURCE_MGR.load(Relaxed)
+}
+
+/// 直接调用原版未挂钩的 `sResource::get(res, dti, path, flags)`(供 `body` 加载 `toadversary_fx` 与 `toadversary_hyper` PEL)。
+pub unsafe fn call_resource_get(
+    res: *mut c_void,
+    dti: *const c_void,
+    path: *const c_void,
+    flags: u32,
+) -> *mut c_void {
+    let target = orig(IDX_RESOURCE_GET);
+    if target == 0 || res.is_null() || dti.is_null() || path.is_null() {
+        return core::ptr::null_mut();
+    }
+    let native: unsafe extern "C" fn(*mut c_void, *const c_void, *const c_void, u32) -> *mut c_void =
+        unsafe { core::mem::transmute(target) };
+    unsafe { native(res, dti, path, flags) }
+}
+
 /// 1) `sResource::get(res, dti, path, flags)`:
 /// - 训练任务 `0030109` 期间将 `arc\enemy\em062_00` 重定向到 `arc\forge\arena_toadversary`
 /// - 村任务/集会所加载 `*quest\vq` 时同步预加载迷你包 `arc\forge\toadversary_vq`
@@ -197,6 +220,9 @@ pub extern "C" fn hook_resource_get(
 
     if !practice::READY.load(Relaxed) || path.is_null() {
         return native(res, dti, path, flags);
+    }
+    if !res.is_null() && CACHED_RESOURCE_MGR.load(Relaxed) == 0 {
+        CACHED_RESOURCE_MGR.store(res as u32, Relaxed);
     }
 
     let base = practice::BASE.load(Relaxed);

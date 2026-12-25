@@ -47,8 +47,11 @@ OTHER_MOD_HOOKS = {
     0x0A59FC: "monster-freeze (AI_ACT)",
     0x0A8138: "monster-freeze (APPLY_POS)",
     0x0A8724: "monster-freeze (LOOKAT)",
+    0x0BCE6C: "monster-move-control (set_rage)",
     0x0CA41C: "hyper-parts (DouMouKa selector)",
     0x54AF8C: "all-rotating-quests (is_quest_unlocked)",
+    0xB8909C: "custom-damage-text (VIEW_RENDER)",
+    0x885844: "custom-damage-text (CAMERA_SUBMIT)",
 }
 
 
@@ -79,7 +82,7 @@ class TestToadversaryTraining(unittest.TestCase):
         hooks = parse_evidence_pairs(src, "HOOK_EVIDENCE", consts)
         helpers = parse_evidence_pairs(src, "HELPER_EVIDENCE", consts)
         self.assertEqual(len(hooks), 9)
-        self.assertEqual(len(helpers), 24)
+        self.assertEqual(len(helpers), 34)
 
         for name, offset, w0, w1 in hooks + helpers:
             got0, got1 = struct.unpack_from("<II", mem, offset)
@@ -89,8 +92,9 @@ class TestToadversaryTraining(unittest.TestCase):
                 f"{name} @ main+0x{offset:X}: 实际 (0x{got0:08X}, 0x{got1:08X}) != 预期 (0x{w0:08X}, 0x{w1:08X})",
             )
 
-        # FN_EN_SPEED 原版入口应为 push {r4, r5, r6, lr}
+        # 允许被其他插件挂钩入口的辅助函数: 核实原版入口首条指令字
         self.assertEqual(struct.unpack_from("<I", mem, consts["FN_EN_SPEED"])[0], 0xE92D4070)
+        self.assertEqual(struct.unpack_from("<I", mem, consts["FN_SET_RAGE_STATE"])[0], 0xE92D4830)
 
     def test_no_hook_overlap_with_other_mods(self):
         src = GAME_RS.read_text(encoding="utf-8")
@@ -142,7 +146,34 @@ class TestToadversaryTraining(unittest.TestCase):
         self.assertEqual(qdata[0x6F], 0x00)  # 固定体型表 0
         self.assertEqual(struct.unpack_from("<H", qdata, 0x16F)[0], 0x00C2)
 
-        # 4) 校验松散 questData / questLink 与 ARC 内一致, 并不覆盖原版 q0000404 / vq.arc
+        # 4) 校验狞猛黑红雾伴随包 arc/forge/toadversary_fx.arc (6 项按严格拓扑顺序: TEX -> XFS -> MRL -> MOD -> EFL -> PEL)
+        fx_path = ROMFS / "arc/forge/toadversary_fx.arc"
+        self.assertTrue(fx_path.is_file(), "缺少 arc/forge/toadversary_fx.arc")
+        fx_entries = build_quest_assets.read_arc_typed(fx_path)
+        self.assertEqual(
+            list(fx_entries.keys()),
+            list(build_quest_assets.HYPER_FX_ASSETS) + [("effect\\pel\\em\\toadversary_hyper", build_quest_assets.EXT_PEL)],
+        )
+        pel_key = ("effect\\pel\\em\\toadversary_hyper", build_quest_assets.EXT_PEL)
+        pel = fx_entries[pel_key]
+        magic, ver, g0, g1, g2 = struct.unpack_from("<4sIIII", pel, 0)
+        self.assertEqual((magic, ver, g0, g1, g2), (b"PEL\x00", 15, 0, 0, len(build_quest_assets.HYPER_PEL_SLOTS)))
+        pos = 20
+        for expected_eid, expected_jid, _, _ in build_quest_assets.HYPER_PEL_SLOTS:
+            l1 = pel[pos]
+            pos += 1
+            s1 = pel[pos : pos + l1].decode("ascii")
+            pos += l1
+            l2 = pel[pos]
+            pos += 1 + l2
+            body = pel[pos : pos + 0xA0]
+            pos += 0xA0
+            self.assertEqual(s1, "effect\\cm\\cm202_100")
+            eid, jid = struct.unpack_from("<HH", body, 0x30)
+            self.assertEqual((eid, jid), (expected_eid, expected_jid))
+        self.assertEqual(pos, len(pel), "toadversary_hyper PEL 未完整解析至 EOF")
+
+        # 5) 校验松散 questData / questLink 与 ARC 内一致, 并不覆盖原版 q0000404 / vq.arc
         self.assertEqual((ROMFS / "loc/quest/questData/questData_0030109.ext").read_bytes(), qdata)
         self.assertEqual(
             (ROMFS / "loc/quest/questLink/questLink_0030109.qdl").read_bytes(),
@@ -151,7 +182,7 @@ class TestToadversaryTraining(unittest.TestCase):
         self.assertFalse((ROMFS / "loc/arc/quest/q0000404.arc").exists())
         self.assertFalse((ROMFS / "loc/arc/quest/vq.arc").exists())
 
-        # 5) 若本机有原版 RomFS, 运行 build_quest_assets.py --check 验证完全可复现
+        # 6) 若本机有原版 RomFS, 运行 build_quest_assets.py --check 验证完全可复现
         try:
             romfs_src = build_quest_assets.find_vanilla_romfs()
         except SystemExit:

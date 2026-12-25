@@ -42,8 +42,8 @@ use forge::sys::init::PluginInitParams;
 const CONFIG_FILE: &str = "toadversary_training.ini";
 const FONT_PATH: &CStr = c"app:/nativeNX/toadversary_training/toadversary-cjk.ttf";
 const LANGUAGE_DEFAULT: usize = text::ZH;
-/// 8 个基础/状态项 + 1 个自定义肉质开关 + 5 部位 × 8 肉质项 + 5 部位 × 4 位置项 = 69 项。
-const CONFIG_COUNT: usize = 9 + hitzone::PART_COUNT * 8 + hitzone::PART_COUNT * body::AXIS_COUNT;
+/// 11 个基础/状态项 + 1 个自定义肉质开关 + 5 部位 × 8 肉质项 + 5 部位 × 4 位置项 = 72 项。
+const CONFIG_COUNT: usize = 12 + hitzone::PART_COUNT * 8 + hitzone::PART_COUNT * body::AXIS_COUNT;
 
 static LANGUAGE: AtomicU8 = AtomicU8::new(LANGUAGE_DEFAULT as u8);
 static AUTOSAVE: autosave::Autosave = autosave::Autosave::new();
@@ -57,9 +57,12 @@ fn default_entries() -> [config::Entry; CONFIG_COUNT] {
     entries[4] = ("hud_scale", practice::DEFAULT_HUD_SCALE);
     entries[5] = ("language", LANGUAGE_DEFAULT as i32);
     entries[6] = ("rage_state", 0);
-    entries[7] = ("hyper_mask", 0);
-    entries[8] = ("custom_hitzones", 1);
-    let mut idx = 9;
+    entries[7] = ("head_down", 1);
+    entries[8] = ("hyper_mask", 0);
+    entries[9] = ("custom_part_pos", 0);
+    entries[10] = ("show_hurtboxes", 0);
+    entries[11] = ("custom_hitzones", 1);
+    let mut idx = 12;
     for p in 0..hitzone::PART_COUNT {
         for (i, &col) in hitzone::EDIT_COLS.iter().enumerate() {
             entries[idx] = (hitzone::CONFIG_KEYS[p][i], hitzone::DEFAULT_ROWS[p][col] as i32);
@@ -84,9 +87,12 @@ fn current_entries() -> [config::Entry; CONFIG_COUNT] {
     entries[4] = ("hud_scale", practice::HUD_SCALE.load(Relaxed) as i32);
     entries[5] = ("language", LANGUAGE.load(Relaxed) as i32);
     entries[6] = ("rage_state", practice::RAGE_ENRAGED.load(Relaxed) as i32);
-    entries[7] = ("hyper_mask", body::hyper_mask() as i32);
-    entries[8] = ("custom_hitzones", hitzone::CUSTOM_ENABLED.load(Relaxed) as i32);
-    let mut idx = 9;
+    entries[7] = ("head_down", practice::HEAD_DOWN_POSE.load(Relaxed) as i32);
+    entries[8] = ("hyper_mask", body::hyper_mask() as i32);
+    entries[9] = ("custom_part_pos", body::CUSTOM_POS_ENABLED.load(Relaxed) as i32);
+    entries[10] = ("show_hurtboxes", body::SHOW_HURTBOXES.load(Relaxed) as i32);
+    entries[11] = ("custom_hitzones", hitzone::CUSTOM_ENABLED.load(Relaxed) as i32);
+    let mut idx = 12;
     for p in 0..hitzone::PART_COUNT {
         for (i, &col) in hitzone::EDIT_COLS.iter().enumerate() {
             entries[idx] = (hitzone::CONFIG_KEYS[p][i], hitzone::get(p, col) as i32);
@@ -137,10 +143,13 @@ fn load_config() {
     LANGUAGE.store(lang as u8, Relaxed);
 
     practice::RAGE_ENRAGED.store(loaded[6].1 != 0, Relaxed);
-    body::set_hyper_mask((loaded[7].1.max(0) as u8) & body::HYPER_MASK_ALL);
-    hitzone::CUSTOM_ENABLED.store(loaded[8].1 != 0, Relaxed);
+    practice::HEAD_DOWN_POSE.store(loaded[7].1 != 0, Relaxed);
+    body::set_hyper_mask((loaded[8].1.max(0) as u8) & body::HYPER_MASK_ALL);
+    body::CUSTOM_POS_ENABLED.store(loaded[9].1 != 0, Relaxed);
+    body::SHOW_HURTBOXES.store(loaded[10].1 != 0, Relaxed);
+    hitzone::CUSTOM_ENABLED.store(loaded[11].1 != 0, Relaxed);
 
-    let mut idx = 9;
+    let mut idx = 12;
     for p in 0..hitzone::PART_COUNT {
         for &col in &hitzone::EDIT_COLS {
             hitzone::set(p, col, loaded[idx].1);
