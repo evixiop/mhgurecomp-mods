@@ -22,9 +22,10 @@ pub const G_SELECTOR: u32 = 0x188_AE38;
 pub const G_SAVEDATA: u32 = 0x189_7F78;
 /// `sResource *`：vtable `+0x30` = `getResource(mgr, dti, path, mode)`。
 pub const G_RESOURCES: u32 = 0x212_6A64;
-/// DLC 管理器指针（`+0xfa8` 非零表示 `eventQuestList.bin` 已载入内存）。
+/// DLC 管理器指针（`+0xfa8` 为 `eventQuestList` 160×0x1c00 槽缓冲区，由柜台构造 `0x3e3f0` 分配清零、
+/// 柜台析构 `0x3687c` 释放，仅在 `FN_DLC_START`/`FN_DLC_TICK` -> `0x36bdc` 读入 `system` 后才写入条目）。
 pub const G_DLC_MGR: u32 = 0x184_E318;
-/// DLC 异步读取器指针（`+0x68` 非零表示加载进行中）。
+/// DLC 异步读取器指针（`+0x68` 忙标志，`+0x69` 额外数据不可用/错误标志）。
 pub const G_DLC_LOADER: u32 = 0x188_C76C;
 
 /// `rQuestData` / `rArchive` 的 `MtDti` 静态对象地址（直接传地址，非解引用）。
@@ -128,7 +129,13 @@ pub const RES_FLAGS: u32 = 0x50;
 pub const ARC_ENTRIES: u32 = 0x64;
 pub const ARC_COUNT: u32 = 0x68;
 pub const DLC_LIST_BUF: u32 = 0xFA8;
+/// `dlc_mgr + 0xfa8` 活动任务槽数（`0x3a5e8: cmp fp, #0xa0`）与单槽步长（`0x3a354: (fp*7)<<10 = 0x1c00`）。
+pub const DLC_EVENT_SLOTS: u32 = 0xA0;
+pub const DLC_EVENT_STRIDE: u32 = 0x1C00;
+pub const DLC_EVENT_BUF_BYTES: u32 = DLC_EVENT_SLOTS * DLC_EVENT_STRIDE; // 0x118000
 pub const DLC_LOADER_BUSY: u32 = 0x68;
+/// `dlc_loader + 0x69`：非零时 `FN_DLC_START` (`0x3dfa64`) 会切入 state `0x0e` 弹错误框，不可后台静默调用。
+pub const DLC_LOADER_ERR: u32 = 0x69;
 pub const SAVEDATA_CLEAR_OFF: u32 = 0x42C;
 
 // `uUIQuestCounter` 布局
@@ -448,6 +455,14 @@ pub fn call_get_resource(dti_offset: u32, path_cstr: *const u8, mode: u32) -> u3
     f(mgr, addr(dti_offset), path_cstr, mode)
 }
 
+pub fn dlc_buf_ptr() -> u32 {
+    let mgr = global_u32(G_DLC_MGR);
+    if mgr == 0 {
+        return 0;
+    }
+    read_u32(mgr.wrapping_add(DLC_LIST_BUF)).unwrap_or(0)
+}
+
 pub fn call_dlc_load_arc(q: u32) -> u32 {
     let mgr = global_u32(G_DLC_MGR);
     if mgr == 0 || read_u32(mgr.wrapping_add(DLC_LIST_BUF)).unwrap_or(0) == 0 {
@@ -457,9 +472,25 @@ pub fn call_dlc_load_arc(q: u32) -> u32 {
     f(mgr, q)
 }
 
+pub fn dlc_loader_busy() -> bool {
+    let loader = global_u32(G_DLC_LOADER);
+    loader != 0 && read_u8(loader.wrapping_add(DLC_LOADER_BUSY)).unwrap_or(0) != 0
+}
+
+/// 仅当读取器存在、当前空闲且无 extdata 不可用标志（`+0x69 == 0`）时才可静默启动 `FN_DLC_START`。
+pub fn dlc_loader_can_start() -> bool {
+    let loader = global_u32(G_DLC_LOADER);
+    if loader == 0 || !mem::mapped_integer(loader.wrapping_add(DLC_LOADER_BUSY), 2, false) {
+        return false;
+    }
+    let busy = unsafe { mem::rd8(loader.wrapping_add(DLC_LOADER_BUSY)) };
+    let err = unsafe { mem::rd8(loader.wrapping_add(DLC_LOADER_ERR)) };
+    busy == 0 && err == 0
+}
+
 pub fn call_dlc_start() -> bool {
     let loader = global_u32(G_DLC_LOADER);
-    if loader == 0 {
+    if loader == 0 || !dlc_loader_can_start() {
         return false;
     }
     let f: extern "C" fn(u32) = unsafe { core::mem::transmute(addr(FN_DLC_START) as usize) };
@@ -470,16 +501,59 @@ pub fn call_dlc_start() -> bool {
 pub fn call_dlc_tick() -> bool {
     let loader = global_u32(G_DLC_LOADER);
     if loader == 0 {
-        return false;
+        return true;
     }
     let f: extern "C" fn(u32) = unsafe { core::mem::transmute(addr(FN_DLC_TICK) as usize) };
     f(loader);
     read_u8(loader.wrapping_add(DLC_LOADER_BUSY)).unwrap_or(0) == 0
 }
 
-pub fn dlc_list_ready() -> bool {
-    let mgr = global_u32(G_DLC_MGR);
-    mgr != 0 && read_u32(mgr.wrapping_add(DLC_LIST_BUF)).unwrap_or(0) != 0
+/// 检查 `[dlc_mgr + 0xfa8]` 的 160 个活动任务槽中是否**已有真实条目**（非全零）。
+///
+/// 注意：`uUIQuestCounter::init` (`main+0x781ab8` -> `0x3e3f0`) 刚打开柜台就会分配并清零
+/// `0x118000` 字节缓冲区，因此仅判指针非零会误判为“已就绪”。必须检查槽内容非空。
+pub fn dlc_list_has_entries() -> bool {
+    let buf = dlc_buf_ptr();
+    if buf == 0 || buf & 3 != 0 || !mem::mapped_integer(buf, DLC_EVENT_BUF_BYTES, false) {
+        return false;
+    }
+    let mut i = 0u32;
+    while i < DLC_EVENT_SLOTS {
+        let slot = buf.wrapping_add(i.wrapping_mul(DLC_EVENT_STRIDE));
+        let qid = unsafe { mem::rd(slot) };
+        if qid != 0 {
+            let sz = unsafe { mem::rd(slot.wrapping_add(4)) };
+            if sz != 0 {
+                return true;
+            }
+        }
+        i += 1;
+    }
+    false
+}
+
+/// 检查 `[dlc_mgr + 0xfa8]` 中是否包含指定配信任务号的有效 ARC 数据槽。
+pub fn dlc_buf_contains(q: u32) -> bool {
+    if q == 0 {
+        return false;
+    }
+    let buf = dlc_buf_ptr();
+    if buf == 0 || buf & 3 != 0 || !mem::mapped_integer(buf, DLC_EVENT_BUF_BYTES, false) {
+        return false;
+    }
+    let mut i = 0u32;
+    while i < DLC_EVENT_SLOTS {
+        let slot = buf.wrapping_add(i.wrapping_mul(DLC_EVENT_STRIDE));
+        let qid = unsafe { mem::rd(slot) };
+        if qid == q {
+            let sz = unsafe { mem::rd(slot.wrapping_add(4)) };
+            if sz != 0 {
+                return true;
+            }
+        }
+        i += 1;
+    }
+    false
 }
 
 /// 从 `rQuestData*` 安全读取当前语言 UTF-8 任务名写入 `dst`，返回有效长度。

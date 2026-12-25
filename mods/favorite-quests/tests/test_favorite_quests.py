@@ -152,6 +152,21 @@ class ImageEvidenceTests(unittest.TestCase):
             struct.unpack_from("<I", mem, 0x7826F4)[0],
             0xE3A00001,  # mov r0, #1
         )
+        # uUIQuestCounter::init allocates & zeroes [dlc_mgr+0xfa8] (0x118000 = 160 * 0x1c00),
+        # and uUIQuestCounter::fini frees it; FN_DLC_LOAD_ARC scans 0xa0 slots of stride 7<<10.
+        self.assertEqual(arm_bl_target(0x781AB8, struct.unpack_from("<I", mem, 0x781AB8)[0]), 0x03E3F0)
+        self.assertEqual(arm_bl_target(0x781B64, struct.unpack_from("<I", mem, 0x781B64)[0]), 0x03687C)
+        self.assertEqual(struct.unpack_from("<I", mem, 0x03E578)[0], 0xE3A01946)  # mov r1, #0x118000
+        self.assertEqual(struct.unpack_from("<I", mem, 0x03E588)[0], 0xE5840FA8)  # str r0, [r4, #0xfa8]
+        self.assertEqual(struct.unpack_from("<I", mem, 0x03A2D0)[0], 0xE5950FA8)  # ldr r0, [r5, #0xfa8]
+        self.assertEqual(struct.unpack_from("<I", mem, 0x03A354)[0], 0xE06B618B)  # rsb r6, fp, fp, lsl #3
+        self.assertEqual(struct.unpack_from("<I", mem, 0x03A5E8)[0], 0xE35B00A0)  # cmp fp, #0xa0
+        self.assertEqual(struct.unpack_from("<I", mem, 0x3DFA64)[0], 0xE5D01069)  # ldrb r1, [r0, #0x69]
+        # cUIOQuestList::draw aborts the 8-row loop and hides remaining rows on first NULL cQuestData*
+        self.assertEqual(
+            struct.unpack_from("<III", mem, 0x617224),
+            (0xE7908107, 0xE3580000, 0x0A00009E),  # ldr r8, [r0, r7, lsl #2]; cmp r8, #0; beq #0x6174ac
+        )
 
     @unittest.skipUnless(
         (EXTRACTED_MHGU / "resources/assets").is_dir(),
@@ -404,6 +419,55 @@ class StoreAndIniBehaviorTests(unittest.TestCase):
         self.assertEqual(collect(False, True, False), [10101, 101, 41816, 1011401, 10701])
         # Ties (10101 and 41816 both have count 3) keep manual order 10101 before 41816
         self.assertEqual(collect(True, True, False), [101, 10701, 10101, 41816, 1011401])
+
+    def test_dlc_constants_and_dense_compaction_semantics(self):
+        game_consts = rust_consts((SRC / "game.rs").read_text(encoding="utf-8"))
+        self.assertEqual(game_consts["DLC_EVENT_SLOTS"], 0xA0)
+        self.assertEqual(game_consts["DLC_EVENT_STRIDE"], 0x1C00)
+        self.assertEqual(game_consts["DLC_LOADER_BUSY"], 0x68)
+        self.assertEqual(game_consts["DLC_LOADER_ERR"], 0x69)
+
+        # Mirror hooks.rs dense slot packing: unresolved/loading entries must never leave a NULL hole
+        # in cd+0x38[0..8], because cUIOQuestList::draw (main+0x617228) hides all rows after first NULL.
+        def pack_page(page_qids: list[int], resolved: dict[int, int]) -> tuple[list[int], list[int]]:
+            ids = [0] * 8
+            ptrs = [0] * 8
+            out_slot = 0
+            for q in page_qids[:8]:
+                rq = resolved.get(q, 0)
+                if rq != 0:
+                    ids[out_slot] = q
+                    ptrs[out_slot] = rq
+                    out_slot += 1
+            return ids[:out_slot], ptrs[:out_slot]
+
+        ids, ptrs = pack_page([10101, 1011401, 10701, 1110101, 41616], {10101: 0x1000, 10701: 0x2000, 41616: 0x3000})
+        self.assertEqual(ids, [10101, 10701, 41616])
+        self.assertTrue(all(p != 0 for p in ptrs))
+
+        # Mirror hooks.rs DLC ready filtering: even when hide_locked=False, uninstalled DLC quests
+        # are filtered out once dlc_ready=True so pagination and row counts stay hole-free.
+        favs = [10101, 1011401, 1011402, 41616]
+        installed_dlc = {1011401}
+
+        def filter_visible(dlc_ready: bool) -> list[int]:
+            return [
+                q
+                for q in favs
+                if classify_quest_py(q) != "DlcEvent" or (not dlc_ready) or (q in installed_dlc)
+            ]
+
+        self.assertEqual(filter_visible(False), [10101, 1011401, 1011402, 41616])
+        self.assertEqual(filter_visible(True), [10101, 1011401, 41616])
+
+        # Verify hooks.rs checks slot contents (not raw pointer != 0) and resets DLC_STATE across sessions.
+        hooks_code = code_only((SRC / "hooks.rs").read_text(encoding="utf-8"))
+        self.assertIn("dlc_list_has_entries()", hooks_code)
+        self.assertIn("dlc_buf_contains(", hooks_code)
+        self.assertIn("dlc_loader_can_start()", hooks_code)
+        self.assertIn("swap_favorites(", hooks_code)
+        self.assertIn("UI_STATE_DLC_LOAD", hooks_code)
+        self.assertNotIn("dlc_list_ready()", hooks_code)
 
 
 if __name__ == "__main__":

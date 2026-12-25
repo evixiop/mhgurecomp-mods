@@ -37,26 +37,29 @@
 - **自动排除**：斗技大会（`group 2 / 12`）、挑战 DLC（`102xxxx / 112xxxx`）与内部测试任务（`group 9`）。
 - **跨类型兼容机制**：
   - **二名特殊许可**：在常接页确认接取二名任务（`substate == 4`）瞬间临时填入 `category = 0x11` 与对应 `deviant_id`（`0..17`），复用原生特殊许可券余量检查、不足弹窗与扣券/取消退券逻辑，调用后立即还原；
-  - **活动 DLC**：按需非阻塞驱动 `eventQuestList.bin` 加载（`FN_DLC_START` + 逐帧 `FN_DLC_TICK`），并为当前页最多 8 条活动任务独立持有 `rArchive*` 引用计数，避免 `sQuestSelector+0xd970` 单槽覆盖提前释放，翻页/退出柜台时统一归还；
+  - **活动 DLC（配信任务）**：
+    - `uUIQuestCounter::init`（`main+0x781ab8` -> `0x3e3f0`）打开柜台时会分配并清零 `[dlc_mgr + 0xfa8]`（`0x118000` 字节 = `160 × 0x1c00` 槽），关柜台时由 `uUIQuestCounter::fini`（`main+0x781b64` -> `0x3687c`）释放；因此插件逐槽检查真实条目而非仅判指针非零，并在集会所/酒场柜台打开时对含配信收藏的玩家静默预读 `system`（`FN_DLC_START` + 逐帧 `FN_DLC_TICK` -> `0x36bdc`），且关柜台/离区后自动推进收尾并复位会话状态；
+    - 为当前页最多 8 条活动任务独立持有 `rArchive*` 引用计数，刷新时先保有新页引用再释放旧页引用（命中 `sResource` 缓存避免重复解压）；同时按连续槽位紧凑写入 `cd+0x38`（并过滤已确认未安装的缺失配信项），避免 `cUIOQuestList::draw`（`main+0x617228`）遇空指针提前中断渲染导致后续任务消失；
   - **简/繁中文村任务**：显示村任务前按需非阻塞加载 `loc\arc\quest\vq` 以获取原生中译名与委托文本，并在离开集会所 / 酒场（含出发进入狩猎 `area_type = 0xFF`）瞬间立即释放 `vq`，遵循 MHGURecomp `villagehub.c` 安全约定，绝不携带 `vq` 进入狩猎。
 
 ---
 
 ## Forge 菜单（ImGui → `Favorite Quests`）
 
-中 / 英双语切换，默认中文（内置 220 字 Noto Sans SC TrueType 子集字体 `romfs/nativeNX/favorite_quests/favorite-quests-cjk.ttf`，缺失时自动回退英文不画豆腐块）。**中文渲染未实机验证。**
+中 / 英双语切换，默认中文（内置 225 字 Noto Sans SC TrueType 子集字体 `romfs/nativeNX/favorite_quests/favorite-quests-cjk.ttf`，缺失时自动回退英文不画豆腐块）。采用三段式紧凑分层（顶部开关栏 → 带框全宽可折叠面板 → 底部分隔保存栏，清空操作配内联红色二次确认）。**中文渲染未实机验证。**
 
 | 中文菜单项 | English menu | 说明 |
 | --- | --- | --- |
 | `启用插件` | `Enabled` | 总开关；关闭后不再响应柜台快捷键与常接页替换 |
 | `中文` | `Chinese` | 菜单语言开关（即时生效，`language`） |
+| `选项与按键说明` | `Options & Controls` | 默认展开的设置面板，含下方 4 项配置与操作提示 |
 | `打开柜台默认直接进入常接任务页` | `Open Favorites by default` | 默认**关闭**；开启后若常接列表非空，打开集会所/酒场柜台直接落到常接任务页 |
 | `按接取次数降序排列常接任务` | `Sort by accept count` | 默认**关闭**（按手动顺序）；开启后常接页按历史接取次数降序稳定排序 |
 | `常接任务页允许显示村任务` | `Allow Village quests in Favorites` | 默认**开启**；关闭后在常接页隐藏村任务条目（保留登记记录） |
-| `自动隐藏当前存档未解锁任务` | `Hide locked quests` | 默认**开启**；按当前存档进度过滤未解锁任务（活动 DLC 不受此项过滤） |
-| `已登记的常接任务 (N/64)` | `Registered Favorites (N/64)` | 展开管理已登记条目，支持 `顶` / `上` / `下` / `删` 与 `清空常接列表`（打开常接页时改动下一帧即时刷新） |
-| `高频接取记录（后台静默统计） (N)` | `Most Accepted Quests (auto-tracked) (N)` | 后台静默统计最多 128 个任务的接取次数，展示前 30 项并支持一键点击 `登记` 或 `清空统计记录` |
-| `立即保存` | `Save now` | 立即写入并提交 `savedata:/favorite_quests.ini`（平时改动静置约 1.5 秒也会自动节流保存） |
+| `自动隐藏当前存档未解锁任务` | `Hide locked quests` | 默认**开启**；按当前存档进度过滤未解锁任务（活动 DLC 不受此项过滤，缺失配信自动跳过不留空洞） |
+| `已登记的常接任务 (N/64)` | `Registered Favorites (N/64)` | 默认折叠；展开管理已登记条目，支持 `顶` / `上` / `下` / `删` 与二次确认 `清空常接列表` |
+| `高频接取记录（后台静默统计） (N)` | `Most Accepted Quests (auto-tracked) (N)` | 默认折叠；后台静默统计最多 128 个任务的接取次数，展示前 30 项并支持一键 `登记` 与二次确认 `清空统计记录` |
+| `立即保存` | `Save now` | 底部维护栏；立即写入并提交 `savedata:/favorite_quests.ini`（平时改动静置约 1.5 秒也会自动节流保存） |
 
 ---
 
@@ -147,7 +150,7 @@ $py = "D:\Software\miniconda\envs\mh\python.exe"
 | `G_SELECTOR` | `main+0x188ae38` | `sQuestSelector*`：`+0x24` `rQuestData**[0x360]`、`+0x28` 数量、`+0xd68` 当前接取任务号、`+0xd970` 单槽 DLC 归档缓存 |
 | `G_SAVEDATA` | `main+0x1897f78` | `sSavedata*`：`+0x42c` 任务通关标记子结构 |
 | `G_RESOURCES` | `main+0x2126a64` | `sResource*`（vtable `+0x30` = `getResource(mgr, dti, path, mode)`）；`DTI_QUESTDATA = main+0x188ab98`，`DTI_ARCHIVE = main+0x2124df0` |
-| `G_DLC_MGR` / `G_DLC_LOADER` | `main+0x184e318` / `main+0x188c76c` | DLC 管理器（`+0xfa8` 为 `eventQuestList.bin` 指针）与异步读取器（`+0x68` 忙标志） |
+| `G_DLC_MGR` / `G_DLC_LOADER` | `main+0x184e318` / `main+0x188c76c` | DLC 管理器（`+0xfa8` 为 `160 × 0x1c00 = 0x118000` 字节配信槽，由 `0x781ab8 -> 0x3e3f0` 分配清零、`0x781b64 -> 0x3687c` 释放、`0x36bdc` 填充）与异步读取器（`+0x68` 忙标志，`+0x69` 额外数据不可用标志） |
 | `FN_QLIST_ENTER` / `FN_UI_ROWS` | `main+0x54b834` / `main+0x783074` | 初始化任务列表分页器 / 重建等级菜单行 |
 | `FN_UI_SETTEXT` / `FN_PLAY_SE` | `main+0x56ea08` / `main+0x54f260` | 设置原生 GUI 控件文字 / 播放 UI 音效 |
 | `FN_GUIDE_GET` / `FN_GUIDE_ADD` / `FN_GUIDE_SHOW` | `main+0x65e758` / `main+0x65e8cc` / `main+0x6439ec` | 操作右下角原生按键提示栏 `cUIOUnderKeyAssign`（`+0x228` 4 个扩展槽） |

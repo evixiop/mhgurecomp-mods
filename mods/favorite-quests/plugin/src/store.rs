@@ -170,6 +170,17 @@ impl QuestStore {
         self.find_fav(quest_id).is_some()
     }
 
+    pub fn has_dlc_favorites(&self) -> bool {
+        let mut i = 0;
+        while i < self.fav_len {
+            if game::classify_quest(self.favs[i].quest_id) == QuestKind::DlcEvent {
+                return true;
+            }
+            i += 1;
+        }
+        false
+    }
+
     pub fn find_hist(&self, quest_id: u32) -> Option<usize> {
         let mut i = 0;
         while i < self.hist_len {
@@ -257,6 +268,17 @@ impl QuestStore {
         } else {
             self.add_favorite(quest_id, title)
         }
+    }
+
+    pub fn swap_favorites(&mut self, q_a: u32, q_b: u32) -> bool {
+        if q_a == 0 || q_b == 0 || q_a == q_b {
+            return false;
+        }
+        let (Some(ia), Some(ib)) = (self.find_fav(q_a), self.find_fav(q_b)) else {
+            return false;
+        };
+        self.favs.swap(ia, ib);
+        true
     }
 
     pub fn move_up(&mut self, quest_id: u32) -> bool {

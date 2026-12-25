@@ -67,7 +67,9 @@ static IN_FAVORITES: AtomicBool = AtomicBool::new(false);
 static IN_VILLAGE_MODE: AtomicBool = AtomicBool::new(false);
 static GUIDE_ACTIVE: AtomicBool = AtomicBool::new(false);
 static PENDING_REFRESH: AtomicBool = AtomicBool::new(false);
+static HAS_PENDING_LOAD: AtomicBool = AtomicBool::new(false);
 static REFRESH_RETRIES: AtomicU8 = AtomicU8::new(0);
+static WAIT_FRAMES: AtomicU32 = AtomicU32::new(0);
 static IN_LOOKUP_HOOK: AtomicBool = AtomicBool::new(false);
 
 /// 当前开启柜台最近一次更新的帧计数（用于检测柜台关闭并清理资源与提示栏）。
@@ -75,8 +77,15 @@ static FRAME_COUNTER: AtomicU32 = AtomicU32::new(0);
 static LAST_COUNTER_FRAME: AtomicU32 = AtomicU32::new(0);
 static LAST_ACCEPTED_FROM_FAV: AtomicU32 = AtomicU32::new(0);
 
-/// DLC 异步加载状态：0 空闲，1 加载中，2 已尝试完毕。
-static DLC_STATE: AtomicU8 = AtomicU8::new(0);
+const DLC_IDLE: u8 = 0;
+const DLC_LOADING: u8 = 1;
+const DLC_DONE: u8 = 2;
+const UI_STATE_DLC_LOAD: u8 = 4;
+/// 异步等待 DLC / `vq` 完成的最大帧数（约 10 秒，60fps），避免在实机慢速 I/O 下过早放弃。
+const MAX_WAIT_FRAMES: u32 = 600;
+
+/// DLC 异步加载状态（按单次打开柜台会话管理：`0` 未尝试，`1` 加载中，`2` 本次会话已尝试/已就绪）。
+static DLC_STATE: AtomicU8 = AtomicU8::new(DLC_IDLE);
 /// 简/繁中文村任务文本包 `loc\arc\quest\vq` 自身引用（离集会所/酒场必释放，绝不带进狩猎）。
 static VQ_ARC: AtomicU32 = AtomicU32::new(0);
 
@@ -103,6 +112,27 @@ static PAGE_EXTRA_RES: [AtomicU32; 8] = [
     AtomicU32::new(0),
     AtomicU32::new(0),
 ];
+
+/// 本次柜台会话内 `call_dlc_load_arc` 仍返回 0 的配信任务（关柜台或 DLC 重载后清空）。
+static SESSION_FAILED_DLC: [AtomicU32; 16] = [
+    AtomicU32::new(0),
+    AtomicU32::new(0),
+    AtomicU32::new(0),
+    AtomicU32::new(0),
+    AtomicU32::new(0),
+    AtomicU32::new(0),
+    AtomicU32::new(0),
+    AtomicU32::new(0),
+    AtomicU32::new(0),
+    AtomicU32::new(0),
+    AtomicU32::new(0),
+    AtomicU32::new(0),
+    AtomicU32::new(0),
+    AtomicU32::new(0),
+    AtomicU32::new(0),
+    AtomicU32::new(0),
+];
+static SESSION_FAILED_DLC_NEXT: AtomicU32 = AtomicU32::new(0);
 
 /// 失败缓存（避免对不存在的 questData 每帧重复发起 `getResource`）。
 static FAILED_LOADS: [AtomicU32; 16] = [
@@ -136,6 +166,7 @@ pub fn request_refresh() {
     if IN_FAVORITES.load(Relaxed) {
         PENDING_REFRESH.store(true, Relaxed);
         REFRESH_RETRIES.store(0, Relaxed);
+        WAIT_FRAMES.store(0, Relaxed);
     }
 }
 
@@ -278,6 +309,63 @@ fn mark_failed_load(q: u32) {
     FAILED_LOADS[idx].store(q, Relaxed);
 }
 
+fn clear_session_failed_dlc() {
+    for slot in &SESSION_FAILED_DLC {
+        slot.store(0, Relaxed);
+    }
+    SESSION_FAILED_DLC_NEXT.store(0, Relaxed);
+}
+
+fn is_session_failed_dlc(q: u32) -> bool {
+    for slot in &SESSION_FAILED_DLC {
+        if slot.load(Relaxed) == q {
+            return true;
+        }
+    }
+    false
+}
+
+fn mark_session_failed_dlc(q: u32) {
+    if is_session_failed_dlc(q) {
+        return;
+    }
+    let idx = (SESSION_FAILED_DLC_NEXT.fetch_add(1, Relaxed) as usize) % SESSION_FAILED_DLC.len();
+    SESSION_FAILED_DLC[idx].store(q, Relaxed);
+}
+
+/// 若 `[dlc_mgr + 0xfa8]` 已由柜台构造分配但仍全零，则按需静默启动 `FN_DLC_START` 载入配信列表。
+/// 返回 `true` 表示配信列表当前仍在异步加载中。
+fn start_dlc_load_if_needed() -> bool {
+    if game::dlc_list_has_entries() {
+        if DLC_STATE.load(Relaxed) == DLC_IDLE {
+            DLC_STATE.store(DLC_DONE, Relaxed);
+        }
+        return false;
+    }
+    let state = DLC_STATE.load(Relaxed);
+    if state == DLC_LOADING {
+        return true;
+    }
+    if state == DLC_IDLE {
+        if game::dlc_buf_ptr() == 0 {
+            return false;
+        }
+        if game::dlc_loader_can_start() {
+            if game::call_dlc_start() {
+                DLC_STATE.store(DLC_LOADING, Relaxed);
+                WAIT_FRAMES.store(0, Relaxed);
+                return true;
+            }
+        } else if game::dlc_loader_busy() {
+            return true;
+        } else {
+            // `loader+0x69 != 0`（额外数据不可用），本次柜台会话不再重复触发。
+            DLC_STATE.store(DLC_DONE, Relaxed);
+        }
+    }
+    false
+}
+
 fn write_path_cstr(bytes: &[u8]) -> *const u8 {
     let buf = unsafe { &mut *addr_of_mut!(PATH_BUF) };
     let n = bytes.len().min(buf.len() - 1);
@@ -360,80 +448,87 @@ fn selector_contains_res(sel: u32, res: u32) -> bool {
     false
 }
 
-/// 将按需加载的 `rQuestData*` 并入 `sQuestSelector` 列表（若未满），或交由当前页暂管。
-fn track_loaded_quest_res(sel: u32, res: u32, page_slot: Option<usize>) {
+/// 将按需加载的 `rQuestData*` 并入 `sQuestSelector` 列表（若未满）；
+/// 若已满则返回 `Some(res)` 交由调用方暂管于 `PAGE_EXTRA_RES`，否则返回 `None`。
+fn track_loaded_quest_res(sel: u32, res: u32, allow_page_hold: bool) -> u32 {
     if sel == 0 || res == 0 {
-        return;
+        return 0;
     }
     if selector_contains_res(sel, res) {
         // `getResource` 增加了一次 refcount；sel 已持有，归还本次多余引用避免泄漏。
         game::call_res_release(res);
-        return;
+        return 0;
     }
     let list = game::read_u32(sel.wrapping_add(game::SEL_LIST)).unwrap_or(0);
     let n = game::read_u32(sel.wrapping_add(game::SEL_COUNT)).unwrap_or(0);
     if list != 0 && n < game::SEL_LIST_MAX {
         if game::write_u32(list.wrapping_add(n * 4), res) {
             let _ = game::write_u32(sel.wrapping_add(game::SEL_COUNT), n + 1);
-            return;
+            return 0;
         }
     }
-    if let Some(slot) = page_slot {
-        if slot < PAGE_EXTRA_RES.len() {
-            let old = PAGE_EXTRA_RES[slot].swap(res, Relaxed);
-            if old != 0 {
-                game::call_res_release(old);
-            }
-            return;
-        }
+    if allow_page_hold {
+        res
+    } else {
+        game::call_res_release(res);
+        0
     }
-    game::call_res_release(res);
 }
 
-/// 解析某个常接任务的 `rQuestData*`（非阻塞）。返回 `(rquest_ready, need_async_refresh)`。
-fn resolve_quest_for_page(sel: u32, q: u32, slot: usize) -> (u32, bool) {
+struct ResolveOut {
+    rq: u32,
+    pending: bool,
+    dlc_arc: u32,
+    extra_res: u32,
+}
+
+/// 解析某个常接任务的 `rQuestData*`（非阻塞，不直接改写 `PAGE_DLC_ARCS` / `PAGE_EXTRA_RES`，
+/// 由调用方在整页解析完毕后再替换并释放旧页引用，避免刷新时无谓解压/提前释放）。
+fn resolve_quest_for_page(sel: u32, q: u32, dlc_ready: bool) -> ResolveOut {
+    let empty = ResolveOut { rq: 0, pending: false, dlc_arc: 0, extra_res: 0 };
     let kind = game::classify_quest(q);
     if kind == QuestKind::Unsupported {
-        return (0, false);
+        return empty;
     }
 
-    // 1. DLC 活动任务：单独持有当前页 rArchive* 引用，防止被 sel+0xd970 单槽覆盖释放。
+    // 1. DLC 活动任务：先确认 `[dlc_mgr + 0xfa8]` 已有真实条目（而非柜台刚分配的全零缓冲区），
+    //    再调用 `FN_DLC_LOAD_ARC` 并由当前页独立持有 `rArchive*` 引用计数。
     if kind == QuestKind::DlcEvent {
-        if !game::dlc_list_ready() {
-            if DLC_STATE.load(Relaxed) == 0 && game::call_dlc_start() {
-                DLC_STATE.store(1, Relaxed);
-            }
-            return (0, DLC_STATE.load(Relaxed) == 1);
+        if !dlc_ready {
+            let loading = start_dlc_load_if_needed();
+            return ResolveOut { pending: loading, ..empty };
+        }
+        if !game::dlc_buf_contains(q) {
+            return empty;
         }
         let arc = game::call_dlc_load_arc(q);
         if arc == 0 {
-            return (0, false);
-        }
-        if slot < PAGE_DLC_ARCS.len() {
-            let old = PAGE_DLC_ARCS[slot].swap(arc, Relaxed);
-            if old != 0 {
-                game::call_res_release(old);
-            }
+            return empty;
         }
         let arc_flags = game::read_u32(arc.wrapping_add(game::RES_FLAGS)).unwrap_or(0);
         if arc_flags & 1 == 0 {
-            return (0, true);
+            return ResolveOut { rq: 0, pending: true, dlc_arc: arc, extra_res: 0 };
         }
         let rq = extract_rquest_from_arc(arc);
         if rq == 0 {
-            return (0, false);
+            game::call_res_release(arc);
+            return empty;
         }
         let flags = game::read_u32(rq.wrapping_add(game::RES_FLAGS)).unwrap_or(0);
         if flags & 1 == 0 {
-            return (0, true);
+            return ResolveOut { rq: 0, pending: true, dlc_arc: arc, extra_res: 0 };
         }
-        return if game::call_get_quest_data(rq) != 0 { (rq, false) } else { (0, false) };
+        if game::call_get_quest_data(rq) != 0 {
+            return ResolveOut { rq, pending: false, dlc_arc: arc, extra_res: 0 };
+        }
+        game::call_res_release(arc);
+        return empty;
     }
 
     // 2. 村任务且简/繁中文：必须先等 `loc\arc\quest\vq` 载入完毕，再查/载 questData，
     //    否则会读到英文散文件。
     if kind == QuestKind::Village && !ensure_vq_ready() {
-        return (0, true);
+        return ResolveOut { pending: true, ..empty };
     }
 
     // 3. 先查游戏原生的 `FN_QUEST_LOOKUP`（走原始 trampoline，避免触发自己的 lookup hook）。
@@ -444,30 +539,37 @@ fn resolve_quest_for_page(sel: u32, q: u32, slot: usize) -> (u32, bool) {
         if rq != 0 {
             let flags = game::read_u32(rq.wrapping_add(game::RES_FLAGS)).unwrap_or(0);
             if flags & 1 == 0 {
-                return (0, true);
+                return ResolveOut { pending: true, ..empty };
             }
-            return if game::call_get_quest_data(rq) != 0 { (rq, false) } else { (0, false) };
+            return if game::call_get_quest_data(rq) != 0 {
+                ResolveOut { rq, ..empty }
+            } else {
+                empty
+            };
         }
     }
 
     // 4. 列表里没有（如集会所里的村任务、低上位集会所里的 G 级任务）：按需异步加载 `questData_%07u`。
     if is_failed_load(q) {
-        return (0, false);
+        return empty;
     }
     let path = format_quest_data_path(q);
     let res = game::call_get_resource(game::DTI_QUESTDATA, path, 2);
     if res == 0 {
         mark_failed_load(q);
-        return (0, false);
+        return empty;
     }
-    track_loaded_quest_res(sel, res, Some(slot));
+    let held = track_loaded_quest_res(sel, res, true);
     let flags = game::read_u32(res.wrapping_add(game::RES_FLAGS)).unwrap_or(0);
     if flags & 1 == 0 {
-        (0, true)
+        ResolveOut { rq: 0, pending: true, dlc_arc: 0, extra_res: held }
     } else if game::call_get_quest_data(res) != 0 {
-        (res, false)
+        ResolveOut { rq: res, pending: false, dlc_arc: 0, extra_res: held }
     } else {
-        (0, false)
+        if held != 0 {
+            game::call_res_release(held);
+        }
+        empty
     }
 }
 
@@ -541,20 +643,15 @@ fn clear_counter_page_slots(cd: u32) {
     }
 }
 
-fn fill_favorites_page(cd: u32, page_idx: u32) -> u32 {
-    if cd == 0 || !mem::mapped_integer(cd, 0x1180, true) {
-        return 0;
-    }
-    release_page_refs();
-    clear_counter_page_slots(cd);
-
+/// 按当前过滤设置与 DLC 可用状态收集可展示的常接任务列表（确保不含必然缺失的空洞项）。
+fn collect_visible_quests(dlc_ready: bool) -> ([u32; store::MAX_FAVORITES], usize) {
     let sort_mode = SORT_MODE.load(Relaxed);
     let allow_village = ALLOW_VILLAGE.load(Relaxed);
     let hide_locked = HIDE_LOCKED.load(Relaxed);
 
-    let (visible, total) = store::with_store(|s| {
+    let (mut visible, raw_total) = store::with_store(|s| {
         s.collect_visible(sort_mode, allow_village, hide_locked, |q| {
-            // DLC 任务和已加载活动任务不做村/普通锁过滤；其余检查存档解锁状态。
+            // DLC 活动任务不做村/普通锁过滤；其余检查存档解锁状态。
             if game::classify_quest(q) == QuestKind::DlcEvent {
                 true
             } else {
@@ -563,55 +660,159 @@ fn fill_favorites_page(cd: u32, page_idx: u32) -> u32 {
         })
     });
 
+    // 无论 `hide_locked` 开或关，剔除已确认缺失的配信任务或永久加载失败的任务，
+    // 防止 `cd+0x38[i] == 0` 触发 `cUIOQuestList::draw` (`main+0x617228`) 提前中断渲染。
+    let mut kept = 0usize;
+    let mut i = 0usize;
+    while i < raw_total {
+        let q = visible[i];
+        let keep = match game::classify_quest(q) {
+            QuestKind::DlcEvent => !dlc_ready || (game::dlc_buf_contains(q) && !is_session_failed_dlc(q)),
+            _ => !is_failed_load(q),
+        };
+        if keep {
+            visible[kept] = q;
+            kept += 1;
+        }
+        i += 1;
+    }
+    (visible, kept)
+}
+
+fn commit_page_refs(new_dlc: [u32; 8], new_extra: [u32; 8]) {
+    let mut i = 0usize;
+    while i < 8 {
+        let old_arc = PAGE_DLC_ARCS[i].swap(new_dlc[i], Relaxed);
+        if old_arc != 0 {
+            game::call_res_release(old_arc);
+        }
+        let old_res = PAGE_EXTRA_RES[i].swap(new_extra[i], Relaxed);
+        if old_res != 0 {
+            game::call_res_release(old_res);
+        }
+        i += 1;
+    }
+}
+
+#[inline(never)]
+fn fill_favorites_page(cd: u32, page_idx: u32) -> u32 {
+    if cd == 0 || !mem::mapped_integer(cd, 0x1180, true) {
+        return 0;
+    }
+    clear_counter_page_slots(cd);
+
+    // 若常接列表含配信任务且 `[dlc_mgr + 0xfa8]` 尚未载入内容，立刻静默启动一次读取。
+    if store::with_store(|s| s.has_dlc_favorites())
+        && !game::dlc_list_has_entries()
+        && DLC_STATE.load(Relaxed) == DLC_IDLE
+    {
+        let _ = start_dlc_load_if_needed();
+    }
+    let dlc_ready = game::dlc_list_has_entries() || DLC_STATE.load(Relaxed) == DLC_DONE;
+    let (visible, total) = collect_visible_quests(dlc_ready);
+
+    let mut new_dlc = [0u32; 8];
+    let mut new_extra = [0u32; 8];
+    let mut pending_extra = [0u32; 8];
+    let mut pending_extra_len = 0usize;
+
     if total == 0 {
-        PENDING_REFRESH.store(false, Relaxed);
+        commit_page_refs(new_dlc, new_extra);
+        let still_loading = DLC_STATE.load(Relaxed) == DLC_LOADING;
+        HAS_PENDING_LOAD.store(still_loading, Relaxed);
+        PENDING_REFRESH.store(still_loading, Relaxed);
         return 0;
     }
 
     let sel = game::global_u32(game::G_SELECTOR);
     let player_ptr = game::read_u32(cd.wrapping_add(game::CD_PLAYER_PTR)).unwrap_or(0);
     let start = (page_idx as usize).saturating_mul(8);
-    let mut count_on_page = 0u16;
+    let mut out_slot = 0usize;
     let mut any_pending = false;
+    let mut any_repack = false;
 
-    let mut slot = 0usize;
-    while slot < 8 && start + slot < total {
-        let q = visible[start + slot];
-        let (rq, pending) = resolve_quest_for_page(sel, q, slot);
-        if pending {
-            any_pending = true;
-        }
-        // 缓存读到的真实任务名供 ImGui 菜单展示。
-        if rq != 0 {
+    let mut i = 0usize;
+    while i < 8 && start + i < total {
+        let q = visible[start + i];
+        let res = resolve_quest_for_page(sel, q, dlc_ready);
+        if res.rq != 0 {
+            // 缓存读到的真实任务名供 ImGui 菜单展示。
             let mut title_tmp = [0u8; TITLE_CAP];
-            let tlen = game::read_quest_title_into(rq, &mut title_tmp);
+            let tlen = game::read_quest_title_into(res.rq, &mut title_tmp);
             if tlen > 0 {
                 store::with_store_mut(|s| s.update_title(q, &title_tmp[..tlen]));
             }
-        }
-        let s_u32 = slot as u32;
-        let _ = game::write_u32(cd.wrapping_add(game::CD_QUEST_IDS + s_u32 * 4), q);
-        let _ = game::write_u32(cd.wrapping_add(game::CD_QUEST_PTRS + s_u32 * 4), rq);
-        let cleared = game::call_is_cleared(q);
-        let _ = game::write_u8(cd.wrapping_add(game::CD_CLEARED + s_u32), cleared);
-        let acceptable = if rq == 0 {
-            0
-        } else if player_ptr == 0 {
-            1
+            // 紧凑写入连续槽位 `0..out_slot`，绝不在中间留 `cd+0x38[k] == 0` 空洞，
+            // 防止 `cUIOQuestList::draw` (`main+0x617228`) 遇空指针隐藏后续全部行。
+            let s_u32 = out_slot as u32;
+            let _ = game::write_u32(cd.wrapping_add(game::CD_QUEST_IDS + s_u32 * 4), q);
+            let _ = game::write_u32(cd.wrapping_add(game::CD_QUEST_PTRS + s_u32 * 4), res.rq);
+            let cleared = game::call_is_cleared(q);
+            let _ = game::write_u8(cd.wrapping_add(game::CD_CLEARED + s_u32), cleared);
+            let acceptable = if player_ptr == 0 {
+                1
+            } else {
+                game::call_can_accept_mode(q, player_ptr)
+            };
+            let _ = game::write_u8(cd.wrapping_add(game::CD_ACCEPTABLE + s_u32), acceptable);
+            new_dlc[out_slot] = res.dlc_arc;
+            new_extra[out_slot] = res.extra_res;
+            out_slot += 1;
         } else {
-            game::call_can_accept_mode(q, player_ptr)
-        };
-        let _ = game::write_u8(cd.wrapping_add(game::CD_ACCEPTABLE + s_u32), acceptable);
-        count_on_page += 1;
-        slot += 1;
+            if res.dlc_arc != 0 {
+                // 未就绪的 DLC arc 暂存尾槽等待，无 pending 时立即释放。
+                if res.pending && pending_extra_len < 8 {
+                    pending_extra[pending_extra_len] = res.dlc_arc;
+                    pending_extra_len += 1;
+                } else {
+                    game::call_res_release(res.dlc_arc);
+                }
+            }
+            if res.extra_res != 0 {
+                if res.pending && pending_extra_len < 8 {
+                    pending_extra[pending_extra_len] = res.extra_res;
+                    pending_extra_len += 1;
+                } else {
+                    game::call_res_release(res.extra_res);
+                }
+            }
+            if res.pending {
+                any_pending = true;
+            } else if game::classify_quest(q) == QuestKind::DlcEvent && dlc_ready {
+                mark_session_failed_dlc(q);
+                any_repack = true;
+            }
+        }
+        i += 1;
     }
 
-    let _ = game::write_u16(cd.wrapping_add(game::CD_PAGE_COUNT), count_on_page);
-    if any_pending {
+    // 把仍在异步加载中的暂管资源放进 `new_extra` 的空闲尾槽，避免被立刻释放打断加载。
+    let mut p = 0usize;
+    let mut dst = out_slot;
+    while p < pending_extra_len {
+        while dst < 8 && new_extra[dst] != 0 {
+            dst += 1;
+        }
+        if dst < 8 {
+            new_extra[dst] = pending_extra[p];
+            dst += 1;
+        } else {
+            game::call_res_release(pending_extra[p]);
+        }
+        p += 1;
+    }
+
+    // 先保有新页引用再释放旧页引用：同页刷新/调序可直接命中 `sResource` 缓存，零重复解压。
+    commit_page_refs(new_dlc, new_extra);
+
+    let _ = game::write_u16(cd.wrapping_add(game::CD_PAGE_COUNT), out_slot as u16);
+    HAS_PENDING_LOAD.store(any_pending, Relaxed);
+    if any_pending || any_repack {
         PENDING_REFRESH.store(true, Relaxed);
     } else {
         PENDING_REFRESH.store(false, Relaxed);
         REFRESH_RETRIES.store(0, Relaxed);
+        WAIT_FRAMES.store(0, Relaxed);
     }
     total as u32
 }
@@ -625,7 +826,9 @@ fn enter_favorites(ui: u32) {
     }
     IN_FAVORITES.store(true, Relaxed);
     PENDING_REFRESH.store(false, Relaxed);
+    HAS_PENDING_LOAD.store(false, Relaxed);
     REFRESH_RETRIES.store(0, Relaxed);
+    WAIT_FRAMES.store(0, Relaxed);
     // `category = 0x13`（原生猎喵直达类别）：按 B 退出列表时原生直接回到 state 1（集会所等级菜单）。
     let _ = game::write_u8(cd.wrapping_add(game::CD_CATEGORY), 0x13);
     let _ = game::write_u16(cd.wrapping_add(game::CD_STATE), game::UI_STATE_QLIST as u16);
@@ -664,6 +867,7 @@ fn exit_favorites_to_hub(ui: u32) {
     let cd = ui.wrapping_add(game::UI_DATA_OFF);
     IN_FAVORITES.store(false, Relaxed);
     PENDING_REFRESH.store(false, Relaxed);
+    HAS_PENDING_LOAD.store(false, Relaxed);
     release_page_refs();
     let _ = game::write_u16(cd.wrapping_add(game::CD_STATE), game::UI_STATE_RANK as u16);
     game::call_ui_rows(ui, cd);
@@ -718,14 +922,6 @@ extern "C" fn detour_ui_update(ui: u32) {
         return;
     }
 
-    // 非阻塞推进 DLC 异步加载（如果常接列表有活动任务触发了读取）。
-    if DLC_STATE.load(Relaxed) == 1 && game::call_dlc_tick() {
-        DLC_STATE.store(2, Relaxed);
-        if IN_FAVORITES.load(Relaxed) {
-            PENDING_REFRESH.store(true, Relaxed);
-        }
-    }
-
     let cd = ui.wrapping_add(game::UI_DATA_OFF);
     let qlist = ui.wrapping_add(game::UI_QLIST_OFF);
     let area = game::current_area_type().unwrap_or(0xFF);
@@ -734,6 +930,34 @@ extern "C" fn detour_ui_update(ui: u32) {
     let st_before = game::read_u8(cd.wrapping_add(game::CD_STATE)).unwrap_or(0xFF);
     let sub_before = game::read_u8(cd.wrapping_add(game::CD_SUBSTATE)).unwrap_or(0);
     let help_open = game::read_u8(ui.wrapping_add(game::UI_HELP_OPEN_OFF)).unwrap_or(0) != 0;
+
+    // 柜台全新初始化（`uUIQuestCounter::init` 刚重新分配了全零 `[dlc_mgr + 0xfa8]`）：复位会话 DLC 状态。
+    if st_before == game::UI_STATE_INIT {
+        clear_session_failed_dlc();
+        HAS_PENDING_LOAD.store(false, Relaxed);
+        REFRESH_RETRIES.store(0, Relaxed);
+        WAIT_FRAMES.store(0, Relaxed);
+        if DLC_STATE.load(Relaxed) != DLC_LOADING {
+            DLC_STATE.store(DLC_IDLE, Relaxed);
+        }
+    }
+
+    // 非阻塞推进 DLC 异步加载；若玩家恰好在途进入原版活动任务加载态 (state 4, substate 0)，
+    // 无缝把 `G_DLC_LOADER` 移交给原版 `0x54dda0`（substate 1）避免重复 `FN_DLC_START` 泄漏缓冲。
+    if DLC_STATE.load(Relaxed) == DLC_LOADING {
+        if st_before == UI_STATE_DLC_LOAD && sub_before == 0 {
+            let _ = game::write_u8(cd.wrapping_add(game::CD_SUBSTATE), 1);
+            DLC_STATE.store(DLC_DONE, Relaxed);
+        } else if st_before != UI_STATE_DLC_LOAD && game::call_dlc_tick() {
+            DLC_STATE.store(DLC_DONE, Relaxed);
+            clear_session_failed_dlc();
+            REFRESH_RETRIES.store(0, Relaxed);
+            WAIT_FRAMES.store(0, Relaxed);
+            if IN_FAVORITES.load(Relaxed) {
+                PENDING_REFRESH.store(true, Relaxed);
+            }
+        }
+    }
 
     // 检测当前是否在 MHGURecomp 的村任务模式下（集会所等级首行=0，村等级首行=4；星级菜单选定等级 0/2=村）。
     if in_hub && !is_arena {
@@ -748,10 +972,23 @@ extern "C" fn detour_ui_update(ui: u32) {
         IN_VILLAGE_MODE.store(false, Relaxed);
     }
 
+    // 若常接列表含配信任务，在进入集会所/酒场等级或星级菜单时立刻静默预读 `[dlc_mgr + 0xfa8]`，
+    // 玩家按 L 进入常接任务页时可直接零延迟展示全部配信任务。
+    if in_hub
+        && !is_arena
+        && !IN_VILLAGE_MODE.load(Relaxed)
+        && (st_before == game::UI_STATE_RANK || st_before == game::UI_STATE_STAR)
+        && DLC_STATE.load(Relaxed) == DLC_IDLE
+        && store::with_store(|s| s.has_dlc_favorites())
+    {
+        let _ = start_dlc_load_if_needed();
+    }
+
     // 若已离开 state 5（按 B 返回等级菜单，或接取任务进入 state 7/12/16），同步退出常接模式。
     if IN_FAVORITES.load(Relaxed) && st_before != game::UI_STATE_QLIST {
         IN_FAVORITES.store(false, Relaxed);
         PENDING_REFRESH.store(false, Relaxed);
+        HAS_PENDING_LOAD.store(false, Relaxed);
         release_page_refs();
     }
 
@@ -794,17 +1031,37 @@ extern "C" fn detour_ui_update(ui: u32) {
             }
         } else if (trg & (game::PAD_BIT_ZL | game::PAD_BIT_ZR)) != 0 && q != 0 {
             if SORT_MODE.load(Relaxed) == SORT_MANUAL {
-                let moved = if (trg & game::PAD_BIT_ZL) != 0 {
-                    store::with_store_mut(|s| s.move_up(q))
-                } else {
-                    store::with_store_mut(|s| s.move_down(q))
+                // 按当前可见列表中的相邻项交换，避免中间夹杂隐藏项时按一次毫无视觉变化。
+                let dlc_ready = game::dlc_list_has_entries() || DLC_STATE.load(Relaxed) == DLC_DONE;
+                let (visible, total) = collect_visible_quests(dlc_ready);
+                let mut vis_pos = None;
+                let mut vi = 0usize;
+                while vi < total {
+                    if visible[vi] == q {
+                        vis_pos = Some(vi);
+                        break;
+                    }
+                    vi += 1;
+                }
+                let is_up = (trg & game::PAD_BIT_ZL) != 0;
+                let moved_target = match vis_pos {
+                    Some(pos) if is_up && pos > 0 => {
+                        if store::with_store_mut(|s| s.swap_favorites(q, visible[pos - 1])) {
+                            Some(pos - 1)
+                        } else {
+                            None
+                        }
+                    }
+                    Some(pos) if !is_up && pos + 1 < total => {
+                        if store::with_store_mut(|s| s.swap_favorites(q, visible[pos + 1])) {
+                            Some(pos + 1)
+                        } else {
+                            None
+                        }
+                    }
+                    _ => None,
                 };
-                if moved {
-                    let target = if (trg & game::PAD_BIT_ZL) != 0 {
-                        global_idx.saturating_sub(1)
-                    } else {
-                        global_idx.saturating_add(1)
-                    };
+                if let Some(target) = moved_target {
                     game::call_play_se(0, 4);
                     refresh_favorites_at(ui, target);
                 } else {
@@ -814,19 +1071,22 @@ extern "C" fn detour_ui_update(ui: u32) {
                 game::call_play_se(0, 3);
             }
         } else if PENDING_REFRESH.load(Relaxed) {
-            let retries = REFRESH_RETRIES.fetch_add(1, Relaxed);
-            if retries < 90 {
-                // 等待异步资源（vq / questData / DLC）就绪后自动刷新一次，不阻塞游戏线程。
-                let vq_ok = {
-                    let arc = VQ_ARC.load(Relaxed);
-                    arc == 0 || (game::read_u32(arc.wrapping_add(game::RES_FLAGS)).unwrap_or(0) & 1) != 0
-                };
-                let dlc_ok = DLC_STATE.load(Relaxed) != 1;
-                if vq_ok && dlc_ok {
+            let vq_ok = {
+                let arc = VQ_ARC.load(Relaxed);
+                arc == 0 || (game::read_u32(arc.wrapping_add(game::RES_FLAGS)).unwrap_or(0) & 1) != 0
+            };
+            let dlc_ok = DLC_STATE.load(Relaxed) != DLC_LOADING && !game::dlc_loader_busy();
+            if vq_ok && dlc_ok {
+                let retries = REFRESH_RETRIES.fetch_add(1, Relaxed);
+                if retries < 90 {
                     refresh_favorites_at(ui, global_idx);
+                } else {
+                    PENDING_REFRESH.store(false, Relaxed);
+                    HAS_PENDING_LOAD.store(false, Relaxed);
                 }
-            } else {
+            } else if WAIT_FRAMES.fetch_add(1, Relaxed) >= MAX_WAIT_FRAMES {
                 PENDING_REFRESH.store(false, Relaxed);
+                HAS_PENDING_LOAD.store(false, Relaxed);
             }
         }
     }
@@ -1000,9 +1260,12 @@ extern "C" fn detour_qlist_draw(qlist_ui: u32, counter_data: u32) {
     if panel == 0 {
         return;
     }
+    let first_rq = game::read_u32(counter_data.wrapping_add(game::CD_QUEST_PTRS)).unwrap_or(0);
     let page_cnt = game::read_u16(counter_data.wrapping_add(game::CD_PAGE_COUNT)).unwrap_or(0);
+    let empty = page_cnt == 0 || first_rq == 0;
+    let loading = HAS_PENDING_LOAD.load(Relaxed) || DLC_STATE.load(Relaxed) == DLC_LOADING;
     let lang = game::current_language();
-    game::call_ui_settext(panel, 0x0F, 4, text::ingame_header(lang, page_cnt == 0));
+    game::call_ui_settext(panel, 0x0F, 4, text::ingame_header(lang, empty, loading));
 }
 
 extern "C" fn detour_counter_accept(counter_data: u32, quest_id: u32, mode: u32) {
@@ -1079,7 +1342,7 @@ extern "C" fn detour_quest_lookup(sel: u32, quest_id: u32) -> u32 {
                 let path = format_quest_data_path(quest_id);
                 let res = game::call_get_resource(game::DTI_QUESTDATA, path, 2);
                 if res != 0 {
-                    track_loaded_quest_res(sel, res, None);
+                    let _ = track_loaded_quest_res(sel, res, false);
                     result = orig(sel, quest_id);
                 } else {
                     mark_failed_load(quest_id);
@@ -1105,6 +1368,17 @@ pub fn tick_frame() {
     if !game::is_hub_area(area) {
         if IN_FAVORITES.swap(false, Relaxed) {
             PENDING_REFRESH.store(false, Relaxed);
+            HAS_PENDING_LOAD.store(false, Relaxed);
+        }
+        // 若后台 DLC 读取仍在途，推进到完成以释放 `[loader + 0x28]` 临时 5 MB 缓冲再归零状态。
+        if DLC_STATE.load(Relaxed) == DLC_LOADING {
+            if game::call_dlc_tick() {
+                DLC_STATE.store(DLC_IDLE, Relaxed);
+                clear_session_failed_dlc();
+            }
+        } else if DLC_STATE.load(Relaxed) != DLC_IDLE {
+            DLC_STATE.store(DLC_IDLE, Relaxed);
+            clear_session_failed_dlc();
         }
         release_page_refs();
         release_vq_arc();
@@ -1115,16 +1389,31 @@ pub fn tick_frame() {
         return;
     }
 
-    // 2. 柜台已关闭（连续 8 帧未触发 FN_UI_UPDATE）：清理提示栏与当前页 DLC 临时引用。
+    // 2. 柜台已关闭（连续 8 帧未触发 FN_UI_UPDATE）：清理提示栏、当前页临时引用并复位 DLC 会话状态。
     //    注意：此时仍在集会所/酒场，若刚接了中文村任务，`vq` 会保留到离开集会所/出发瞬间释放。
     let last = LAST_COUNTER_FRAME.load(Relaxed);
     if now.wrapping_sub(last) > 8 {
         if IN_FAVORITES.swap(false, Relaxed) {
             PENDING_REFRESH.store(false, Relaxed);
+            HAS_PENDING_LOAD.store(false, Relaxed);
             release_page_refs();
+        }
+        if DLC_STATE.load(Relaxed) == DLC_LOADING {
+            if game::call_dlc_tick() {
+                DLC_STATE.store(DLC_IDLE, Relaxed);
+                clear_session_failed_dlc();
+            }
+        } else if DLC_STATE.load(Relaxed) != DLC_IDLE {
+            // `uUIQuestCounter::fini` (`main+0x781b64` -> `0x3687c`) 已释放 `[dlc_mgr + 0xfa8]`，
+            // 下次打开柜台将重新分配全零缓冲，必须复位 `DLC_STATE` 以便重新加载。
+            DLC_STATE.store(DLC_IDLE, Relaxed);
+            clear_session_failed_dlc();
         }
         if GUIDE_ACTIVE.load(Relaxed) {
             sync_guide(0, core::ptr::null());
         }
+    } else if DLC_STATE.load(Relaxed) == DLC_DONE && game::dlc_buf_ptr() == 0 {
+        DLC_STATE.store(DLC_IDLE, Relaxed);
+        clear_session_failed_dlc();
     }
 }
