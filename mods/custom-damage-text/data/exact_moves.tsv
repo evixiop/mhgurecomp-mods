@@ -274,9 +274,9 @@ ctx_id	ctx_tag	weapon	source	en	zh
 01041005	we04:1:5	we04	signature	Void Piercer	射突型裂孔弹
 01061001	we06:1:1	we04	plain	Melee Attack	近战攻击
 01061002	we06:1:2	we04	plain	Jumping Melee Attack	跳跃下砸
-01071001	we07:1:1	we07	plain	Draw Slash	纵斩
+01071001	we07:1:1	we07	plain	Step Slash	踏步纵斩
 01071002	we07:1:2	we07	plain	Thrust	突刺
-01071003	we07:1:3	we07	plain	Step Slash	踏步纵斩
+01071003	we07:1:3	we07	plain	Overhead Slash	纵斩
 01071004	we07:1:4	we07	plain	Mid-Spirit Thrust	突刺
 01071005	we07:1:5	we07	plain	Rising Slash	挑斩
 01071006	we07:1:6	we07	plain	Spirit Rising Slash	挑斩

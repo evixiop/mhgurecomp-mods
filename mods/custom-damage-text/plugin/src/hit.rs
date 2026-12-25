@@ -1,18 +1,7 @@
-//! 命中捕获: 六个游戏函数的 hook, 把"一次攻击打中怪物"变成带精确上下文的 [`Hit`]。
-//!
-//! ```text
-//! 判定构建(记录 hit_ptr + seq -> MoveCtx 到无锁整数缓存 CTX_CACHE; 调试/诊断开启时另入空挥队列):
-//!   ├─ PLAYER_HIT_APPLY  main+0x2B72D4 (猎人近战 / 通用 / 0x2B7520 狩技壳)
-//!   ├─ SHELL_HIT_SETUP   main+0x4A2790 (弹道 / 炮击 / 弓箭 / 瓶爆 / 猎虫 / 猎猫壳)
-//!   └─ PROWLER_HIT_APPLY main+0x113729C (猎猫 / 随从近战)
-//!
-//! 命中分发 main+0x170968(ctx, hit, target, &pos, ..)       进入时记下 {hit, target, &pos}, 返回时丢掉
-//!   ├─ 会心/弱点 main+0x17885C(ctx, hit, target, zone, atk, ..) 返回后读真实物理肉质(近战/远程/猎虫/猎猫)
-//!   └─ 部位伤害 main+0x9D6F8(target, part, damage, mode)        返回后读命中对象 + 查 CTX_CACHE → 入队
-//! ```
-//!
-//! 所有 hook 都跑在游戏线程上。这里不加锁、不写日志、不碰文件、不用浮点/NEON;
-//! 跨线程的数据只有 [`crate::queue`] 和几个原子量。指针每次命中都重新读、重新确认可读。
+/// 命中捕获与技能/斩味事件捕获: 游戏线程的 hook, 把"攻击命中"变成 [`Hit`], 把"节弹 / 利刃省斩 / 磨刀回斩"变成 [`ProcEvent`]。
+///
+/// 所有 hook 都跑在游戏线程上。这里不加锁、不写日志、不碰文件、不用浮点/NEON;
+/// 跨线程的数据只有 [`crate::queue`] 和几个原子量。指针每次都重新读、重新确认可读。
 
 use core::ffi::c_void;
 use core::mem::transmute;
@@ -53,6 +42,57 @@ pub const ELEM_WATER: u8 = 2;
 pub const ELEM_THUNDER: u8 = 3;
 pub const ELEM_ICE: u8 = 4;
 pub const ELEM_DRAGON: u8 = 5;
+
+/// 技能/斩味/磨刀队列事件类别(`ProcEvent::kind`)。
+pub const PROC_AMMO_SAVER: u8 = 1;
+pub const PROC_RS_SKILL_RNG: u8 = 2;
+pub const PROC_RS_SKILL_HALF: u8 = 3;
+pub const PROC_RS_DB_BUILTIN: u8 = 4;
+pub const PROC_HEAVY_POLISH: u8 = 5;
+pub const PROC_SHARPEN: u8 = 6;
+
+/// 磨刀/回斩来源细分(`ProcEvent::sub`, 当 `kind == PROC_SHARPEN`):
+/// 0..=2 技能磨刀, 3..=4 风格自带磨刀, 5..=10 武器/狩技/道具/其他磨刀。
+pub const SHARPEN_SKILL_BLADESCALE: u8 = 0;
+pub const SHARPEN_SKILL_CHAL_SHEATH: u8 = 1;
+pub const SHARPEN_SKILL_BLADESCALE_COMBO: u8 = 2;
+pub const SHARPEN_STYLE_VALOR_DB: u8 = 3;
+pub const SHARPEN_STYLE_ALCHEMY: u8 = 4;
+pub const SHARPEN_WEAPON_SEREGIOS: u8 = 5;
+pub const SHARPEN_ART_READINESS: u8 = 6;
+pub const SHARPEN_ITEM_SNS_OIL: u8 = 7;
+pub const SHARPEN_KINSECT: u8 = 8;
+pub const SHARPEN_ITEM_WHETSTONE: u8 = 9;
+pub const SHARPEN_OTHER: u8 = 10;
+pub const SHARPEN_SOURCE_COUNT: usize = 11;
+
+/// 挑战者实装等级(`hunt_stats::HuntSummary::chal_level`)。
+pub const CHAL_NONE: u8 = 0;
+pub const CHAL_LV1: u8 = 1;
+pub const CHAL_LV2: u8 = 2;
+pub const CHAL_PROWLER: u8 = 3;
+
+/// 技能触发/磨刀事件队列里的一条记录。
+#[derive(Clone, Copy)]
+pub struct ProcEvent {
+    pub frame: u32,
+    pub kind: u8,
+    pub sub: u8,
+    pub flag: u8,
+    pub value: u16,
+}
+
+impl ProcEvent {
+    pub fn from_words(words: &[u32; queue::PROC_WORDS]) -> Self {
+        Self {
+            frame: words[0],
+            kind: words[1] as u8,
+            sub: (words[1] >> 8) as u8,
+            flag: (words[1] >> 16) as u8,
+            value: words[2] as u16,
+        }
+    }
+}
 
 /// 空挥/空射调试队列里的一条记录(仅调试屏幕显示或诊断日志开启时入队)。
 #[derive(Clone, Copy)]
@@ -322,6 +362,22 @@ static PROWLER_HIT_APPLY: Original = Original::new();
 static TYPE_DAMAGE: Original = Original::new();
 static POISON_UPDATE: Original = Original::new();
 static BLAST_PROC: Original = Original::new();
+static AMMO_CONSUME: Original = Original::new();
+static SHARPNESS_CHANGE: Original = Original::new();
+static CHALLENGE_SHEATH: Original = Original::new();
+static ROLL_SHARPEN: Original = Original::new();
+static ABS_READINESS: Original = Original::new();
+static WHETSTONE_ACT: Original = Original::new();
+static VALOR_DB_SHARPEN: Original = Original::new();
+
+/// 磨刀调用上下文(只在游戏线程读写; 区分技能 / 风格 / 武器 / 狩技 / 道具磨刀)。
+const SHARP_CTX_NONE: u32 = 0;
+const SHARP_CTX_CHAL_SHEATH: u32 = 1;
+const SHARP_CTX_ROLL: u32 = 2;
+const SHARP_CTX_READINESS: u32 = 3;
+const SHARP_CTX_WHETSTONE: u32 = 4;
+const SHARP_CTX_VALOR_DB: u32 = 5;
+static SHARP_CTX: AtomicU32 = AtomicU32::new(SHARP_CTX_NONE);
 
 pub fn install(text: u32) {
     TEXT.store(text, Relaxed);
@@ -335,6 +391,13 @@ pub fn install(text: u32) {
         hooks::install(8, text, game::TYPE_DAMAGE, on_type_damage as *const c_void, &TYPE_DAMAGE);
         hooks::install(9, text, game::POISON_UPDATE, on_poison_update as *const c_void, &POISON_UPDATE);
         hooks::install(10, text, game::BLAST_PROC, on_blast_proc as *const c_void, &BLAST_PROC);
+        hooks::install(11, text, game::AMMO_CONSUME, on_ammo_consume as *const c_void, &AMMO_CONSUME);
+        hooks::install(12, text, game::SHARPNESS_CHANGE, on_sharpness_change as *const c_void, &SHARPNESS_CHANGE);
+        hooks::install(13, text, game::CHALLENGE_SHEATH, on_challenge_sheath as *const c_void, &CHALLENGE_SHEATH);
+        hooks::install(14, text, game::ROLL_SHARPEN, on_roll_sharpen as *const c_void, &ROLL_SHARPEN);
+        hooks::install(15, text, game::ABS_READINESS, on_abs_readiness as *const c_void, &ABS_READINESS);
+        hooks::install(16, text, game::WHETSTONE_ACT, on_whetstone_act as *const c_void, &WHETSTONE_ACT);
+        hooks::install(17, text, game::VALOR_DB_SHARPEN, on_valor_db_sharpen as *const c_void, &VALOR_DB_SHARPEN);
     }
 }
 
@@ -348,6 +411,8 @@ type ShellHitSetupFn = unsafe extern "C" fn(u32, u32, u32, u32, u32, u32, u32) -
 type ProwlerHitApplyFn = unsafe extern "C" fn(u32, u32, u32, u32, u32) -> u32;
 type TypeDamageFn = unsafe extern "C" fn(u32, u32, u32, u32, u32, u32) -> u32;
 type ActorFn = unsafe extern "C" fn(u32) -> u32;
+type Player2Fn = unsafe extern "C" fn(u32, u32) -> u32;
+type Player3Fn = unsafe extern "C" fn(u32, u32, u32) -> u32;
 
 /// 游戏函数读 4 个寄存器参数和 4 个栈参数(main+0x170988, +0x170AB4), 全部原样转发。
 unsafe extern "C" fn on_dispatch(ctx: u32, hit: u32, target: u32, pos: u32, s0: u32, s1: u32, s2: u32, s3: u32) -> u32 {
@@ -459,6 +524,78 @@ unsafe extern "C" fn on_prowler_hit_apply(owner: u32, hit: u32, hit_idx: u32, fl
     let before = read_hit_state(hit);
     let result = unsafe { original(owner, hit, hit_idx, flags, s0) };
     after_prowler_apply(owner, hit, hit_idx, before, SWING_CAPTURE.load(Relaxed));
+    result
+}
+
+/// 弹药/瓶子消耗与节弹判定 `(player, item_id, delta) -> u32`。
+unsafe extern "C" fn on_ammo_consume(player: u32, item_id: u32, delta: u32) -> u32 {
+    let Some(original) = (unsafe { transmute::<usize, Option<Player3Fn>>(AMMO_CONSUME.addr()) }) else { return 0 };
+    let check = before_ammo_consume(player, delta as i32);
+    let result = unsafe { original(player, item_id, delta) };
+    if let Some((saved, amount)) = check {
+        push_proc(PROC_AMMO_SAVER, 0, saved as u8, amount);
+    }
+    result
+}
+
+/// 斩味增减核心 `(player, delta, ignore_skills) -> u32`。
+unsafe extern "C" fn on_sharpness_change(player: u32, delta: u32, ignore_skills: u32) -> u32 {
+    let Some(original) = (unsafe { transmute::<usize, Option<Player3Fn>>(SHARPNESS_CHANGE.addr()) }) else { return 0 };
+    let before = before_sharpness_change(player);
+    let result = unsafe { original(player, delta, ignore_skills) };
+    if let Some((equip_mgr, weapon_type, sharp_before)) = before {
+        after_sharpness_change(player, equip_mgr, weapon_type, sharp_before, delta as i32, ignore_skills);
+    }
+    result
+}
+
+/// 挑战者的收刀上下文标记 `(player) -> u32`。
+unsafe extern "C" fn on_challenge_sheath(player: u32) -> u32 {
+    let Some(original) = (unsafe { transmute::<usize, Option<ActorFn>>(CHALLENGE_SHEATH.addr()) }) else { return 0 };
+    let prev = SHARP_CTX.load(Relaxed);
+    SHARP_CTX.store(SHARP_CTX_CHAL_SHEATH, Relaxed);
+    let result = unsafe { original(player) };
+    SHARP_CTX.store(prev, Relaxed);
+    result
+}
+
+/// 翻滚磨刀上下文标记(刃鳞打磨 / 千刃龙武器 / 两者叠加) `(player, kind) -> u32`。
+unsafe extern "C" fn on_roll_sharpen(player: u32, kind: u32) -> u32 {
+    let Some(original) = (unsafe { transmute::<usize, Option<Player2Fn>>(ROLL_SHARPEN.addr()) }) else { return 0 };
+    let prev = SHARP_CTX.load(Relaxed);
+    SHARP_CTX.store(SHARP_CTX_ROLL, Relaxed);
+    let result = unsafe { original(player, kind) };
+    SHARP_CTX.store(prev, Relaxed);
+    result
+}
+
+/// 绝对回避【临战】上下文标记 `(player) -> u32`。
+unsafe extern "C" fn on_abs_readiness(player: u32) -> u32 {
+    let Some(original) = (unsafe { transmute::<usize, Option<ActorFn>>(ABS_READINESS.addr()) }) else { return 0 };
+    let prev = SHARP_CTX.load(Relaxed);
+    SHARP_CTX.store(SHARP_CTX_READINESS, Relaxed);
+    let result = unsafe { original(player) };
+    SHARP_CTX.store(prev, Relaxed);
+    result
+}
+
+/// 砥石类磨刀动作上下文标记(炼金砥石 vs 普通砥石/鲹鱼/随身砥石) `(player) -> u32`。
+unsafe extern "C" fn on_whetstone_act(player: u32) -> u32 {
+    let Some(original) = (unsafe { transmute::<usize, Option<ActorFn>>(WHETSTONE_ACT.addr()) }) else { return 0 };
+    let prev = SHARP_CTX.load(Relaxed);
+    SHARP_CTX.store(SHARP_CTX_WHETSTONE, Relaxed);
+    let result = unsafe { original(player) };
+    SHARP_CTX.store(prev, Relaxed);
+    result
+}
+
+/// 勇气双刀冲刺 GP 磨刀上下文标记 `(player) -> u32`。
+unsafe extern "C" fn on_valor_db_sharpen(player: u32) -> u32 {
+    let Some(original) = (unsafe { transmute::<usize, Option<ActorFn>>(VALOR_DB_SHARPEN.addr()) }) else { return 0 };
+    let prev = SHARP_CTX.load(Relaxed);
+    SHARP_CTX.store(SHARP_CTX_VALOR_DB, Relaxed);
+    let result = unsafe { original(player) };
+    SHARP_CTX.store(prev, Relaxed);
     result
 }
 
@@ -1259,6 +1396,256 @@ fn push_swing(
 /// main 模块基址(供绘制线程把虚表指针换算为相对偏移)。
 pub fn main_base() -> u32 {
     TEXT.load(Relaxed)
+}
+
+// ---------------------------------------------------------------- 节弹 / 利刃 / 磨刀 / 挑战者辅助(纯整数)
+
+#[inline(always)]
+fn is_gunner_weapon(weapon_type: u8) -> bool {
+    let d = weapon_type.wrapping_sub(4);
+    d < 7 && ((0x47u32 >> d) & 1) != 0
+}
+
+/// 校验 `equip_mgr -> skill_obj -> bitset[11]` 可读并返回位图基址(2 次内存查询覆盖全部猎人技能)。
+pub fn read_skill_bitset_base(equip_mgr: u32) -> Option<u32> {
+    if equip_mgr == 0 {
+        return None;
+    }
+    let skill_obj = equip_mgr.checked_add(game::EQUIP_SKILL_OBJ).and_then(mem::read32)?;
+    if skill_obj == 0 {
+        return None;
+    }
+    let base = skill_obj.checked_add(game::SKILL_BITSET)?;
+    mem::readable(base, game::SKILL_BITSET_WORDS * 4).then_some(base)
+}
+
+/// # Safety
+/// 调用方必须先通过 [`read_skill_bitset_base`] 确认 `[base, base + SKILL_BITSET_WORDS * 4)` 可读,
+/// 且 `skill_id < SKILL_BITSET_WORDS * 32`。
+#[inline(always)]
+unsafe fn bitset_has(base: u32, skill_id: u32) -> bool {
+    let word = unsafe { mem::peek32(base + (skill_id >> 5) * 4) };
+    (word & (1u32 << (skill_id & 31))) != 0
+}
+
+#[inline(always)]
+unsafe fn bitset_has_razor_sharp(base: u32) -> bool {
+    unsafe {
+        bitset_has(base, game::SKILL_RAZOR_SHARP)
+            || bitset_has(base, game::SKILL_STONEFIST_SOUL)
+            || bitset_has(base, game::SKILL_STONEFIST_SOUL_X)
+            || bitset_has(base, game::SKILL_MANTIS_SHARP)
+            || bitset_has(base, game::SKILL_NIGHTCLOAK_SOUL)
+            || bitset_has(base, game::SKILL_NIGHTCLOAK_SOUL_X)
+    }
+}
+
+#[inline(always)]
+unsafe fn bitset_has_bladescale(base: u32) -> bool {
+    unsafe { bitset_has(base, game::SKILL_BLADESCALE_HONE) || bitset_has(base, game::SKILL_RUSTRAZOR_SOUL_X) }
+}
+
+/// 读取玩家实装的挑战者等级: `CHAL_NONE / CHAL_LV1 / CHAL_LV2 / CHAL_PROWLER`(绘制线程每帧调用一次)。
+pub fn challenger_level(player: u32) -> u8 {
+    let Some(net_flags) = player.checked_add(game::PLAYER_NET_FLAGS).and_then(mem::read32) else {
+        return CHAL_NONE;
+    };
+    let Some(equip_mgr) = player.checked_add(game::PLAYER_EQUIP_MGR).and_then(mem::read32) else {
+        return CHAL_NONE;
+    };
+    if equip_mgr == 0 {
+        return CHAL_NONE;
+    }
+    if net_flags & game::PLAYER_NET_PROWLER != 0 {
+        let Some(base) = equip_mgr.checked_add(game::EQUIP_OTOMO_SKILLS) else { return CHAL_NONE };
+        if !mem::readable(base, game::EQUIP_OTOMO_SKILL_SLOTS) {
+            return CHAL_NONE;
+        }
+        let mut idx = 0u32;
+        while idx < game::EQUIP_OTOMO_SKILL_SLOTS {
+            if unsafe { mem::peek8(base + idx) } == game::OTOMO_SKILL_CHALLENGER {
+                return CHAL_PROWLER;
+            }
+            idx += 1;
+        }
+        return CHAL_NONE;
+    }
+    let Some(base) = read_skill_bitset_base(equip_mgr) else { return CHAL_NONE };
+    // SAFETY: `read_skill_bitset_base` 已确认整个 11 字技能位图可读。
+    unsafe {
+        if bitset_has(base, game::SKILL_CHALLENGER_2)
+            || bitset_has(base, game::SKILL_DEADEYE_SOUL)
+            || bitset_has(base, game::SKILL_DEADEYE_SOUL_X)
+            || bitset_has(base, game::SKILL_SOULSEER_SOUL_X)
+        {
+            CHAL_LV2
+        } else if bitset_has(base, game::SKILL_CHALLENGER_1) || bitset_has(base, game::SKILL_SOULSEER_SOUL) {
+            CHAL_LV1
+        } else {
+            CHAL_NONE
+        }
+    }
+}
+
+#[inline(never)]
+fn push_proc(kind: u8, sub: u8, flag: u8, value: u16) {
+    let entry = queue::begin_proc();
+    entry.put(0, FRAME.load(Relaxed));
+    entry.put(1, (kind as u32) | ((sub as u32) << 8) | ((flag as u32) << 16));
+    entry.put(2, value as u32);
+    entry.commit();
+}
+
+/// 在 `AMMO_CONSUME` 执行前判定本次本机弹药/瓶子消耗是否受弹药节约(`0x8B`)检定及其结果。
+#[inline(never)]
+fn before_ammo_consume(player: u32, delta: i32) -> Option<(bool, u16)> {
+    if delta >= 0 {
+        return None;
+    }
+    let net_flags = player.checked_add(game::PLAYER_NET_FLAGS).and_then(mem::read32)?;
+    if net_flags & game::PLAYER_NET_LOCAL == 0 {
+        return None;
+    }
+    let equip_mgr = player.checked_add(game::PLAYER_EQUIP_MGR).and_then(mem::read32)?;
+    let base = read_skill_bitset_base(equip_mgr)?;
+    // SAFETY: `read_skill_bitset_base` 已确认整个 11 字技能位图可读。
+    if !unsafe { bitset_has(base, game::SKILL_AMMO_SAVER) } {
+        return None;
+    }
+    let rng = player.checked_add(game::PLAYER_ACTION_RNG).and_then(mem::read16)? as u32;
+    let saved = (rng % 100) < 20;
+    let amount = delta.wrapping_neg().clamp(1, 0xFFFF) as u16;
+    Some((saved, amount))
+}
+
+/// 在 `SHARPNESS_CHANGE` 执行前校验本机近战猎人并读取当前斩味。
+#[inline(never)]
+fn before_sharpness_change(player: u32) -> Option<(u32, u8, Option<i32>)> {
+    let net_flags = player.checked_add(game::PLAYER_NET_FLAGS).and_then(mem::read32)?;
+    if net_flags & game::PLAYER_NET_LOCAL == 0 || net_flags & game::PLAYER_NET_PROWLER != 0 {
+        return None;
+    }
+    let equip_mgr = player.checked_add(game::PLAYER_EQUIP_MGR).and_then(mem::read32)?;
+    if equip_mgr == 0 {
+        return None;
+    }
+    let weapon_type = equip_mgr.checked_add(game::EQUIP_WEAPON_TYPE).and_then(mem::read8)?;
+    if is_gunner_weapon(weapon_type) {
+        return None;
+    }
+    let sharp = player.checked_add(game::PLAYER_SHARPNESS).and_then(mem::read32).map(|v| v as i32);
+    Some((equip_mgr, weapon_type, sharp))
+}
+
+/// 在 `SHARPNESS_CHANGE` 执行后记录双刀自带半耗 / 刚刃免耗 / 技能利刃 / 各来源磨刀事件。
+#[inline(never)]
+fn after_sharpness_change(
+    player: u32,
+    equip_mgr: u32,
+    weapon_type: u8,
+    sharp_before: Option<i32>,
+    delta: i32,
+    ignore_skills: u32,
+) {
+    let sharp_after = player.checked_add(game::PLAYER_SHARPNESS).and_then(mem::read32).map(|v| v as i32);
+
+    // 1. 双刀自带 50% 免耗斩味(位于 `HIT_DISPATCH` 内 `0x1783F0..0x17842C`, 命中标志 `hit+0x30 & 0x1000`):
+    //    `delta == 0` 表示双刀自带免耗成功(游戏未进入利刃判定); `delta < 0` 表示未触发, 随后继续评估刚刃/技能利刃。
+    if delta <= 0 {
+        if let Some(pending) = innermost() {
+            let hit = pending.hit.load(Relaxed);
+            let hit_ok = pending.state.load(Relaxed) & HIT_OK != 0 || (hit != 0 && mem::readable(hit, game::HIT_SPAN));
+            if hit != 0 && hit_ok {
+                // SAFETY: 已确认 `[hit, hit + HIT_SPAN)` 可读。
+                let (owner_kind, hit_flags, bounce_lvl) = unsafe {
+                    (
+                        mem::peek8(hit + game::HIT_OWNER_KIND),
+                        mem::peek32(hit + game::HIT_FLAGS),
+                        mem::peek8(hit + game::HIT_BOUNCE_LEVEL),
+                    )
+                };
+                if owner_kind == 0
+                    && (hit_flags & game::HIT_FLAG_DB_HALF_SHARP) != 0
+                    && (hit_flags & game::HIT_FLAG_NO_SHARP_LOSS) == 0
+                {
+                    if delta == 0 {
+                        let saved_pts = if bounce_lvl == 0 && ignore_skills == 0 { 2u16 } else { 1u16 };
+                        push_proc(PROC_RS_DB_BUILTIN, 0, 1, saved_pts);
+                        return;
+                    }
+                    push_proc(PROC_RS_DB_BUILTIN, 0, 0, 0);
+                }
+            }
+        }
+    }
+
+    if delta < 0 {
+        let (Some(before), Some(after)) = (sharp_before, sharp_after) else { return };
+        if before <= 0 {
+            return;
+        }
+        let Some(base) = read_skill_bitset_base(equip_mgr) else { return };
+        // 2. 刚刃打磨免耗优先于利刃(`main+0x2AD2D8..0x2AD30C`), 独立计数不污染利刃 50% 触发率。
+        if unsafe { bitset_has(base, game::SKILL_HEAVY_POLISH) } {
+            let buff1 = player.checked_add(game::PLAYER_BUFF_FLAGS_1).and_then(mem::read32).unwrap_or(0);
+            if buff1 & game::BUFF1_HEAVY_POLISH != 0 {
+                let saved = delta.wrapping_neg().clamp(1, 0xFFFF) as u16;
+                push_proc(PROC_HEAVY_POLISH, 0, 1, saved);
+                return;
+            }
+        }
+        if ignore_skills != 0 {
+            return;
+        }
+        // 3. 技能利刃(`0x55` 与全部含利刃二名魂/人剑一体, `main+0x2AD320..0x2AD3C0`)。
+        if unsafe { bitset_has_razor_sharp(base) } {
+            if delta == -1 {
+                let saved = after >= before;
+                push_proc(PROC_RS_SKILL_RNG, 0, saved as u8, if saved { 1 } else { 0 });
+            } else {
+                let loss = delta.wrapping_neg() as u32;
+                let applied = loss / 2;
+                let saved = loss.saturating_sub(applied).clamp(1, 0xFFFF) as u16;
+                push_proc(PROC_RS_SKILL_HALF, 0, 1, saved);
+            }
+        }
+        return;
+    }
+
+    if delta > 0 {
+        let actual_gain = match (sharp_before, sharp_after) {
+            (Some(b), Some(a)) if a > b => a.wrapping_sub(b).clamp(0, 0xFFFF) as u16,
+            _ => 0,
+        };
+        let source = match SHARP_CTX.load(Relaxed) {
+            SHARP_CTX_CHAL_SHEATH => SHARPEN_SKILL_CHAL_SHEATH,
+            SHARP_CTX_ROLL => {
+                if delta == 7 {
+                    SHARPEN_SKILL_BLADESCALE_COMBO
+                } else if read_skill_bitset_base(equip_mgr).is_some_and(|base| unsafe { bitset_has_bladescale(base) }) {
+                    SHARPEN_SKILL_BLADESCALE
+                } else {
+                    SHARPEN_WEAPON_SEREGIOS
+                }
+            }
+            SHARP_CTX_VALOR_DB => SHARPEN_STYLE_VALOR_DB,
+            SHARP_CTX_WHETSTONE => {
+                let item_id = player.checked_add(game::PLAYER_ITEM_ID).and_then(mem::read16).unwrap_or(0);
+                if item_id as u32 == game::ITEM_ALCHEMY_WHETSTONE {
+                    SHARPEN_STYLE_ALCHEMY
+                } else {
+                    SHARPEN_ITEM_WHETSTONE
+                }
+            }
+            SHARP_CTX_READINESS => SHARPEN_ART_READINESS,
+            _ => match weapon_type {
+                game::WEAPON_SNS => SHARPEN_ITEM_SNS_OIL,
+                game::WEAPON_IG => SHARPEN_KINSECT,
+                _ => SHARPEN_OTHER,
+            },
+        };
+        push_proc(PROC_SHARPEN, source, 1, actual_gain);
+    }
 }
 
 /// 读取当前本机玩家对象指针(绘制线程给调试面板读当前武器与动作编号用)。

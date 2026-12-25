@@ -80,7 +80,7 @@ class MenuTextTest(unittest.TestCase):
     def test_tables_parallel(self):
         self.assertEqual(table_problems(TEXT_RS), [])
         self.assertEqual(len(text_table(TEXT_RS, "EN_TEXT")), len(text_table(TEXT_RS, "ZH_TEXT")))
-        self.assertEqual(len(text_table(TEXT_RS, "EN_TEXT")), 178)
+        self.assertEqual(len(text_table(TEXT_RS, "EN_TEXT")), 207)
 
     def test_control_ids(self):
         text = TEXT_RS.read_text(encoding="utf-8")

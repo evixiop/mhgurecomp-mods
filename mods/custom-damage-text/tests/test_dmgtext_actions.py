@@ -107,7 +107,7 @@ class Catalog(unittest.TestCase):
         self.assertGreater(diff_checked, 0)
 
     def test_hash_slots_land_where_the_object_carries_them(self):
-        record = long_sword_record(1)   # Draw Slash
+        record = long_sword_record(1)   # Step Slash (踏步纵斩)
         obj = bytearray(0xB8)
         for offset, blob in actions.object_slots(record):
             obj[offset:offset + len(blob)] = blob
@@ -152,6 +152,8 @@ class Catalog(unittest.TestCase):
 
     def test_label_override_renames_the_shared_hitbox(self):
         by_index = {(row["weapon"], row["index"]): row for row in self.rows}
+        self.assertEqual(by_index[("we07", 1)]["display"], "Step Slash")
+        self.assertEqual(by_index[("we07", 3)]["display"], "Overhead Slash")
         for index in (7, 26, 27):
             self.assertEqual(by_index[("we07", index)]["display"], "Sidestep Slash")
         for index in (24, 28):
@@ -171,8 +173,9 @@ class Catalog(unittest.TestCase):
             return actions.chinese_name(self.rows, row["display"],
                                         groups[(row["key"], row["mv"])], weapon=weapon)
 
-        self.assertEqual(chinese("we07", 1), "纵斩")
-        self.assertEqual(chinese("we01", 5), "突进斩")  # 片手剑不串到太刀的"纵斩"
+        self.assertEqual(chinese("we07", 1), "踏步纵斩")
+        self.assertEqual(chinese("we07", 3), "纵斩")
+        self.assertEqual(chinese("we01", 5), "突进斩")  # 片手剑不串到其他武器
         self.assertEqual(chinese("we07", 7), "侧袈裟斩")
         self.assertEqual(chinese("we07", 24), "后袈裟斩")
 

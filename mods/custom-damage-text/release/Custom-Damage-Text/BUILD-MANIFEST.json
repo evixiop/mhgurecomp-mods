@@ -2,7 +2,7 @@
   "schema_version": 1,
   "plugin": "Custom-Damage-Text",
   "plugin_version": "0.6.0",
-  "built_at": "2026-12-24T14:30:51+08:00",
+  "built_at": "2026-12-25T21:43:28+08:00",
   "game": {
     "name": "Monster Hunter Generations Ultimate (international)",
     "version": "1.4.0",
@@ -19,7 +19,7 @@
     "command": "python -m mhgu.forge_build mods/custom-damage-text/plugin",
     "fresh_build_directory": "target (shared repo root, not included)",
     "cargo_lock_sha256": "71f78572fc5ba5da8fc5abddddd7ea8e2041552afd16d8c42cdc3a5139afe8a6",
-    "nro_build_id": "dad0c5a6e7966be85c404b36ef5b265a8179d573000000000000000000000000",
+    "nro_build_id": "1d383f43cb4946e1270eda9b536eeb1b3c83e035000000000000000000000000",
     "source_sha256": {
       "src/body_parts.rs": "d490f5ebbc20d7662f106aa1a1f6d9686581836cba71c5dc83b707e896646597",
       "src/camera.rs": "8257b6adcd468a51164a12987991ff27fcf0d81451ac5aac3869f4633d589daa",
@@ -27,23 +27,23 @@
       "src/debug_hud.rs": "7b50b604d585afbb31297bf498993620529324b748737ce61b7a1a07f9c32058",
       "src/diag.rs": "9c6d6ad127943a6716499a2b6a3b10d3135402cc60f32792bdfbcc4c551957e0",
       "src/files.rs": "313b5f9ad78085d1d891bce51a899f404d07df5d5c9d87ae8263f96ed80ac89e",
-      "src/game.rs": "524f4f8bec67f557906d19d7d8a80b4978b8e8ef4d97c1cb8021963e4b799731",
-      "src/hit.rs": "376e8fff71ea27144f47b44241348295991802a0ae034d8e7d6b18b5d8e5d25a",
-      "src/hooks.rs": "271bc2667f7c2598a5e6edde71e521ef3875bc92c557bf1996a59c4f66c3b477",
-      "src/hunt_stats.rs": "1424d7ce2c41f80396543ab8966ba0869a5877aad6662cadc9489747244e1634",
+      "src/game.rs": "9fc2973f5d9c647577987f364b4460730ee0af7088c50d7e06538bbe396c7250",
+      "src/hit.rs": "ce66f776928077b1fb650b6d6241ac03c5740768fabd57ced9fbc58dbfd56d9f",
+      "src/hooks.rs": "0cdf0cb776ffa74042851cbb35e778d5a02ff46af18f935c4f1a382a6e2feecc",
+      "src/hunt_stats.rs": "648b55d5f1dfc53588402a7f35297819441ac589a9b8028903012004fc890d78",
       "src/lang.rs": "aa32ae95ee8bb1dac98fb9fdb001f4f525adaaf63bae8d1f72592ddcefd41e02",
       "src/lib.rs": "40940e26b69910b66f7f998a776dd818169bce1c8d0a881ef9a391215746fc38",
-      "src/mem.rs": "0c54dc9f0e3492d899c437ca5b7a7ee65283ef412833871eb2c947987a61fe76",
-      "src/menu.rs": "fbe3505276004b32dc1337182fc4419a70919b9c9bda8f9609492760f6db68c6",
-      "src/moves.rs": "06ea85d45128eed37c5e620a41d387e11bd9b4582418d8b3d9c93eebba0a027c",
+      "src/mem.rs": "9f224c8fa3c2df865f62689d63ea9431c5ab4fe44683e119f50ac2be119bb10f",
+      "src/menu.rs": "1f19b9b98c8b90efcb2595579757d6a69a222560b5c81b840da121ac5fdcdcc2",
+      "src/moves.rs": "07f29ba0b6e855f5e7ab91f300b0a00e609448293726449e241f56af19b8a52e",
       "src/names.rs": "6d7dc26b4e090b4dd515a5c909df2dc549413a59ffad51ed46b6af47c8128d09",
       "src/popup.rs": "75d91a564b1caaae47f0a292dfc856ebf723098cf3c9e7a5b7356306781f6880",
-      "src/queue.rs": "4a09ade71a2e4438d8f3302ad5b266c0ab3447a631405f528318ef395dae6362",
+      "src/queue.rs": "02994c7c72a081eb9b57841e4e7bb6349c1f087e5c9b81a54d234b35b37ae2ee",
       "src/style.rs": "9cc20425e6045b5bd6deea1cdc15a5f932fd27352b484970d721efa109c40548",
-      "src/text.rs": "daa0f87bf68aa3224abc3fa1769dd415852033ba39c676b880fd1c3040ea1f62"
+      "src/text.rs": "fbc00572502f9ffa4243eb82406ccc6272d03e65463c7ec56691abd7c141cc42"
     },
     "fresh_elf_included": true,
-    "fresh_elf_sha256": "ac0ffaa7ec067eb02aba98dea8f6d361502d255e9987a39fbdfce2e499f44228",
+    "fresh_elf_sha256": "3560d459b4ed226a9f8eb634cc0e9f306d29100afffc181754ed0b9fd19a5797",
     "fresh_elf_matches_packaging_input": true
   },
   "runtime_requirements": {
@@ -52,7 +52,7 @@
   },
   "validation": {
     "unittest": {
-      "tests_run": 230,
+      "tests_run": 234,
       "failures": 0,
       "errors": 0,
       "skipped": 0,
@@ -148,20 +148,20 @@
       "sha256": "bbbabeaa3f2fa4ffc189c87f26c3eff8e155942289fd443c5d432adc24f180a6"
     },
     "MOVE-NAMES.md": {
-      "bytes": 64167,
-      "sha256": "67eecb6fd7c166ba9583c430d717654a143d8b1841fa05cb78b9eb9b99c92a8f"
+      "bytes": 64171,
+      "sha256": "5fc601f156d144217374b6e3837af2ee7472feec35b6319fe55e02e1c3d78e09"
     },
     "README.md": {
       "bytes": 20297,
       "sha256": "2dcbb6ce0e58301c75bff85c07004924faa9216dc4294e77ba7ddcb6242ba061"
     },
     "README.zh-CN.md": {
-      "bytes": 21429,
-      "sha256": "a8612eda11d4d9d7b4f7c7cff3b71722a4a195c5b34a2682a3914832f06137e1"
+      "bytes": 21658,
+      "sha256": "d75c388afc9463c4e286f9da860bab939846361e10ec5d457abe69920d345656"
     },
     "romfs/nativeNX/custom_damage_text/custom-damage-text-cjk.ttf": {
-      "bytes": 173708,
-      "sha256": "206a0bdb58f4ec6083ebc07f93aa56490b5410aaa245157e367818f3dae5a145"
+      "bytes": 183292,
+      "sha256": "b82fb03c87e1a22e8624e25ff051878df3fe4422aa586e109564c9cb921d2bad"
     },
     "romfs/nativeNX/custom_damage_text/OFL.txt": {
       "bytes": 4301,
@@ -176,16 +176,16 @@
       "sha256": "9d4c42888fa84f90a0872a6ad244c4c8bf5a4485f5cd537db39877988ea48871"
     },
     "romfs/nativeNX/dmgtext/move_names.tsv": {
-      "bytes": 50993,
-      "sha256": "7dbec558ac689176fb908dd7dcb2c455b58a531020173bc5670dd0d3f60239ea"
+      "bytes": 50997,
+      "sha256": "a9a4ec61744fdf496e771834d99cb5f36320638d159b2f9f60fd0aa52a4131f9"
     },
     "romfs/nativeNX/dmgtext/user_names.tsv": {
       "bytes": 4364,
       "sha256": "9969f7137243fc12a7adf6b592df21184bba551e98825dfb30b829d8a0f2fab1"
     },
     "romfs/nativeNX/plugins/custom_damage_text.nro": {
-      "bytes": 368640,
-      "sha256": "d7e245bc7c40d9ce95cb8043ce2ecd7d421b440f4c6c45ae3b33171283a46427"
+      "bytes": 393216,
+      "sha256": "927a851aeaa65cf582c22879222aec1bb514e76bf2babe7a2d380699737b6c32"
     }
   }
 }

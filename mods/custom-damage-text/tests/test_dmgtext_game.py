@@ -49,7 +49,7 @@ def rust_constants(path: Path = GAME_RS) -> dict:
             out[name] = int(a.strip(), 0) << int(b.strip(), 0)
         else:
             out[name] = float(value) if "." in value else int(value, 0)
-    entry = re.search(r"pub const ENTRY_WORDS: \[\(u32, \[u32; 2\]\); 11\] = \[(.*?)\];", text, re.S)
+    entry = re.search(r"pub const ENTRY_WORDS: \[\(u32, \[u32; 2\]\); 18\] = \[(.*?)\];", text, re.S)
     out["ENTRY_WORDS"] = [
         (out[name], (int(w0.replace("_", ""), 16), int(w1.replace("_", ""), 16)))
         for name, w0, w1 in re.findall(r"\(([A-Z_]+), \[0x([0-9A-Fa-f_]+), 0x([0-9A-Fa-f_]+)\]\)", entry.group(1))
@@ -71,27 +71,42 @@ class Constants(unittest.TestCase):
 
     SHARED = ("HIT_DISPATCH", "AFFINITY", "PART_DAMAGE", "VIEW_RENDER", "CAMERA_SUBMIT",
               "PLAYER_HIT_APPLY", "SHELL_HIT_SETUP", "PROWLER_HIT_APPLY",
-              "TYPE_DAMAGE", "POISON_UPDATE", "BLAST_PROC", "MAIN_CAMERA_VTABLE",
+              "TYPE_DAMAGE", "POISON_UPDATE", "BLAST_PROC",
+              "AMMO_CONSUME", "SHARPNESS_CHANGE", "CHALLENGE_SHEATH", "ROLL_SHARPEN",
+              "ABS_READINESS", "WHETSTONE_ACT", "VALOR_DB_SHARPEN",
+              "MAIN_CAMERA_VTABLE", "ENEMY_MANAGER", "ENEMY_SLOTS", "ENEMY_SLOT_COUNT",
               "DESIRED_LANGUAGE_GOT", "VIEWPORT_CAMERA", "MAIN_SPAN",
               "SMAIN", "SMAIN_FPS",
               "DEPART", "DEPART_REMAIN_TICKS", "DEPART_PHASE", "DEPART_STATUS", "DEPART_QUEST_DATA",
               "DEPART_LIMIT_MIN", "DEPART_QUEST_ID", "DEPART_SPAN", "DEPART_UNLIMITED",
               "HIT_STRIDE", "SHELL_HIT_BASE", "SHELL_HIT_SLOTS", "SHELL_SETUP_PARAM", "SHELL_SETUP_SH_IDX",
-              "HIT_ACTIVE", "HIT_SEQ", "HIT_MV",
-              "HIT_FLAG_SHOT", "HIT_FLAG_MELEE", "HIT_FLAG_SPECIAL_MELEE", "HIT_FLAG_KINSECT", "HIT_SUBFLAGS",
+              "HIT_ACTIVE", "HIT_BOUNCE_LEVEL", "HIT_SEQ", "HIT_MV",
+              "HIT_FLAG_SHOT", "HIT_FLAG_MELEE", "HIT_FLAG_DB_HALF_SHARP",
+              "HIT_FLAG_SPECIAL_MELEE", "HIT_FLAG_KINSECT", "HIT_FLAG_NO_SHARP_LOSS", "HIT_SUBFLAGS",
               "ZONE_INFO_PART", "ENEMY_FAST_PARTS", "ENEMY_HZ_TABLE", "ENEMY_HZ_PTRS",
-              "ENEMY_POS", "ENEMY_FORM", "ENEMY_FORM_SPAN",
-              "ENEMY_PARAM_HP", "ENEMY_PARAM_MAX_HP", "ENEMY_PARAM_MIN_HP_RATIO", "ENEMY_PARAM_PART_DMG",
-              "ENEMY_PARAM_RAGE_STATE", "ENEMY_PARAM_STATUS_SPAN",
+              "ENEMY_POS", "ACTOR_AREA_ID", "ENEMY_IS_LARGE", "ENEMY_FORM", "ENEMY_ACTIVE", "ENEMY_FORM_SPAN",
+              "ENEMY_PARAM_ALIVE_FLAG", "ENEMY_PARAM_HP", "ENEMY_PARAM_MAX_HP", "ENEMY_PARAM_MIN_HP_RATIO",
+              "ENEMY_PARAM_PART_DMG", "ENEMY_PARAM_RAGE_STATE", "ENEMY_PARAM_STATUS_SPAN",
               "ENEMY_PARAM_POISON_DMG", "ENEMY_PARAM_BLAST_PART",
               "DMG_TYPE_FIRE", "DMG_TYPE_WATER", "DMG_TYPE_THUNDER", "DMG_TYPE_DRAGON", "DMG_TYPE_ICE",
               "DMG_TYPE_ELEM_MIN", "DMG_TYPE_ELEM_MAX", "DMG_TYPE_PHYS_SPECIAL",
-              "PLAYER_DAMAGE_WEIGHTS",
-              "PLAYER_ACT_ST", "PLAYER_ACT_NO", "WEAK_HITZONE")
+              "PLAYER_DAMAGE_WEIGHTS", "PLAYER_ACT_ST", "PLAYER_ACT_NO",
+              "PLAYER_EQUIP_MGR", "PLAYER_NET_FLAGS", "PLAYER_NET_LOCAL", "PLAYER_NET_PROWLER",
+              "EQUIP_SKILL_OBJ", "EQUIP_OTOMO_SKILLS", "EQUIP_OTOMO_SKILL_SLOTS", "EQUIP_WEAPON_TYPE",
+              "SKILL_BITSET", "SKILL_BITSET_WORDS",
+              "PLAYER_ITEM_ID", "ITEM_ALCHEMY_WHETSTONE", "PLAYER_ACTION_RNG", "PLAYER_SHARPNESS",
+              "PLAYER_BUFF_FLAGS_0", "PLAYER_BUFF_FLAGS_1", "BUFF0_CHALLENGER", "BUFF1_HEAVY_POLISH",
+              "WEAPON_SNS", "WEAPON_IG",
+              "SKILL_RAZOR_SHARP", "SKILL_HEAVY_POLISH", "SKILL_BLADESCALE_HONE", "SKILL_AMMO_SAVER",
+              "SKILL_CHALLENGER_2", "SKILL_CHALLENGER_1",
+              "SKILL_STONEFIST_SOUL", "SKILL_DEADEYE_SOUL", "SKILL_NIGHTCLOAK_SOUL", "SKILL_SOULSEER_SOUL",
+              "SKILL_STONEFIST_SOUL_X", "SKILL_DEADEYE_SOUL_X", "SKILL_NIGHTCLOAK_SOUL_X",
+              "SKILL_RUSTRAZOR_SOUL_X", "SKILL_SOULSEER_SOUL_X", "SKILL_MANTIS_SHARP",
+              "OTOMO_SKILL_CHALLENGER", "WEAK_HITZONE")
     OPTIONAL = ("PLAYER_MANAGER", "PLAYER_SLOTS", "LOCAL_INFO", "LOCAL_INDEX", "HIT_SPAN")
 
     def test_parsed_everything(self):
-        self.assertEqual(len(RS["ENTRY_WORDS"]), 11)
+        self.assertEqual(len(RS["ENTRY_WORDS"]), 18)
         self.assertEqual(len(RS["KEY_FIELDS"]), 9)
         for name in self.SHARED + ("HIT_AFFINITY", "HIT_OWNER_KIND", "WEAK_HITZONE", "KEY_BYTES"):
             self.assertIn(name, RS)
@@ -117,7 +132,7 @@ class Constants(unittest.TestCase):
             self.assertLessEqual(offset + size, span, hex(offset))
 
     def test_hooks_are_distinct(self):
-        self.assertEqual(len({offset for offset, _word in RS["ENTRY_WORDS"]}), 11)
+        self.assertEqual(len({offset for offset, _word in RS["ENTRY_WORDS"]}), 18)
 
     def test_shell_vtables_sorted_and_match_shell_specs(self):
         vts = RS["SHELL_VTABLES"]
@@ -537,6 +552,79 @@ EVIDENCE = [
     (0x2AD0F0, 0xE3A00040, "mov r0, #0x40", "武器属性 ID 3 (雷) -> 0x40"),
     (0x2AD0FC, 0xE3A00080, "mov r0, #0x80", "武器属性 ID 4 (龙) -> 0x80"),
     (0x2AD108, 0xE3A00C02, "mov r0, #0x200", "武器属性 ID 5 (冰) -> 0x200"),
+    # 节弹(AMMO_CONSUME main+0x3016F0): player+0x2522 随机数、技能 0x8B、20% 门槛
+    (0x301738, 0xE3020522, "movw r0, #0x2522", "AMMO_CONSUME 读 player+0x2522 动作随机数"),
+    (0x30173C, 0xE3A0108B, "mov r1, #0x8b", "AMMO_CONSUME 检查弹药节约技能 0x8B"),
+    (0x301740, 0xE19670B0, "ldrh r7, [r6, r0]", "AMMO_CONSUME 读取 u16 随机数"),
+    (0x301748, 0xEBFE135D, "bl #0x2864c4", "AMMO_CONSUME 调用 hasHunterSkill"),
+    (0x301770, 0xE3500014, "cmp r0, #0x14", "AMMO_CONSUME 节弹 20% 概率门槛 (< 20)"),
+    # 斩味核心(SHARPNESS_CHANGE main+0x2AD288): 本机/远程/猎猫筛选、刚刃免耗、利刃6技能、当前/最大斩味
+    (0x2AD298, 0xEBFF3A8C, "bl #0x27bcd0", "SHARPNESS_CHANGE 校验本机玩家"),
+    (0x2AD2AC, 0xEBFF3D4E, "bl #0x27c7ec", "SHARPNESS_CHANGE 排除远程武器"),
+    (0x2AD2BC, 0xEBFF3995, "bl #0x27b918", "SHARPNESS_CHANGE 排除猎猫"),
+    (0x2AD2DC, 0xE3A01059, "mov r1, #0x59", "SHARPNESS_CHANGE 检查刚刃打磨 0x59"),
+    (0x2AD2F4, 0xE3A03C02, "mov r3, #0x200", "SHARPNESS_CHANGE 检查 buff1 刚刃免耗位 0x200"),
+    (0x2AD324, 0xE3A01055, "mov r1, #0x55", "SHARPNESS_CHANGE 检查利刃 0x55"),
+    (0x2AD338, 0xE3A01F43, "mov r1, #0x10c", "SHARPNESS_CHANGE 检查矛碎之魂 0x10C"),
+    (0x2AD34C, 0xE300111E, "movw r1, #0x11e", "SHARPNESS_CHANGE 检查真·矛碎之魂 0x11E"),
+    (0x2AD360, 0xE300112F, "movw r1, #0x12f", "SHARPNESS_CHANGE 检查人剑一体 0x12F"),
+    (0x2AD374, 0xE3001116, "movw r1, #0x116", "SHARPNESS_CHANGE 检查胧隐之魂 0x116"),
+    (0x2AD388, 0xE3A01F4A, "mov r1, #0x128", "SHARPNESS_CHANGE 检查真·胧隐之魂 0x128"),
+    (0x2AD3C4, 0xE3021774, "movw r1, #0x2774", "SHARPNESS_CHANGE 读写 player+0x2774 当前斩味"),
+    (0x2AD3CC, 0xE3020778, "movw r0, #0x2778", "SHARPNESS_CHANGE 读取 player+0x2778 最大斩味"),
+    # 双刀自带 50% 免耗斩味(HIT_DISPATCH 内部 0x178378..0x17842C)
+    (0x178378, 0xE5C4A006, "strb sl, [r4, #6]", "写 hit+0x06 弹刀/肉质等级"),
+    (0x1783F0, 0xE3100A01, "tst r0, #0x1000", "hit+0x30 bit12 = 双刀自带 50% 免耗斩味"),
+    (0x178418, 0xE3100302, "tst r0, #0x8000000", "hit+0x30 bit27 = 跳过双刀斩味半耗"),
+    (0x17842C, 0xEB04D395, "bl #0x2ad288", "近战命中内部调用 SHARPNESS_CHANGE"),
+    # 磨刀来源 5 个上下文入口
+    (0x2AC9A8, 0xE3A0105E, "mov r1, #0x5e", "CHALLENGE_SHEATH 检查挑战者的收刀 0x5E"),
+    (0x2ACA4C, 0xEB00020D, "bl #0x2ad288", "CHALLENGE_SHEATH 触发回斩调用 SHARPNESS_CHANGE"),
+    (0x2DFA04, 0xE3A0105F, "mov r1, #0x5f", "ROLL_SHARPEN 检查刃鳞打磨 0x5F"),
+    (0x2DFA18, 0xE3001129, "movw r1, #0x129", "ROLL_SHARPEN 检查真·铠裂之魂 0x129"),
+    (0x2DFBE8, 0xE3A01005, "mov r1, #5", "ROLL_SHARPEN 单独触发回斩 +5"),
+    (0x2DFBF0, 0x03001007, "movweq r1, #7", "ROLL_SHARPEN 刃鳞+千刃叠加回斩 +7"),
+    (0x2DFBF4, 0xEBFF35A3, "bl #0x2ad288", "ROLL_SHARPEN 调用 SHARPNESS_CHANGE"),
+    (0x2E3A84, 0xEB0003A4, "bl #0x2e491c", "ABS_READINESS 唯一调用者"),
+    (0x2E4ACC, 0xEBFF21ED, "bl #0x2ad288", "ABS_READINESS 调用 SHARPNESS_CHANGE (+10)"),
+    (0x2CCE14, 0xEA002606, "b #0x2d6634", "WHETSTONE_ACT 唯一尾调用入口"),
+    (0x2D67A8, 0xE3020520, "movw r0, #0x2520", "WHETSTONE_ACT 读 player+0x2520 当前道具 ID"),
+    (0x2D67D8, 0xE35000FC, "cmp r0, #0xfc", "WHETSTONE_ACT 区分炼金砥石 0xFC (风格自带)"),
+    (0x2D686C, 0xEBFF5A85, "bl #0x2ad288", "WHETSTONE_ACT 调用 SHARPNESS_CHANGE"),
+    (0x11BB844, 0xEA000CA5, "b #0x11beae0", "VALOR_DB_SHARPEN 唯一尾调用入口"),
+    (0x11BEC78, 0xEBC3B982, "bl #0x2ad288", "VALOR_DB_SHARPEN 勇气双刀 GP 调用 SHARPNESS_CHANGE"),
+    # 玩家身份位 / 装备管理 / 技能位图 / 猎猫技能数组
+    (0x27BCD0, 0xE30113CC, "movw r1, #0x13cc", "isLocal 读 player+0x13CC"),
+    (0x27BCD8, 0xE2000001, "and r0, r0, #1", "isLocal 检查 bit0"),
+    (0x27B918, 0xE30113CC, "movw r1, #0x13cc", "isProwler 读 player+0x13CC"),
+    (0x27B920, 0xE7E001D0, "ubfx r0, r0, #3, #1", "isProwler 检查 bit3"),
+    (0x27C844, 0xE30113C4, "movw r1, #0x13c4", "isGunner 读 player+0x13C4 equip_mgr"),
+    (0x27C84C, 0xE5D004D4, "ldrb r0, [r0, #0x4d4]", "isGunner 读 equip_mgr+0x4D4 武器种类"),
+    (0x2864C4, 0xE30123C4, "movw r2, #0x13c4", "hasHunterSkill 读 player+0x13C4 equip_mgr"),
+    (0x2864CC, 0xE2800004, "add r0, r0, #4", "hasHunterSkill equip_mgr + 4"),
+    (0x2864E8, 0xE2800004, "add r0, r0, #4", "hasOtomoSkill equip_mgr + 4"),
+    (0x0E0DA0, 0xE5900188, "ldr r0, [r0, #0x188]", "skill_obj = *(equip_mgr + 4 + 0x188 = +0x18C)"),
+    (0x0E0DC8, 0xE59003DC, "ldr r0, [r0, #0x3dc]", "skill_obj+0x3DC 猎人技能位图起点"),
+    (0x0E1E14, 0xE5D2324C, "ldrb r3, [r2, #0x24c]", "猎猫技能槽 0 = equip_mgr + 4 + 0x24C = +0x250"),
+    (0x0E1E60, 0xE5D22253, "ldrb r2, [r2, #0x253]", "猎猫技能槽 7 = equip_mgr + 4 + 0x253 = +0x257"),
+    # 挑战者技能与运行时 Buff 位(buff0+0x2840 bit26)及 sEnemy 同区发怒大型怪扫描(0x694D0)
+    (0x29F3D0, 0xE3A0103B, "mov r1, #0x3b", "猎猫挑战者技能 ID 0x3B"),
+    (0x29F424, 0xA3866301, "orrge r6, r6, #0x4000000", "猎猫挑战者置位 buff0 bit26"),
+    (0x29F434, 0xE3A010B6, "mov r1, #0xb6", "挑战者+1 技能 ID 0xB6"),
+    (0x29F448, 0xE3A010B5, "mov r1, #0xb5", "挑战者+2 技能 ID 0xB5"),
+    (0x29F45C, 0xE3001111, "movw r1, #0x111", "独眼之魂(含挑战者+2) 0x111"),
+    (0x29F470, 0xE3001123, "movw r1, #0x123", "真·独眼之魂(含挑战者+2) 0x123"),
+    (0x29F484, 0xE3A01F46, "mov r1, #0x118", "天眼之魂(含挑战者+1) 0x118"),
+    (0x29F498, 0xE300112A, "movw r1, #0x12a", "真·天眼之魂(含挑战者+2) 0x12A"),
+    (0x29F4F0, 0xE3866301, "orr r6, r6, #0x4000000", "猎人挑战者置位 buff0 bit26"),
+    (0x29F80C, 0xE3A00DA1, "mov r0, #0x2840", "player+0x2840 buff0 偏移"),
+    (0x29F818, 0xE3020844, "movw r0, #0x2844", "player+0x2844 buff1 偏移"),
+    (0x0694E0, 0xE3018054, "movw r8, #0x1054", "同区检测读 actor+0x1054 区域编号"),
+    (0x0694E8, 0xE30B75F9, "movw r7, #0xb5f9", "同区检测读 uEnemy+0xB5F9 激活标志"),
+    (0x069528, 0xE5D001A8, "ldrb r0, [r0, #0x1a8]", "同区检测读 param+0x1A8 存活标志"),
+    (0x070824, 0xE3071652, "movw r1, #0x7652", "isLarge 读 uEnemy+0x7652"),
+    (0x05CEBC, 0xE3510009, "cmp r1, #9", "sEnemy 怪物槽上限 10 (0..=9)"),
+    (0x05CEC8, 0xE590001C, "ldr r0, [r0, #0x1c]", "sEnemy 怪物槽数组偏移 +0x1C"),
 ]
 
 
@@ -580,6 +668,8 @@ class MainImage(unittest.TestCase):
             "VIEW_RENDER": 3, "CAMERA_SUBMIT": 29,
             "PLAYER_HIT_APPLY": 10, "SHELL_HIT_SETUP": 2, "PROWLER_HIT_APPLY": 24,
             "TYPE_DAMAGE": 1, "POISON_UPDATE": 1, "BLAST_PROC": 1,
+            "AMMO_CONSUME": 7, "SHARPNESS_CHANGE": 14,
+            "CHALLENGE_SHEATH": 4, "ROLL_SHARPEN": 16, "ABS_READINESS": 1,
         }
         for name, count in counts.items():
             with self.subTest(name=name):
@@ -594,6 +684,12 @@ class MainImage(unittest.TestCase):
         self.assertEqual(self.callers[RS["TYPE_DAMAGE"]], [0x106FE30])
         self.assertEqual(self.callers[RS["POISON_UPDATE"]], [0xC922C])
         self.assertEqual(self.callers[RS["BLAST_PROC"]], [0x97F8C])
+        self.assertEqual(
+            self.callers[RS["SHARPNESS_CHANGE"]],
+            [0x17842C, 0x2ACA4C, 0x2D686C, 0x2DFBF4, 0x2E4ACC, 0x2F0938, 0x2FC0DC,
+             0x116D7B8, 0x11B075C, 0x11B0778, 0x11B0794, 0x11B097C, 0x11BEC78, 0x11D33DC],
+        )
+        self.assertEqual(self.callers[RS["ABS_READINESS"]], [0x2E3A84])
 
     def test_evidence_words(self):
         for offset, word, asm, what in EVIDENCE:
@@ -682,6 +778,40 @@ class MainImage(unittest.TestCase):
         self.assertEqual(self.word(0x1779F8) & 0xFF, RS["DMG_TYPE_THUNDER"])
         self.assertEqual(self.word(0x177A68) & 0xFF, RS["DMG_TYPE_DRAGON"])
         self.assertEqual(self.word(0x177AD0) & 0xFF, RS["DMG_TYPE_ICE"])
+        # 节弹 / 利刃 / 磨刀 / 挑战者偏移与技能 ID 立即数核对
+        self.assertEqual(movw16(0x301738), RS["PLAYER_ACTION_RNG"])
+        self.assertEqual(self.word(0x30173C) & 0xFF, RS["SKILL_AMMO_SAVER"])
+        self.assertEqual(self.word(0x2AD2DC) & 0xFF, RS["SKILL_HEAVY_POLISH"])
+        self.assertEqual(self.word(0x2AD324) & 0xFF, RS["SKILL_RAZOR_SHARP"])
+        self.assertEqual(movw16(0x2AD34C), RS["SKILL_STONEFIST_SOUL_X"])
+        self.assertEqual(movw16(0x2AD360), RS["SKILL_MANTIS_SHARP"])
+        self.assertEqual(movw16(0x2AD374), RS["SKILL_NIGHTCLOAK_SOUL"])
+        self.assertEqual(movw16(0x2AD3C4), RS["PLAYER_SHARPNESS"])
+        self.assertEqual(imm12(0x178378), RS["HIT_BOUNCE_LEVEL"])
+        self.assertEqual(self.word(0x2DFA04) & 0xFF, RS["SKILL_BLADESCALE_HONE"])
+        self.assertEqual(movw16(0x2DFA18), RS["SKILL_RUSTRAZOR_SOUL_X"])
+        self.assertEqual(movw16(0x2D67A8), RS["PLAYER_ITEM_ID"])
+        self.assertEqual(self.word(0x2D67D8) & 0xFF, RS["ITEM_ALCHEMY_WHETSTONE"])
+        self.assertEqual(movw16(0x27BCD0), RS["PLAYER_NET_FLAGS"])
+        self.assertEqual(movw16(0x27C844), RS["PLAYER_EQUIP_MGR"])
+        self.assertEqual(imm12(0x27C84C), RS["EQUIP_WEAPON_TYPE"])
+        self.assertEqual(imm12(0x0E0DA0) + 4, RS["EQUIP_SKILL_OBJ"])
+        self.assertEqual(imm12(0x0E0DC8), RS["SKILL_BITSET"])
+        self.assertEqual(imm12(0x0E1E14) + 4, RS["EQUIP_OTOMO_SKILLS"])
+        self.assertEqual(imm12(0x0E1E60) - imm12(0x0E1E14) + 1, RS["EQUIP_OTOMO_SKILL_SLOTS"])
+        self.assertEqual(self.word(0x29F3D0) & 0xFF, RS["OTOMO_SKILL_CHALLENGER"])
+        self.assertEqual(self.word(0x29F434) & 0xFF, RS["SKILL_CHALLENGER_1"])
+        self.assertEqual(self.word(0x29F448) & 0xFF, RS["SKILL_CHALLENGER_2"])
+        self.assertEqual(movw16(0x29F45C), RS["SKILL_DEADEYE_SOUL"])
+        self.assertEqual(movw16(0x29F470), RS["SKILL_DEADEYE_SOUL_X"])
+        self.assertEqual(movw16(0x29F498), RS["SKILL_SOULSEER_SOUL_X"])
+        self.assertEqual(movw16(0x29F818), RS["PLAYER_BUFF_FLAGS_1"])
+        self.assertEqual(movw16(0x0694E0), RS["ACTOR_AREA_ID"])
+        self.assertEqual(movw16(0x0694E8), RS["ENEMY_ACTIVE"])
+        self.assertEqual(imm12(0x069528), RS["ENEMY_PARAM_ALIVE_FLAG"])
+        self.assertEqual(movw16(0x070824), RS["ENEMY_IS_LARGE"])
+        self.assertEqual((self.word(0x05CEBC) & 0xFF) + 1, RS["ENEMY_SLOT_COUNT"])
+        self.assertEqual(imm12(0x05CEC8), RS["ENEMY_SLOTS"])
 
     def test_desired_language_got_slot(self):
         slots = [(kind, sym) for slot, kind, sym in self.relocs if slot == RS["DESIRED_LANGUAGE_GOT"]]
@@ -693,7 +823,7 @@ class MainImage(unittest.TestCase):
         self.assertLess(self.word(RS["DESIRED_LANGUAGE_GOT"]), RS["MAIN_SPAN"])
 
     def test_globals_have_got_slots(self):
-        for name in ("PLAYER_MANAGER", "LOCAL_INFO", "DEPART", "SMAIN"):
+        for name in ("PLAYER_MANAGER", "ENEMY_MANAGER", "LOCAL_INFO", "DEPART", "SMAIN"):
             with self.subTest(name=name):
                 self.assertEqual(len(self.relative.get(RS[name], [])), 1)
 

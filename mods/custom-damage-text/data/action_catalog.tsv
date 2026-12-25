@@ -289,9 +289,9 @@ we04	Heavy Bowgun	重弩	art		1	3	90	2	13B6A7DEA603F7ED	Void Piercer I	Void Pier
 we04	Heavy Bowgun	重弩	art		1	4	120	2	303F3D98FE404532	Void Piercer II	Void Piercer	射突型裂孔弹
 we04	Heavy Bowgun	重弩	art		1	5	170	2	05559789B5B6C2F9	Void Piercer III	Void Piercer	射突型裂孔弹
 we07	Long Sword	太刀	normal		0	0	0	0	33CE6BA1E2A9F6FB	Dummy	Dummy	
-we07	Long Sword	太刀	normal		0	1	26	2	E6EA48F3CBF83652	Draw Slash	Draw Slash	纵斩
+we07	Long Sword	太刀	normal		0	1	26	2	E6EA48F3CBF83652	Step Slash	Step Slash	踏步纵斩
 we07	Long Sword	太刀	normal		0	2	14	2	03415AEF87CF942B	Thrust	Thrust	突刺
-we07	Long Sword	太刀	normal		0	3	26	2	E3DD8B5576AFF732	Step Slash	Step Slash	踏步纵斩
+we07	Long Sword	太刀	normal		0	3	26	2	E3DD8B5576AFF732	Overhead Slash	Overhead Slash	纵斩
 we07	Long Sword	太刀	normal		0	4	14	2	03415AEF87CF942B	Mid-Spirit Thrust	Mid-Spirit Thrust	突刺
 we07	Long Sword	太刀	normal		0	5	18	2	56023B2F39C3EA5B	Rising Slash	Rising Slash	挑斩
 we07	Long Sword	太刀	normal		0	6	18	2	2FA433651AD82902	Spirit Rising Slash	Spirit Rising Slash	挑斩

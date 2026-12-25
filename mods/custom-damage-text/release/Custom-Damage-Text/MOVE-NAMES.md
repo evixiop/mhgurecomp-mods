@@ -187,9 +187,9 @@
 | 精确 | 樱花气刃斩 | Sakura Slash III | 0 | 精确上下文 `we07:1:35` `we07:1:39`（用 `@` 改名） |
 | 普通 | 跳跃二连斩 | Aerial Slashes | 2 | `2027332D1F6C45ED` `CF7322118E549079` |
 | 普通 | 跳跃气刃三连（无气） | Aerial Spiritless Slash | 3 | `1B8639DE8608F5D9` `466F86D5EAC57AFA` `D4E7524AA414124B` |
-| 普通 | 纵斩 | Draw Slash | 1 | ⚠ 跨武器重名；`E6EA48F3CBF83652` |
+| 普通 | 踏步纵斩 | Step Slash | 2 | `33B32B02759A5226` `E6EA48F3CBF83652` |
 | 普通 | 突刺 | Thrust | 1 | ⚠ 跨武器重名；`03415AEF87CF942B` |
-| 普通 | 踏步纵斩 | Step Slash | 2 | `33B32B02759A5226` `E3DD8B5576AFF732` |
+| 普通 | 纵斩 | Overhead Slash | 1 | ⚠ 跨武器重名；`E3DD8B5576AFF732` |
 | 普通 | 挑斩 | Rising Slash | 2 | ⚠ 跨武器重名；`56023B2F39C3EA5B` `F44ECD7750DB9A4D` |
 | 普通 | 挑斩 | Spirit Rising Slash | 2 | ⚠ 跨武器重名；`2FA433651AD82902` `D9CEF88351D3D79F` |
 | 普通 | 侧袈裟斩 | Sidestep Slash | 1 | `28D4658476585637` |

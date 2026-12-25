@@ -289,7 +289,7 @@ class Loading(unittest.TestCase):
         # 按 crate 的类型只留 24 字节时, 64 字节的写入冲掉了保存的 lr, 插件一加载就崩溃。
         emu = plugin()
         records = sorted(emu.hook_records)
-        self.assertEqual(len(records), 11)
+        self.assertEqual(len(records), 18)
         for out in records:
             self.assertTrue(fe.PLUGIN <= out < fe.PLUGIN + emu._plugin_size, hex(out))
         self.assertTrue(all(b - a >= 64 for a, b in zip(records, records[1:])), [hex(r) for r in records])
@@ -1312,7 +1312,7 @@ class Names(unittest.TestCase):
 
 @unittest.skipUnless(actions.HDP_DIR.is_dir(), "缺 extracted/ 里的判定框表(pl_weXX_hitdata), 设置 MHGU_EXTRACTED")
 class BuiltInNames(unittest.TestCase):
-    """内置表的名字: 用游戏判定框记录造出真实的命中对象(太刀 Draw Slash, 普通攻击)。"""
+    """内置表的名字: 用游戏判定框记录造出真实的命中对象(太刀 Step Slash / 踏步纵斩, 普通攻击)。"""
 
     @classmethod
     def setUpClass(cls):
@@ -1327,8 +1327,8 @@ class BuiltInNames(unittest.TestCase):
     def test_draw_slash(self):
         emu_default = plugin(language=b"en-US")
         emu_default.strike(321, key=self.fields)
-        self.assertEqual(names_in(step(emu_default)), ["纵斩"])  # 英文系统默认也显示中文
-        for language, name in ((b"en-US", "Draw Slash"), (b"zh-Hans", "纵斩")):
+        self.assertEqual(names_in(step(emu_default)), ["踏步纵斩"])  # 英文系统默认也显示中文
+        for language, name in ((b"en-US", "Step Slash"), (b"zh-Hans", "踏步纵斩")):
             with self.subTest(language=language):
                 emu = plugin(language=language)
                 click(emu, LANG_GAME)
@@ -1339,11 +1339,11 @@ class BuiltInNames(unittest.TestCase):
                 self.assertEqual(names_in(step(emu)), [name])
 
     def test_runtime_row_overrides_only_the_fields_it_sets(self):
-        emu = plugin({TABLE: table(f"{self.key:016X}\t\t\t自定义纵斩")}, language=b"zh-Hans")
+        emu = plugin({TABLE: table(f"{self.key:016X}\t\t\t自定义踏步斩")}, language=b"zh-Hans")
         emu.strike(321, key=self.fields)
-        self.assertEqual(names_in(step(emu)), ["自定义纵斩"])
+        self.assertEqual(names_in(step(emu)), ["自定义踏步斩"])
         click(emu, LANG_EN)
-        self.assertEqual(names_in(step(emu)), ["Draw Slash"])  # en 为空: 沿用内置值
+        self.assertEqual(names_in(step(emu)), ["Step Slash"])  # en 为空: 沿用内置值
 
 
 # ---------------------------------------------------------------- 字体与字号
@@ -1699,10 +1699,26 @@ class Hooks(unittest.TestCase):
         emu.strike(97, key=SLASH, phys_raw=85, elem_raw=12, elem_type=fe.DMG_TYPE_ELEM_MIN)
         emu.poison_tick(24)
         emu.blast_proc(120, part=2, before_part_dmg=30)
+        # 覆盖 7 个新增技能/斩味/磨刀 hook, 逐条校验零 VFP/NEON 指令与零 d0-d15 污染
+        emu.ensure_player_equip(weapon_type=11)  # Dual Blades
+        emu.set_player_sharpness(120, 200)
+        emu.set_player_skill(fe.SKILL_AMMO_SAVER, True)
+        emu.set_player_skill(fe.SKILL_RAZOR_SHARP, True)
+        emu.set_player_skill(fe.SKILL_BLADESCALE_HONE, True)
+        emu.ammo_consume(0x65, -1, rng=5)
+        emu.ammo_consume(0x65, -1, rng=50)
+        emu.db_hit_sharpness(40, db_saves=True)
+        emu.db_hit_sharpness(40, db_saves=False, rs_rng_saves=True)
+        emu.sharpness_change(-4)
+        emu.challenge_sheath(5)
+        emu.roll_sharpen(5)
+        emu.abs_readiness(10)
+        emu.whetstone_act(fe.ITEM_ALCHEMY_WHETSTONE, 100)
+        emu.valor_db_sharpen(20)
         emu.put32(fe.MAIN + fe.PLAYER_MANAGER, 0)
         emu.strike(700)
         life(emu, 10)
-        self.assertGreater(len(emu.original_calls), 25)
+        self.assertGreater(len(emu.original_calls), 35)
         self.assertEqual(emu.fp_instructions, [])
         self.assertEqual(emu.fp_clobbers, [])
 
@@ -1757,7 +1773,14 @@ class Hooks(unittest.TestCase):
                                     (fe.PROWLER_HIT_APPLY, (0, 0, 0, 0, 0), 17),
                                     (fe.TYPE_DAMAGE, (0, 0, 0, 0, 0, 0), 19),
                                     (fe.POISON_UPDATE, (0,), 23),
-                                    (fe.BLAST_PROC, (0,), 29)):
+                                    (fe.BLAST_PROC, (0,), 29),
+                                    (fe.AMMO_CONSUME, (0, 0, 0), 31),
+                                    (fe.SHARPNESS_CHANGE, (0, 0, 0), 37),
+                                    (fe.CHALLENGE_SHEATH, (0,), 41),
+                                    (fe.ROLL_SHARPEN, (0, 0), 43),
+                                    (fe.ABS_READINESS, (0,), 47),
+                                    (fe.WHETSTONE_ACT, (0,), 53),
+                                    (fe.VALOR_DB_SHARPEN, (0,), 59)):
             with self.subTest(hook=f"main+{offset:#x}"):
                 emu.originals[offset] = lambda _e, _args, value=value: value
                 self.assertEqual(emu.call_hook(offset, *args), value)
@@ -3739,6 +3762,322 @@ class HuntStats(unittest.TestCase):
         click(emu, "custom_damage_text_stats_log", True)
         self.assertIn("hits=1 atk=1 dmg=50 ", logs(emu, "[dmgtext] hunt_stats summary")[0])
 
+        self.assertEqual(emu.fp_instructions, [])
+        self.assertEqual(emu.fp_clobbers, [])
+
+    def test_ammo_saver_stats_hud_menu_log_and_non_skill_or_remote_excluded(self):
+        """节弹(弹药节约 0x8B): 统计触发/总检定/省弹数; 无技能、正增量、非本机猎人及结算后冻结期均不误计。"""
+        emu = plugin({**FONTS, MENU_FONT: b"menu-cjk"})
+        emu.set_player_weapon(emu.players[0], fe.WEAPON_VTABLE_HBG)
+        emu.ensure_player_equip(emu.players[0], weapon_type=4, local=True)
+        emu.ensure_player_equip(emu.players[1], weapon_type=4, local=False)
+        emu.set_player_skill(fe.SKILL_AMMO_SAVER, True, player=emu.players[1])
+        click(emu, "custom_damage_text_stats_hud", 1)
+        emu.set_quest_state(on_map=True, phase=1, status=2, quest_id=801, quest_data=0x4000_8100)
+        step(emu)
+
+        # 未配节弹时不计入, 非本机玩家不计入, 正增量(拾取/调和)不计入
+        emu.ammo_consume(0x65, -1, rng=5, player=emu.players[0])
+        emu.ammo_consume(0x65, -1, rng=5, player=emu.players[1])
+        emu.set_player_skill(fe.SKILL_AMMO_SAVER, True, player=emu.players[0])
+        emu.ammo_consume(0x65, 5, rng=5, player=emu.players[0])
+        step(emu)
+        self.assertFalse(any("节弹" in d["text"] or "AmmoSaver" in d["text"] for d in step(emu)))
+
+        # 实装节弹: 5 次检定里 2 次免耗(rng 0, 19 -> < 20; rng 20, 50, 99 -> >= 20), 其中 1 次 delta=-2 省 2 发 -> 共省 3 发
+        emu.strike(80, hitzone=60, part=0)
+        emu.ammo_consume(0x65, -1, rng=0)
+        emu.ammo_consume(0x65, -2, rng=19)
+        emu.ammo_consume(0x65, -1, rng=20)
+        emu.ammo_consume(0x65, -1, rng=50)
+        emu.ammo_consume(0x65, -1, rng=99)
+
+        zh_hud = [d["text"] for d in step(emu)]
+        self.assertTrue(any("节弹 2/5(40.0%,省3)" in t for t in zh_hud), zh_hud)
+        zh_menu = menu_texts(emu)
+        self.assertTrue(any("节弹 2/5 (40.0%) | 省弹 3发" in t for t in zh_menu), zh_menu)
+
+        click(emu, "custom_damage_text_name_lang_en")
+        en_hud = [d["text"] for d in step(emu)]
+        self.assertTrue(any("AmmoSaver 2/5(40.0%,saved 3)" in t for t in en_hud), en_hud)
+        click(emu, "custom_damage_text_menu_language", 0)
+        en_menu = menu_texts(emu)
+        self.assertTrue(any("Ammo Saver 2/5 (40.0%) | Saved 3" in t for t in en_menu), en_menu)
+
+        # 任务结算后冻结: 结算后射击不再累加; 回集会所后归档进上一局复盘并写日志
+        emu.set_quest_state(on_map=True, phase=3, status=3, quest_id=801, quest_data=0x4000_8100)
+        step(emu)
+        emu.ammo_consume(0x65, -1, rng=0)
+        step(emu)
+        emu.logs.clear()
+        emu.set_quest_state(on_map=False, phase=0, status=0, quest_id=0)
+        step(emu)
+        skill_logs = logs(emu, "[dmgtext] hunt_stats skills")
+        self.assertEqual(len(skill_logs), 1)
+        self.assertIn("ammo=2/5(40.0%,saved=3)", skill_logs[0])
+        self.assertLess(len(skill_logs[0].encode("utf-8")), 450)
+        self.assertEqual(emu.fp_instructions, [])
+        self.assertEqual(emu.fp_clobbers, [])
+
+    def test_razor_sharp_splits_skill_db_builtin_and_heavy_polish_accurately(self):
+        """利刃省斩严格拆分: 技能利刃(-1 概率 + 多点半耗 + 二名魂) / 双刀自带 50%(0x1000) / 刚刃免耗, 不混算不重复。"""
+        emu = plugin({**FONTS, MENU_FONT: b"menu-cjk"})
+        emu.set_player_weapon(emu.players[0], fe.WEAPON_VTABLE_DB)
+        emu.ensure_player_equip(emu.players[0], weapon_type=11, local=True)
+        emu.set_player_sharpness(150, 200)
+        # 用真·矛碎之魂(0x11E)触发技能利刃, 验证二名魂同样识别
+        emu.set_player_skill(fe.SKILL_STONEFIST_SOUL_X, True)
+        emu.set_player_skill(fe.SKILL_HEAVY_POLISH, True)
+        click(emu, "custom_damage_text_stats_hud", 1)
+
+        # 1. 双刀自带 50% 免耗命中:
+        #    - 第 1 击(普通): 双刀自带免耗成功(delta=0 -> 省 1, 不进技能利刃检定)
+        #    - 第 2 击(弹刀): 双刀自带免耗成功(delta=0 -> 省 2, 不进技能利刃检定)
+        #    - 第 3 击(普通): 双刀自带未触发(delta=-1), 随后技能利刃检定成功(省 1)
+        #    - 第 4 击(普通): 双刀自带未触发(delta=-1), 随后技能利刃检定失败(耗 1)
+        emu.db_hit_sharpness(30, db_saves=True, bounce=False)
+        emu.db_hit_sharpness(20, db_saves=True, bounce=True)
+        emu.db_hit_sharpness(30, db_saves=False, rs_rng_saves=True)
+        emu.db_hit_sharpness(30, db_saves=False, rs_rng_saves=False)
+
+        # 2. 多点耗斩(如防御/炮击/弹刀 -2, -10): 技能利刃确定半耗(省 1 + 省 5 = 6, half=2)
+        emu.sharpness_change(-2)
+        emu.sharpness_change(-10)
+        # ignore_skills=1(猫饭防弹刀免技能影响): 跳过技能利刃
+        emu.sharpness_change(-1, ignore_skills=1)
+
+        # 3. 刚刃打磨生效期间(buff1 & 0x200): 独立计入刚刃免耗(2 次共省 3), 不污染技能利刃概率
+        emu.set_player_buff1(fe.BUFF1_HEAVY_POLISH)
+        emu.sharpness_change(-1)
+        emu.sharpness_change(-2)
+        emu.set_player_buff1(0)
+
+        # 4. 斩味归 0 时不再误计技能利刃 100% 触发
+        emu.set_player_sharpness(0, 200)
+        emu.sharpness_change(-1, rs_rng_saves=False)
+
+        # 核对汇总:
+        #   技能利刃: -1 检定 1/2 (50.0%) + 半耗 2 次 -> 共省 1 + 1 + 5 = 7
+        #   双刀自带: 2/4 (50.0%), 共省 1 + 2 = 3
+        #   刚刃免耗: 2 次, 共省 1 + 2 = 3
+        zh_hud = [d["text"] for d in step(emu)]
+        self.assertTrue(
+            any("利刃[技能] 1/2(50.0%)+半耗2(省7)  双刀自带 2/4(50.0%,省3)  刚刃免耗 2次(省3)" in t for t in zh_hud),
+            zh_hud,
+        )
+        zh_menu = menu_texts(emu)
+        self.assertTrue(
+            any("利刃省斩 | 技能利刃 1/2 (50.0%, 半耗2, 省7) | 双刀自带 2/4 (50.0%, 省3) | 刚刃免耗 2 (省3)" in t for t in zh_menu),
+            zh_menu,
+        )
+
+        click(emu, "custom_damage_text_name_lang_en")
+        en_hud = [d["text"] for d in step(emu)]
+        self.assertTrue(
+            any("RazorSharp[Skill] 1/2(50.0%)+half 2(saved 7)  DB Built-in 2/4(50.0%,saved 3)  HeavyPolish 2(saved 3)" in t for t in en_hud),
+            en_hud,
+        )
+        click(emu, "custom_damage_text_menu_language", 0)
+        en_menu = menu_texts(emu)
+        self.assertTrue(
+            any("Razor Sharp | Skill 1/2 (50.0%, half 2, saved 7) | DB Built-in 2/4 (50.0%, saved 3) | Heavy Polish 2 (saved 3)" in t for t in en_menu),
+            en_menu,
+        )
+
+        emu.logs.clear()
+        click(emu, STATS_LOG, True)
+        skill_logs = logs(emu, "[dmgtext] hunt_stats skills")
+        self.assertEqual(len(skill_logs), 1)
+        self.assertIn("rs_skill=1/2(50.0%,half=2,saved=7)", skill_logs[0])
+        self.assertIn("rs_db=2/4(50.0%,saved=3)", skill_logs[0])
+        self.assertIn("heavy_polish=2(saved=3)", skill_logs[0])
+        self.assertEqual(emu.fp_instructions, [])
+        self.assertEqual(emu.fp_clobbers, [])
+
+    def test_sharpening_categorizes_skill_style_weapon_art_and_item_sources(self):
+        """磨刀/回斩按来源严格区分: 技能(刃鳞/挑战收刀/刃鳞+千刃) vs 风格自带(勇双GP/炼金砥石) vs 武器·狩技·道具。"""
+        emu = plugin({**FONTS, MENU_FONT: b"menu-cjk"})
+        emu.ensure_player_equip(emu.players[0], weapon_type=11, local=True)  # Dual Blades
+        emu.set_player_sharpness(30, 200)
+        click(emu, "custom_damage_text_stats_hud", 1)
+        emu.strike(100, hitzone=60, part=0)
+
+        # 技能磨刀: 刃鳞打磨(+5 -> 35), 挑战者的收刀(+5 -> 40), 刃鳞+千刃叠加(+7 -> 47)
+        emu.set_player_skill(fe.SKILL_BLADESCALE_HONE, True)
+        emu.roll_sharpen(5)
+        emu.challenge_sheath(5)
+        emu.roll_sharpen(7)
+        # 武器自带: 千刃武器(无刃鳞技能时 roll_sharpen +5 -> 52)
+        emu.set_player_skill(fe.SKILL_BLADESCALE_HONE, False)
+        emu.roll_sharpen(5)
+        # 风格自带: 勇气双刀 GP(+20 -> 72), 炼金砥石(0xFC, +100 -> 172)
+        emu.valor_db_sharpen(20)
+        emu.whetstone_act(fe.ITEM_ALCHEMY_WHETSTONE, 100)
+        # 狩技/道具: 绝对回避【临战】(+10 -> 182), 普通砥石(0x38, +150 但 200 满斩味封顶 -> 实回 +18)
+        emu.abs_readiness(10)
+        emu.whetstone_act(0x38, 150)
+        # 片手刃药 & 操虫棍红虫(无上下文, 由武器类型区分)
+        emu.set_player_sharpness(100, 200)
+        emu.ensure_player_equip(emu.players[0], weapon_type=fe.WEAPON_SNS, local=True)
+        emu.sharpness_change(30)
+        emu.ensure_player_equip(emu.players[0], weapon_type=fe.WEAPON_IG, local=True)
+        emu.sharpness_change(15)
+
+        zh_hud = [d["text"] for d in step(emu)]
+        self.assertTrue(
+            any(
+                "磨刀  技能:刃鳞1(+5)/挑战收刀1(+5)/刃鳞+千刃1(+7)" in t
+                and "风格:勇双GP1(+20)/炼金砥石1(+100)" in t
+                and "武/技/具:千刃武器1(+5)/临战1(+10)/片手刃药1(+30)/红虫1(+15)/砥石1(+18)" in t
+                for t in zh_hud
+            ),
+            zh_hud,
+        )
+        zh_menu = menu_texts(emu)
+        self.assertTrue(
+            any(
+                "磨刀回斩 | 技能: 刃鳞打磨 1(+5), 挑战者的收刀 1(+5), 刃鳞+千刃 1(+7)" in t
+                and "风格自带: 勇气双刀GP 1(+20), 炼金砥石 1(+100)" in t
+                and "武器/狩技/道具: 千刃武器 1(+5), 绝对回避【临战】 1(+10), 片手刃药 1(+30), 红虫回斩 1(+15), 砥石 1(+18)" in t
+                for t in zh_menu
+            ),
+            zh_menu,
+        )
+
+        click(emu, "custom_damage_text_name_lang_en")
+        en_hud = [d["text"] for d in step(emu)]
+        self.assertTrue(
+            any(
+                "Sharpen  Skill:Bladescale 1(+5)/ChalSheath 1(+5)/Bladescale+Seregios 1(+7)" in t
+                and "Style:ValorDB 1(+20)/AlchemyWhet 1(+100)" in t
+                and "Other:Seregios 1(+5)/Readiness 1(+10)/SnSOil 1(+30)/Kinsect 1(+15)/Whetstone 1(+18)" in t
+                for t in en_hud
+            ),
+            en_hud,
+        )
+        click(emu, "custom_damage_text_menu_language", 0)
+        en_menu = menu_texts(emu)
+        self.assertTrue(
+            any(
+                "Sharpening | Skill: Bladescale 1(+5), Challenge Sheath 1(+5), Bladescale+Seregios 1(+7)" in t
+                and "Style: Valor DB GP 1(+20), Alchemy Whetstone 1(+100)" in t
+                for t in en_menu
+            ),
+            en_menu,
+        )
+
+        emu.logs.clear()
+        click(emu, STATS_LOG, True)
+        sh_logs = logs(emu, "[dmgtext] hunt_stats sharpen")
+        self.assertEqual(len(sh_logs), 1)
+        self.assertIn("total=10(+215)", sh_logs[0])
+        self.assertIn("skill=bladescale:1(+5),chal_sheath:1(+5),bladescale_seregios:1(+7)", sh_logs[0])
+        self.assertIn("style=valor_db:1(+20),alchemy_whet:1(+100)", sh_logs[0])
+        self.assertIn("other=seregios:1(+5),readiness:1(+10),sns_oil:1(+30),kinsect:1(+15),whetstone:1(+18)", sh_logs[0])
+        self.assertLess(len(sh_logs[0].encode("utf-8")), 450)
+        self.assertEqual(emu.fp_instructions, [])
+        self.assertEqual(emu.fp_clobbers, [])
+
+    def test_challenger_uptime_and_damage_coverage_equipped_and_unequipped_with_pause(self):
+        """挑战者覆盖率: 实装(+2/猎猫)读 buff0 bit26, 未实装读 sEnemy 同区发怒大型怪; 暂停/换区自动停表, 命中路径零额外查询。"""
+        emu = plugin({**FONTS, MENU_FONT: b"menu-cjk"})
+        emu.set_player_weapon(emu.players[0], fe.WEAPON_VTABLE_LS)
+        emu.ensure_player_equip(emu.players[0], weapon_type=7, local=True)
+        emu.set_player_skill(fe.SKILL_CHALLENGER_2, True)
+        click(emu, "custom_damage_text_stats_hud", 1)
+
+        limit_ticks = 50 * 60 * 30
+        emu.set_quest_state(on_map=True, phase=1, status=2, quest_id=901, quest_data=0x4000_9100,
+                            remain_ticks=limit_ticks, limit_min=50, unlimited=False)
+        emu.set_player_buff0(0)
+        step(emu)
+
+        # 前 30 秒非触发期: 打 1 击 100 伤
+        emu.set_quest_clock(remain_ticks=limit_ticks - 30 * 30, limit_min=50, fps=30.0)
+        step(emu)
+        emu.queries.clear()
+        emu.strike(100, hitzone=60, part=0)
+        self.assertLessEqual(len(emu.queries), 10)  # 命中路径零额外内存查询
+        step(emu)
+
+        # 后 60 秒挑战者+2 激活(buff0 bit26): 打 3 击 300 伤(占比 75.0% 命中 / 75.0% 伤害; 时长 60/90s = 66.7%)
+        emu.set_player_buff0(fe.BUFF0_CHALLENGER)
+        emu.set_quest_clock(remain_ticks=limit_ticks - 90 * 30, limit_min=50, fps=30.0)
+        step(emu)
+        emu.strike(100, hitzone=60, part=0)
+        emu.strike(100, hitzone=60, part=0)
+        emu.strike(100, hitzone=60, part=0)
+        step(emu)
+
+        # 暂停菜单 / 换区读盘期间 DeltaTime 狂跑 25 秒, 但 remain_ticks 不动 -> 覆盖时长绝不漂移!
+        settle(emu, 25.0)
+        zh_hud = [d["text"] for d in step(emu)]
+        self.assertTrue(any("挑战者+2  时长 66.7%(60/90s)  命中 75.0%  伤害 75.0%" in t for t in zh_hud), zh_hud)
+        zh_menu = menu_texts(emu)
+        self.assertTrue(any("挑战者+2 | 时长 66.7% (60/90s) | 3次 (75.0%) | 300伤 (75.0%)" in t for t in zh_menu), zh_menu)
+
+        click(emu, "custom_damage_text_name_lang_en")
+        en_hud = [d["text"] for d in step(emu)]
+        self.assertTrue(any("Challenger +2  Time 66.7%(60/90s)  Hits 75.0%  Dmg 75.0%" in t for t in en_hud), en_hud)
+        click(emu, "custom_damage_text_menu_language", 0)
+        en_menu = menu_texts(emu)
+        self.assertTrue(any("Challenger +2 | Time 66.7% (60/90s) | 3 hits (75.0%) | 300 dmg (75.0%)" in t for t in en_menu), en_menu)
+
+        emu.logs.clear()
+        click(emu, STATS_LOG, True)
+        skill_logs = logs(emu, "[dmgtext] hunt_stats skills")
+        self.assertEqual(len(skill_logs), 1)
+        self.assertIn("chal=lv2(time=60s/90s,66.7%,hits=3,75.0%,dmg=300,75.0%)", skill_logs[0])
+
+        # 场景 B: 未实装挑战者, 双怪同区场景 — 怪 A 发怒(同区 area=3), 怪 B 未怒(同区 area=3), 切区(area=4) 后失效
+        emu.set_player_skill(fe.SKILL_CHALLENGER_2, False)
+        emu.set_player_buff0(0)
+        emu.set_quest_state(on_map=False, phase=0, status=0, quest_id=0)
+        step(emu)
+        boss_a = emu.enemy(hitzones=(60, 60, 60), em_type=0x0001)
+        boss_b = emu.enemy(hitzones=(60, 60, 60), em_type=0x0002)
+        emu.set_enemy_area_state(boss_a, area=3, active=True, is_large=True, alive=True, rage=1)
+        emu.set_enemy_area_state(boss_b, area=3, active=True, is_large=True, alive=True, rage=0)
+        emu.register_enemies(boss_a, boss_b)
+        emu.set_player_area(3)
+        emu.set_quest_state(on_map=True, phase=1, status=2, quest_id=902, quest_data=0x4000_9200,
+                            remain_ticks=limit_ticks, limit_min=50, unlimited=False)
+        step(emu)
+        # 20 秒内同区 boss_a 发怒: 打在未怒 boss_b 上依然属于挑战者覆盖伤害(因为挑战者按同区任意大型怪发怒生效!)
+        emu.set_quest_clock(remain_ticks=limit_ticks - 20 * 30, limit_min=50, fps=30.0)
+        step(emu)
+        emu.strike(200, target=boss_b, hitzone=60, part=0)
+        step(emu)
+        # 玩家换到 4 区(无发怒怪): 20 秒无覆盖, 打 1 击 200 伤 -> 时长 20/40s (50.0%), 伤害 200/400 (50.0%)
+        emu.set_player_area(4)
+        emu.set_quest_clock(remain_ticks=limit_ticks - 40 * 30, limit_min=50, fps=30.0)
+        step(emu)
+        emu.strike(200, target=boss_b, hitzone=60, part=0)
+        step(emu)
+        click(emu, "custom_damage_text_menu_language", 1)
+        zh_est = menu_texts(emu)
+        self.assertTrue(any("挑战者(未配) | 时长 50.0% (20/40s) | 1次 (50.0%) | 200伤 (50.0%)" in t for t in zh_est), zh_est)
+        # 结束 902 回集会所: 自动归档并写入未实装挑战者覆盖日志
+        emu.logs.clear()
+        emu.set_quest_state(on_map=True, phase=3, status=3, quest_id=902, quest_data=0x4000_9200)
+        step(emu)
+        emu.set_quest_state(on_map=False, phase=0, status=0, quest_id=0)
+        step(emu)
+        self.assertIn("chal=est(time=20s/40s,50.0%,hits=1,50.0%,dmg=200,50.0%)", logs(emu, "[dmgtext] hunt_stats skills")[0])
+
+        # 场景 C: 猎猫挑战者(被动技能 0x3B, player+0x13CC bit3 = 1, 读 buff0 bit26)
+        emu.set_player_weapon(emu.players[0], fe.WEAPON_VTABLE_PROWLER)
+        emu.set_prowler_skill(2, fe.OTOMO_SKILL_CHALLENGER)
+        emu.set_player_buff0(fe.BUFF0_CHALLENGER)
+        emu.set_quest_state(on_map=True, phase=1, status=2, quest_id=903, quest_data=0x4000_9300,
+                            remain_ticks=limit_ticks, limit_min=50, unlimited=False)
+        step(emu)
+        emu.set_quest_clock(remain_ticks=limit_ticks - 10 * 30, limit_min=50, fps=30.0)
+        step(emu)
+        emu.strike(100, target=boss_a, hitzone=60, part=0)
+        step(emu)
+        zh_cat = menu_texts(emu)
+        self.assertTrue(any("挑战者(猫) | 时长 100.0% (10/10s) | 1次 (100.0%) | 100伤 (100.0%)" in t for t in zh_cat), zh_cat)
         self.assertEqual(emu.fp_instructions, [])
         self.assertEqual(emu.fp_clobbers, [])
 

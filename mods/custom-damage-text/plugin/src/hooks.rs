@@ -49,7 +49,7 @@ impl Original {
 static RECORDS: Owned<[[u32; RECORD_BYTES / 4]; ENTRY_WORDS.len()]> =
     Owned::new([[0; RECORD_BYTES / 4]; ENTRY_WORDS.len()]);
 
-/// 八个入口的前两条指令都还是原样。
+/// 全部入口的前两条指令都还是原样。
 pub fn entries_intact(text: u32) -> bool {
     if text == 0 || text & 3 != 0 {
         return false;

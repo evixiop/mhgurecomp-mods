@@ -258,7 +258,7 @@
   "_note_we05_we06": "MHGU 1.4.0 has no pl_we05_hitdata (unused weapon slot). pl_we06 is Light Bowgun, which shares pl_we04_hitdata for melee and pl_w04_000/100 rHitDataShell for shots.",
 
   "we07:Step Slash": {"en": "Step Slash", "sc": "踏步纵斩"},
-  "we07:Draw Slash": {"en": "Draw Slash", "sc": "纵斩"},
+  "we07:Overhead Slash": {"en": "Overhead Slash", "sc": "纵斩"},
   "we07:Thrust": {"en": "Thrust", "sc": "突刺"},
   "we07:Mid-Spirit Thrust": {"en": "Mid-Spirit Thrust", "sc": "突刺"},
   "we07:Rising Slash": {"en": "Rising Slash", "sc": "挑斩"},

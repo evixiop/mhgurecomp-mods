@@ -120,6 +120,11 @@ pub fn read32(addr: u32) -> Option<u32> {
     if readable(addr, 4) { Some(unsafe { peek32(addr) }) } else { None }
 }
 
+/// 先确认可读再读一个 `u16`。
+pub fn read16(addr: u32) -> Option<u16> {
+    if readable(addr, 2) { Some(unsafe { peek16(addr) }) } else { None }
+}
+
 /// 先确认可读再读一个 `u8`。
 pub fn read8(addr: u32) -> Option<u8> {
     if readable(addr, 1) { Some(unsafe { peek8(addr) }) } else { None }

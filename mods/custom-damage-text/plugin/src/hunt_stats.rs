@@ -20,14 +20,35 @@ use crate::body_parts;
 use crate::config::Settings;
 use crate::game::{self, AFFINITY_CRITICAL, AFFINITY_FEEBLE, WEAK_HITZONE};
 use crate::hit::{
-    self, Hit, ELEM_DRAGON, ELEM_FIRE, ELEM_ICE, ELEM_THUNDER, ELEM_WATER, FLAG_BLAST, FLAG_ENRAGED, FLAG_HITZONE,
-    FLAG_HP_KNOWN, FLAG_LOCAL, FLAG_NO_ROSTER, FLAG_PINNED, FLAG_POISON,
+    self, Hit, ProcEvent, CHAL_LV1, CHAL_LV2, CHAL_NONE, CHAL_PROWLER, ELEM_DRAGON, ELEM_FIRE, ELEM_ICE, ELEM_THUNDER,
+    ELEM_WATER, FLAG_BLAST, FLAG_ENRAGED, FLAG_HITZONE, FLAG_HP_KNOWN, FLAG_LOCAL, FLAG_NO_ROSTER, FLAG_PINNED,
+    FLAG_POISON, PROC_AMMO_SAVER, PROC_HEAVY_POLISH, PROC_RS_DB_BUILTIN, PROC_RS_SKILL_HALF, PROC_RS_SKILL_RNG,
+    PROC_SHARPEN, SHARPEN_ART_READINESS, SHARPEN_ITEM_SNS_OIL, SHARPEN_ITEM_WHETSTONE, SHARPEN_KINSECT, SHARPEN_OTHER,
+    SHARPEN_SKILL_BLADESCALE, SHARPEN_SKILL_BLADESCALE_COMBO, SHARPEN_SKILL_CHAL_SHEATH, SHARPEN_SOURCE_COUNT,
+    SHARPEN_STYLE_ALCHEMY, SHARPEN_STYLE_VALOR_DB, SHARPEN_WEAPON_SEREGIOS,
 };
 use crate::lang;
 use crate::mem;
 use crate::popup;
+use crate::queue;
 use crate::style;
 use crate::Owned;
+
+/// 磨刀来源三大分类下标表(技能磨刀 / 风格自带磨刀 / 武器·狩技·道具磨刀)。
+pub const SHARPEN_SKILL_SRCS: [usize; 3] = [
+    SHARPEN_SKILL_BLADESCALE as usize,
+    SHARPEN_SKILL_CHAL_SHEATH as usize,
+    SHARPEN_SKILL_BLADESCALE_COMBO as usize,
+];
+pub const SHARPEN_STYLE_SRCS: [usize; 2] = [SHARPEN_STYLE_VALOR_DB as usize, SHARPEN_STYLE_ALCHEMY as usize];
+pub const SHARPEN_OTHER_SRCS: [usize; 6] = [
+    SHARPEN_WEAPON_SEREGIOS as usize,
+    SHARPEN_ART_READINESS as usize,
+    SHARPEN_ITEM_SNS_OIL as usize,
+    SHARPEN_KINSECT as usize,
+    SHARPEN_ITEM_WHETSTONE as usize,
+    SHARPEN_OTHER as usize,
+];
 
 /// 单个任务内最多追踪多少种独立打点桶(怪物形态 × 部位 × 肉质/固定/毒/爆破); 超出时合入 `overflow`。
 pub const MAX_SPOTS: usize = 32;
@@ -138,6 +159,33 @@ pub struct HuntSummary {
     /// 大型怪物处于怒态(`enemy_param+0x518 == 1`, 对应挑战者技能生效期)下的命中次数与累计伤害。
     pub enraged_hits: u32,
     pub enraged_dmg: u32,
+    /// 挑战者实装等级(`CHAL_NONE` 未配 / `CHAL_LV1` / `CHAL_LV2` / `CHAL_PROWLER`)。
+    pub chal_level: u8,
+    /// 挑战者有效计时窗口总时长与生效时长(ms, 自动随任务暂停/换区/回家玉停表)。
+    pub active_ms: u32,
+    pub chal_active_ms: u32,
+    /// 挑战者生效期间(或未配时同区存在发怒大型怪期间)的本机命中次数与累计伤害。
+    pub chal_hits: u32,
+    pub chal_dmg: u32,
+    /// 弹药节约(节弹): 检定次数、免耗次数、累计省弹/瓶数。
+    pub ammo_checks: u32,
+    pub ammo_procs: u32,
+    pub ammo_saved: u32,
+    /// 技能利刃(含二名魂/人剑一体): -1 概率检定次数/免耗次数、多点半耗次数、累计省斩点数。
+    pub rs_skill_checks: u32,
+    pub rs_skill_procs: u32,
+    pub rs_skill_half_hits: u32,
+    pub rs_skill_saved: u32,
+    /// 双刀自带 50% 免耗斩味(`hit+0x30 & 0x1000`): 检定次数、免耗次数、累计省斩点数。
+    pub rs_db_checks: u32,
+    pub rs_db_procs: u32,
+    pub rs_db_saved: u32,
+    /// 刚刃打磨免耗生效期: 免耗次数、累计省斩点数(独立计数, 不混入利刃 50% 触发率)。
+    pub heavy_polish_procs: u32,
+    pub heavy_polish_saved: u32,
+    /// 磨刀/回斩按来源分类统计(下标 = `hit::SHARPEN_*`): 触发次数与实际恢复斩味点数。
+    pub sharpen_counts: [u32; SHARPEN_SOURCE_COUNT],
+    pub sharpen_pts: [u32; SHARPEN_SOURCE_COUNT],
     pub spots: [SpotBucket; MAX_SPOTS],
     pub spot_len: usize,
     pub overflow_hits: u32,
@@ -173,11 +221,72 @@ impl HuntSummary {
         no_zone_dmg: 0,
         enraged_hits: 0,
         enraged_dmg: 0,
+        chal_level: CHAL_NONE,
+        active_ms: 0,
+        chal_active_ms: 0,
+        chal_hits: 0,
+        chal_dmg: 0,
+        ammo_checks: 0,
+        ammo_procs: 0,
+        ammo_saved: 0,
+        rs_skill_checks: 0,
+        rs_skill_procs: 0,
+        rs_skill_half_hits: 0,
+        rs_skill_saved: 0,
+        rs_db_checks: 0,
+        rs_db_procs: 0,
+        rs_db_saved: 0,
+        heavy_polish_procs: 0,
+        heavy_polish_saved: 0,
+        sharpen_counts: [0; SHARPEN_SOURCE_COUNT],
+        sharpen_pts: [0; SHARPEN_SOURCE_COUNT],
         spots: [SpotBucket::EMPTY; MAX_SPOTS],
         spot_len: 0,
         overflow_hits: 0,
         overflow_dmg: 0,
     };
+
+    pub fn has_challenger_stats(&self) -> bool {
+        self.chal_level != CHAL_NONE || self.chal_active_ms > 0 || self.chal_hits > 0 || self.chal_dmg > 0
+    }
+
+    pub fn has_razor_sharp_stats(&self) -> bool {
+        self.rs_skill_checks > 0 || self.rs_skill_half_hits > 0 || self.rs_db_checks > 0 || self.heavy_polish_procs > 0
+    }
+
+    pub fn has_proc_save_stats(&self) -> bool {
+        self.ammo_checks > 0 || self.has_razor_sharp_stats()
+    }
+
+    pub fn sharpen_group_count(&self, srcs: &[usize]) -> u32 {
+        let mut total = 0u32;
+        for &idx in srcs {
+            if let Some(&c) = self.sharpen_counts.get(idx) {
+                total = total.saturating_add(c);
+            }
+        }
+        total
+    }
+
+    pub fn total_sharpen_count(&self) -> u32 {
+        let mut total = 0u32;
+        for &c in &self.sharpen_counts {
+            total = total.saturating_add(c);
+        }
+        total
+    }
+
+    pub fn total_sharpen_pts(&self) -> u32 {
+        let mut total = 0u32;
+        for &p in &self.sharpen_pts {
+            total = total.saturating_add(p);
+        }
+        total
+    }
+
+    pub fn has_proc_activity(&self) -> bool {
+        self.has_proc_save_stats() || self.total_sharpen_count() > 0
+    }
 
     /// 返回按命中次数降序(次关键字: 伤害降序、有肉质优先、肉质降序)排好的打点下标。
     pub fn sorted_spot_indices(&self) -> ([usize; MAX_SPOTS], usize) {
@@ -273,6 +382,15 @@ struct QuestProbe {
     status: u8,
     quest_id: u32,
     quest_elapsed_secs: Option<u32>,
+    remain_ticks: i32,
+    fps: i32,
+    use_quest_clock: bool,
+}
+
+struct ChalProbe {
+    valid: bool,
+    level: u8,
+    active: bool,
 }
 
 /// 按怪物对象地址追踪是否已打出过击杀线伤害(用来拦截骑乘/空中/特殊动画期间 1 HP 锁血的重复无效伤害)。
@@ -300,8 +418,16 @@ struct State {
     probe_quest_data: u32,
     probe_quest_id: u32,
     probe_quest_secs: Option<u32>,
+    probe_remain_ticks: Option<i32>,
     /// 用户局中手动点「清空本局统计」时记录的基准游戏耗时(秒); 新开局归 0。
     quest_clock_base: u32,
+    /// 挑战者有效计时基准: 上一帧 `sQuest+0x1C` 剩余 tick、余数、以及无时限任务下的 `now_ms`。
+    last_remain_ticks: Option<i32>,
+    tick_rem_ms: u32,
+    last_tick_now_ms: Option<u32>,
+    /// 当前帧本机玩家是否处于挑战者生效态(或未配时同区存在发怒大型怪)。
+    chal_active_now: bool,
+    proc_reader: queue::ProcReader,
     /// 怪物死亡/任务进入结算或离开地图后为 true: 不再累计新的命中。
     current_frozen: bool,
     /// 冻结发生时的帧号; 只接纳该帧之前已入队的命中(保住最后一击)。
@@ -324,7 +450,13 @@ static STATE: Owned<State> = Owned::new(State {
     probe_quest_data: 0,
     probe_quest_id: 0,
     probe_quest_secs: None,
+    probe_remain_ticks: None,
     quest_clock_base: 0,
+    last_remain_ticks: None,
+    tick_rem_ms: 0,
+    last_tick_now_ms: None,
+    chal_active_now: false,
+    proc_reader: queue::ProcReader::new(),
     current_frozen: false,
     freeze_frame: 0,
     last_quest_data: 0,
@@ -400,10 +532,15 @@ pub fn clear_current(now_ms: u32) {
     let state = unsafe { &mut *STATE.get() };
     let qid = state.current.quest_id;
     let weapon = state.current.weapon_id;
+    let chal_level = state.current.chal_level;
     state.quest_clock_base = state.probe_quest_secs.unwrap_or(0);
+    state.last_remain_ticks = state.probe_remain_ticks;
+    state.tick_rem_ms = 0;
+    state.last_tick_now_ms = Some(now_ms);
     state.current = HuntSummary {
         quest_id: qid,
         weapon_id: weapon,
+        chal_level,
         started_ms: now_ms,
         quest_secs: state.probe_quest_secs.map(|_| 0),
         ..HuntSummary::EMPTY
@@ -417,14 +554,14 @@ pub fn touch_hud_preview(now_ms: u32) {
     state.preview_until_ms = Some(now_ms.wrapping_add(HUB_PREVIEW_MS));
 }
 
-/// 手动将复盘数据输出到 Forge 日志(优先输出上一局; 若暂无上一局但本局已有命中则输出本局)。
+/// 手动将复盘数据输出到 Forge 日志(优先输出上一局; 若暂无上一局但本局已有命中或技能记录则输出本局)。
 pub fn log_review() -> bool {
     let state = unsafe { &*STATE.get() };
     if let Some(last) = state.last {
         log_summary(&last, 0);
         return true;
     }
-    if state.current.total_hits > 0 {
+    if state.current.total_hits > 0 || state.current.has_proc_activity() {
         log_summary(&state.current, crate::hit::NOW_MS.load(core::sync::atomic::Ordering::Relaxed));
         return true;
     }
@@ -466,8 +603,9 @@ fn probe_quest(main_base: u32) -> Option<QuestProbe> {
         )
     };
     let unlimited = depart.checked_add(game::DEPART_UNLIMITED).and_then(mem::read8).unwrap_or(0) != 0;
-    let quest_elapsed_secs = if !unlimited && limit_min > 0 && remain_ticks >= 0 {
-        let fps = read_game_fps(main_base);
+    let fps = read_game_fps(main_base);
+    let use_quest_clock = !unlimited && limit_min > 0 && remain_ticks >= 0;
+    let quest_elapsed_secs = if use_quest_clock {
         let limit_ticks = limit_min.saturating_mul(60).saturating_mul(fps);
         if remain_ticks <= limit_ticks {
             Some(((limit_ticks - remain_ticks) / fps) as u32)
@@ -477,7 +615,150 @@ fn probe_quest(main_base: u32) -> Option<QuestProbe> {
     } else {
         None
     };
-    Some(QuestProbe { quest_data, phase, status, quest_id, quest_elapsed_secs })
+    Some(QuestProbe { quest_data, phase, status, quest_id, quest_elapsed_secs, remain_ticks, fps, use_quest_clock })
+}
+
+/// 检测同区域是否存在存活且发怒的大型怪物(镜像游戏 `main+0x694D0`, 供未实装挑战者时统计潜在覆盖率)。
+fn has_enraged_large_in_area(main_base: u32, player: u32) -> Option<bool> {
+    if main_base == 0 {
+        return None;
+    }
+    let player_area = player.checked_add(game::ACTOR_AREA_ID).and_then(mem::read8)?;
+    let mgr = mem::read32(main_base.wrapping_add(game::ENEMY_MANAGER))?;
+    if mgr == 0 {
+        return None;
+    }
+    let slots = mgr.checked_add(game::ENEMY_SLOTS)?;
+    if !mem::readable(slots, game::ENEMY_SLOT_COUNT * 4) {
+        return None;
+    }
+    for i in 0..game::ENEMY_SLOT_COUNT {
+        let enemy = unsafe { mem::peek32(slots + i * 4) };
+        if enemy == 0 {
+            continue;
+        }
+        if enemy.checked_add(game::ENEMY_ACTIVE).and_then(mem::read8).unwrap_or(0) == 0 {
+            continue;
+        }
+        if enemy.checked_add(game::ENEMY_IS_LARGE).and_then(mem::read8) != Some(1) {
+            continue;
+        }
+        if enemy.checked_add(game::ACTOR_AREA_ID).and_then(mem::read8) != Some(player_area) {
+            continue;
+        }
+        let Some(param) = enemy.checked_add(game::ENEMY_HZ_TABLE).and_then(mem::read32) else { continue };
+        if param == 0 {
+            continue;
+        }
+        let alive = param.checked_add(game::ENEMY_PARAM_ALIVE_FLAG).and_then(mem::read8).unwrap_or(0) & 1 != 0;
+        let enraged = param.checked_add(game::ENEMY_PARAM_RAGE_STATE).and_then(mem::read8) == Some(1);
+        if alive && enraged {
+            return Some(true);
+        }
+    }
+    Some(false)
+}
+
+/// 读取本机玩家的挑战者状态:
+/// - 已实装挑战者(+1/+2/含挑战者二名魂/猎猫挑战者): 直接读游戏运行时 Buff 位 `player+0x2840 & (1 << 26)`;
+/// - 未实装挑战者: 扫描 `sEnemy` 同区存活发怒大型怪, 作为潜在覆盖率参考(无 `sEnemy` 时返回 `valid = false`)。
+fn probe_challenger(main_base: u32) -> ChalProbe {
+    let Some(player) = hit::local_player_ptr() else {
+        return ChalProbe { valid: false, level: CHAL_NONE, active: false };
+    };
+    let level = hit::challenger_level(player);
+    if level != CHAL_NONE {
+        let buff0 = player.checked_add(game::PLAYER_BUFF_FLAGS_0).and_then(mem::read32).unwrap_or(0);
+        return ChalProbe { valid: true, level, active: (buff0 & game::BUFF0_CHALLENGER) != 0 };
+    }
+    match has_enraged_large_in_area(main_base, player) {
+        Some(active) => ChalProbe { valid: true, level: CHAL_NONE, active },
+        None => ChalProbe { valid: false, level: CHAL_NONE, active: false },
+    }
+}
+
+fn apply_proc_event(cur: &mut HuntSummary, ev: ProcEvent) {
+    match ev.kind {
+        PROC_AMMO_SAVER => {
+            cur.ammo_checks = cur.ammo_checks.saturating_add(1);
+            if ev.flag != 0 {
+                cur.ammo_procs = cur.ammo_procs.saturating_add(1);
+                cur.ammo_saved = cur.ammo_saved.saturating_add(ev.value as u32);
+            }
+        }
+        PROC_RS_SKILL_RNG => {
+            cur.rs_skill_checks = cur.rs_skill_checks.saturating_add(1);
+            if ev.flag != 0 {
+                cur.rs_skill_procs = cur.rs_skill_procs.saturating_add(1);
+                cur.rs_skill_saved = cur.rs_skill_saved.saturating_add(ev.value as u32);
+            }
+        }
+        PROC_RS_SKILL_HALF => {
+            cur.rs_skill_half_hits = cur.rs_skill_half_hits.saturating_add(1);
+            cur.rs_skill_saved = cur.rs_skill_saved.saturating_add(ev.value as u32);
+        }
+        PROC_RS_DB_BUILTIN => {
+            cur.rs_db_checks = cur.rs_db_checks.saturating_add(1);
+            if ev.flag != 0 {
+                cur.rs_db_procs = cur.rs_db_procs.saturating_add(1);
+                cur.rs_db_saved = cur.rs_db_saved.saturating_add(ev.value as u32);
+            }
+        }
+        PROC_HEAVY_POLISH => {
+            cur.heavy_polish_procs = cur.heavy_polish_procs.saturating_add(1);
+            cur.heavy_polish_saved = cur.heavy_polish_saved.saturating_add(ev.value as u32);
+        }
+        PROC_SHARPEN => {
+            let idx = ev.sub as usize;
+            if let Some(count) = cur.sharpen_counts.get_mut(idx) {
+                *count = count.saturating_add(1);
+            }
+            if let Some(pts) = cur.sharpen_pts.get_mut(idx) {
+                *pts = pts.saturating_add(ev.value as u32);
+            }
+        }
+        _ => {}
+    }
+}
+
+fn drain_procs(state: &mut State, now_ms: u32) {
+    let mut words = [0u32; queue::PROC_WORDS];
+    while state.proc_reader.pop(&mut words) {
+        let ev = ProcEvent::from_words(&words);
+        if state.current_archived {
+            if state.quest_loaded && !state.current_frozen {
+                state.quest_clock_base = 0;
+                state.last_remain_ticks = state.probe_remain_ticks;
+                state.tick_rem_ms = 0;
+                state.last_tick_now_ms = Some(now_ms);
+                state.current = HuntSummary {
+                    quest_id: state.probe_quest_id,
+                    weapon_id: read_live_weapon(),
+                    started_ms: now_ms,
+                    quest_secs: state.probe_quest_secs,
+                    outcome: Outcome::InProgress,
+                    ..HuntSummary::EMPTY
+                };
+                state.current_archived = false;
+                state.on_map = true;
+                state.last_quest_data = state.probe_quest_data;
+                state.last_quest_id = state.probe_quest_id;
+                reset_targets(state);
+            } else {
+                continue;
+            }
+        }
+        if state.current_frozen && ev.frame.wrapping_sub(state.freeze_frame) < 0x8000_0000 {
+            continue;
+        }
+        if state.current.started_ms == 0 {
+            state.current.started_ms = now_ms;
+        }
+        if state.current.weapon_id.is_none() {
+            state.current.weapon_id = read_live_weapon();
+        }
+        apply_proc_event(&mut state.current, ev);
+    }
 }
 
 fn outcome_from_status(status: u8) -> Outcome {
@@ -528,99 +809,178 @@ fn archive_current(state: &mut State, outcome: Outcome, now_ms: u32) {
     reset_targets(state);
 }
 
-/// 每帧在消费命中队列前调用: 轮询 `DEPART` 检测一局任务的开始、怪物死亡/结算、回集会所与离场。
+/// 每帧在消费命中队列前调用: 轮询 `DEPART` 检测任务阶段, 采样挑战者覆盖计时, 并消费节弹/利刃/磨刀事件队列。
 pub fn tick(main_base: u32, now_ms: u32) {
     let state = unsafe { &mut *STATE.get() };
-    let Some(probe) = probe_quest(main_base) else {
-        return;
-    };
-    state.ever_saw_depart = true;
-    let has_quest_data = probe.quest_data != 0;
-    let is_active = has_quest_data && matches!(probe.phase, 1 | 2) && matches!(probe.status, 2 | 8);
-    let is_ending = has_quest_data && (matches!(probe.phase, 3 | 4 | 5) || matches!(probe.status, 3..=7));
-    // 结算画面 / 离图收尾: quest_data 已清空但 phase 仍在 3..=5 或 status 仍在 3..=7。
-    let in_results = !has_quest_data && (matches!(probe.phase, 3 | 4 | 5) || matches!(probe.status, 3..=7));
-    // 回到集会所空闲: quest_data 已清空且不在结算画面(兼容 quest-reset 立即放弃后的残留字段)。
-    let at_hub = !has_quest_data && !in_results;
+    let probe_opt = probe_quest(main_base);
+    let mut is_active = false;
+    let mut is_playing_phase = false;
+    if let Some(ref probe) = probe_opt {
+        state.ever_saw_depart = true;
+        let has_quest_data = probe.quest_data != 0;
+        is_active = has_quest_data && matches!(probe.phase, 1 | 2) && matches!(probe.status, 2 | 8);
+        is_playing_phase = has_quest_data && probe.phase == 1 && probe.status == 2;
+        let is_ending = has_quest_data && (matches!(probe.phase, 3 | 4 | 5) || matches!(probe.status, 3..=7));
+        // 结算画面 / 离图收尾: quest_data 已清空但 phase 仍在 3..=5 或 status 仍在 3..=7。
+        let in_results = !has_quest_data && (matches!(probe.phase, 3 | 4 | 5) || matches!(probe.status, 3..=7));
+        // 回到集会所空闲: quest_data 已清空且不在结算画面(兼容 quest-reset 立即放弃后的残留字段)。
+        let at_hub = !has_quest_data && !in_results;
 
-    state.quest_loaded = has_quest_data && !is_ending;
-    state.probe_quest_data = probe.quest_data;
-    state.probe_quest_id = probe.quest_id;
-    state.probe_quest_secs = probe.quest_elapsed_secs;
+        state.quest_loaded = has_quest_data && !is_ending;
+        state.probe_quest_data = probe.quest_data;
+        state.probe_quest_id = probe.quest_id;
+        state.probe_quest_secs = probe.quest_elapsed_secs;
+        state.probe_remain_ticks = probe.use_quest_clock.then_some(probe.remain_ticks);
 
-    // 关键: 真实游戏在任务读盘(NowLoading)期间就会先把 quest_data 置为非零且 status = 2、phase = 0,
-    // 进图首帧 sQuest::update 才把 phase 从 0 切到 1。因此读盘期不能提前污染 on_map/last_quest_data,
-    // 且只要 current_archived 为 true, 进入 is_active 就必须视为新开局并解除归档。
-    let session_changed = is_active
-        && (state.current_archived
-            || !state.on_map
-            || state.current_frozen
-            || (state.last_quest_data != 0 && state.last_quest_data != probe.quest_data)
-            || (state.last_quest_id != 0 && probe.quest_id != 0 && state.last_quest_id != probe.quest_id));
+        // 关键: 真实游戏在任务读盘(NowLoading)期间就会先把 quest_data 置为非零且 status = 2、phase = 0,
+        // 进图首帧 sQuest::update 才把 phase 从 0 切到 1。因此读盘期不能提前污染 on_map/last_quest_data,
+        // 且只要 current_archived 为 true, 进入 is_active 就必须视为新开局并解除归档。
+        let session_changed = is_active
+            && (state.current_archived
+                || !state.on_map
+                || state.current_frozen
+                || (state.last_quest_data != 0 && state.last_quest_data != probe.quest_data)
+                || (state.last_quest_id != 0 && probe.quest_id != 0 && state.last_quest_id != probe.quest_id));
 
-    if session_changed {
-        if state.current.total_hits > 0 && !state.current_archived {
-            archive_current(state, Outcome::Ended, now_ms);
-        }
-        state.quest_clock_base = 0;
-        state.current = HuntSummary {
-            quest_id: probe.quest_id,
-            weapon_id: read_live_weapon(),
-            started_ms: now_ms,
-            quest_secs: probe.quest_elapsed_secs,
-            outcome: Outcome::InProgress,
-            ..HuntSummary::EMPTY
-        };
-        state.current_frozen = false;
-        state.freeze_frame = 0;
-        state.current_archived = false;
-        state.on_map = true;
-        state.last_quest_data = probe.quest_data;
-        state.last_quest_id = probe.quest_id;
-        reset_targets(state);
-    } else if has_quest_data {
-        if !state.current_archived && (state.on_map || is_ending || state.current.total_hits > 0) {
-            if state.current.quest_id == 0 && probe.quest_id != 0 {
-                state.current.quest_id = probe.quest_id;
+        if session_changed {
+            if state.current.total_hits > 0 && !state.current_archived {
+                archive_current(state, Outcome::Ended, now_ms);
             }
-            if !state.current_frozen {
+            state.quest_clock_base = 0;
+            state.last_remain_ticks = state.probe_remain_ticks;
+            state.tick_rem_ms = 0;
+            state.last_tick_now_ms = Some(now_ms);
+            state.chal_active_now = false;
+            state.current = HuntSummary {
+                quest_id: probe.quest_id,
+                weapon_id: read_live_weapon(),
+                started_ms: now_ms,
+                quest_secs: probe.quest_elapsed_secs,
+                outcome: Outcome::InProgress,
+                ..HuntSummary::EMPTY
+            };
+            state.current_frozen = false;
+            state.freeze_frame = 0;
+            state.current_archived = false;
+            state.on_map = true;
+            state.last_quest_data = probe.quest_data;
+            state.last_quest_id = probe.quest_id;
+            reset_targets(state);
+        } else if has_quest_data {
+            if !state.current_archived && (state.on_map || is_ending || state.current.total_hits > 0) {
+                if state.current.quest_id == 0 && probe.quest_id != 0 {
+                    state.current.quest_id = probe.quest_id;
+                }
+                if !state.current_frozen {
+                    if let Some(secs) = probe.quest_elapsed_secs {
+                        state.current.quest_secs = Some(secs.saturating_sub(state.quest_clock_base));
+                    }
+                }
+                if is_ending {
+                    freeze_current(state, outcome_from_status(probe.status), now_ms);
+                }
+                state.on_map = true;
+                state.last_quest_data = probe.quest_data;
+                if probe.quest_id != 0 {
+                    state.last_quest_id = probe.quest_id;
+                }
+            } else {
+                state.on_map = false;
+            }
+        } else {
+            if state.on_map && !state.current_frozen {
                 if let Some(secs) = probe.quest_elapsed_secs {
                     state.current.quest_secs = Some(secs.saturating_sub(state.quest_clock_base));
                 }
+                let outcome = if matches!(probe.status, 3..=7) {
+                    outcome_from_status(probe.status)
+                } else {
+                    Outcome::Ended
+                };
+                freeze_current(state, outcome, now_ms);
             }
-            if is_ending {
-                freeze_current(state, outcome_from_status(probe.status), now_ms);
-            }
-            state.on_map = true;
-            state.last_quest_data = probe.quest_data;
-            if probe.quest_id != 0 {
-                state.last_quest_id = probe.quest_id;
-            }
-        } else {
             state.on_map = false;
-        }
-    } else {
-        if state.on_map && !state.current_frozen {
-            if let Some(secs) = probe.quest_elapsed_secs {
-                state.current.quest_secs = Some(secs.saturating_sub(state.quest_clock_base));
+            if at_hub {
+                if !state.current_archived {
+                    archive_current(state, Outcome::Ended, now_ms);
+                }
+                state.last_quest_data = 0;
+                state.last_quest_id = 0;
+                state.quest_clock_base = 0;
+                state.last_remain_ticks = None;
+                state.tick_rem_ms = 0;
+                state.last_tick_now_ms = None;
+                state.chal_active_now = false;
             }
-            let outcome = if matches!(probe.status, 3..=7) {
-                outcome_from_status(probe.status)
-            } else {
-                Outcome::Ended
-            };
-            freeze_current(state, outcome, now_ms);
-        }
-        state.on_map = false;
-        if at_hub {
-            if !state.current_archived {
-                archive_current(state, Outcome::Ended, now_ms);
-            }
-            state.last_quest_data = 0;
-            state.last_quest_id = 0;
-            state.quest_clock_base = 0;
         }
     }
+
+    // 采样挑战者状态与时长覆盖(暂停/换区/回家玉自动停表)
+    let chal = probe_challenger(main_base);
+    state.chal_active_now = chal.valid && chal.active;
+    let can_tick_chal =
+        !state.current_archived && !state.current_frozen && (!state.ever_saw_depart || (state.on_map && is_active));
+    if can_tick_chal && chal.valid {
+        if chal.level != CHAL_NONE {
+            state.current.chal_level = chal.level;
+        }
+        let dt_ms = if let Some(ref probe) = probe_opt {
+            if probe.use_quest_clock {
+                let dt = match state.last_remain_ticks {
+                    Some(prev) if prev > probe.remain_ticks && probe.fps > 0 => {
+                        let delta_ticks = (prev - probe.remain_ticks) as u64;
+                        let fps = probe.fps as u64;
+                        let num = delta_ticks * 1000 + state.tick_rem_ms as u64;
+                        state.tick_rem_ms = (num % fps) as u32;
+                        (num / fps).min(u32::MAX as u64) as u32
+                    }
+                    _ => 0,
+                };
+                state.last_remain_ticks = Some(probe.remain_ticks);
+                state.last_tick_now_ms = Some(now_ms);
+                dt
+            } else if is_playing_phase {
+                let dt = match state.last_tick_now_ms {
+                    Some(prev_ms) => {
+                        let raw = now_ms.wrapping_sub(prev_ms);
+                        if raw < 10_000 { raw } else { 0 }
+                    }
+                    None => 0,
+                };
+                state.last_tick_now_ms = Some(now_ms);
+                dt
+            } else {
+                state.last_tick_now_ms = Some(now_ms);
+                0
+            }
+        } else {
+            let dt = match state.last_tick_now_ms {
+                Some(prev_ms) => {
+                    let raw = now_ms.wrapping_sub(prev_ms);
+                    if raw < 10_000 { raw } else { 0 }
+                }
+                None => 0,
+            };
+            state.last_tick_now_ms = Some(now_ms);
+            dt
+        };
+        if dt_ms > 0 {
+            state.current.active_ms = state.current.active_ms.saturating_add(dt_ms);
+            if chal.active {
+                state.current.chal_active_ms = state.current.chal_active_ms.saturating_add(dt_ms);
+            }
+        }
+    } else {
+        if let Some(ref probe) = probe_opt {
+            if probe.use_quest_clock {
+                state.last_remain_ticks = Some(probe.remain_ticks);
+            }
+        }
+        state.last_tick_now_ms = Some(now_ms);
+    }
+
+    // 消费本帧及此前入队的节弹/利刃/磨刀事件
+    drain_procs(state, now_ms);
 }
 
 /// 在 `popup::frame` 出队每条命中时调用(绘制线程), 更新本局打点与物理/属性/异常统计。
@@ -679,6 +1039,10 @@ pub fn record_hit(hit: &Hit, settings: &Settings, now_ms: u32) {
     if hit.flags & FLAG_ENRAGED != 0 {
         cur.enraged_hits = cur.enraged_hits.saturating_add(1);
         cur.enraged_dmg = cur.enraged_dmg.saturating_add(dmg);
+    }
+    if state.chal_active_now && hit.flags & (FLAG_LOCAL | FLAG_NO_ROSTER) != 0 {
+        cur.chal_hits = cur.chal_hits.saturating_add(1);
+        cur.chal_dmg = cur.chal_dmg.saturating_add(dmg);
     }
 
     let is_poison = hit.flags & FLAG_POISON != 0;
@@ -959,12 +1323,107 @@ pub fn log_summary(s: &HuntSummary, now_ms: u32) {
             Pct(permille_u32(s.overflow_dmg, s.total_dmg)),
         );
     }
+    if s.has_challenger_stats() || s.has_proc_save_stats() {
+        let mut line = Buf::EMPTY;
+        let _ = line.write_str("[dmgtext] hunt_stats skills");
+        if s.has_challenger_stats() {
+            let tag = match s.chal_level {
+                CHAL_LV1 => "lv1",
+                CHAL_LV2 => "lv2",
+                CHAL_PROWLER => "cat",
+                _ => "est",
+            };
+            let time_pm = permille_u32(s.chal_active_ms, s.active_ms);
+            let hit_pm = permille_u32(s.chal_hits, s.total_hits);
+            let dmg_pm = permille_u32(s.chal_dmg, s.total_dmg);
+            let _ = write!(
+                line,
+                " chal={}(time={}s/{}s,{},hits={},{},dmg={},{})",
+                tag,
+                s.chal_active_ms / 1000,
+                s.active_ms / 1000,
+                Pct(time_pm),
+                s.chal_hits,
+                Pct(hit_pm),
+                s.chal_dmg,
+                Pct(dmg_pm),
+            );
+        }
+        if s.ammo_checks > 0 {
+            let pm = permille_u32(s.ammo_procs, s.ammo_checks);
+            let _ = write!(line, " ammo={}/{}({},saved={})", s.ammo_procs, s.ammo_checks, Pct(pm), s.ammo_saved);
+        }
+        if s.rs_skill_checks > 0 || s.rs_skill_half_hits > 0 {
+            let pm = permille_u32(s.rs_skill_procs, s.rs_skill_checks);
+            let _ = write!(
+                line,
+                " rs_skill={}/{}({},half={},saved={})",
+                s.rs_skill_procs,
+                s.rs_skill_checks,
+                Pct(pm),
+                s.rs_skill_half_hits,
+                s.rs_skill_saved,
+            );
+        }
+        if s.rs_db_checks > 0 {
+            let pm = permille_u32(s.rs_db_procs, s.rs_db_checks);
+            let _ = write!(line, " rs_db={}/{}({},saved={})", s.rs_db_procs, s.rs_db_checks, Pct(pm), s.rs_db_saved);
+        }
+        if s.heavy_polish_procs > 0 {
+            let _ = write!(line, " heavy_polish={}(saved={})", s.heavy_polish_procs, s.heavy_polish_saved);
+        }
+        info!("{}", line.as_str());
+    }
+    let sharp_total = s.total_sharpen_count();
+    if sharp_total > 0 {
+        let mut line = Buf::EMPTY;
+        let _ = write!(line, "[dmgtext] hunt_stats sharpen total={}(+{})", sharp_total, s.total_sharpen_pts());
+        write_sharpen_log_group(&mut line, "skill", s, &SHARPEN_SKILL_SRCS);
+        write_sharpen_log_group(&mut line, "style", s, &SHARPEN_STYLE_SRCS);
+        write_sharpen_log_group(&mut line, "other", s, &SHARPEN_OTHER_SRCS);
+        info!("{}", line.as_str());
+    }
+}
+
+fn sharpen_log_tag(src: usize) -> &'static str {
+    match src as u8 {
+        SHARPEN_SKILL_BLADESCALE => "bladescale",
+        SHARPEN_SKILL_CHAL_SHEATH => "chal_sheath",
+        SHARPEN_SKILL_BLADESCALE_COMBO => "bladescale_seregios",
+        SHARPEN_STYLE_VALOR_DB => "valor_db",
+        SHARPEN_STYLE_ALCHEMY => "alchemy_whet",
+        SHARPEN_WEAPON_SEREGIOS => "seregios",
+        SHARPEN_ART_READINESS => "readiness",
+        SHARPEN_ITEM_SNS_OIL => "sns_oil",
+        SHARPEN_KINSECT => "kinsect",
+        SHARPEN_ITEM_WHETSTONE => "whetstone",
+        _ => "other",
+    }
+}
+
+fn write_sharpen_log_group(buf: &mut Buf, group: &str, s: &HuntSummary, srcs: &[usize]) {
+    if s.sharpen_group_count(srcs) == 0 {
+        return;
+    }
+    let _ = write!(buf, " {}=", group);
+    let mut first = true;
+    for &idx in srcs {
+        let count = s.sharpen_counts[idx];
+        if count == 0 {
+            continue;
+        }
+        if !first {
+            let _ = buf.write_str(",");
+        }
+        first = false;
+        let _ = write!(buf, "{}:{}(+{})", sharpen_log_tag(idx), count, s.sharpen_pts[idx]);
+    }
 }
 
 // ---------------------------------------------------------------- 游戏内实时悬浮窗
 
-/// 面板最多行数: 标题(1) + 物/属行(1) + 打点总览(1) + 打点明细(HUD_TOP_SPOTS) + 其余汇总(1)。
-const MAX_HUD_LINES: usize = 4 + HUD_TOP_SPOTS;
+/// 面板最多行数: 标题(1) + 物/属行(1) + 打点总览(1) + 打点明细(HUD_TOP_SPOTS) + 其余汇总(1) + 挑战者/节弹利刃/磨刀(3)。
+const MAX_HUD_LINES: usize = 7 + HUD_TOP_SPOTS;
 
 #[derive(Clone, Copy)]
 struct Buf {
@@ -1116,6 +1575,28 @@ pub fn frame(settings: &Settings, now_ms: u32, frame: u32, display: (f32, f32)) 
                 write!(other.buf, "Other spots  {} ({})  {} ({})", extra_hits, Pct(hit_pm), extra_dmg, Pct(dmg_pm))
             };
             rows[count] = other;
+            count += 1;
+        }
+    }
+
+    // 5. 挑战者覆盖 / 节弹·利刃省斩 / 磨刀回斩(仅在相关或触发时显示, 无死行)
+    if !is_preview {
+        if summary.has_challenger_stats() && count < MAX_HUD_LINES {
+            let mut row = Row::with_color(style::rgba(255, 168, 102, 1.0), 0);
+            write_hud_challenger_line(&mut row.buf, &summary, chinese);
+            rows[count] = row;
+            count += 1;
+        }
+        if summary.has_proc_save_stats() && count < MAX_HUD_LINES {
+            let mut row = Row::with_color(style::rgba(134, 232, 206, 1.0), 0);
+            write_hud_proc_save_line(&mut row.buf, &summary, chinese);
+            rows[count] = row;
+            count += 1;
+        }
+        if summary.total_sharpen_count() > 0 && count < MAX_HUD_LINES {
+            let mut row = Row::with_color(style::rgba(176, 212, 255, 1.0), 0);
+            write_hud_sharpen_line(&mut row.buf, &summary, chinese);
+            rows[count] = row;
             count += 1;
         }
     }
@@ -1355,6 +1836,177 @@ fn write_hud_spot_line(buf: &mut Buf, spot: &SpotBucket, s: &HuntSummary, chines
             let _ = write!(buf, "{}  {} ({})  {} ({})", label, spot.hits, Pct(hit_pm), spot.dmg, Pct(dmg_pm));
         }
     }
+}
+
+fn write_hud_challenger_line(buf: &mut Buf, s: &HuntSummary, chinese: bool) {
+    let label = match (s.chal_level, chinese) {
+        (CHAL_LV1, true) => "挑战者+1",
+        (CHAL_LV2, true) => "挑战者+2",
+        (CHAL_PROWLER, true) => "挑战者(猫)",
+        (_, true) => "挑战者(未配)",
+        (CHAL_LV1, false) => "Challenger +1",
+        (CHAL_LV2, false) => "Challenger +2",
+        (CHAL_PROWLER, false) => "Challenger (Cat)",
+        (_, false) => "Challenger (Est.)",
+    };
+    let time_pm = permille_u32(s.chal_active_ms, s.active_ms);
+    let _ = if chinese {
+        write!(buf, "{}  时长 {}({}/{}s)", label, Pct(time_pm), s.chal_active_ms / 1000, s.active_ms / 1000)
+    } else {
+        write!(buf, "{}  Time {}({}/{}s)", label, Pct(time_pm), s.chal_active_ms / 1000, s.active_ms / 1000)
+    };
+    if s.total_hits > 0 {
+        let hit_pm = permille_u32(s.chal_hits, s.total_hits);
+        let dmg_pm = permille_u32(s.chal_dmg, s.total_dmg);
+        let _ = if chinese {
+            write!(buf, "  命中 {}  伤害 {}", Pct(hit_pm), Pct(dmg_pm))
+        } else {
+            write!(buf, "  Hits {}  Dmg {}", Pct(hit_pm), Pct(dmg_pm))
+        };
+    }
+}
+
+fn write_hud_proc_save_line(buf: &mut Buf, s: &HuntSummary, chinese: bool) {
+    let mut first = true;
+    let sep = |buf: &mut Buf, first: &mut bool| {
+        if !*first {
+            let _ = buf.write_str("  ");
+        }
+        *first = false;
+    };
+    if s.ammo_checks > 0 {
+        sep(buf, &mut first);
+        let pm = permille_u32(s.ammo_procs, s.ammo_checks);
+        let _ = if chinese {
+            write!(buf, "节弹 {}/{}({},省{})", s.ammo_procs, s.ammo_checks, Pct(pm), s.ammo_saved)
+        } else {
+            write!(buf, "AmmoSaver {}/{}({},saved {})", s.ammo_procs, s.ammo_checks, Pct(pm), s.ammo_saved)
+        };
+    }
+    if s.rs_skill_checks > 0 || s.rs_skill_half_hits > 0 {
+        sep(buf, &mut first);
+        if s.rs_skill_checks > 0 && s.rs_skill_half_hits > 0 {
+            let pm = permille_u32(s.rs_skill_procs, s.rs_skill_checks);
+            let _ = if chinese {
+                write!(
+                    buf,
+                    "利刃[技能] {}/{}({})+半耗{}(省{})",
+                    s.rs_skill_procs,
+                    s.rs_skill_checks,
+                    Pct(pm),
+                    s.rs_skill_half_hits,
+                    s.rs_skill_saved,
+                )
+            } else {
+                write!(
+                    buf,
+                    "RazorSharp[Skill] {}/{}({})+half {}(saved {})",
+                    s.rs_skill_procs,
+                    s.rs_skill_checks,
+                    Pct(pm),
+                    s.rs_skill_half_hits,
+                    s.rs_skill_saved,
+                )
+            };
+        } else if s.rs_skill_checks > 0 {
+            let pm = permille_u32(s.rs_skill_procs, s.rs_skill_checks);
+            let _ = if chinese {
+                write!(buf, "利刃[技能] {}/{}({},省{})", s.rs_skill_procs, s.rs_skill_checks, Pct(pm), s.rs_skill_saved)
+            } else {
+                write!(
+                    buf,
+                    "RazorSharp[Skill] {}/{}({},saved {})",
+                    s.rs_skill_procs,
+                    s.rs_skill_checks,
+                    Pct(pm),
+                    s.rs_skill_saved,
+                )
+            };
+        } else {
+            let _ = if chinese {
+                write!(buf, "利刃[技能] 半耗{}次(省{})", s.rs_skill_half_hits, s.rs_skill_saved)
+            } else {
+                write!(buf, "RazorSharp[Skill] half {}(saved {})", s.rs_skill_half_hits, s.rs_skill_saved)
+            };
+        }
+    }
+    if s.rs_db_checks > 0 {
+        sep(buf, &mut first);
+        let pm = permille_u32(s.rs_db_procs, s.rs_db_checks);
+        let _ = if chinese {
+            write!(buf, "双刀自带 {}/{}({},省{})", s.rs_db_procs, s.rs_db_checks, Pct(pm), s.rs_db_saved)
+        } else {
+            write!(buf, "DB Built-in {}/{}({},saved {})", s.rs_db_procs, s.rs_db_checks, Pct(pm), s.rs_db_saved)
+        };
+    }
+    if s.heavy_polish_procs > 0 {
+        sep(buf, &mut first);
+        let _ = if chinese {
+            write!(buf, "刚刃免耗 {}次(省{})", s.heavy_polish_procs, s.heavy_polish_saved)
+        } else {
+            write!(buf, "HeavyPolish {}(saved {})", s.heavy_polish_procs, s.heavy_polish_saved)
+        };
+    }
+}
+
+fn hud_sharpen_name(src: usize, chinese: bool) -> &'static str {
+    match (src as u8, chinese) {
+        (SHARPEN_SKILL_BLADESCALE, true) => "刃鳞",
+        (SHARPEN_SKILL_CHAL_SHEATH, true) => "挑战收刀",
+        (SHARPEN_SKILL_BLADESCALE_COMBO, true) => "刃鳞+千刃",
+        (SHARPEN_STYLE_VALOR_DB, true) => "勇双GP",
+        (SHARPEN_STYLE_ALCHEMY, true) => "炼金砥石",
+        (SHARPEN_WEAPON_SEREGIOS, true) => "千刃武器",
+        (SHARPEN_ART_READINESS, true) => "临战",
+        (SHARPEN_ITEM_SNS_OIL, true) => "片手刃药",
+        (SHARPEN_KINSECT, true) => "红虫",
+        (SHARPEN_ITEM_WHETSTONE, true) => "砥石",
+        (_, true) => "其他",
+        (SHARPEN_SKILL_BLADESCALE, false) => "Bladescale",
+        (SHARPEN_SKILL_CHAL_SHEATH, false) => "ChalSheath",
+        (SHARPEN_SKILL_BLADESCALE_COMBO, false) => "Bladescale+Seregios",
+        (SHARPEN_STYLE_VALOR_DB, false) => "ValorDB",
+        (SHARPEN_STYLE_ALCHEMY, false) => "AlchemyWhet",
+        (SHARPEN_WEAPON_SEREGIOS, false) => "Seregios",
+        (SHARPEN_ART_READINESS, false) => "Readiness",
+        (SHARPEN_ITEM_SNS_OIL, false) => "SnSOil",
+        (SHARPEN_KINSECT, false) => "Kinsect",
+        (SHARPEN_ITEM_WHETSTONE, false) => "Whetstone",
+        (_, false) => "Other",
+    }
+}
+
+fn write_hud_sharpen_group(buf: &mut Buf, title: &str, s: &HuntSummary, srcs: &[usize], chinese: bool) {
+    if s.sharpen_group_count(srcs) == 0 {
+        return;
+    }
+    let _ = write!(buf, "  {}:", title);
+    let mut first = true;
+    for &idx in srcs {
+        let count = s.sharpen_counts[idx];
+        if count == 0 {
+            continue;
+        }
+        if !first {
+            let _ = buf.write_str("/");
+        }
+        first = false;
+        let _ = write!(
+            buf,
+            "{}{}{}(+{})",
+            hud_sharpen_name(idx, chinese),
+            if chinese { "" } else { " " },
+            count,
+            s.sharpen_pts[idx],
+        );
+    }
+}
+
+fn write_hud_sharpen_line(buf: &mut Buf, s: &HuntSummary, chinese: bool) {
+    let _ = buf.write_str(if chinese { "磨刀" } else { "Sharpen" });
+    write_hud_sharpen_group(buf, if chinese { "技能" } else { "Skill" }, s, &SHARPEN_SKILL_SRCS, chinese);
+    write_hud_sharpen_group(buf, if chinese { "风格" } else { "Style" }, s, &SHARPEN_STYLE_SRCS, chinese);
+    write_hud_sharpen_group(buf, if chinese { "武/技/具" } else { "Other" }, s, &SHARPEN_OTHER_SRCS, chinese);
 }
 
 fn draw_three_bar(

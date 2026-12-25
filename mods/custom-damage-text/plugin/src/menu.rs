@@ -20,7 +20,10 @@ use forge::sys::imgui::{
 use crate::config::{self, Disk, Settings};
 use crate::debug_hud;
 use crate::font;
-use crate::hunt_stats::{self, HuntSummary, Outcome, PartNameFmt, Pct, SPOT_BLAST, SPOT_NO_PART, SPOT_POISON};
+use crate::hunt_stats::{
+    self, HuntSummary, Outcome, PartNameFmt, Pct, SHARPEN_OTHER_SRCS, SHARPEN_SKILL_SRCS, SHARPEN_STYLE_SRCS,
+    SPOT_BLAST, SPOT_NO_PART, SPOT_POISON,
+};
 use crate::lang::{self, Choice, Detected};
 use crate::names;
 use crate::popup;
@@ -478,6 +481,8 @@ fn draw_hunt_summary(t: &Text, s: &HuntSummary, now_ms: u32, chinese: bool) {
     );
     imgui::text(line.as_str());
 
+    draw_hunt_skill_stats(t, s);
+
     let (order, len) = s.sorted_spot_indices();
     for &idx in order.get(..len).unwrap_or(&[]) {
         let spot = s.spots[idx];
@@ -558,6 +563,149 @@ fn draw_hunt_summary(t: &Text, s: &HuntSummary, now_ms: u32, chinese: bool) {
             Pct(dmg_pm),
         );
         muted_text(line.as_str());
+    }
+}
+
+fn write_menu_sharpen_group(line: &mut Line, t: &Text, title: &str, s: &HuntSummary, srcs: &[usize]) {
+    if s.sharpen_group_count(srcs) == 0 {
+        return;
+    }
+    let _ = write!(line, " | {}", title);
+    let mut first = true;
+    for &idx in srcs {
+        let count = s.sharpen_counts[idx];
+        if count == 0 {
+            continue;
+        }
+        if !first {
+            let _ = line.write_str(", ");
+        }
+        first = false;
+        let name = t.stats_sharpen_sources.get(idx).copied().unwrap_or("");
+        let _ = write!(line, "{}{}(+{})", name, count, s.sharpen_pts[idx]);
+    }
+}
+
+fn draw_hunt_skill_stats(t: &Text, s: &HuntSummary) {
+    if s.has_challenger_stats() {
+        let label = t.stats_chal_labels.get(s.chal_level as usize).copied().unwrap_or(t.stats_chal_labels[0]);
+        let time_pm = hunt_stats::permille_u32(s.chal_active_ms, s.active_ms);
+        let hit_pm = hunt_stats::permille_u32(s.chal_hits, s.total_hits);
+        let dmg_pm = hunt_stats::permille_u32(s.chal_dmg, s.total_dmg);
+        let mut line = Line::new();
+        let _ = write!(
+            line,
+            "{} | {}{} ({}/{}s)",
+            label,
+            t.stats_chal_time,
+            Pct(time_pm),
+            s.chal_active_ms / 1000,
+            s.active_ms / 1000,
+        );
+        if s.total_hits > 0 {
+            let _ = write!(
+                line,
+                " | {}{} ({}) | {}{} ({})",
+                s.chal_hits,
+                t.stats_hits_unit,
+                Pct(hit_pm),
+                s.chal_dmg,
+                t.stats_dmg_unit,
+                Pct(dmg_pm),
+            );
+        }
+        colored_text(style::rgba(255, 168, 102, 1.0), line.as_str());
+    }
+    if s.ammo_checks > 0 {
+        let pm = hunt_stats::permille_u32(s.ammo_procs, s.ammo_checks);
+        let mut line = Line::new();
+        let _ = write!(
+            line,
+            "{}{}/{} ({}) | {}{}{}",
+            t.stats_ammo_saver,
+            s.ammo_procs,
+            s.ammo_checks,
+            Pct(pm),
+            t.stats_ammo_saved,
+            s.ammo_saved,
+            t.stats_ammo_unit,
+        );
+        colored_text(style::rgba(134, 232, 206, 1.0), line.as_str());
+    }
+    if s.has_razor_sharp_stats() {
+        let mut line = Line::new();
+        let _ = line.write_str(t.stats_rs_title);
+        if s.rs_skill_checks > 0 || s.rs_skill_half_hits > 0 {
+            if s.rs_skill_checks > 0 && s.rs_skill_half_hits > 0 {
+                let pm = hunt_stats::permille_u32(s.rs_skill_procs, s.rs_skill_checks);
+                let _ = write!(
+                    line,
+                    " | {}{}/{} ({}, {}{}, {}{})",
+                    t.stats_rs_skill,
+                    s.rs_skill_procs,
+                    s.rs_skill_checks,
+                    Pct(pm),
+                    t.stats_rs_half,
+                    s.rs_skill_half_hits,
+                    t.stats_saved_prefix,
+                    s.rs_skill_saved,
+                );
+            } else if s.rs_skill_checks > 0 {
+                let pm = hunt_stats::permille_u32(s.rs_skill_procs, s.rs_skill_checks);
+                let _ = write!(
+                    line,
+                    " | {}{}/{} ({}, {}{})",
+                    t.stats_rs_skill,
+                    s.rs_skill_procs,
+                    s.rs_skill_checks,
+                    Pct(pm),
+                    t.stats_saved_prefix,
+                    s.rs_skill_saved,
+                );
+            } else {
+                let _ = write!(
+                    line,
+                    " | {}{}{} ({}{})",
+                    t.stats_rs_skill,
+                    t.stats_rs_half,
+                    s.rs_skill_half_hits,
+                    t.stats_saved_prefix,
+                    s.rs_skill_saved,
+                );
+            }
+        }
+        if s.rs_db_checks > 0 {
+            let pm = hunt_stats::permille_u32(s.rs_db_procs, s.rs_db_checks);
+            let _ = write!(
+                line,
+                " | {}{}/{} ({}, {}{})",
+                t.stats_rs_db,
+                s.rs_db_procs,
+                s.rs_db_checks,
+                Pct(pm),
+                t.stats_saved_prefix,
+                s.rs_db_saved,
+            );
+        }
+        if s.heavy_polish_procs > 0 {
+            let _ = write!(
+                line,
+                " | {}{} ({}{})",
+                t.stats_rs_polish,
+                s.heavy_polish_procs,
+                t.stats_saved_prefix,
+                s.heavy_polish_saved,
+            );
+        }
+        colored_text(style::rgba(134, 232, 206, 1.0), line.as_str());
+    }
+    if s.total_sharpen_count() > 0 {
+        let mut line = Line::new();
+        let _ = line.write_str(t.stats_sharpen_title);
+        write_menu_sharpen_group(&mut line, t, t.stats_sharpen_skill, s, &SHARPEN_SKILL_SRCS);
+        write_menu_sharpen_group(&mut line, t, t.stats_sharpen_style, s, &SHARPEN_STYLE_SRCS);
+        write_menu_sharpen_group(&mut line, t, t.stats_sharpen_other, s, &SHARPEN_OTHER_SRCS);
+        colored_text(style::rgba(176, 212, 255, 1.0), line.as_str());
     }
 }
 
@@ -1016,7 +1164,7 @@ fn menu_body(lang: usize, now_ms: u32, installed: bool) {
         muted_text(t.stats_hud_hint);
         if imgui::tree_node_ex(t.stats_current_node, ImGuiTreeNodeFlags::DefaultOpen) {
             let cur = hunt_stats::current_snapshot();
-            if cur.total_hits > 0 {
+            if cur.total_hits > 0 || cur.has_proc_activity() {
                 draw_hunt_summary(t, &cur, now_ms, lang == text::ZH);
             } else {
                 muted_text(t.stats_no_current);

@@ -152,3 +152,71 @@ impl SwingReader {
         false
     }
 }
+
+// ---------------------------------------------------------------- 技能触发/磨刀事件队列
+
+/// 一条技能触发/磨刀事件的字数; 布局见 [`crate::hit::ProcEvent`]。
+pub const PROC_WORDS: usize = 3;
+/// 槽数(2 的幂)。单帧至多几条弹药/斩味/磨刀事件, 64 槽充足。
+pub const PROC_SLOTS: usize = 64;
+
+static PROC_RING: [[AtomicU32; PROC_WORDS]; PROC_SLOTS] =
+    [const { [const { AtomicU32::new(0) }; PROC_WORDS] }; PROC_SLOTS];
+static PROC_HEAD: AtomicU32 = AtomicU32::new(0);
+
+pub struct ProcWriter {
+    slot: &'static [AtomicU32; PROC_WORDS],
+    index: u32,
+}
+
+pub fn begin_proc() -> ProcWriter {
+    let index = PROC_HEAD.load(Relaxed);
+    fence(Release);
+    ProcWriter { slot: &PROC_RING[index as usize & (PROC_SLOTS - 1)], index }
+}
+
+impl ProcWriter {
+    #[inline(always)]
+    pub fn put(&self, at: usize, value: u32) {
+        if let Some(cell) = self.slot.get(at) {
+            cell.store(value, Relaxed);
+        }
+    }
+
+    pub fn commit(self) {
+        PROC_HEAD.store(self.index.wrapping_add(1), Release);
+    }
+}
+
+pub struct ProcReader {
+    next: u32,
+}
+
+impl ProcReader {
+    pub const fn new() -> Self {
+        Self { next: 0 }
+    }
+
+    pub fn pop(&mut self, out: &mut [u32; PROC_WORDS]) -> bool {
+        const KEEP: u32 = PROC_SLOTS as u32 - 1;
+        for _ in 0..4 {
+            let pending = PROC_HEAD.load(Acquire).wrapping_sub(self.next);
+            if pending == 0 {
+                return false;
+            }
+            if pending > KEEP {
+                self.next = self.next.wrapping_add(pending - KEEP);
+            }
+            let slot = &PROC_RING[self.next as usize & (PROC_SLOTS - 1)];
+            for (word, cell) in out.iter_mut().zip(slot) {
+                *word = cell.load(Relaxed);
+            }
+            fence(Acquire);
+            if PROC_HEAD.load(Relaxed).wrapping_sub(self.next) <= KEEP {
+                self.next = self.next.wrapping_add(1);
+                return true;
+            }
+        }
+        false
+    }
+}

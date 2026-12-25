@@ -54,6 +54,9 @@ SDK = 0x7000_0000            # 假的 nnSdk 代码页
 HIT_DISPATCH, AFFINITY, PART_DAMAGE, VIEW_RENDER, CAMERA_SUBMIT = 0x170968, 0x17885C, 0x9D6F8, 0xB8909C, 0x885844
 PLAYER_HIT_APPLY, SHELL_HIT_SETUP, PROWLER_HIT_APPLY = 0x2B72D4, 0x4A2790, 0x113729C
 TYPE_DAMAGE, POISON_UPDATE, BLAST_PROC = 0x9D8B4, 0xA2664, 0xAAC54
+AMMO_CONSUME, SHARPNESS_CHANGE = 0x3016F0, 0x2AD288
+CHALLENGE_SHEATH, ROLL_SHARPEN, ABS_READINESS = 0x2AC990, 0x2DF9D0, 0x2E491C
+WHETSTONE_ACT, VALOR_DB_SHARPEN = 0x2D6634, 0x11BEAE0
 ENTRY_WORDS = {
     HIT_DISPATCH: (0xE92D41F0, 0xE24DD010),
     AFFINITY: (0xE92D41F0, 0xED2D8B02),
@@ -66,8 +69,16 @@ ENTRY_WORDS = {
     TYPE_DAMAGE: (0xE92D4FF0, 0xE24DD004),
     POISON_UPDATE: (0xE92D48F0, 0xED2D8B02),
     BLAST_PROC: (0xE92D41F0, 0xE24DD008),
+    AMMO_CONSUME: (0xE92D48F0, 0xE24DD008),
+    SHARPNESS_CHANGE: (0xE92D48F0, 0xE1A06002),
+    CHALLENGE_SHEATH: (0xE92D4010, 0xE1A04000),
+    ROLL_SHARPEN: (0xE92D41F0, 0xE1A08001),
+    ABS_READINESS: (0xE92D4BF0, 0xE3A01000),
+    WHETSTONE_ACT: (0xE92D4830, 0xE24DD008),
+    VALOR_DB_SHARPEN: (0xE92D4830, 0xE24DD008),
 }
 MAIN_CAMERA_VTABLE = 0x1730D0C
+ENEMY_MANAGER, ENEMY_SLOTS, ENEMY_SLOT_COUNT = 0x1851FE0, 0x1C, 10
 PLAYER_MANAGER, PLAYER_SLOTS = 0x1885B58, 0x1C
 LOCAL_INFO, LOCAL_INDEX = 0x188CA48, 0x30
 DESIRED_LANGUAGE_GOT = 0x183822C
@@ -91,20 +102,27 @@ SHELL_HIT_SLOTS = 4
 SHELL_SETUP_PARAM = 0x136C
 SHELL_SETUP_SH_IDX = 0x08
 HIT_ACTIVE = 0x05
+HIT_BOUNCE_LEVEL = 0x06
 HIT_SEQ = 0x34
 HIT_MV = 0x38
 HIT_FLAG_SHOT = 1 << 0
 HIT_FLAG_MELEE = 1 << 5
+HIT_FLAG_DB_HALF_SHARP = 1 << 12
 HIT_FLAG_SPECIAL_MELEE = 1 << 15
 HIT_FLAG_KINSECT = 1 << 16
+HIT_FLAG_NO_SHARP_LOSS = 1 << 27
 HIT_SUBFLAGS = 0x40
 ZONE_INFO_PART = 0x06
 ENEMY_FAST_PARTS = 8
 ENEMY_HZ_TABLE = 0x1428
 ENEMY_HZ_PTRS = 0x418
 ENEMY_POS = 0x40
+ACTOR_AREA_ID = 0x1054
+ENEMY_IS_LARGE = 0x7652
 ENEMY_FORM = 0xB5F0
+ENEMY_ACTIVE = 0xB5F9
 ENEMY_FORM_SPAN = 0xB5F8
+ENEMY_PARAM_ALIVE_FLAG = 0x1A8
 ENEMY_PARAM_HP = 0x370
 ENEMY_PARAM_MAX_HP = 0x374
 ENEMY_PARAM_MIN_HP_RATIO = 0x380
@@ -124,9 +142,50 @@ DMG_TYPE_PHYS_SPECIAL = 10
 PLAYER_DAMAGE_WEIGHTS = 0x2B70
 PLAYER_ACT_ST = 0x2506
 PLAYER_ACT_NO = 0x250A
+PLAYER_EQUIP_MGR = 0x13C4
+PLAYER_NET_FLAGS = 0x13CC
+PLAYER_NET_LOCAL = 1 << 0
+PLAYER_NET_PROWLER = 1 << 3
+EQUIP_SKILL_OBJ = 0x18C
+EQUIP_OTOMO_SKILLS = 0x250
+EQUIP_OTOMO_SKILL_SLOTS = 8
+EQUIP_WEAPON_TYPE = 0x4D4
+SKILL_BITSET = 0x3DC
+SKILL_BITSET_WORDS = 11
+PLAYER_ITEM_ID = 0x2520
+ITEM_ALCHEMY_WHETSTONE = 0x00FC
+PLAYER_ACTION_RNG = 0x2522
+PLAYER_SHARPNESS = 0x2774
+PLAYER_SHARPNESS_MAX = 0x2778
+PLAYER_BUFF_FLAGS_0 = 0x2840
+PLAYER_BUFF_FLAGS_1 = 0x2844
+BUFF0_CHALLENGER = 1 << 26
+BUFF1_HEAVY_POLISH = 1 << 9
+WEAPON_SNS = 1
+WEAPON_IG = 13
+SKILL_RAZOR_SHARP = 0x55
+SKILL_HEAVY_POLISH = 0x59
+SKILL_BLADESCALE_HONE = 0x5F
+SKILL_AMMO_SAVER = 0x8B
+SKILL_CHALLENGER_2 = 0xB5
+SKILL_CHALLENGER_1 = 0xB6
+SKILL_STONEFIST_SOUL = 0x10C
+SKILL_DEADEYE_SOUL = 0x111
+SKILL_NIGHTCLOAK_SOUL = 0x116
+SKILL_SOULSEER_SOUL = 0x118
+SKILL_STONEFIST_SOUL_X = 0x11E
+SKILL_DEADEYE_SOUL_X = 0x123
+SKILL_NIGHTCLOAK_SOUL_X = 0x128
+SKILL_RUSTRAZOR_SOUL_X = 0x129
+SKILL_SOULSEER_SOUL_X = 0x12A
+SKILL_MANTIS_SHARP = 0x12F
+OTOMO_SKILL_CHALLENGER = 0x3B
 WEAPON_VTABLE_SNS = 0x0174A354
 WEAPON_VTABLE_LANCE = 0x0174B4F0
 WEAPON_VTABLE_LS = 0x0174CF64
+WEAPON_VTABLE_DB = 0x0174F2B4
+WEAPON_VTABLE_IG = 0x01750450
+WEAPON_VTABLE_HBG = 0x0174BDC4
 WEAPON_VTABLE_PROWLER = 0x017515EC
 ACT_ST_WEAPON = 0x0010
 SHELL_VTABLE_PLCOM_001 = 0x0175EA60
@@ -410,6 +469,7 @@ class Plugin:
         self.write(self.smain + SMAIN_FPS, struct.pack("<f", 30.0))
         self.put32(MAIN + SMAIN, self.smain)
         self.depart = 0
+        self.enemy_manager = 0
         self.default_target = self.enemy()
         # 语言导入: 默认已解析到假 SDK 里的函数。
         self._names[SDK] = "nn::oe::GetDesiredLanguage"
@@ -498,6 +558,213 @@ class Plugin:
     def set_player_action(self, player: int, act_st: int, act_no: int) -> None:
         self.write(player + PLAYER_ACT_ST, struct.pack("<HH", act_st & 0xFFFF, 0))
         self.write(player + PLAYER_ACT_NO, struct.pack("<H", act_no & 0xFFFF))
+
+    def ensure_player_equip(self, player: int | None = None, *, weapon_type: int | None = None,
+                            local: bool | None = None, prowler: bool | None = None) -> tuple[int, int]:
+        """初始化玩家 `equip_mgr` / `skill_obj` 与 `net_flags`, 返回 `(equip_mgr, skill_obj)`。"""
+        player = self.players[0] if player is None else player
+        equip_mgr = self.u32(player + PLAYER_EQUIP_MGR)
+        if not equip_mgr:
+            equip_mgr = self.alloc(0x500)
+            self.put32(player + PLAYER_EQUIP_MGR, equip_mgr)
+            if local is None:
+                local = True
+            if prowler is None:
+                prowler = False
+        if local is not None or prowler is not None:
+            cur_flags = self.u32(player + PLAYER_NET_FLAGS)
+            if local is not None:
+                cur_flags = (cur_flags | PLAYER_NET_LOCAL) if local else (cur_flags & ~PLAYER_NET_LOCAL)
+            if prowler is not None:
+                cur_flags = (cur_flags | PLAYER_NET_PROWLER) if prowler else (cur_flags & ~PLAYER_NET_PROWLER)
+            self.put32(player + PLAYER_NET_FLAGS, cur_flags)
+        skill_obj = self.u32(equip_mgr + EQUIP_SKILL_OBJ)
+        if not skill_obj:
+            skill_obj = self.alloc(SKILL_BITSET + SKILL_BITSET_WORDS * 4 + 0x20)
+            self.put32(equip_mgr + EQUIP_SKILL_OBJ, skill_obj)
+        if weapon_type is not None:
+            self.write(equip_mgr + EQUIP_WEAPON_TYPE, bytes([weapon_type & 0xFF]))
+        return equip_mgr, skill_obj
+
+    def set_player_skill(self, skill_id: int, enabled: bool = True, *, player: int | None = None) -> None:
+        _equip_mgr, skill_obj = self.ensure_player_equip(player)
+        addr = skill_obj + SKILL_BITSET + (skill_id >> 5) * 4
+        word = self.u32(addr)
+        bit = 1 << (skill_id & 31)
+        self.put32(addr, (word | bit) if enabled else (word & ~bit))
+
+    def set_prowler_skill(self, slot: int, skill_id: int, *, player: int | None = None) -> None:
+        equip_mgr, _skill_obj = self.ensure_player_equip(player, prowler=True)
+        self.write(equip_mgr + EQUIP_OTOMO_SKILLS + slot, bytes([skill_id & 0xFF]))
+
+    def set_player_buff0(self, value: int, *, player: int | None = None) -> None:
+        player = self.players[0] if player is None else player
+        self.put32(player + PLAYER_BUFF_FLAGS_0, value)
+
+    def set_player_buff1(self, value: int, *, player: int | None = None) -> None:
+        player = self.players[0] if player is None else player
+        self.put32(player + PLAYER_BUFF_FLAGS_1, value)
+
+    def set_player_area(self, area_id: int, *, player: int | None = None) -> None:
+        player = self.players[0] if player is None else player
+        self.write(player + ACTOR_AREA_ID, bytes([area_id & 0xFF]))
+
+    def set_player_item(self, item_id: int, *, player: int | None = None) -> None:
+        player = self.players[0] if player is None else player
+        self.write(player + PLAYER_ITEM_ID, struct.pack("<H", item_id & 0xFFFF))
+
+    def set_player_sharpness(self, current: int, max_val: int = 200, *, player: int | None = None) -> None:
+        player = self.players[0] if player is None else player
+        self.write(player + PLAYER_SHARPNESS, struct.pack("<i", current))
+        self.write(player + PLAYER_SHARPNESS_MAX, struct.pack("<i", max_val))
+
+    def get_player_sharpness(self, player: int | None = None) -> int:
+        player = self.players[0] if player is None else player
+        return struct.unpack("<i", self.read(player + PLAYER_SHARPNESS, 4))[0]
+
+    def set_enemy_area_state(self, target: int, *, area: int = 0, active: bool = True,
+                             is_large: bool = True, alive: bool = True, rage: int | None = None) -> None:
+        self.write(target + ACTOR_AREA_ID, bytes([area & 0xFF]))
+        self.write(target + ENEMY_ACTIVE, bytes([1 if active else 0]))
+        self.write(target + ENEMY_IS_LARGE, bytes([1 if is_large else 0]))
+        table = self.u32(target + ENEMY_HZ_TABLE)
+        if table:
+            self.write(table + ENEMY_PARAM_ALIVE_FLAG, bytes([1 if alive else 0]))
+            if rage is not None:
+                self.write(table + ENEMY_PARAM_RAGE_STATE, bytes([rage & 0xFF]))
+
+    def register_enemies(self, *enemies: int) -> None:
+        """把怪物注册进全局怪物管理器 `sEnemy (MAIN + ENEMY_MANAGER)` 供同区怒态检测扫描。"""
+        if self.enemy_manager == 0:
+            self.enemy_manager = self.alloc(ENEMY_SLOTS + ENEMY_SLOT_COUNT * 4 + 0x20)
+            self.put32(MAIN + ENEMY_MANAGER, self.enemy_manager)
+        for i in range(ENEMY_SLOT_COUNT):
+            ptr = enemies[i] if i < len(enemies) else 0
+            self.put32(self.enemy_manager + ENEMY_SLOTS + i * 4, ptr)
+
+    def _has_hunter_skill(self, player: int, skill_id: int) -> bool:
+        equip_mgr = self.u32(player + PLAYER_EQUIP_MGR)
+        if not equip_mgr:
+            return False
+        skill_obj = self.u32(equip_mgr + EQUIP_SKILL_OBJ)
+        if not skill_obj:
+            return False
+        word = self.u32(skill_obj + SKILL_BITSET + (skill_id >> 5) * 4)
+        return bool(word & (1 << (skill_id & 31)))
+
+    def ammo_consume(self, item_id: int = 0x65, delta: int = -1, *, rng: int = 0,
+                     player: int | None = None) -> int:
+        """模拟 `AMMO_CONSUME (0x3016F0)`: 写入动作随机数 `player+0x2522` 并调用节弹 hook。"""
+        player = self.players[0] if player is None else player
+        self.write(player + PLAYER_ACTION_RNG, struct.pack("<H", rng & 0xFFFF))
+
+        def orig(emu, _args):
+            if delta < 0 and emu._has_hunter_skill(player, SKILL_AMMO_SAVER) and (rng % 100) < 20:
+                return 1
+            return 1
+
+        self.originals[AMMO_CONSUME] = orig
+        return self.call_hook(AMMO_CONSUME, player, item_id, delta & 0xFFFFFFFF)
+
+    def _sharpness_orig(self, player: int, delta: int, ignore_skills: int, *, rs_rng_saves: bool) -> int:
+        flags = self.u32(player + PLAYER_NET_FLAGS)
+        if (flags & PLAYER_NET_LOCAL) == 0 or (flags & PLAYER_NET_PROWLER) != 0:
+            return 0
+        equip_mgr = self.u32(player + PLAYER_EQUIP_MGR)
+        if not equip_mgr:
+            return 0
+        w = self.read(equip_mgr + EQUIP_WEAPON_TYPE, 1)[0]
+        d = (w - 4) & 0xFF
+        if d < 7 and ((0x47 >> d) & 1) != 0:
+            return 0
+        applied = delta
+        if delta < 0:
+            if self._has_hunter_skill(player, SKILL_HEAVY_POLISH) and (self.u32(player + PLAYER_BUFF_FLAGS_1) & BUFF1_HEAVY_POLISH):
+                applied = 0
+            elif ignore_skills == 0 and any(self._has_hunter_skill(player, sid) for sid in (
+                SKILL_RAZOR_SHARP, SKILL_STONEFIST_SOUL, SKILL_STONEFIST_SOUL_X,
+                SKILL_MANTIS_SHARP, SKILL_NIGHTCLOAK_SOUL, SKILL_NIGHTCLOAK_SOUL_X,
+            )):
+                if delta == -1:
+                    if rs_rng_saves:
+                        return 0
+                    applied = -1
+                else:
+                    applied = -((-delta) // 2)
+        cur = self.get_player_sharpness(player)
+        max_s = struct.unpack("<i", self.read(player + PLAYER_SHARPNESS_MAX, 4))[0]
+        nxt = cur + applied
+        if nxt <= 0:
+            nxt = 0
+        elif applied > 0 and max_s > 0 and nxt >= max_s:
+            nxt = max_s
+        self.write(player + PLAYER_SHARPNESS, struct.pack("<i", nxt))
+        return 0
+
+    def sharpness_change(self, delta: int, *, ignore_skills: int = 0, rs_rng_saves: bool = False,
+                         player: int | None = None) -> int:
+        """模拟 `SHARPNESS_CHANGE (0x2AD288)` 及其真实的刚刃/利刃/钳制逻辑。"""
+        player = self.players[0] if player is None else player
+        self.originals[SHARPNESS_CHANGE] = lambda emu, _args: emu._sharpness_orig(
+            player, delta, ignore_skills, rs_rng_saves=rs_rng_saves,
+        )
+        return self.call_hook(SHARPNESS_CHANGE, player, delta & 0xFFFFFFFF, ignore_skills)
+
+    def db_hit_sharpness(self, damage: int = 40, *, db_saves: bool = False, rs_rng_saves: bool = False,
+                         bounce: bool = False, ignore_skills: int = 0, no_sharp_loss: bool = False,
+                         hitzone: int = 60, part: int = 0, target: int | None = None,
+                         player: int | None = None) -> int:
+        """模拟双刀近战命中(`HIT_DISPATCH` 内 `0x1783EC..0x17842C` 调用 `SHARPNESS_CHANGE`)。"""
+        player = self.players[0] if player is None else player
+        target = self.default_target if target is None else target
+        hit_flags = HIT_FLAG_MELEE | HIT_FLAG_DB_HALF_SHARP | (HIT_FLAG_NO_SHARP_LOSS if no_sharp_loss else 0)
+        hit = self.hit_object(owner=player, owner_kind=0, hit_flags=hit_flags)
+        self.write(hit + HIT_BOUNCE_LEVEL, bytes([0 if bounce else 1]))
+        self.set_enemy_hitzone(target, part, (hitzone, hitzone, hitzone))
+        zone_info = self.alloc(16)
+        self.write(zone_info + ZONE_INFO_PART, bytes([part & 0xFF]))
+        crit_mult_out = self.alloc(8)
+        pos_at = self.alloc(12, struct.pack("<3f", 0.0, 0.0, 10.0))
+        raw_loss = -2 if (bounce and ignore_skills == 0) else -1
+        delta = 0 if (db_saves and not no_sharp_loss) else (0 if no_sharp_loss else raw_loss)
+
+        def dispatch(emu, _args):
+            emu.call_hook(AFFINITY, 0, hit, target, zone_info, player, crit_mult_out)
+            emu.sharpness_change(delta, ignore_skills=ignore_skills, rs_rng_saves=rs_rng_saves, player=player)
+            emu.call_hook(PART_DAMAGE, target, part, damage & 0xFFFFFFFF, 0)
+            return 0
+
+        self.originals[HIT_DISPATCH] = dispatch
+        self.originals[AFFINITY] = lambda _emu, _args: 0
+        self.originals[PART_DAMAGE] = lambda _emu, _args: damage & 0xFFFFFFFF
+        self.call_hook(HIT_DISPATCH, 0x111, hit, target, pos_at, 0x51, 0x52, 0x53, 0x54)
+        return hit
+
+    def challenge_sheath(self, delta: int = 5, *, player: int | None = None) -> int:
+        player = self.players[0] if player is None else player
+        self.originals[CHALLENGE_SHEATH] = lambda emu, _args: emu.sharpness_change(delta, player=player)
+        return self.call_hook(CHALLENGE_SHEATH, player)
+
+    def roll_sharpen(self, delta: int = 5, *, kind: int = 0, player: int | None = None) -> int:
+        player = self.players[0] if player is None else player
+        self.originals[ROLL_SHARPEN] = lambda emu, _args: emu.sharpness_change(delta, player=player)
+        return self.call_hook(ROLL_SHARPEN, player, kind)
+
+    def abs_readiness(self, delta: int = 10, *, player: int | None = None) -> int:
+        player = self.players[0] if player is None else player
+        self.originals[ABS_READINESS] = lambda emu, _args: emu.sharpness_change(delta, player=player)
+        return self.call_hook(ABS_READINESS, player)
+
+    def whetstone_act(self, item_id: int = 0x38, delta: int = 150, *, player: int | None = None) -> int:
+        player = self.players[0] if player is None else player
+        self.set_player_item(item_id, player=player)
+        self.originals[WHETSTONE_ACT] = lambda emu, _args: emu.sharpness_change(delta, player=player)
+        return self.call_hook(WHETSTONE_ACT, player)
+
+    def valor_db_sharpen(self, delta: int = 20, *, player: int | None = None) -> int:
+        player = self.players[0] if player is None else player
+        self.originals[VALOR_DB_SHARPEN] = lambda emu, _args: emu.sharpness_change(delta, player=player)
+        return self.call_hook(VALOR_DB_SHARPEN, player)
 
     def swing(self, *, owner: int | None = None, owner_kind: int = 0, shot_kind: int = 0,
               shell: int | None = None, mv: int = 26, seq: int = 1, active: bool = True,
